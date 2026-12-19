@@ -1,0 +1,145 @@
+{
+  "fps": 30,
+  "scenes": [
+    {
+      "id": "S1",
+      "start": 0.0,
+      "end": 2.43
+    },
+    {
+      "id": "S2",
+      "start": 2.43,
+      "end": 5.654
+    },
+    {
+      "id": "S3",
+      "start": 5.654,
+      "end": 12.83
+    },
+    {
+      "id": "S4",
+      "start": 12.83,
+      "end": 17.196
+    },
+    {
+      "id": "S5",
+      "start": 17.196,
+      "end": 22.192
+    },
+    {
+      "id": "S6",
+      "start": 22.192,
+      "end": 30.0
+    }
+  ],
+  "captions": [
+    {
+      "start": 0.25,
+      "end": 2.61,
+      "text": "Your *foot* alone can't stop a car."
+    },
+    {
+      "start": 2.61,
+      "end": 4.288,
+      "text": "The *brake booster* multiplies"
+    },
+    {
+      "start": 4.288,
+      "end": 5.833,
+      "text": "the force on the pedal."
+    },
+    {
+      "start": 5.833,
+      "end": 7.463,
+      "text": "In the *master cylinder*,"
+    },
+    {
+      "start": 7.463,
+      "end": 9.699,
+      "text": "that force becomes *pressure*."
+    },
+    {
+      "start": 9.699,
+      "end": 13.046,
+      "text": "*Brake fluid* carries it to all four wheels."
+    },
+    {
+      "start": 13.046,
+      "end": 15.195,
+      "text": "There, the *caliper* squeezes"
+    },
+    {
+      "start": 15.195,
+      "end": 17.48,
+      "text": "the pads onto the *brake disc*."
+    },
+    {
+      "start": 17.48,
+      "end": 19.802,
+      "text": "*Friction* turns motion into heat."
+    },
+    {
+      "start": 19.802,
+      "end": 22.371,
+      "text": "The disc can reach *several hundred degrees*."
+    },
+    {
+      "start": 22.371,
+      "end": 24.791,
+      "text": "And *ABS* keeps the wheels from locking up,"
+    },
+    {
+      "start": 24.791,
+      "end": 26.521,
+      "text": "so you can still *steer*."
+    },
+    {
+      "start": 26.521,
+      "end": 28.269,
+      "text": "Follow for more!"
+    }
+  ],
+  "onscreen": {
+    "S1": "HOW DO *BRAKES* WORK?",
+    "S2": "SMALL PUSH, *BIG FORCE*",
+    "S3": "*PRESSURE* EVERYWHERE",
+    "S4": "PADS *CLAMP DOWN*",
+    "S5": "MOTION → *HEAT*",
+    "S6": "*ABS*: BRAKE AND STEER"
+  },
+  "labels": {
+    "S1": [],
+    "S2": [
+      "Brake booster",
+      "Brake pedal",
+      "Foot force",
+      "amplified"
+    ],
+    "S3": [
+      "Master cylinder",
+      "Brake fluid",
+      "Brake lines"
+    ],
+    "S4": [
+      "Caliper",
+      "Brake pads",
+      "Brake disc",
+      "Piston"
+    ],
+    "S5": [
+      "several hundred °C"
+    ],
+    "S6": [
+      "ABS unit",
+      "Wheel keeps turning",
+      "still steerable",
+      "Follow for more *tech*"
+    ]
+  },
+  "ui": {
+    "pressure": "Brake pressure",
+    "wheelspeed": "Wheel speed",
+    "follow": "+  FOLLOW",
+    "cta": "Follow for more *tech*"
+  }
+}

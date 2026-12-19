@@ -1,0 +1,14 @@
+{
+    "approval": "manual",
+    "per_day": 2,
+    "languages": [
+        "de"
+    ],
+    "platforms": [
+        "tiktok"
+    ],
+    "voice": {
+        "provider": "tbd",
+        "voice_id": null
+    }
+}

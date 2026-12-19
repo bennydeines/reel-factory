@@ -1,0 +1,94 @@
+{
+  "scenes": [
+    {
+      "id": "S1",
+      "vo": "Your foot alone can't stop a car."
+    },
+    {
+      "id": "S2",
+      "vo": "The brake booster multiplies the force on the pedal."
+    },
+    {
+      "id": "S3",
+      "vo": "In the master cylinder, that force becomes pressure. Brake fluid carries it to all four wheels."
+    },
+    {
+      "id": "S4",
+      "vo": "There, the caliper squeezes the pads onto the brake disc."
+    },
+    {
+      "id": "S5",
+      "vo": "Friction turns motion into heat. The disc can reach several hundred degrees."
+    },
+    {
+      "id": "S6",
+      "vo": "And ABS keeps the wheels from locking up, so you can still steer. Follow for more!"
+    }
+  ],
+  "onscreen": {
+    "S1": "HOW DO *BRAKES* WORK?",
+    "S2": "SMALL PUSH, *BIG FORCE*",
+    "S3": "*PRESSURE* EVERYWHERE",
+    "S4": "PADS *CLAMP DOWN*",
+    "S5": "MOTION → *HEAT*",
+    "S6": "*ABS*: BRAKE AND STEER"
+  },
+  "labels": {
+    "S1": [],
+    "S2": [
+      "Brake booster",
+      "Brake pedal",
+      "Foot force",
+      "amplified"
+    ],
+    "S3": [
+      "Master cylinder",
+      "Brake fluid",
+      "Brake lines"
+    ],
+    "S4": [
+      "Caliper",
+      "Brake pads",
+      "Brake disc",
+      "Piston"
+    ],
+    "S5": [
+      "several hundred °C"
+    ],
+    "S6": [
+      "ABS unit",
+      "Wheel keeps turning",
+      "still steerable",
+      "Follow for more *tech*"
+    ]
+  },
+  "ui": {
+    "pressure": "Brake pressure",
+    "wheelspeed": "Wheel speed",
+    "follow": "+  FOLLOW",
+    "cta": "Follow for more *tech*"
+  },
+  "keywords": [
+    "brake booster",
+    "master cylinder",
+    "Brake fluid",
+    "caliper",
+    "brake disc",
+    "pads",
+    "ABS",
+    "Friction",
+    "heat",
+    "several hundred degrees",
+    "steer",
+    "foot",
+    "pressure"
+  ],
+  "caption": "How do your car's brakes actually work? From pedal to glowing brake disc in 30 seconds.\n\nThe brake booster multiplies the force of your foot. The master cylinder turns it into hydraulic pressure, and because brake fluid barely compresses, that pressure reaches all four wheels, where the caliper squeezes the pads onto the disc. Friction turns motion into heat. And ABS keeps the wheels from locking so you can still steer in an emergency stop.\n\nSend this to someone who's learning to drive.\n\nNote: AI voice and animated.",
+  "hashtags": [
+    "#brakes",
+    "#carmechanics",
+    "#howcarswork",
+    "#cartech",
+    "#automotive"
+  ]
+}

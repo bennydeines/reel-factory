@@ -1,0 +1,172 @@
+{
+  "hook_variants": [
+    {
+      "text": "Dein Fuß allein stoppt kein Auto.",
+      "chosen": true,
+      "why": "Gewählt. Überraschende, wahre Behauptung öffnet sofort die Frage 'Was dann?'. 6 Wörter, gemessen ca. 1,5 bis 1,9 s. Duzt, passt zum Bild vom abrupten Stopp, und 'dein Auto' kommt in S6 wieder ('So bleibt dein Auto lenkbar'), während das letzte Bild zum Pedal und damit zum 'Fuß' zurückführt."
+    },
+    {
+      "text": "Ein Tritt, und dein Auto steht. Wie?",
+      "chosen": false,
+      "why": "Neugier-Frage mit klarem Bild, aber weniger Spannung. Das einzelne 'Wie?' klingt bei der TTS-Stimme flach und abgehackt."
+    },
+    {
+      "text": "Was passiert, wenn du auf die Bremse trittst?",
+      "chosen": false,
+      "why": "Hat das Suchwort 'Bremse' früh, ist aber generisch und mit 8 Wörtern länger als 3 Sekunden. Klassische Erklärfrage ohne echte Lücke."
+    }
+  ],
+  "scenes": [
+    {
+      "id": "S1",
+      "vo": "Dein Fuß allein stoppt kein Auto.",
+      "vo_tts": "Dein Fuß allein stoppt kein Auto.",
+      "onscreen": "WIE BREMST EIN AUTO?",
+      "labels": [],
+      "est_seconds": 1.7,
+      "suggested_scene_seconds": 2.4
+    },
+    {
+      "id": "S2",
+      "vo": "Der Bremskraftverstärker vervielfacht deine Kraft am Pedal.",
+      "vo_tts": "Der Bremskraftverstärker vervielfacht deine Kraft am Pedal.",
+      "onscreen": "KLEINER TRITT, GROSSE KRAFT",
+      "labels": [
+        "Pedal",
+        "Bremskraftverstärker",
+        "Fußkraft",
+        "verstärkte Kraft"
+      ],
+      "est_seconds": 3.0,
+      "suggested_scene_seconds": 3.8
+    },
+    {
+      "id": "S3",
+      "vo": "Im Hauptbremszylinder entsteht Druck. Die Bremsflüssigkeit bringt ihn zu allen vier Rädern.",
+      "vo_tts": "Im Hauptbremszylinder entsteht Druck. Die Bremsflüssigkeit bringt ihn zu allen vier Rädern.",
+      "onscreen": "DRUCK ÜBERALL GLEICH",
+      "labels": [
+        "Hauptbremszylinder",
+        "Bremsflüssigkeit",
+        "kaum komprimierbar",
+        "Druck"
+      ],
+      "est_seconds": 6.6,
+      "suggested_scene_seconds": 7.3
+    },
+    {
+      "id": "S4",
+      "vo": "Dort presst der Bremssattel die Beläge auf die Bremsscheibe.",
+      "vo_tts": "Dort presst der Bremssattel die Beläge auf die Bremsscheibe.",
+      "onscreen": "BELÄGE PACKEN ZU",
+      "labels": [
+        "Bremssattel",
+        "Kolben",
+        "Bremsbeläge",
+        "Bremsscheibe"
+      ],
+      "est_seconds": 3.0,
+      "suggested_scene_seconds": 3.8
+    },
+    {
+      "id": "S5",
+      "vo": "Reibung wandelt Bewegung in Wärme um. Die Scheibe kann mehrere hundert Grad heiß werden.",
+      "vo_tts": "Reibung wandelt Bewegung in Wärme um. Die Scheibe kann mehrere hundert Grad heiß werden.",
+      "onscreen": "BEWEGUNGSENERGIE → WÄRME",
+      "labels": [
+        "Reibung",
+        "mehrere hundert °C"
+      ],
+      "est_seconds": 4.9,
+      "suggested_scene_seconds": 5.6
+    },
+    {
+      "id": "S6",
+      "vo": "Und ABS verhindert, dass die Räder blockieren. So bleibt dein Auto lenkbar. Folg uns für mehr!",
+      "vo_tts": "Und ABS verhindert, dass die Räder blockieren. So bleibt dein Auto lenkbar. Folg uns für mehr!",
+      "onscreen": "ABS: BREMSEN UND LENKEN",
+      "labels": [
+        "ABS",
+        "Druck runter",
+        "Druck hoch",
+        "lenkbar"
+      ],
+      "cta_card": "FOLG FÜR MEHR TECHNIK",
+      "est_seconds": 6.3,
+      "suggested_scene_seconds": 7.1
+    }
+  ],
+  "word_count": 64,
+  "facts": [
+    {
+      "claim": "Der Bremskraftverstärker sitzt zwischen Pedal und Hauptbremszylinder und verstärkt die Pedalkraft, bevor sie auf die Kolben im Hauptbremszylinder wirkt.",
+      "source_url": "https://www.mein-autolexikon.de/bremse/bremskraftverstaerker.pdf",
+      "used_in": "S2",
+      "note": "Über WebSearch-Auszug geprüft (Seite selbst per WebFetch nicht erreichbar). Zusatzbeleg für 'vervielfacht den Fußdruck': https://www.autoersatzteile.de/bremskraftverstarker. Kein Verstärkungsfaktor genannt, deshalb keine Zahl im Skript."
+    },
+    {
+      "claim": "Der Hauptbremszylinder wandelt die Pedalkraft in hydraulischen Druck um (Tandem-Bauart für zwei Bremskreise).",
+      "source_url": "https://www.mein-autolexikon.de/lexikon/bremse/hauptbremszylinder.pdf",
+      "used_in": "S3",
+      "note": "Über WebSearch-Auszug geprüft. Zusatzquelle: https://www.autoparts24.eu/guides/hauptbremszylinder-funktion-defekt-erkennen-und-reparatur/"
+    },
+    {
+      "claim": "Flüssigkeiten ändern ihr Volumen unter Druck nur minimal und gelten daher als praktisch inkompressibel. Nach Pascal wird Druck in einer eingeschlossenen Flüssigkeit unvermindert in alle Richtungen weitergegeben.",
+      "source_url": "https://www.physik.fu-berlin.de/studium/lehre/gp/dateien/skripte/MP_Skripte/Hydromechanik/Einfuehrung_Hydromechanik.pdf",
+      "used_in": "S3",
+      "note": "Über WebSearch-Auszug geprüft. Pascal-Prinzip zusätzlich: https://app.jove.com/de/science-education/v/12733/pascals-law"
+    },
+    {
+      "claim": "Die Bremsflüssigkeit überträgt den Druck vom Pedal über Bremsleitungen und Bremsschläuche zu den Radbremsen. Dampfblasen wären zusammendrückbar, dann gibt das Pedal nach.",
+      "source_url": "https://www.mein-autolexikon.de/bremse/bremsfluessigkeit.pdf",
+      "used_in": "S3",
+      "note": "Über WebSearch-Auszug geprüft. 'Gleichmäßig auf alle Räder' ist eine bewusste Vereinfachung: Die Bremskraftverteilung zwischen Vorder- und Hinterachse wird im Video weggelassen."
+    },
+    {
+      "claim": "Im Bremssattel drückt Bremsflüssigkeit einen Kolben, der die Bremsbeläge gegen die Bremsscheibe presst. Die Reibung verzögert das Auto.",
+      "source_url": "https://www.adac.de/rund-ums-fahrzeug/reparatur-pflege-wartung/wartung-inspektion/bremsbelaege-bremsscheiben/",
+      "used_in": "S4",
+      "note": "Über WebSearch-Auszug geprüft. Kolbenmechanik zusätzlich: https://www.autobild.de/artikel/bremssattel-14886713.html"
+    },
+    {
+      "claim": "Beim Bremsen wird Bewegungsenergie durch Reibung in Wärme umgewandelt.",
+      "source_url": "https://kfz-dietrich.com/blog/reparatur-biz-bremsen-scheiben-belaege/",
+      "used_in": "S5",
+      "note": "Über WebSearch-Auszug geprüft."
+    },
+    {
+      "claim": "Unter hoher Belastung kann der Reibring der Bremsscheibe mehrere hundert Grad Celsius erreichen.",
+      "source_url": "https://emea-dam.audi.com/adobe/assets/urn:aaid:aem:4cf0e6c7-5277-4a6f-8da1-203cef703dc6/original/as/bremsscheibe.pdf",
+      "used_in": "S5",
+      "note": "Technische Herstellerunterlage von Audi, über WebSearch-Auszug geprüft. Deshalb im Skript 'kann ... werden' und keine genaue Gradzahl. Forenwerte wie 600 bis 700 Grad bewusst nicht verwendet."
+    },
+    {
+      "claim": "ABS erfasst die Raddrehzahl über Sensoren und verringert bei drohendem Blockieren die Bremsleistung an diesem Rad. Das Auto bleibt in der Regel lenkbar.",
+      "source_url": "https://www.adac.de/rund-ums-fahrzeug/ausstattung-technik-zubehoer/assistenzsysteme/fahrerassistenzsysteme/",
+      "used_in": "S6",
+      "note": "Über WebSearch-Auszug geprüft."
+    },
+    {
+      "claim": "ABS senkt den Bremsdruck kurz vor dem Blockieren und baut ihn danach wieder auf, wiederholt in schneller Folge. Das Fahrzeug bleibt dabei lenkbar.",
+      "source_url": "https://www.mobile.de/magazin/artikel/antiblockiersystem-abs",
+      "used_in": "S6",
+      "note": "Über WebSearch-Auszug geprüft. Bosch beschreibt dasselbe Prinzip: https://bosch-mobility.com/en/solutions/driving-safety/antilock-braking-system/ (Seite per WebFetch nicht erreichbar). Regelungen pro Sekunde bewusst weggelassen, weil sich die Quellen widersprechen: mobile.de nennt etwa 10, Bosch bis zu 40."
+    }
+  ],
+  "caption": "Wie funktioniert die Bremse im Auto? Vom Pedal bis zur heißen Bremsscheibe, in 30 Sekunden.\n\nErst vervielfacht der Bremskraftverstärker deine Kraft am Pedal. Dann wird's hydraulisch. Im Hauptbremszylinder entsteht Druck, und weil sich Bremsflüssigkeit kaum zusammendrücken lässt, kommt er gleichmäßig an allen Rädern an, wo die Bremsbeläge auf die Scheibe pressen. Reibung macht aus Bewegungsenergie Wärme. Und ABS? Damit bleibt dein Auto bei einer Vollbremsung lenkbar.\n\nSchick das jemandem, der gerade den Führerschein macht.\n\nHinweis: KI-Stimme und animiert.",
+  "hashtags": [
+    "#bremse",
+    "#bremssystem",
+    "#autotechnik",
+    "#kfztechnik",
+    "#autowissen"
+  ],
+  "cover_text": "SO BREMST DEIN AUTO",
+  "notes": {
+    "omitted_numbers": "Keine Zahl im Sprechtext außer 'mehrere hundert Grad'. Weggelassen, weil nicht sicher belegbar: Bremsdruck in bar (keine verlässliche Quelle für einen typischen Wert gefunden), ABS-Regelungen pro Sekunde (Quellen widersprechen sich: 10 vs. bis zu 40), Verstärkungsfaktor des Bremskraftverstärkers, genaue Scheibentemperatur. Druckanzeige in S3 deshalb mit Einheit 'bar' und steigender Nadel, aber ohne konkreten Zahlenwert.",
+    "timing": "Lokal mit piper gemessen (thorsten-high und miro-high, length_scale 1.0, Stille an Anfang und Ende abgeschnitten): ca. 25,5 bis 25,8 s reine Sprechzeit. Mit 5 Pausen von je ca. 0,35 s also ca. 27,5 s. Die low-Stimmen kerstin und ramona sind ca. 10 Prozent langsamer.",
+    "tts": "ABS im vo_tts als 'A B S' geschrieben (piper liest 'ABS' sonst als 'aps'). 'Pedalkraft' als 'Pe-dahlkraft', weil espeak 'Pedal' sonst auf der ersten Silbe betont. Mit dem Bindestrich liegt mindestens eine Betonung auf 'dahl'.",
+    "loop": "S1 'Dein Fuß ... kein Auto' / S6 'So bleibt dein Auto lenkbar. Folg uns.' Danach führt das letzte Bild zum Pedal zurück und das Video springt nahtlos wieder auf 'Dein Fuß'.",
+    "sends": "Wer schickt das wem? Leute, die es jemandem in der Fahrschule oder einem Technik-Fan schicken. Darauf zielt die Caption-Handlungsaufforderung."
+  }
+}
