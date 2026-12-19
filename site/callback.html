@@ -1,0 +1,17 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="style.css"><link rel="icon" href="icon.png"><title>TikTok Login – Reel Factory</title><meta name="robots" content="noindex"></head><body><main>
+<header><img class="logo" src="icon.png" alt=""><h1>TikTok Login</h1></header>
+<div class="card" id="ok" hidden>
+<p><b>Login erfolgreich.</b> Kopiere diesen Code. Er ist nur wenige Minuten gültig und nur einmal nutzbar:</p>
+<span class="code" id="code"></span>
+<button id="copy">Code kopieren</button>
+<p class="dim">Dann in GitHub: Repository <code>reel-factory</code> → Actions → „TikTok verbinden“ → Run workflow → Code einfügen → Run.</p>
+</div>
+<div class="card" id="err" hidden><p><b>Kein Code erhalten.</b> <span id="why"></span></p></div>
+<p class="dim">This page only displays the authorization code returned by TikTok. It stores and sends nothing.</p>
+<script>
+const q=new URLSearchParams(location.search), code=q.get('code');
+if(code){document.getElementById('ok').hidden=false;document.getElementById('code').textContent=code;
+document.getElementById('copy').onclick=()=>navigator.clipboard.writeText(code).then(()=>{document.getElementById('copy').textContent='Kopiert ✓'});}
+else{document.getElementById('err').hidden=false;document.getElementById('why').textContent=(q.get('error')||'')+' '+(q.get('error_description')||'');}
+</script>
+</main></body></html>

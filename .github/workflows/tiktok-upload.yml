@@ -1,0 +1,73 @@
+name: TikTok hochladen
+# Startet, sobald ein Zweig outbox/<slug> mit einem Video gepusht wird (pipeline/outbox.py).
+# Lädt das Video als Entwurf in die TikTok-Inbox und löscht den Zweig danach wieder.
+# Freigabe bleibt beim Menschen: In der TikTok-App Caption einfügen, Sound wählen, "Posten" tippen.
+on:
+  push:
+    branches: ["outbox/**"]
+  workflow_dispatch:
+    inputs:
+      branch:
+        description: "Zweig mit dem Video, z. B. outbox/2026-12-19-turbo"
+        required: true
+  schedule:
+    - cron: "17 3 * * 1"   # montags: Zugang erneuern, damit er nicht abläuft
+permissions:
+  contents: write
+concurrency: tiktok-token
+env:
+  BRANCH: ${{ inputs.branch || github.ref_name }}
+jobs:
+  upload:
+    if: github.event.deleted != true
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Zugang entschlüsseln und erneuern
+        env:
+          TIKTOK_CLIENT_KEY: ${{ secrets.TIKTOK_CLIENT_KEY }}
+          TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
+          TOKEN_KEY: ${{ secrets.TIKTOK_TOKEN_KEY }}
+        run: |
+          test -f secrets/tiktok_token.enc || { echo "Noch nicht verbunden: erst 'TikTok verbinden' ausführen"; exit 1; }
+          openssl enc -d -aes-256-cbc -pbkdf2 -iter 200000 -pass env:TOKEN_KEY -in secrets/tiktok_token.enc -out "$RUNNER_TEMP/token.json"
+          python3 pipeline/tiktok.py refresh --token "$RUNNER_TEMP/token.json"
+          # TikTok ersetzt den Refresh-Token bei jeder Erneuerung: sofort speichern
+          openssl enc -aes-256-cbc -pbkdf2 -iter 200000 -salt -pass env:TOKEN_KEY -in "$RUNNER_TEMP/token.json" -out secrets/tiktok_token.enc
+          git config user.name "reel-factory-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add secrets/tiktok_token.enc
+          git commit -m "TikTok-Zugang erneuert" && git pull --rebase origin main && git push origin HEAD:main
+      - name: Video holen
+        if: github.event_name != 'schedule'
+        run: |
+          case "$BRANCH" in outbox/*) ;; *) echo "Zweig muss mit outbox/ beginnen"; exit 1;; esac
+          git fetch --depth 1 origin "refs/heads/$BRANCH"
+          mkdir -p "$RUNNER_TEMP/video"
+          git archive FETCH_HEAD | tar -x -C "$RUNNER_TEMP/video"
+          ls -la "$RUNNER_TEMP/video"
+      - name: In die TikTok-Inbox hochladen
+        if: github.event_name != 'schedule'
+        run: |
+          shopt -s nullglob
+          files=("$RUNNER_TEMP"/video/*.mp4)
+          [ ${#files[@]} -gt 0 ] || { echo "kein Video im Zweig"; exit 0; }
+          for f in "${files[@]}"; do python3 pipeline/tiktok.py upload --token "$RUNNER_TEMP/token.json" --video "$f"; done
+          if [ -f "$RUNNER_TEMP/video/caption.txt" ]; then
+            { echo "### Caption zum Einfügen"; echo; echo '```'; cat "$RUNNER_TEMP/video/caption.txt"; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+          fi
+      - name: Zweig löschen
+        if: github.event_name != 'schedule' && success()
+        run: git push origin --delete "$BRANCH"
+      - name: Alte outbox-Zweige ohne Video entfernen
+        if: always()
+        run: |
+          for b in $(git ls-remote --heads origin 'outbox/*' | awk '{print $2}' | sed 's#refs/heads/##'); do
+            [ "$b" = "$BRANCH" ] && continue
+            git fetch -q --depth 1 origin "refs/heads/$b" && git ls-tree --name-only FETCH_HEAD | grep -q '\.mp4$' || git push -q origin --delete "$b" || true
+          done
+      - name: Zugang löschen
+        if: always()
+        run: rm -f "$RUNNER_TEMP/token.json"
