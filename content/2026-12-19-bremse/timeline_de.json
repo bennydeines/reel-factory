@@ -1,0 +1,134 @@
+{
+  "fps": 30,
+  "scenes": [
+    {
+      "id": "S1",
+      "start": 0.0,
+      "end": 2.509
+    },
+    {
+      "id": "S2",
+      "start": 2.509,
+      "end": 6.475
+    },
+    {
+      "id": "S3",
+      "start": 6.475,
+      "end": 12.678
+    },
+    {
+      "id": "S4",
+      "start": 12.678,
+      "end": 16.417
+    },
+    {
+      "id": "S5",
+      "start": 16.417,
+      "end": 22.125
+    },
+    {
+      "id": "S6",
+      "start": 22.125,
+      "end": 30.0
+    }
+  ],
+  "captions": [
+    {
+      "start": 0.25,
+      "end": 2.698,
+      "text": "Dein *Fuß* allein stoppt kein Auto."
+    },
+    {
+      "start": 2.698,
+      "end": 6.726,
+      "text": "Der *Bremskraftverstärker* vervielfacht deine Kraft am Pedal."
+    },
+    {
+      "start": 6.726,
+      "end": 9.876,
+      "text": "Im *Hauptbremszylinder* entsteht Druck."
+    },
+    {
+      "start": 9.876,
+      "end": 12.918,
+      "text": "Die *Bremsflüssigkeit* bringt ihn zu allen vier Rädern."
+    },
+    {
+      "start": 12.918,
+      "end": 14.454,
+      "text": "Dort presst der *Bremssattel*"
+    },
+    {
+      "start": 14.454,
+      "end": 16.624,
+      "text": "die Beläge auf die *Bremsscheibe*."
+    },
+    {
+      "start": 16.624,
+      "end": 19.661,
+      "text": "*Reibung* wandelt Bewegung in Wärme um."
+    },
+    {
+      "start": 19.661,
+      "end": 22.404,
+      "text": "Die Scheibe kann mehrere *hundert Grad* heiß werden."
+    },
+    {
+      "start": 22.404,
+      "end": 23.513,
+      "text": "Und *ABS* verhindert,"
+    },
+    {
+      "start": 23.513,
+      "end": 25.455,
+      "text": "dass die Räder blockieren."
+    },
+    {
+      "start": 25.455,
+      "end": 27.16,
+      "text": "So bleibt dein Auto *lenkbar*."
+    },
+    {
+      "start": 27.16,
+      "end": 28.707,
+      "text": "Folg uns für mehr!"
+    }
+  ],
+  "onscreen": {
+    "S1": "WIE *BREMST* EIN AUTO?",
+    "S2": "KLEINER TRITT, *GROSSE KRAFT*",
+    "S3": "*DRUCK* ÜBERALL GLEICH",
+    "S4": "BELÄGE *PACKEN ZU*",
+    "S5": "BEWEGUNGSENERGIE → *WÄRME*",
+    "S6": "*ABS*: BREMSEN UND LENKEN"
+  },
+  "labels": {
+    "S1": [],
+    "S2": [
+      "Bremskraftverstärker",
+      "Bremspedal",
+      "Fußkraft",
+      "verstärkt"
+    ],
+    "S3": [
+      "Hauptbremszylinder",
+      "Bremsflüssigkeit",
+      "Bremsleitungen"
+    ],
+    "S4": [
+      "Bremssattel",
+      "Bremsbeläge",
+      "Bremsscheibe",
+      "Kolben"
+    ],
+    "S5": [
+      "mehrere hundert °C"
+    ],
+    "S6": [
+      "ABS-Einheit",
+      "Rad dreht weiter",
+      "lenkbar",
+      "Folge für mehr *Technik*"
+    ]
+  }
+}

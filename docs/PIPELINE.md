@@ -13,4 +13,13 @@ Arbeitsordner pro Video: `work/<datum-slug>/` (nicht im Repo). Ergebnis-Metadate
 5. **Mix** `python3 pipeline/assemble.py mux` (Stimme + leise Übergangs-Whooshes, −14 LUFS, AAC).
 6. **Prüfen** Standbilder jeder Szene ansehen; Whisper-Rücktranskription (sherpa-onnx whisper-turbo) ≥ 97 %.
 
-Bekannte Lücken: Pfade in den Skripten sind noch auf den alten Arbeitsordner zugeschnitten; Stimme für DE kostenlos noch offen (ElevenLabs-Gratis: nur Standardstimmen); TikTok-Upload noch nicht angebunden.
+Bekannte Lücken: Pfade in den Skripten sind noch auf den alten Arbeitsordner zugeschnitten; TikTok-Upload noch nicht angebunden.
+
+## Stimme (Stand 19.12.2026)
+- Standard: Gemini TTS, Stimme **Charon** (`pipeline/gem_tts.py --text-file narration.txt --out work/x --voice Charon`).
+  **Nur den reinen Text senden** (Standard, ohne `--style`): Mit Regieanweisungen im Prompt hat das Modell in Tests
+  die Anweisungen mit vorgelesen oder Wörter erfunden („Hallo, …“). Reiner Text: Whisper-Fehlerquote 0 %.
+- Danach `pipeline/stretch.py work/x work/xS 0.90` (ruhigeres Tempo, Zeitstempel werden mitskaliert).
+- Satzgrenzen kommen aus den Pausen (silencedetect); `gem_tts.py` meldet, wenn Pausenzahl ≠ Satzzahl.
+- Jede Aufnahme per Whisper gegen den Text prüfen (`eval_voice.py`); nur Aufnahmen ohne Abweichung verwenden.
+- Ausweichstimme: ElevenLabs Brian (`pipeline/el_tts.py`, liefert echte Zeichen-Zeitstempel).

@@ -8,7 +8,14 @@
         "tiktok"
     ],
     "voice": {
-        "provider": "tbd",
-        "voice_id": null
+        "provider": "gemini",
+        "voice_id": "Charon",
+        "model": "gemini-3.8-flash-tts",
+        "tempo": 0.9,
+        "fallback": {
+            "provider": "elevenlabs",
+            "voice_id": "nPczCjzI2devNBz1zQrb",
+            "name": "Brian"
+        }
     }
 }
