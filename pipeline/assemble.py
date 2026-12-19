@@ -42,7 +42,7 @@ def chunk_caption(text, max_words=8):
             merged.append(p)
     if len(merged) > 1 and len(merged[-1].split()) < 3:
         merged[-2] = merged[-2] + " " + merged.pop()
-    stop = {"und", "oder", "die", "der", "das", "auf", "den", "dem", "ein", "eine",
+    stop = {"mehr", "sehr", "und", "oder", "die", "der", "das", "auf", "den", "dem", "ein", "eine",
             "the", "a", "an", "to", "of", "on", "onto", "and", "so", "in", "from"}
     chunks = []
     for p in merged:

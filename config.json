@@ -9,9 +9,10 @@
     ],
     "voice": {
         "provider": "gemini",
-        "voice_id": "Charon",
-        "model": "gemini-3.8-flash-tts",
+        "voice_id": "Sadaltager",
+        "model": "gemini-3.1-flash-tts-preview",
         "tempo": 0.9,
+        "model_fallback": "gemini-2.5-flash-preview-tts",
         "fallback": {
             "provider": "elevenlabs",
             "voice_id": "nPczCjzI2devNBz1zQrb",

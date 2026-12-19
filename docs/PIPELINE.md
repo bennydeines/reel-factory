@@ -16,7 +16,7 @@ Arbeitsordner pro Video: `work/<datum-slug>/` (nicht im Repo). Ergebnis-Metadate
 Bekannte Lücken: Pfade in den Skripten sind noch auf den alten Arbeitsordner zugeschnitten; TikTok-Upload noch nicht angebunden.
 
 ## Stimme (Stand 19.12.2026)
-- Standard: Gemini TTS, Stimme **Charon** (`pipeline/gem_tts.py --text-file narration.txt --out work/x --voice Charon`).
+- Standard: Gemini TTS, Stimme **Sadaltager** (Modell `gemini-3.1-flash-tts-preview`; vom Nutzer aus 16 Stimmen gewählt) (`pipeline/gem_tts.py --text-file narration.txt --out work/x --voice Sadaltager --model gemini-3.1-flash-tts-preview`).
   **Nur den reinen Text senden** (Standard, ohne `--style`): Mit Regieanweisungen im Prompt hat das Modell in Tests
   die Anweisungen mit vorgelesen oder Wörter erfunden („Hallo, …“). Reiner Text: Whisper-Fehlerquote 0 %.
 - Danach `pipeline/stretch.py work/x work/xS 0.90` (ruhigeres Tempo, Zeitstempel werden mitskaliert).

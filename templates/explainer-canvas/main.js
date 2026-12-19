@@ -86,7 +86,7 @@
   }
 
   // transitions between scene k and k+1, keyed by ids
-  const TRANS = {
+  const TRANS = window.SCENE_TRANS || {
     'S1>S2': { type: 'zoom', ca: [540, 920], cb: [612, 818] },
     'S2>S3': { type: 'zoom', ca: [810, 755], cb: [560, 760] },
     'S3>S4': { type: 'zoom', ca: [360, 575], cb: [500, 700] },

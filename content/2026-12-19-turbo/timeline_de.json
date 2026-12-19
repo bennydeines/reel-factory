@@ -1,0 +1,136 @@
+{
+  "fps": 30,
+  "scenes": [
+    {
+      "id": "S1",
+      "start": 0.0,
+      "end": 3.965
+    },
+    {
+      "id": "S2",
+      "start": 3.965,
+      "end": 7.83
+    },
+    {
+      "id": "S3",
+      "start": 7.83,
+      "end": 13.194
+    },
+    {
+      "id": "S4",
+      "start": 13.194,
+      "end": 17.466
+    },
+    {
+      "id": "S5",
+      "start": 17.466,
+      "end": 22.085
+    },
+    {
+      "id": "S6",
+      "start": 22.085,
+      "end": 30.0
+    }
+  ],
+  "captions": [
+    {
+      "start": 0.562,
+      "end": 1.942,
+      "text": "Wie holt ein *Turbo*"
+    },
+    {
+      "start": 1.942,
+      "end": 4.172,
+      "text": "mehr Kraft aus dem Motor?"
+    },
+    {
+      "start": 4.172,
+      "end": 8.038,
+      "text": "Die heißen *Abgase* treiben ein Turbinenrad an."
+    },
+    {
+      "start": 8.038,
+      "end": 10.94,
+      "text": "Auf derselben Welle sitzt ein *Verdichter*."
+    },
+    {
+      "start": 10.94,
+      "end": 13.395,
+      "text": "Er presst *frische Luft* in den Motor."
+    },
+    {
+      "start": 13.395,
+      "end": 15.386,
+      "text": "Der *Ladeluftkühler* kühlt sie,"
+    },
+    {
+      "start": 15.386,
+      "end": 17.687,
+      "text": "denn kalte Luft ist *dichter*."
+    },
+    {
+      "start": 17.687,
+      "end": 20.873,
+      "text": "Mit mehr Luft verbrennt mehr *Kraftstoff*."
+    },
+    {
+      "start": 20.873,
+      "end": 22.31,
+      "text": "Das bringt *Leistung*."
+    },
+    {
+      "start": 22.31,
+      "end": 24.198,
+      "text": "Die Welle dreht dabei teils"
+    },
+    {
+      "start": 24.198,
+      "end": 26.989,
+      "text": "über *hunderttausend* Mal pro Minute."
+    },
+    {
+      "start": 26.989,
+      "end": 28.6,
+      "text": "Folg uns für mehr!"
+    }
+  ],
+  "onscreen": {
+    "S1": "WIE FUNKTIONIERT EIN *TURBO*?",
+    "S2": "*ABGAS* TREIBT AN",
+    "S3": "DER *VERDICHTER*",
+    "S4": "KALT = *DICHTER*",
+    "S5": "*MEHR* LEISTUNG",
+    "S6": "*100.000* U/MIN"
+  },
+  "labels": {
+    "S1": [],
+    "S2": [
+      "Abgas vom Motor",
+      "Turbinenrad"
+    ],
+    "S3": [
+      "Welle",
+      "Verdichterrad",
+      "Frischluft"
+    ],
+    "S4": [
+      "Ladeluftkühler",
+      "heiß",
+      "kühl & dicht"
+    ],
+    "S5": [
+      "Luft",
+      "Kraftstoff",
+      "mehr Leistung"
+    ],
+    "S6": [
+      "U/min",
+      "Folge für mehr *Technik*"
+    ]
+  },
+  "ui": {
+    "follow": "+  FOLGEN",
+    "cta": "Folge für mehr *Technik*",
+    "engine": "MOTOR"
+  }
+}

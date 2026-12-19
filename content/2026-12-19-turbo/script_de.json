@@ -1,0 +1,119 @@
+{
+  "topic": "Wie funktioniert ein Turbolader?",
+  "voice": {
+    "provider": "gemini",
+    "voice_id": "Sadaltager",
+    "model": "gemini-3.1-flash-tts-preview"
+  },
+  "scenes": [
+    {
+      "id": "S1",
+      "vo": "Wie holt ein Turbo mehr Kraft aus dem Motor?"
+    },
+    {
+      "id": "S2",
+      "vo": "Die heißen Abgase treiben ein Turbinenrad an."
+    },
+    {
+      "id": "S3",
+      "vo": "Auf derselben Welle sitzt ein Verdichter. Er presst frische Luft in den Motor."
+    },
+    {
+      "id": "S4",
+      "vo": "Der Ladeluftkühler kühlt sie, denn kalte Luft ist dichter."
+    },
+    {
+      "id": "S5",
+      "vo": "Mit mehr Luft verbrennt mehr Kraftstoff. Das bringt Leistung."
+    },
+    {
+      "id": "S6",
+      "vo": "Die Welle dreht dabei teils über hunderttausend Mal pro Minute. Folg uns für mehr!"
+    }
+  ],
+  "onscreen": {
+    "S1": "WIE FUNKTIONIERT EIN *TURBO*?",
+    "S2": "*ABGAS* TREIBT AN",
+    "S3": "DER *VERDICHTER*",
+    "S4": "KALT = *DICHTER*",
+    "S5": "*MEHR* LEISTUNG",
+    "S6": "*100.000* U/MIN"
+  },
+  "labels": {
+    "S1": [],
+    "S2": [
+      "Abgas vom Motor",
+      "Turbinenrad"
+    ],
+    "S3": [
+      "Welle",
+      "Verdichterrad",
+      "Frischluft"
+    ],
+    "S4": [
+      "Ladeluftkühler",
+      "heiß",
+      "kühl & dicht"
+    ],
+    "S5": [
+      "Luft",
+      "Kraftstoff",
+      "mehr Leistung"
+    ],
+    "S6": [
+      "U/min",
+      "Folge für mehr *Technik*"
+    ]
+  },
+  "ui": {
+    "follow": "+  FOLGEN",
+    "cta": "Folge für mehr *Technik*",
+    "engine": "MOTOR"
+  },
+  "keywords": [
+    "Turbo",
+    "Abgase",
+    "Turbinenrad",
+    "Verdichter",
+    "frische Luft",
+    "Ladeluftkühler",
+    "dichter",
+    "Kraftstoff",
+    "Leistung",
+    "hunderttausend"
+  ],
+  "caption": "Wie holt ein Turbo mehr Kraft aus dem Motor? 🌀 Abgas treibt die Turbine, der Verdichter presst Luft rein, der Ladeluftkühler macht sie dichter. Folg für mehr Technik in 30 Sekunden!\n\nAnimation & Stimme KI-generiert.",
+  "hashtags": [
+    "#turbo",
+    "#turbolader",
+    "#autotechnik",
+    "#technikerklärt",
+    "#lernenmittiktok",
+    "#auto",
+    "#wissen"
+  ],
+  "facts": [
+    {
+      "claim": "Abgasturbine und Verdichter sitzen auf einer gemeinsamen Welle; Abgas treibt Turbine, Turbine treibt Verdichter",
+      "sources": [
+        "https://de.wikibooks.org/wiki/Motoren_aus_technischer_Sicht/_Turbolader",
+        "https://www.cummins.com/de-eu/components/turbochargers/how-a-turbocharger-works"
+      ]
+    },
+    {
+      "claim": "Verdichtete Luft erwärmt sich; Ladeluftkühler kühlt sie, kühlere Luft ist dichter (mehr Sauerstoff)",
+      "sources": [
+        "https://www.garrettmotion.com/knowledge-center-category/turbo-replacement/intercoolers-how-do-they-work",
+        "https://www.autozeitung.de/turbolader-funktion-pflege-135524.html"
+      ]
+    },
+    {
+      "claim": "Wellendrehzahl teils über 100.000/min (typisch 60.000–200.000, kleine Lader bis 300.000)",
+      "sources": [
+        "https://www.audi-technology-portal.de/de/download?file=89",
+        "https://www.ocw.mit.edu/courses/2-61-internal-combustion-engines-spring-2017/6b7b9273297b0993ffad47a4f463b641_MIT2_61S17_lec20.pdf",
+        "https://www.garrettmotion.com/knowledge-center-category/turbo-replacement/intercoolers-how-do-they-work"
+      ]
+    }
+  ]
+}
