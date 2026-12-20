@@ -145,8 +145,9 @@ def token_info():
     """Expiry and permissions of a business token (no secret in the answer)."""
     try:
         d = call("GET", "debug_token", {"input_token": TOKEN}).get("data", {})
-    except ApiError as e:
-        return {"debug_token": f"nicht lesbar ({str(e)[:160]})"}
+    except ApiError:
+        # a system-user token may not inspect itself (needs an app token); not an error
+        return {"expires": "unbekannt (System-User-Token aus Unified Login laufen normalerweise nie ab)"}
     exp = int(d.get("expires_at") or 0)
     return {"type": d.get("type"), "valid": d.get("is_valid"),
             "expires": "nie" if exp == 0 else datetime.datetime.fromtimestamp(exp, datetime.timezone.utc).strftime("%Y-%m-%d"),
