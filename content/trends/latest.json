@@ -238,7 +238,48 @@
     }
   ],
   "google_trends_car": [],
-  "google_trends_top": [],
+  "google_trends_top": [
+    {
+      "title": "querfurt",
+      "traffic": "200+"
+    },
+    {
+      "title": "tom cruise",
+      "traffic": "200+"
+    },
+    {
+      "title": "bruins – flyers",
+      "traffic": "100+"
+    },
+    {
+      "title": "uefa-fünfjahreswertung",
+      "traffic": "200+"
+    },
+    {
+      "title": "psv eindhoven – zwolle",
+      "traffic": "200+"
+    },
+    {
+      "title": "tsv buchbach",
+      "traffic": "200+"
+    },
+    {
+      "title": "mission impossible – the final reckoning",
+      "traffic": "1000+"
+    },
+    {
+      "title": "pirmasens",
+      "traffic": "200+"
+    },
+    {
+      "title": "besten filme 2026",
+      "traffic": "5000+"
+    },
+    {
+      "title": "buffett-indikator",
+      "traffic": "200+"
+    }
+  ],
   "own_reels": {
     "category_vs_median": {},
     "reels": [
@@ -280,7 +321,5 @@
       }
     ]
   },
-  "errors": [
-    "Google Trends: <urlopen error _ssl.c:1063: The handshake operation timed out>"
-  ]
+  "errors": []
 }
