@@ -4,7 +4,7 @@ Ein geplanter Auftrag weckt jeden Morgen die Claude-Sitzung mit „Tägliche Ree
 diese Liste ab. Ziel: **2 Reels pro Tag**, fertig geprüft und bei Instagram vorgeprüft, **zur Freigabe beim Besitzer**.
 Veröffentlicht wird nur, was der Besitzer freigibt (`config.json` → `"approval": "manual"`).
 
-Zeitplan (UTC): 03:17 Trend-Radar (GitHub Actions) → 04:43 Produktion (Claude-Sitzung) → Freigabe durch den
+Zeitplan: 03:17 UTC Trend-Radar (GitHub Actions) → 05:43 Uhr Berlin Produktion (geplanter Auftrag „Tägliche Reel-Produktion“, weckt diese Claude-Sitzung) → Freigabe durch den
 Besitzer im Chat → Veröffentlichung zum nächsten freien Termin (12:00 / 18:00 Uhr Berlin) durch die Warteschlange.
 
 ## 0. Vorbereiten (2 min)
