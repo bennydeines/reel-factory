@@ -57,6 +57,7 @@
     {"id": "induktionskochfeld", "title": "Warum wird beim Induktionsherd nur der Topf heiß?", "wiki": "Induktionskochfeld", "cat": "technik", "season": [], "keys": ["induktion", "herd"]},
     {"id": "touchscreen", "title": "Woher weiß dein Handy, wo du tippst?", "wiki": "Touchscreen", "cat": "technik", "season": [9], "keys": ["iphone", "smartphone", "samsung", "display"]},
     {"id": "noise-cancelling", "title": "Wie Kopfhörer Lärm mit Lärm löschen", "wiki": "Antischall", "cat": "technik", "season": [], "keys": ["kopfhörer", "airpods", "noise cancelling"]},
-    {"id": "flugzeug-auftrieb", "title": "Warum fliegt ein Flugzeug?", "wiki": "Dynamischer Auftrieb", "cat": "technik", "season": [6, 7, 8, 12], "keys": ["flugzeug", "flug", "lufthansa", "airbus", "boeing"]}
+    {"id": "flugzeug-auftrieb", "title": "Warum fliegt ein Flugzeug?", "wiki": "Dynamischer Auftrieb", "cat": "technik", "season": [6, 7, 8, 12], "keys": ["flugzeug", "flug", "lufthansa", "airbus", "boeing"]},
+    {"id": "reifendruck", "title": "Warum dein Auto bei Kälte Luftdruck-Alarm gibt", "wiki": "Reifendruckkontrollsystem", "cat": "sicherheit", "season": [10, 11, 12, 1, 2, 3], "keys": ["reifendruck", "luftdruck"]}
   ]
 }
