@@ -8,7 +8,7 @@ Signals (all free, official, no scraping of TikTok/Instagram):
      interest = views/day over the last 7 days, momentum = that / the 53 days before.
   2. Google Trends daily trending searches for Germany (official RSS feed): a topic gets a bonus
      when one of its keys appears in a trending search or its news headlines.
-  3. Season: bonus in the months listed in the topic.
+  3. Season: bonus in the months listed in the topic; car topics +0.5 (channel focus).
   4. Own results: content/instagram/insights.json (written by `instagram.py insights`) -> views per
      category of our earlier reels; categories that did well get a bonus, weak ones a small malus.
 Topics made in the last 120 days (content/log.json, slug ends with the topic id) are left out.
@@ -146,6 +146,9 @@ def main():
                 r["reasons"].append(f"Interesse steigt (x{w['momentum']})")
         except Exception as e:
             errors.append(f"Wikipedia '{t['wiki']}': {e}")
+        if t["cat"] != "technik":             # channel focus: cars (owner's wish), general tech second
+            r["score"] += 0.5
+            r["reasons"].append("Auto-Schwerpunkt")
         if today.month in t.get("season", []):
             r["score"] += 1.0
             r["reasons"].append("Saison")
@@ -163,8 +166,8 @@ def main():
     report = {
         "date": today.isoformat(),
         "how_to_read": "suggestions = Themen aus content/topics.json, nach Punkten sortiert (Wikipedia-Interesse "
-                       "0-3.5, steigendes Interesse bis +2, Saison +1, Google-Trend-Treffer +2, eigene Kategorie "
-                       "-0.5..+1). google_trends_car = heutige Suchtrends in DE mit Auto-/Technikbezug (Anlass für "
+                       "0-3.5, steigendes Interesse bis +2, Auto-Thema +0.5, Saison +1, Google-Trend-Treffer +2, "
+                       "eigene Kategorie -0.5..+1). google_trends_car = heutige Suchtrends in DE mit Auto-/Technikbezug (Anlass für "
                        "ein aktuelles Thema außerhalb der Liste).",
         "suggestions": res[:15],
         "google_trends_car": car_trends[:10],
