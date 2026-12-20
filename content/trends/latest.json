@@ -114,6 +114,22 @@
       }
     },
     {
+      "id": "reifendruck",
+      "title": "Warum dein Auto bei Kälte Luftdruck-Alarm gibt",
+      "cat": "sicherheit",
+      "score": 3.01,
+      "reasons": [
+        "Wikipedia 31 Aufrufe/Tag",
+        "Auto-Schwerpunkt",
+        "Saison"
+      ],
+      "wiki": {
+        "views_per_day_7d": 31.3,
+        "views_per_day_before": 50.1,
+        "momentum": 0.62
+      }
+    },
+    {
       "id": "scheinwerfer",
       "title": "Matrix-LED: Fernlicht, das niemanden blendet",
       "cat": "komfort",
@@ -219,65 +235,49 @@
         "views_per_day_before": 142.1,
         "momentum": 0.85
       }
-    },
-    {
-      "id": "anlasser",
-      "title": "Was passiert, wenn du den Motor startest?",
-      "cat": "elektrik",
-      "score": 2.56,
-      "reasons": [
-        "Wikipedia 11 Aufrufe/Tag",
-        "Auto-Schwerpunkt",
-        "Saison"
-      ],
-      "wiki": {
-        "views_per_day_7d": 10.6,
-        "views_per_day_before": 9.3,
-        "momentum": 1.13
-      }
     }
   ],
   "google_trends_car": [],
   "google_trends_top": [
     {
-      "title": "querfurt",
+      "title": "deportivo – real madrid",
+      "traffic": "2000+"
+    },
+    {
+      "title": "ديبورتيفو ضد الريال",
+      "traffic": "500+"
+    },
+    {
+      "title": "atalanta – neapel",
       "traffic": "200+"
     },
     {
-      "title": "tom cruise",
+      "title": "pascal groß",
+      "traffic": "500+"
+    },
+    {
+      "title": "kevin doets",
       "traffic": "200+"
     },
     {
-      "title": "bruins – flyers",
+      "title": "union berlin vs hoffenheim standings",
+      "traffic": "200+"
+    },
+    {
+      "title": "epic games free games december 2026",
       "traffic": "100+"
     },
     {
-      "title": "uefa-fünfjahreswertung",
-      "traffic": "200+"
+      "title": "franz pfanne",
+      "traffic": "100+"
     },
     {
-      "title": "psv eindhoven – zwolle",
-      "traffic": "200+"
+      "title": "bitcoin kurs",
+      "traffic": "2000+"
     },
     {
-      "title": "tsv buchbach",
-      "traffic": "200+"
-    },
-    {
-      "title": "mission impossible – the final reckoning",
-      "traffic": "1000+"
-    },
-    {
-      "title": "pirmasens",
-      "traffic": "200+"
-    },
-    {
-      "title": "besten filme 2026",
-      "traffic": "5000+"
-    },
-    {
-      "title": "buffett-indikator",
-      "traffic": "200+"
+      "title": "tnt",
+      "traffic": "500+"
     }
   ],
   "own_reels": {
@@ -285,8 +285,7 @@
     "reels": [
       {
         "id": "18125466757985049",
-        "likes": 4,
-        "views": 4,
+        "views": 145,
         "topic": null,
         "cat": null,
         "first_line": "So funktioniert ein AirBag!",
@@ -294,30 +293,11 @@
       },
       {
         "id": "18041722145663588",
-        "likes": 14,
-        "views": 14,
+        "views": 571,
         "topic": null,
         "cat": null,
         "first_line": "Wie funktioniert ein Turbo im Auto?",
         "timestamp": "2026-12-19T10:23:03+0000"
-      },
-      {
-        "id": "18408748117206102",
-        "likes": 1,
-        "views": 1,
-        "topic": null,
-        "cat": null,
-        "first_line": "How do brakes work?",
-        "timestamp": "2026-12-19T09:14:53+0000"
-      },
-      {
-        "id": "18152246506601522",
-        "likes": 1,
-        "views": 1,
-        "topic": null,
-        "cat": null,
-        "first_line": "Wie funktioniert eine Bremse?",
-        "timestamp": "2026-12-19T09:12:41+0000"
       }
     ]
   },

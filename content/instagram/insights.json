@@ -1,5 +1,5 @@
 {
-  "time": "2026-12-20T19:07:30Z",
+  "time": "2026-12-20T19:25:35Z",
   "account": {
     "username": "wissenmitben",
     "followers_count": 1,
@@ -15,7 +15,17 @@
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/DhLhOxCh7Oz/",
       "timestamp": "2026-12-20T18:13:06+0000",
-      "insights": {}
+      "insights": {
+        "views": 145,
+        "reach": 132,
+        "likes": 4,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 4,
+        "ig_reels_avg_watch_time": 10255,
+        "ig_reels_video_view_total_time": 1364004
+      }
     },
     {
       "id": "18041722145663588",
@@ -26,7 +36,17 @@
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/DhIGpLlBNLU/",
       "timestamp": "2026-12-19T10:23:03+0000",
-      "insights": {}
+      "insights": {
+        "views": 571,
+        "reach": 505,
+        "likes": 14,
+        "comments": 0,
+        "shares": 1,
+        "saved": 1,
+        "total_interactions": 16,
+        "ig_reels_avg_watch_time": 9596,
+        "ig_reels_video_view_total_time": 4913353
+      }
     },
     {
       "id": "18408748117206102",
@@ -52,15 +72,15 @@
     }
   ],
   "notes": {
-    "views": "HTTP 400 18125466757985049/insights: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ABjnnN9oJJxZokuxL2OYjvW\"}}",
-    "reach": "HTTP 400 18125466757985049/insights: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AtFUhLJJN_CHwjSkyusC9T9\"}}",
-    "likes": "HTTP 400 18125466757985049/insights: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AZbvALXU1X82bz3AYrKvmOY\"}}",
-    "comments": "HTTP 400 18125466757985049/insights: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ATTy9JNTcijjVT98xFsOckZ\"}}",
-    "shares": "HTTP 400 18125466757985049/insights: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AG8QNbgOhjs8aZY049p4a99\"}}",
-    "saved": "HTTP 400 18125466757985049/insights: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AUTIIh9dqQC5s5hUHcLXOAi\"}}",
-    "total_interactions": "HTTP 400 18125466757985049/insights: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Aw20tuXROHTxSYH9KHUo4lh\"}}",
-    "ig_reels_avg_watch_time": "HTTP 400 18125466757985049/insights: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AZjhYK-7WH2Ifis_w7dhPWW\"}}",
-    "ig_reels_video_view_total_time": "HTTP 400 18125466757985049/insights: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AErdZ0p7A72mn1rdRd4HhIy\"}}",
-    "_all": "HTTP 400 18125466757985049/insights: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AnTDzTl5lVNsoLRRbtcDK9Z\"}}"
+    "views": "HTTP 400 18408748117206102/insights: {\"error\":{\"message\":\"Invalid parameter\",\"code\":100,\"type\":\"OAuthException\",\"error_data\":{\"blame_field_specs\":[[\"\"]]},\"error_subcode\":2108006,\"is_transient\":false,\"",
+    "reach": "HTTP 400 18408748117206102/insights: {\"error\":{\"message\":\"Invalid parameter\",\"code\":100,\"type\":\"OAuthException\",\"error_data\":{\"blame_field_specs\":[[\"\"]]},\"error_subcode\":2108006,\"is_transient\":false,\"",
+    "likes": "HTTP 400 18408748117206102/insights: {\"error\":{\"message\":\"Invalid parameter\",\"code\":100,\"type\":\"OAuthException\",\"error_data\":{\"blame_field_specs\":[[\"\"]]},\"error_subcode\":2108006,\"is_transient\":false,\"",
+    "comments": "HTTP 400 18408748117206102/insights: {\"error\":{\"message\":\"Invalid parameter\",\"code\":100,\"type\":\"OAuthException\",\"error_data\":{\"blame_field_specs\":[[\"\"]]},\"error_subcode\":2108006,\"is_transient\":false,\"",
+    "shares": "HTTP 400 18408748117206102/insights: {\"error\":{\"message\":\"Invalid parameter\",\"code\":100,\"type\":\"OAuthException\",\"error_data\":{\"blame_field_specs\":[[\"\"]]},\"error_subcode\":2108006,\"is_transient\":false,\"",
+    "saved": "HTTP 400 18408748117206102/insights: {\"error\":{\"message\":\"Invalid parameter\",\"code\":100,\"type\":\"OAuthException\",\"error_data\":{\"blame_field_specs\":[[\"\"]]},\"error_subcode\":2108006,\"is_transient\":false,\"",
+    "total_interactions": "HTTP 400 18408748117206102/insights: {\"error\":{\"message\":\"Invalid parameter\",\"code\":100,\"type\":\"OAuthException\",\"error_data\":{\"blame_field_specs\":[[\"\"]]},\"error_subcode\":2108006,\"is_transient\":false,\"",
+    "ig_reels_avg_watch_time": "HTTP 400 18408748117206102/insights: {\"error\":{\"message\":\"Invalid parameter\",\"code\":100,\"type\":\"OAuthException\",\"error_data\":{\"blame_field_specs\":[[\"\"]]},\"error_subcode\":2108006,\"is_transient\":false,\"",
+    "ig_reels_video_view_total_time": "HTTP 400 18408748117206102/insights: {\"error\":{\"message\":\"Invalid parameter\",\"code\":100,\"type\":\"OAuthException\",\"error_data\":{\"blame_field_specs\":[[\"\"]]},\"error_subcode\":2108006,\"is_transient\":false,\"",
+    "_all": "HTTP 400 18408748117206102/insights: {\"error\":{\"message\":\"Invalid parameter\",\"code\":100,\"type\":\"OAuthException\",\"error_data\":{\"blame_field_specs\":[[\"\"]]},\"error_subcode\":2108006,\"is_transient\":false,\"error_user_msg\":\"Die Medien wurden gepostet, bevor das Konto des Nutzers zuletzt von einem persönlic"
   }
 }
