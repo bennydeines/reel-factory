@@ -1,7 +1,23 @@
 {
   "date": "2026-12-20",
-  "how_to_read": "suggestions = Themen aus content/topics.json, nach Punkten sortiert (Wikipedia-Interesse 0-3.5, steigendes Interesse bis +2, Saison +1, Google-Trend-Treffer +2, eigene Kategorie -0.5..+1). google_trends_car = heutige Suchtrends in DE mit Auto-/Technikbezug (Anlass für ein aktuelles Thema außerhalb der Liste).",
+  "how_to_read": "suggestions = Themen aus content/topics.json, nach Punkten sortiert (Wikipedia-Interesse 0-3.5, steigendes Interesse bis +2, Auto-Thema +0.5, Saison +1, Google-Trend-Treffer +2, eigene Kategorie -0.5..+1). google_trends_car = heutige Suchtrends in DE mit Auto-/Technikbezug (Anlass für ein aktuelles Thema außerhalb der Liste).",
   "suggestions": [
+    {
+      "id": "notbremsassistent",
+      "title": "Wie bremst dein Auto von selbst?",
+      "cat": "assistenz",
+      "score": 3.97,
+      "reasons": [
+        "Wikipedia 31 Aufrufe/Tag",
+        "Interesse steigt (x1.98)",
+        "Auto-Schwerpunkt"
+      ],
+      "wiki": {
+        "views_per_day_7d": 31.0,
+        "views_per_day_before": 15.6,
+        "momentum": 1.98
+      }
+    },
     {
       "id": "waermepumpe",
       "title": "Wärmepumpe: Heizen mit kalter Luft",
@@ -18,27 +34,13 @@
       }
     },
     {
-      "id": "notbremsassistent",
-      "title": "Wie bremst dein Auto von selbst?",
-      "cat": "assistenz",
-      "score": 3.47,
-      "reasons": [
-        "Wikipedia 31 Aufrufe/Tag",
-        "Interesse steigt (x1.98)"
-      ],
-      "wiki": {
-        "views_per_day_7d": 31.0,
-        "views_per_day_before": 15.6,
-        "momentum": 1.98
-      }
-    },
-    {
       "id": "starterbatterie",
       "title": "Warum streikt die Batterie im Winter?",
       "cat": "elektrik",
-      "score": 2.78,
+      "score": 3.28,
       "reasons": [
         "Wikipedia 60 Aufrufe/Tag",
+        "Auto-Schwerpunkt",
         "Saison"
       ],
       "wiki": {
@@ -51,9 +53,10 @@
       "id": "allrad",
       "title": "Allrad: Wann treiben alle vier Räder an?",
       "cat": "fahrwerk",
-      "score": 2.76,
+      "score": 3.26,
       "reasons": [
         "Wikipedia 57 Aufrufe/Tag",
+        "Auto-Schwerpunkt",
         "Saison"
       ],
       "wiki": {
@@ -66,9 +69,10 @@
       "id": "abs",
       "title": "Wie funktioniert ABS?",
       "cat": "sicherheit",
-      "score": 2.71,
+      "score": 3.21,
       "reasons": [
         "Wikipedia 50 Aufrufe/Tag",
+        "Auto-Schwerpunkt",
         "Saison"
       ],
       "wiki": {
@@ -81,9 +85,10 @@
       "id": "schnellladen",
       "title": "Warum lädt ein E-Auto nicht immer gleich schnell?",
       "cat": "elektro",
-      "score": 2.6,
+      "score": 3.1,
       "reasons": [
         "Wikipedia 38 Aufrufe/Tag",
+        "Auto-Schwerpunkt",
         "Saison"
       ],
       "wiki": {
@@ -96,9 +101,10 @@
       "id": "esp",
       "title": "ESP: Warum schleudert dein Auto nicht?",
       "cat": "sicherheit",
-      "score": 2.56,
+      "score": 3.06,
       "reasons": [
         "Wikipedia 36 Aufrufe/Tag",
+        "Auto-Schwerpunkt",
         "Saison"
       ],
       "wiki": {
@@ -108,27 +114,13 @@
       }
     },
     {
-      "id": "flugzeug-auftrieb",
-      "title": "Warum fliegt ein Flugzeug?",
-      "cat": "technik",
-      "score": 2.54,
-      "reasons": [
-        "Wikipedia 34 Aufrufe/Tag",
-        "Saison"
-      ],
-      "wiki": {
-        "views_per_day_7d": 33.7,
-        "views_per_day_before": 42.8,
-        "momentum": 0.79
-      }
-    },
-    {
       "id": "scheinwerfer",
       "title": "Matrix-LED: Fernlicht, das niemanden blendet",
       "cat": "komfort",
-      "score": 2.5,
+      "score": 3.0,
       "reasons": [
         "Wikipedia 31 Aufrufe/Tag",
+        "Auto-Schwerpunkt",
         "Saison"
       ],
       "wiki": {
@@ -141,9 +133,10 @@
       "id": "diesel",
       "title": "Warum braucht ein Diesel keine Zündkerze?",
       "cat": "antrieb",
-      "score": 2.39,
+      "score": 2.89,
       "reasons": [
-        "Wikipedia 244 Aufrufe/Tag"
+        "Wikipedia 244 Aufrufe/Tag",
+        "Auto-Schwerpunkt"
       ],
       "wiki": {
         "views_per_day_7d": 243.7,
@@ -155,9 +148,10 @@
       "id": "standheizung",
       "title": "Standheizung: Warmes Auto ohne Motor",
       "cat": "komfort",
-      "score": 2.3,
+      "score": 2.8,
       "reasons": [
         "Wikipedia 19 Aufrufe/Tag",
+        "Auto-Schwerpunkt",
         "Saison"
       ],
       "wiki": {
@@ -170,9 +164,10 @@
       "id": "eauto-akku",
       "title": "Was steckt im Akku eines E-Autos?",
       "cat": "elektro",
-      "score": 2.23,
+      "score": 2.73,
       "reasons": [
-        "Wikipedia 171 Aufrufe/Tag"
+        "Wikipedia 171 Aufrufe/Tag",
+        "Auto-Schwerpunkt"
       ],
       "wiki": {
         "views_per_day_7d": 170.6,
@@ -184,9 +179,10 @@
       "id": "elektromotor",
       "title": "Wie funktioniert ein Elektromotor?",
       "cat": "elektro",
-      "score": 2.16,
+      "score": 2.66,
       "reasons": [
-        "Wikipedia 144 Aufrufe/Tag"
+        "Wikipedia 144 Aufrufe/Tag",
+        "Auto-Schwerpunkt"
       ],
       "wiki": {
         "views_per_day_7d": 143.9,
@@ -198,9 +194,10 @@
       "id": "wankelmotor",
       "title": "Der Motor ohne Kolben: Wankelmotor",
       "cat": "antrieb",
-      "score": 2.14,
+      "score": 2.64,
       "reasons": [
-        "Wikipedia 138 Aufrufe/Tag"
+        "Wikipedia 138 Aufrufe/Tag",
+        "Auto-Schwerpunkt"
       ],
       "wiki": {
         "views_per_day_7d": 137.7,
@@ -212,60 +209,36 @@
       "id": "doppelkupplung",
       "title": "Doppelkupplung: Schalten ohne Pause",
       "cat": "antrieb",
-      "score": 2.09,
+      "score": 2.59,
       "reasons": [
-        "Wikipedia 121 Aufrufe/Tag"
+        "Wikipedia 121 Aufrufe/Tag",
+        "Auto-Schwerpunkt"
       ],
       "wiki": {
         "views_per_day_7d": 120.7,
         "views_per_day_before": 142.1,
         "momentum": 0.85
       }
+    },
+    {
+      "id": "anlasser",
+      "title": "Was passiert, wenn du den Motor startest?",
+      "cat": "elektrik",
+      "score": 2.56,
+      "reasons": [
+        "Wikipedia 11 Aufrufe/Tag",
+        "Auto-Schwerpunkt",
+        "Saison"
+      ],
+      "wiki": {
+        "views_per_day_7d": 10.6,
+        "views_per_day_before": 9.3,
+        "momentum": 1.13
+      }
     }
   ],
   "google_trends_car": [],
-  "google_trends_top": [
-    {
-      "title": "psv eindhoven – zwolle",
-      "traffic": "200+"
-    },
-    {
-      "title": "uefa-fünfjahreswertung",
-      "traffic": "200+"
-    },
-    {
-      "title": "tsv buchbach",
-      "traffic": "200+"
-    },
-    {
-      "title": "pirmasens",
-      "traffic": "200+"
-    },
-    {
-      "title": "mission impossible – the final reckoning",
-      "traffic": "1000+"
-    },
-    {
-      "title": "besten filme 2026",
-      "traffic": "5000+"
-    },
-    {
-      "title": "buffett-indikator",
-      "traffic": "200+"
-    },
-    {
-      "title": "titans – colts",
-      "traffic": "200+"
-    },
-    {
-      "title": "max eberl",
-      "traffic": "2000+"
-    },
-    {
-      "title": "abriss",
-      "traffic": "500+"
-    }
-  ],
+  "google_trends_top": [],
   "own_reels": {
     "category_vs_median": {},
     "reels": [
@@ -308,7 +281,6 @@
     ]
   },
   "errors": [
-    "Wikipedia 'Reibungskupplung': HTTP Error 404: Not Found",
-    "Wikipedia 'Fahrzeugklimaanlage': HTTP Error 404: Not Found"
+    "Google Trends: <urlopen error _ssl.c:1063: The handshake operation timed out>"
   ]
 }
