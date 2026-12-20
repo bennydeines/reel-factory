@@ -27,7 +27,7 @@ jobs:
       IG_API_VERSION: ${{ vars.IG_API_VERSION }}
       BRANCH: ${{ github.ref_name }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           fetch-depth: 1
       - name: Zugang laden und bei Bedarf erneuern

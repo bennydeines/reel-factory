@@ -94,7 +94,12 @@ def whoami():
 
 
 def cmd_whoami(_):
-    print("Zugang:", token_kind(TOKEN), file=sys.stderr)
+    kind = token_kind(TOKEN)
+    print("Zugang:", kind, file=sys.stderr)
+    if not kind.startswith("Instagram-Login"):
+        print("::error::Falscher Zugang im Secret IG_ACCESS_TOKEN. Im Meta-Dashboard unter "
+              "'API-Einrichtung mit Instagram-Login' -> 'Zugriffsschluessel generieren' einen Token "
+              "erzeugen (beginnt mit IG) und das Secret damit ersetzen.", file=sys.stderr)
     uid, me = whoami()
     print(json.dumps({"user_id": uid, "username": me.get("username"), "account_type": me.get("account_type")}))
 

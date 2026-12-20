@@ -27,6 +27,9 @@ einer Rolle in der App (also deinen). Eine App-Prüfung durch Meta wäre nur fü
   (AES-256, Schlüssel = das Secret `IG_ACCESS_TOKEN`); `secrets/ig_token.refreshed` = Zeitpunkt.
 - Läuft er doch einmal ab: im Meta-Dashboard unter „API setup with Unified login“ neuen Token
   erzeugen und das Secret `IG_ACCESS_TOKEN` ersetzen. Der Workflow nimmt dann automatisch den neuen.
+- Der Token muss mit **IG** beginnen (Instagram-Login). Ein Token mit **EAA** stammt aus dem
+  Facebook-Login bzw. dem Graph API Explorer und wird von graph.instagram.com abgelehnt
+  („Cannot parse access token“). Der Workflow nennt im Protokoll nur den Typ, nie den Wert.
 - Den Token nie in Chat, Code oder Dateien im Klartext ablegen.
 
 ## Grenzen und Hinweise
