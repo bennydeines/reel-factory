@@ -68,6 +68,13 @@ Fehlt das Repo: `bennydeines/reel-factory` mit add_repo (push) holen und nach `/
 - Ablehnung: Status „verworfen“ + Grund in log.json (daraus lernen: `content/learnings.md`).
 - Selbst hochgeladen: Status entsprechend, nicht über die API posten.
 
+## Umstellung auf automatisch (später)
+Besitzer am 20.12.: die ersten Tage selbst freigeben. Sobald **3 Reels über die Warteschlange erfolgreich
+veröffentlicht** sind (Link in `queue/instagram/*.json`), einmal fragen, ob auf „automatisch mit Einspruchsfrist“
+umgestellt werden soll: Reels gehen nach bestandener Prüfung selbst in die Warteschlange, der Besitzer sieht sie
+morgens und kann bis zum Termin „Stopp“ sagen (`ig_queue.py cancel`). Erst nach seinem Ja `config.json` →
+`"approval"` ändern und diesen Ablauf anpassen.
+
 ## Lernen
 Wöchentlich (montags) `content/instagram/insights.json` + Kommentare ansehen: Was lief besser (Thema, Hook,
 Länge)? Kurz in `content/learnings.md` festhalten und bei der Themenwahl berücksichtigen.
