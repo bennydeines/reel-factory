@@ -17,10 +17,36 @@ Host graph.instagram.com, permissions instagram_business_basic +
 instagram_business_content_publish. Env IG_API_VERSION (e.g. v24.0) pins a version;
 empty = unversioned (the app's default version).
 """
-import argparse, datetime, json, os, sys, time, urllib.error, urllib.parse, urllib.request
+import argparse, datetime, json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
 
 HOST = "https://graph.instagram.com"
-TOKEN = os.environ.get("IG_TOKEN", "").strip()
+
+
+def clean_token(raw):
+    """Tolerate copy/paste accidents: whitespace, quotes, 'Bearer ', 'access_token=...'."""
+    t = re.sub(r"\s+", "", raw or "").strip("\"'`")
+    m = re.search(r"access_token=([^&]+)", t)
+    if m:
+        t = m.group(1)
+    if t.lower().startswith("bearer"):
+        t = t[6:]
+    return t
+
+
+def token_kind(t):
+    """Describe what kind of value the token is, without revealing it (logs may be public)."""
+    if re.fullmatch(r"IG[A-Za-z0-9_-]{40,}", t):
+        return "Instagram-Login-Token (beginnt mit IG) - richtiger Typ"
+    if re.fullmatch(r"EAA[A-Za-z0-9]{40,}", t):
+        return "Facebook-Token (beginnt mit EAA) - falscher Typ fuer graph.instagram.com"
+    if re.fullmatch(r"[0-9a-f]{32}", t):
+        return "32 Hex-Zeichen - sieht aus wie ein App-Geheimschluessel, kein Token"
+    if re.fullmatch(r"[0-9]{6,20}", t):
+        return f"{len(t)} Ziffern - sieht aus wie eine App- oder Konto-ID, kein Token"
+    return f"unbekanntes Format ({len(t)} Zeichen)"
+
+
+TOKEN = clean_token(os.environ.get("IG_TOKEN", ""))
 VER = os.environ.get("IG_API_VERSION", "").strip().strip("/")
 
 
@@ -68,6 +94,7 @@ def whoami():
 
 
 def cmd_whoami(_):
+    print("Zugang:", token_kind(TOKEN), file=sys.stderr)
     uid, me = whoami()
     print(json.dumps({"user_id": uid, "username": me.get("username"), "account_type": me.get("account_type")}))
 
@@ -144,6 +171,7 @@ def cmd_reel(a):
     except (ApiError, KeyError) as e:
         status["result"] = "error"
         status["error"] = _scrub(str(e))
+        status["token_kind"] = token_kind(TOKEN)
         print("ERROR:", status["error"], file=sys.stderr)
         save()
         sys.exit(1)
@@ -167,7 +195,10 @@ def main():
     r.add_argument("--timeout", type=int, default=900)
     r.set_defaults(f=cmd_reel)
     a = ap.parse_args()
-    a.f(a)
+    try:
+        a.f(a)
+    except ApiError as e:
+        sys.exit(f"ERROR: {e}")
 
 
 if __name__ == "__main__":

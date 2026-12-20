@@ -46,6 +46,7 @@ jobs:
             echo "Zugang aus dem Secret wird benutzt"
           fi
           echo "::add-mask::$TOKEN"
+          IG_TOKEN="$TOKEN" python3 pipeline/instagram.py whoami
           LAST=$(cat "$RUNNER_TEMP/main/secrets/ig_token.refreshed" 2>/dev/null || echo 0)
           NOW=$(date +%s)
           : > "$RUNNER_TEMP/token_changed"
@@ -60,7 +61,6 @@ jobs:
             fi
           fi
           printf '%s' "$TOKEN" > "$RUNNER_TEMP/ig_token"
-          IG_TOKEN="$TOKEN" python3 pipeline/instagram.py whoami
       - name: Reel an Instagram geben
         id: reel
         if: github.event_name == 'push'
