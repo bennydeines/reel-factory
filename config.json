@@ -19,5 +19,9 @@
             "voice_id": "nPczCjzI2devNBz1zQrb",
             "name": "Brian"
         }
+    },
+    "instagram": {
+        "user_id": "17841459457716302",
+        "note": "Instagram-Konto-ID aus dem Meta-Dashboard (API-Einrichtung, Zugriffstokens). Nur noetig fuer EAA-Business-Tokens."
     }
 }

@@ -10,7 +10,7 @@ on:
   push:
     branches: ["ig-outbox/**"]
   schedule:
-    - cron: "41 4 * * 2"   # dienstags: Zugang erneuern (gilt 60 Tage)
+    - cron: "41 4 * * 2"   # dienstags: IG-Zugang erneuern (gilt 60 Tage); EAA-Business-Token nur prüfen
   workflow_dispatch:
 permissions:
   contents: write
@@ -25,6 +25,7 @@ jobs:
     env:
       IG_KEY: ${{ secrets.IG_ACCESS_TOKEN }}
       IG_API_VERSION: ${{ vars.IG_API_VERSION }}
+      IG_USER_ID: ${{ vars.IG_USER_ID }}
       BRANCH: ${{ github.ref_name }}
     steps:
       - uses: actions/checkout@v5
@@ -50,7 +51,10 @@ jobs:
           LAST=$(cat "$RUNNER_TEMP/main/secrets/ig_token.refreshed" 2>/dev/null || echo 0)
           NOW=$(date +%s)
           : > "$RUNNER_TEMP/token_changed"
-          if [ "${{ github.event_name }}" = "schedule" ] || [ $((NOW - LAST)) -gt 518400 ]; then
+          KIND=$(IG_TOKEN="$TOKEN" python3 pipeline/instagram.py kind)
+          if [ "$KIND" != "ig" ]; then
+            echo "Business-Token: keine Erneuerung nötig"
+          elif [ "${{ github.event_name }}" = "schedule" ] || [ $((NOW - LAST)) -gt 518400 ]; then
             if NEW=$(IG_TOKEN="$TOKEN" python3 pipeline/instagram.py refresh) && [ -n "$NEW" ]; then
               echo "::add-mask::$NEW"
               TOKEN="$NEW"

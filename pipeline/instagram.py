@@ -1,26 +1,30 @@
 #!/usr/bin/env python3
-"""Instagram API with Instagram Login: post a Reel from a public video URL.
+"""Instagram: post a Reel from a public video URL. Works with both kinds of Meta token.
 
-The access token comes from the environment variable IG_TOKEN and is never printed
-(except by `refresh`, whose stdout is meant to be captured by the workflow).
+  IG...  Instagram-Login token -> graph.instagram.com, /me is the Instagram account,
+         valid 60 days, renewed with `refresh`.
+  EAA... Business token from "API-Einrichtung mit Unified Login" (system user of the
+         business portfolio; usually never expires) or Facebook Login -> graph.facebook.com.
+         /me is the system user, so the Instagram account id comes from env IG_USER_ID,
+         config.json instagram.user_id, or me/assigned_instagram_accounts / me/accounts.
+  The publishing calls are the same for both: {id}/media (REELS, video_url), status_code,
+  {id}/media_publish, {id}/content_publishing_limit.
 
+The token comes from env IG_TOKEN and is never printed (except by `refresh`, whose stdout
+the workflow captures).
+
+  python3 pipeline/instagram.py kind                    # ig | business | unknown
   python3 pipeline/instagram.py whoami
-  python3 pipeline/instagram.py refresh                 # prints the renewed long-lived token
+  python3 pipeline/instagram.py refresh                 # IG tokens only: prints the renewed token
   python3 pipeline/instagram.py reel --post post.json --caption-file caption.txt \
           [--publish] [--status-out content/instagram/<slug>.json]
 
 post.json: {"video_url": "...", "cover_url": "..." (optional), "share_to_feed": true}
 Without --publish only the media container is created and checked (status FINISHED) and
 nothing appears on Instagram; unpublished containers expire after 24 hours.
-
-Host graph.instagram.com, permissions instagram_business_basic +
-instagram_business_content_publish. Env IG_API_VERSION (e.g. v24.0) pins a version;
-empty = unversioned (the app's default version).
+Env IG_API_VERSION (e.g. v24.0) pins a version; empty = the app's default version.
 """
 import argparse, datetime, json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
-
-HOST = "https://graph.instagram.com"
-
 
 def clean_token(raw):
     """Tolerate copy/paste accidents: whitespace, quotes, 'Bearer ', 'access_token=...'."""
@@ -38,7 +42,7 @@ def token_kind(t):
     if re.fullmatch(r"IG[A-Za-z0-9_-]{40,}", t):
         return "Instagram-Login-Token (beginnt mit IG) - richtiger Typ"
     if re.fullmatch(r"EAA[A-Za-z0-9]{40,}", t):
-        return "Facebook-Token (beginnt mit EAA) - falscher Typ fuer graph.instagram.com"
+        return "Business-Token (beginnt mit EAA, Unified/Facebook-Login) - laeuft ueber graph.facebook.com"
     if re.fullmatch(r"[0-9a-f]{32}", t):
         return "32 Hex-Zeichen - sieht aus wie ein App-Geheimschluessel, kein Token"
     if re.fullmatch(r"[0-9]{6,20}", t):
@@ -47,6 +51,9 @@ def token_kind(t):
 
 
 TOKEN = clean_token(os.environ.get("IG_TOKEN", ""))
+BUSINESS = TOKEN.startswith("EAA")
+HOST = "https://graph.facebook.com" if BUSINESS else "https://graph.instagram.com"
+CONFIG = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "config.json")
 VER = os.environ.get("IG_API_VERSION", "").strip().strip("/")
 
 
@@ -85,7 +92,48 @@ def call(method, path, params=None, versioned=True):
             raise ApiError(f"network error {path}: {e}")
 
 
+def configured_user_id():
+    uid = os.environ.get("IG_USER_ID", "").strip()
+    if not uid:
+        try:
+            uid = str(json.load(open(CONFIG, encoding="utf-8")).get("instagram", {}).get("user_id", "")).strip()
+        except (OSError, ValueError):
+            uid = ""
+    return uid
+
+
+def business_account():
+    """Instagram account behind a business token: configured id first, else ask Meta."""
+    uid = configured_user_id()
+    if uid:
+        me = call("GET", uid, {"fields": "id,username"})
+        return str(me.get("id", uid)), me
+    found = []
+    try:                                   # Unified Login: system user with assigned accounts
+        for a in call("GET", "me/assigned_instagram_accounts").get("data", []):
+            found.append(str(a["id"]))
+    except ApiError as e:
+        print("assigned_instagram_accounts:", e, file=sys.stderr)
+    if not found:                          # Facebook Login: accounts linked to the user's Pages
+        try:
+            for pg in call("GET", "me/accounts", {"fields": "instagram_business_account{id}"}).get("data", []):
+                if pg.get("instagram_business_account"):
+                    found.append(str(pg["instagram_business_account"]["id"]))
+        except ApiError as e:
+            print("me/accounts:", e, file=sys.stderr)
+    found = sorted(set(found))
+    if len(found) != 1:
+        raise ApiError(f"Instagram-Konto nicht eindeutig gefunden ({len(found)} Treffer). "
+                       "Konto-ID in config.json unter instagram.user_id eintragen.")
+    me = call("GET", found[0], {"fields": "id,username"})
+    return found[0], me
+
+
 def whoami():
+    if BUSINESS:
+        uid, me = business_account()
+        me.setdefault("account_type", "BUSINESS (via graph.facebook.com)")
+        return uid, me
     me = call("GET", "me", {"fields": "user_id,username,account_type"})
     uid = me.get("user_id") or me.get("id")
     if not uid:
@@ -93,18 +141,40 @@ def whoami():
     return str(uid), me
 
 
+def token_info():
+    """Expiry and permissions of a business token (no secret in the answer)."""
+    try:
+        d = call("GET", "debug_token", {"input_token": TOKEN}).get("data", {})
+    except ApiError as e:
+        return {"debug_token": f"nicht lesbar ({str(e)[:160]})"}
+    exp = int(d.get("expires_at") or 0)
+    return {"type": d.get("type"), "valid": d.get("is_valid"),
+            "expires": "nie" if exp == 0 else datetime.datetime.fromtimestamp(exp, datetime.timezone.utc).strftime("%Y-%m-%d"),
+            "scopes": d.get("scopes")}
+
+
+def cmd_kind(_):
+    print("business" if BUSINESS else ("ig" if TOKEN.startswith("IG") else "unknown"))
+
+
 def cmd_whoami(_):
     kind = token_kind(TOKEN)
     print("Zugang:", kind, file=sys.stderr)
-    if not kind.startswith("Instagram-Login"):
-        print("::error::Falscher Zugang im Secret IG_ACCESS_TOKEN. Im Meta-Dashboard unter "
-              "'API-Einrichtung mit Instagram-Login' -> 'Zugriffsschluessel generieren' einen Token "
-              "erzeugen (beginnt mit IG) und das Secret damit ersetzen.", file=sys.stderr)
+    if not (kind.startswith("Instagram-Login") or kind.startswith("Business")):
+        print("::error::Das Secret IG_ACCESS_TOKEN enthaelt keinen Zugangs-Token. Im Meta-Dashboard "
+              "beim Instagram-Konto auf 'Token generieren' klicken und den Token (beginnt mit IG oder EAA) "
+              "als Secret speichern.", file=sys.stderr)
+    out = {}
+    if BUSINESS:
+        out["token"] = token_info()
     uid, me = whoami()
-    print(json.dumps({"user_id": uid, "username": me.get("username"), "account_type": me.get("account_type")}))
+    out.update({"user_id": uid, "username": me.get("username"), "account_type": me.get("account_type")})
+    print(json.dumps(out, ensure_ascii=False))
 
 
 def cmd_refresh(_):
+    if BUSINESS:
+        sys.exit("Business-Token: keine Erneuerung noetig")
     r = call("GET", "refresh_access_token", {"grant_type": "ig_refresh_token"}, versioned=False)
     tok = r.get("access_token")
     if not tok:
@@ -190,6 +260,7 @@ def main():
         sys.exit("IG_TOKEN is not set")
     ap = argparse.ArgumentParser()
     sub = ap.add_subparsers(dest="cmd", required=True)
+    sub.add_parser("kind").set_defaults(f=cmd_kind)
     sub.add_parser("whoami").set_defaults(f=cmd_whoami)
     sub.add_parser("refresh").set_defaults(f=cmd_refresh)
     r = sub.add_parser("reel")

@@ -1,6 +1,6 @@
 # Instagram-Anbindung (Stand 2026-12-20)
 
-**Weg:** Instagram API mit Instagram-Login („API setup with Unified login“) in der Meta-App „Reel Factory“,
+**Weg:** Instagram-API der Meta-App „Reel Factory“ („API-Einrichtung mit Unified Login“),
 Business-Portfolio verknüpft, eigener Account als Instagram-Tester bestätigt, Zugang als GitHub-Secret
 `IG_ACCESS_TOKEN` in diesem Repo. Berechtigungen: `instagram_business_basic`,
 `instagram_business_content_publish`. Die App bleibt im Entwicklungsmodus; das reicht für Accounts mit
@@ -22,14 +22,18 @@ einer Rolle in der App (also deinen). Eine App-Prüfung durch Meta wäre nur fü
   (der Container verfällt nach 24 h). Zum Testen.
 
 ## Zugang (Token)
-- Gilt 60 Tage. Der Workflow erneuert ihn dienstags automatisch und vor einem Upload, wenn die letzte
-  Erneuerung über 6 Tage her ist. Der erneuerte Zugang liegt verschlüsselt in `secrets/ig_token.enc`
-  (AES-256, Schlüssel = das Secret `IG_ACCESS_TOKEN`); `secrets/ig_token.refreshed` = Zeitpunkt.
-- Läuft er doch einmal ab: im Meta-Dashboard unter „API setup with Unified login“ neuen Token
-  erzeugen und das Secret `IG_ACCESS_TOKEN` ersetzen. Der Workflow nimmt dann automatisch den neuen.
-- Der Token muss mit **IG** beginnen (Instagram-Login). Ein Token mit **EAA** stammt aus dem
-  Facebook-Login bzw. dem Graph API Explorer und wird von graph.instagram.com abgelehnt
-  („Cannot parse access token“). Der Workflow nennt im Protokoll nur den Typ, nie den Wert.
+Beide Token-Arten von Meta funktionieren; `pipeline/instagram.py` erkennt sie am Anfang:
+- **EAA…** (aktuell bei uns): „API-Einrichtung mit Unified Login“, die Meta neuen Apps mit
+  Business-Portfolio anbietet. Ein System-User-Token des Portfolios, läuft normalerweise nie ab.
+  Aufrufe gehen an graph.facebook.com; `/me` ist der System-User, deshalb steht die
+  Instagram-Konto-ID in `config.json` unter `instagram.user_id` (oder Actions-Variable `IG_USER_ID`;
+  ohne beides sucht das Skript sie über `me/assigned_instagram_accounts`). Ablaufdatum und
+  Berechtigungen zeigt `whoami` (über `debug_token`).
+- **IG…**: Instagram-Login (ältere Apps). Gilt 60 Tage; der Workflow erneuert ihn dienstags bzw. wenn
+  die letzte Erneuerung über 6 Tage her ist, und legt ihn verschlüsselt in `secrets/ig_token.enc` ab
+  (AES-256, Schlüssel = Secret `IG_ACCESS_TOKEN`; `secrets/ig_token.refreshed` = Zeitpunkt).
+- Wird der Token ungültig: im Meta-Dashboard beim Konto „Token generieren“ und das Secret
+  `IG_ACCESS_TOKEN` ersetzen. Das Protokoll nennt nur den Typ des Tokens, nie den Wert.
 - Den Token nie in Chat, Code oder Dateien im Klartext ablegen.
 
 ## Grenzen und Hinweise
