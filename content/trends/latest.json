@@ -1,0 +1,287 @@
+{
+  "date": "2026-12-20",
+  "how_to_read": "suggestions = Themen aus content/topics.json, nach Punkten sortiert (Wikipedia-Interesse 0-3.5, steigendes Interesse bis +2, Saison +1, Google-Trend-Treffer +2, eigene Kategorie -0.5..+1). google_trends_car = heutige Suchtrends in DE mit Auto-/Technikbezug (Anlass für ein aktuelles Thema außerhalb der Liste).",
+  "suggestions": [
+    {
+      "id": "esp",
+      "title": "ESP: Warum schleudert dein Auto nicht?",
+      "cat": "sicherheit",
+      "score": 4.56,
+      "reasons": [
+        "Wikipedia 36 Aufrufe/Tag",
+        "Saison",
+        "Google-Trend: titans – colts"
+      ],
+      "wiki": {
+        "views_per_day_7d": 35.6,
+        "views_per_day_before": 34.6,
+        "momentum": 1.03
+      }
+    },
+    {
+      "id": "notbremsassistent",
+      "title": "Wie bremst dein Auto von selbst?",
+      "cat": "assistenz",
+      "score": 3.47,
+      "reasons": [
+        "Wikipedia 31 Aufrufe/Tag",
+        "Interesse steigt (x1.98)"
+      ],
+      "wiki": {
+        "views_per_day_7d": 31.0,
+        "views_per_day_before": 15.6,
+        "momentum": 1.98
+      }
+    },
+    {
+      "id": "knautschzone",
+      "title": "Warum dein Auto beim Crash zerknüllen soll",
+      "cat": "sicherheit",
+      "score": 3.0,
+      "reasons": [
+        "Wikipedia 9 Aufrufe/Tag",
+        "Google-Trend: buffett-indikator"
+      ],
+      "wiki": {
+        "views_per_day_7d": 9.1,
+        "views_per_day_before": 10.4,
+        "momentum": 0.88
+      }
+    },
+    {
+      "id": "abs",
+      "title": "Wie funktioniert ABS?",
+      "cat": "sicherheit",
+      "score": 2.71,
+      "reasons": [
+        "Wikipedia 50 Aufrufe/Tag",
+        "Saison"
+      ],
+      "wiki": {
+        "views_per_day_7d": 49.7,
+        "views_per_day_before": 54.5,
+        "momentum": 0.91
+      }
+    },
+    {
+      "id": "gps-navi",
+      "title": "Woher weiß dein Navi, wo du bist?",
+      "cat": "alltag",
+      "score": 2.0,
+      "reasons": [
+        "Google-Trend: besten filme 2026"
+      ]
+    },
+    {
+      "id": "gurt",
+      "title": "Was der Gurtstraffer in Millisekunden macht",
+      "cat": "sicherheit",
+      "score": 1.73,
+      "reasons": [
+        "Wikipedia 53 Aufrufe/Tag"
+      ],
+      "wiki": {
+        "views_per_day_7d": 53.1,
+        "views_per_day_before": 49.8,
+        "momentum": 1.07
+      }
+    },
+    {
+      "id": "crashtest",
+      "title": "Was passiert beim Crashtest?",
+      "cat": "sicherheit",
+      "score": 1.31,
+      "reasons": [
+        "Wikipedia 19 Aufrufe/Tag"
+      ],
+      "wiki": {
+        "views_per_day_7d": 19.4,
+        "views_per_day_before": 19.8,
+        "momentum": 0.98
+      }
+    },
+    {
+      "id": "spurhalteassistent",
+      "title": "Wie sieht dein Auto die Fahrbahn?",
+      "cat": "assistenz",
+      "score": 1.03,
+      "reasons": [
+        "Wikipedia 10 Aufrufe/Tag"
+      ],
+      "wiki": {
+        "views_per_day_7d": 9.7,
+        "views_per_day_before": 11.3,
+        "momentum": 0.86
+      }
+    },
+    {
+      "id": "anlasser",
+      "title": "Was passiert, wenn du den Motor startest?",
+      "cat": "elektrik",
+      "score": 1.0,
+      "reasons": [
+        "Saison"
+      ]
+    },
+    {
+      "id": "starterbatterie",
+      "title": "Warum streikt die Batterie im Winter?",
+      "cat": "elektrik",
+      "score": 1.0,
+      "reasons": [
+        "Saison"
+      ]
+    },
+    {
+      "id": "schnellladen",
+      "title": "Warum lädt ein E-Auto nicht immer gleich schnell?",
+      "cat": "elektro",
+      "score": 1.0,
+      "reasons": [
+        "Saison"
+      ]
+    },
+    {
+      "id": "winterreifen",
+      "title": "Warum Winterreifen auf Schnee greifen",
+      "cat": "fahrwerk",
+      "score": 1.0,
+      "reasons": [
+        "Saison"
+      ]
+    },
+    {
+      "id": "allrad",
+      "title": "Allrad: Wann treiben alle vier Räder an?",
+      "cat": "fahrwerk",
+      "score": 1.0,
+      "reasons": [
+        "Saison"
+      ]
+    },
+    {
+      "id": "standheizung",
+      "title": "Standheizung: Warmes Auto ohne Motor",
+      "cat": "komfort",
+      "score": 1.0,
+      "reasons": [
+        "Saison"
+      ]
+    },
+    {
+      "id": "scheinwerfer",
+      "title": "Matrix-LED: Fernlicht, das niemanden blendet",
+      "cat": "komfort",
+      "score": 1.0,
+      "reasons": [
+        "Saison"
+      ]
+    }
+  ],
+  "google_trends_car": [
+    {
+      "title": "besten filme 2026",
+      "traffic": "5000+",
+      "news": [
+        "Die besten Filme 2026: Nicht einmal Christopher Nolans \"Die Odyssee\" hatte eine Chance gegen dieses außergewöhnliche Kino-Meisterwerk!",
+        "Heimkino-Jahresrückblick: Die besten Restaurationen 2026",
+        "Die 10 besten Kinofilme des Jahres 2026"
+      ]
+    }
+  ],
+  "google_trends_top": [
+    {
+      "title": "psv eindhoven – zwolle",
+      "traffic": "200+"
+    },
+    {
+      "title": "uefa-fünfjahreswertung",
+      "traffic": "200+"
+    },
+    {
+      "title": "tsv buchbach",
+      "traffic": "200+"
+    },
+    {
+      "title": "pirmasens",
+      "traffic": "200+"
+    },
+    {
+      "title": "mission impossible – the final reckoning",
+      "traffic": "1000+"
+    },
+    {
+      "title": "besten filme 2026",
+      "traffic": "5000+"
+    },
+    {
+      "title": "buffett-indikator",
+      "traffic": "200+"
+    },
+    {
+      "title": "titans – colts",
+      "traffic": "200+"
+    },
+    {
+      "title": "max eberl",
+      "traffic": "2000+"
+    },
+    {
+      "title": "abriss",
+      "traffic": "500+"
+    }
+  ],
+  "own_reels": {
+    "category_vs_median": {},
+    "reels": []
+  },
+  "errors": [
+    "Wikipedia 'Differentialgetriebe': HTTP Error 429: Too Many Requests",
+    "Wikipedia 'Reibungskupplung': HTTP Error 429: Too Many Requests",
+    "Wikipedia 'Automatikgetriebe': HTTP Error 429: Too Many Requests",
+    "Wikipedia 'Doppelkupplungsgetriebe': HTTP Error 429: Too Many Requests",
+    "Wikipedia 'Viertaktmotor': HTTP Error 429: Too Many Requests",
+    "Wikipedia 'Dieselmotor': HTTP Error 429: Too Many Requests",
+    "Wikipedia 'Zündkerze': HTTP Error 429: Too Many Requests",
+    "Wikipedia 'Common-Rail-Einspritzung': HTTP Error 429: Too Many Requests",
+    "Wikipedia 'Fahrzeugkatalysator': HTTP Error 429: Too Many Requests",
+    "Wikipedia 'Dieselrußpartikelfilter': HTTP Error 429: Too Many Requests",
+    "Wikipedia 'AdBlue': HTTP Error 429: Too Many Requests",
+    "Wikipedia 'Wankelmotor': HTTP Error 429: Too Many Requests",
+    "Wikipedia 'Zahnriemen': HTTP Error 429: Too Many Requests",
+    "Wikipedia 'Motoröl': HTTP Error 429: Too Many Requests",
+    "Wikipedia 'Lichtmaschine': HTTP Error 429: Too Many Requests",
+    "Wikipedia 'Anlasser': HTTP Error 429: Too Many Requests",
+    "Wikipedia 'Starterbatterie': HTTP Error 429: Too Many Requests",
+    "Wikipedia 'Lithium-Ionen-Akkumulator': HTTP Error 429: Too Many Requests",
+    "Wikipedia 'Nutzbremse': HTTP Error 429: Too Many Requests",
+    "Wikipedia 'Elektromotor': HTTP Error 429: Too Many Requests",
+    "Wikipedia 'Hybridelektrokraftfahrzeug': HTTP Error 429: Too Many Requests",
+    "Wikipedia 'Brennstoffzellenfahrzeug': HTTP Error 429: Too Many Requests",
+    "Wikipedia 'Ladestation (Elektrofahrzeug)': HTTP Error 429: Too Many Requests",
+    "Wikipedia 'Luftreifen': HTTP Error 429: Too Many Requests",
+    "Wikipedia 'Winterreifen': HTTP Error 429: Too Many Requests",
+    "Wikipedia 'Aquaplaning': HTTP Error 429: Too Many Requests",
+    "Wikipedia 'Allradantrieb': HTTP Error 429: Too Many Requests",
+    "Wikipedia 'Servolenkung': HTTP Error 429: Too Many Requests",
+    "Wikipedia 'Stoßdämpfer': HTTP Error 429: Too Many Requests",
+    "Wikipedia 'Fahrzeugklimaanlage': HTTP Error 429: Too Many Requests",
+    "Wikipedia 'Standheizung': HTTP Error 429: Too Many Requests",
+    "Wikipedia 'Regensensor': HTTP Error 429: Too Many Requests",
+    "Wikipedia 'Scheinwerfer': HTTP Error 429: Too Many Requests",
+    "Wikipedia 'Head-up-Display': HTTP Error 429: Too Many Requests",
+    "Wikipedia 'Keyless Go': HTTP Error 429: Too Many Requests",
+    "Wikipedia 'Zapfpistole': HTTP Error 429: Too Many Requests",
+    "Wikipedia 'Geschwindigkeitsüberwachung': HTTP Error 429: Too Many Requests",
+    "Wikipedia 'Global Positioning System': HTTP Error 429: Too Many Requests",
+    "Wikipedia 'Drag Reduction System': HTTP Error 429: Too Many Requests",
+    "Wikipedia 'Mikrowellenherd': HTTP Error 429: Too Many Requests",
+    "Wikipedia 'Kühlschrank': HTTP Error 429: Too Many Requests",
+    "Wikipedia 'Wärmepumpe': HTTP Error 429: Too Many Requests",
+    "Wikipedia 'Solarzelle': HTTP Error 429: Too Many Requests",
+    "Wikipedia 'Induktionskochfeld': HTTP Error 429: Too Many Requests",
+    "Wikipedia 'Touchscreen': HTTP Error 429: Too Many Requests",
+    "Wikipedia 'Antischall': HTTP Error 429: Too Many Requests",
+    "Wikipedia 'Dynamischer Auftrieb': HTTP Error 429: Too Many Requests"
+  ]
+}

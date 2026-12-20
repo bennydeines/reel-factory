@@ -1,0 +1,66 @@
+{
+  "time": "2026-12-20T18:52:30Z",
+  "account": {
+    "username": "wissenmitben",
+    "followers_count": 1,
+    "media_count": 4
+  },
+  "media": [
+    {
+      "id": "18125466757985049",
+      "caption": "So funktioniert ein AirBag!\n#Auto #Wissenwert #technologie",
+      "comments_count": 0,
+      "like_count": 4,
+      "media_product_type": "REELS",
+      "media_type": "VIDEO",
+      "permalink": "https://www.instagram.com/reel/DhLhOxCh7Oz/",
+      "timestamp": "2026-12-20T18:13:06+0000",
+      "insights": {}
+    },
+    {
+      "id": "18041722145663588",
+      "caption": "Wie funktioniert ein Turbo im Auto?\n#Auto #technologie #wissen",
+      "comments_count": 0,
+      "like_count": 14,
+      "media_product_type": "REELS",
+      "media_type": "VIDEO",
+      "permalink": "https://www.instagram.com/reel/DhIGpLlBNLU/",
+      "timestamp": "2026-12-19T10:23:03+0000",
+      "insights": {}
+    },
+    {
+      "id": "18408748117206102",
+      "caption": "How do brakes work?\n#Car #technologie #goodtoknow",
+      "comments_count": 0,
+      "like_count": 1,
+      "media_product_type": "REELS",
+      "media_type": "VIDEO",
+      "permalink": "https://www.instagram.com/reel/DhH-1yphF9a/",
+      "timestamp": "2026-12-19T09:14:53+0000",
+      "insights": {}
+    },
+    {
+      "id": "18152246506601522",
+      "caption": "Wie funktioniert eine Bremse?\n#Auto #wiefunktioniertdas #technik",
+      "comments_count": 0,
+      "like_count": 1,
+      "media_product_type": "REELS",
+      "media_type": "VIDEO",
+      "permalink": "https://www.instagram.com/reel/DhH-lw7hV4a/",
+      "timestamp": "2026-12-19T09:12:41+0000",
+      "insights": {}
+    }
+  ],
+  "notes": {
+    "views": "HTTP 400 18125466757985049/insights: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AGdh69RF-gsZBmRMje0NQqX\"}}",
+    "reach": "HTTP 400 18125466757985049/insights: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AclsHNlblhq8oy8Qn8UHwuJ\"}}",
+    "likes": "HTTP 400 18125466757985049/insights: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A1lQHP7XY3pZGpU8mMa17uK\"}}",
+    "comments": "HTTP 400 18125466757985049/insights: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AJoS2NuyQKIylNaO494zDhU\"}}",
+    "shares": "HTTP 400 18125466757985049/insights: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AfDrt1FZ5l_UDaQ_D_anZ2P\"}}",
+    "saved": "HTTP 400 18125466757985049/insights: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AqgxbPZykNDyyVC_wrMj5J9\"}}",
+    "total_interactions": "HTTP 400 18125466757985049/insights: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AVFaQAGYmnMcRh4qZoMmKPh\"}}",
+    "ig_reels_avg_watch_time": "HTTP 400 18125466757985049/insights: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AgM3cE7vzVAhiaXcBTuslxo\"}}",
+    "ig_reels_video_view_total_time": "HTTP 400 18125466757985049/insights: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"APmFx_wOEP-nbE3Oq3hsqlC\"}}",
+    "_all": "HTTP 400 18125466757985049/insights: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A6sLmRPlHpd4ajT1nSiLA9H\"}}"
+  }
+}
