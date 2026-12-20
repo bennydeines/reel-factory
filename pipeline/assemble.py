@@ -1,23 +1,16 @@
 #!/usr/bin/env python3
-"""Assemble the reel: per-scene TTS -> exact timeline.json -> render -> mux audio.
+"""Caption helpers and the final audio mix.
 
-Usage:
-  python3 assemble.py voice      # synthesize per-scene WAVs, write anim/timeline.json
-  python3 assemble.py mux        # mix narration + sfx, mux onto out/video_noaudio.mp4
-Env:
-  TTS_CMD  command template with {text_file} and {out}, e.g.
-           'bash voice/tools/tts.sh --file {text_file} --out {out}'
+  python3 pipeline/assemble.py mux        (run inside work/<slug>/ or set REEL_WORK)
+Env for mux: SFX (default sfx/sfx.wav), SFX_GAIN (0.6), BED (e.g. sfx/bed.wav, empty = no beat),
+BED_GAIN (1.0), REEL_OUT (default out/reel.mp4). Needs out/video_noaudio.mp4, voice/placements.json
+and anim/timeline.json (written by pipeline/assemble_single.py).
+The old per-scene voice mode was removed: it produced audible cuts (one take per reel instead).
 """
-import json, os, re, shlex, subprocess, sys
+import json, os, re, subprocess, sys
 
-ROOT = os.path.dirname(os.path.abspath(__file__))
-TOTAL = 30.0
-LEAD_IN = 0.2      # silence before first word
-GAP = 0.20          # pause between scenes
-TAIL = 0.45         # min hold after last word
-KEYWORDS = ["Bremskraftverstärker", "Hauptbremszylinder", "Bremsflüssigkeit",
-            "Bremssattel", "Bremsscheibe", "Bremsbeläge", "ABS", "Reibung",
-            "Wärme", "hundert Grad", "lenkbar", "Fuß", "Druck"]  # priority order
+ROOT = os.path.abspath(os.environ.get("REEL_WORK") or os.getcwd())
+KEYWORDS = []      # highlight words; assemble_single.py uses the script's "keywords"
 
 
 def sh(cmd, **kw):
@@ -63,86 +56,6 @@ def highlight(chunk):
         if pat.search(chunk):
             return pat.sub(r"*\1\2*", chunk, count=1)
     return chunk
-
-
-def cmd_voice():
-    script = json.load(open(os.path.join(ROOT, "script/script.json"), encoding="utf-8"))
-    tmpl = os.environ.get("TTS_CMD")
-    if not tmpl and not os.environ.get("SKIP_TTS"):
-        sys.exit("set TTS_CMD")
-    vdir = os.path.join(ROOT, "voice/scenes")
-    os.makedirs(vdir, exist_ok=True)
-    scenes = script["scenes"]
-    durs = []
-    for s in scenes:
-        txt = os.path.join(vdir, f"{s['id']}.txt")
-        wav = os.path.join(vdir, f"{s['id']}.wav")
-        open(txt, "w", encoding="utf-8").write(s["vo"])
-        if not os.environ.get("SKIP_TTS"):
-          sh(tmpl.format(text_file=shlex.quote(txt), out=shlex.quote(wav)), cwd=ROOT)
-        durs.append(duration(wav))
-    speech = sum(durs)
-    needed = LEAD_IN + speech + GAP * (len(scenes) - 1) + TAIL
-    print(f"speech {speech:.2f}s, needed {needed:.2f}s of {TOTAL}s")
-    if needed > TOTAL:
-        print("WARNING: narration too long for 30 s; shorten text or raise rate")
-    # distribute spare time: half to the last scene (CTA hold), rest evenly
-    spare = max(0.0, TOTAL - needed)
-    extra = [spare * 0.5 / (len(scenes) - 1)] * (len(scenes) - 1) + [spare * 0.5]
-
-    t = 0.0
-    tl_scenes, captions, placements = [], [], []
-    for i, (s, d) in enumerate(zip(scenes, durs)):
-        start = t
-        vo_start = start + (LEAD_IN if i == 0 else GAP / 2)
-        end = vo_start + d + (GAP / 2 if i < len(scenes) - 1 else TAIL) + extra[i]
-        if i == len(scenes) - 1:
-            end = TOTAL
-        tl_scenes.append({"id": s["id"], "start": round(start, 3), "end": round(end, 3)})
-        placements.append({"id": s["id"], "wav": f"voice/scenes/{s['id']}.wav",
-                           "at": round(vo_start, 3), "dur": round(d, 3)})
-        meta = json.load(open(os.path.join(vdir, f"{s['id']}.wav.json"), encoding="utf-8"))
-        for sen in meta["sentences"]:
-            chunks = chunk_caption(sen["text"])
-            weights = [len(c) + 4 for c in chunks]
-            ct = vo_start + sen["start"]
-            span = sen["end"] - sen["start"]
-            for c, w in zip(chunks, weights):
-                cd = span * w / sum(weights)
-                captions.append({"start": round(ct, 3), "end": round(ct + cd, 3),
-                                 "text": highlight(c)})
-                ct += cd
-        t = end
-
-    for a, b in zip(captions, captions[1:]):
-        if 0 < b["start"] - a["end"] < 0.6:
-            a["end"] = b["start"]
-    captions[-1]["end"] = round(min(TOTAL, captions[-1]["end"] + 0.5), 3)
-
-    # Labels are positional in the animation (see anim report), so map them explicitly.
-    labels = {
-        "S1": [],
-        "S2": ["Bremskraftverstärker", "Bremspedal", "Fußkraft", "verstärkt"],
-        "S3": ["Hauptbremszylinder", "Bremsflüssigkeit", "Bremsleitungen"],
-        "S4": ["Bremssattel", "Bremsbeläge", "Bremsscheibe", "Kolben"],
-        "S5": ["mehrere hundert °C"],
-        "S6": ["ABS-Einheit", "Rad dreht weiter", "lenkbar", "Folge für mehr *Technik*"],
-    }
-    onscreen = {
-        "S1": "WIE *BREMST* EIN AUTO?",
-        "S2": "KLEINER TRITT, *GROSSE KRAFT*",
-        "S3": "*DRUCK* ÜBERALL GLEICH",
-        "S4": "BELÄGE *PACKEN ZU*",
-        "S5": "BEWEGUNGSENERGIE → *WÄRME*",
-        "S6": "*ABS*: BREMSEN UND LENKEN",
-    }
-    tl = {"fps": 30, "scenes": tl_scenes, "captions": captions,
-          "onscreen": onscreen, "labels": labels}
-    json.dump(tl, open(os.path.join(ROOT, "anim/timeline.json"), "w", encoding="utf-8"),
-              ensure_ascii=False, indent=2)
-    json.dump(placements, open(os.path.join(ROOT, "voice/placements.json"), "w"), indent=2)
-    for sc in tl_scenes:
-        print(sc)
 
 
 def cmd_mux():
@@ -195,4 +108,6 @@ def cmd_mux():
 
 
 if __name__ == "__main__":
-    {"voice": cmd_voice, "mux": cmd_mux}[sys.argv[1]]()
+    if sys.argv[1:] != ["mux"]:
+        sys.exit("usage: python3 pipeline/assemble.py mux")
+    cmd_mux()

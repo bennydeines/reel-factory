@@ -1,0 +1,301 @@
+#!/usr/bin/env python3
+"""One command per production step. WORK = work/<date>-<slug> (not in git).
+
+  python3 pipeline/reel.py new 2026-12-21-esp            # work folder from the template + skeletons
+  python3 pipeline/reel.py voice WORK [--voice Sadaltager] [--model ...]   # Gemini take + Whisper check
+  python3 pipeline/reel.py timeline WORK                 # scenes/captions from the take
+  python3 pipeline/reel.py stills WORK [--times 1.2,5.5]  # PNGs + stills/sheet.png (look at it!)
+  python3 pipeline/reel.py render WORK                   # out/video_noaudio.mp4
+  python3 pipeline/reel.py sfx WORK                      # sfx/make_sfx.py -> sfx.wav + bed.wav
+  python3 pipeline/reel.py mux WORK [--bed-gain 2.2]     # out/reel.mp4 + out/reel_ohne_musik.mp4
+  python3 pipeline/reel.py cover WORK --t 2.9            # out/cover.jpg (frame without captions)
+  python3 pipeline/reel.py verify WORK                   # format, loudness, Whisper on the final mix
+  python3 pipeline/reel.py save WORK                     # metadata -> content/<date>-<slug>/ (for git)
+
+Files in WORK: script/script.json (scenes, onscreen, labels, ui, keywords, caption, hashtags, facts),
+script/narration_tags.txt (spoken text with a few [excited]/[curious]/... tags), anim/scenes.js,
+sfx/make_sfx.py. See docs/PIPELINE.md and docs/DAILY.md.
+"""
+import argparse, json, os, re, shutil, subprocess, sys
+
+REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+PIPE = os.path.join(REPO, "pipeline")
+TEMPLATE = os.path.join(REPO, "templates", "explainer-canvas")
+CONFIG = json.load(open(os.path.join(REPO, "config.json"), encoding="utf-8"))
+
+
+def run(cmd, cwd=None, env=None, check=True):
+    print("+", " ".join(cmd) if isinstance(cmd, list) else cmd, flush=True)
+    e = dict(os.environ, **(env or {}))
+    return subprocess.run(cmd, cwd=cwd, env=e, check=check)
+
+
+def W(work, *p):
+    return os.path.join(os.path.abspath(work), *p)
+
+
+SCRIPT_SKELETON = {
+    "topic": "Wie funktioniert ...?",
+    "hold_after_speech": 2.3,
+    "scenes": [{"id": f"S{i}", "vo": ""} for i in range(1, 7)],
+    "onscreen": {f"S{i}": "" for i in range(1, 7)},
+    "labels": {f"S{i}": [] for i in range(1, 7)},
+    "ui": {"follow": "+  FOLGEN", "cta": "Folge für mehr *Technik*"},
+    "keywords": [],
+    "caption": "",
+    "hashtags": [],
+    "facts": [{"claim": "", "sources": [""]}],
+    "trend": {"why_this_topic": "", "signals": []},
+}
+
+SCENES_SKELETON = r"""/* scenes.js - S1..S6 for this reel. draw(ctx, p, lt, sc): p = scene progress 0..1 (slightly outside
+   during transitions), lt = seconds since scene start, sc.dur = scene length, sc.onscreen/labels from the script.
+   Canvas 1080x1920. Safe zone: text between y 230 and 1440, x 60..850 (right edge is covered by app buttons).
+   Reusable drawings from earlier reels: content/<date-slug>/scenes.js (car body, wheel, dummy, gauges, chips,
+   badges, callouts). Copy what fits; keep every reel visually distinct. */
+(function () {
+  const C = L.COL, E = L.E, TAU = L.TAU, PI = L.PI;
+  const lab = (sc, i) => { const v = Array.isArray(sc.labels) && sc.labels[i]; return v ? String(v).replace(/\*/g, '') : ''; };
+  const ttl = (sc) => sc.onscreen || '';
+  const ap = (lt, t0, d = 0.6) => L.clamp((lt - t0) / d);      // 0..1 appear ramp
+  const UI = () => (window.TL && window.TL.ui) || {};
+
+  function placeholder(ctx, lt, text) {                         // replace in every scene
+    ctx.strokeStyle = L.rgba(C.accent || '#5aa9ff', 0.6); ctx.lineWidth = 6;
+    ctx.beginPath(); ctx.arc(540, 900, 180 + 20 * Math.sin(lt * 3), 0, TAU); ctx.stroke();
+    ctx.fillStyle = '#9fb3c8'; ctx.font = `700 48px ${L.FONT}`; ctx.textAlign = 'center';
+    ctx.fillText(text, 540, 915); ctx.textAlign = 'left';
+  }
+
+  const mk = (id) => ({
+    draw(ctx, p, lt, sc) {
+      placeholder(ctx, lt, id);
+      L.title(ctx, ttl(sc), ap(lt, 0.08, 0.7));
+    },
+  });
+  const S1 = mk('S1'), S2 = mk('S2'), S3 = mk('S3'), S4 = mk('S4'), S5 = mk('S5'), S6 = mk('S6');
+
+  // optional camera shake / flash per time: window.SCENE_FX = { shake(t) -> [dx,dy,rot,scale], flash(t) -> [alpha,color] }
+  window.SCENE_TRANS = {                                         // fade | zoom | zoomout | wipe
+    'S1>S2': { type: 'fade' }, 'S2>S3': { type: 'wipe' }, 'S3>S4': { type: 'fade' },
+    'S4>S5': { type: 'wipe' }, 'S5>S6': { type: 'fade' },
+  };
+  window.SCENES = { S1, S2, S3, S4, S5, S6 };
+})();
+"""
+
+SFX_SKELETON = '''#!/usr/bin/env python3
+"""Sound design for this reel. Times from anim/timeline.json: m.S["S3"] = start of scene S3,
+m.E[...] = end, m.DUR[...] = length. Run: python3 pipeline/reel.py sfx WORK"""
+import os, sys
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "..", "pipeline"))
+from sfx_lib import *  # noqa: F401,F403
+
+m = Mix(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+m.cut_whooshes()
+# examples (replace with what happens on screen):
+# m.add(boom(), m.S["S1"] + 1.2, -6)                    # impact
+# m.add(riser(1.0), m.S["S3"] - 1.0, -16)               # build-up into a cut
+# m.add(click(4500), m.S["S6"] + 3.05, -7)              # click
+# m.add(ping(1.2, [1318, 1760, 2093], 0.4), m.E["S6"] - 2.5, -16)   # CTA chime
+m.save(bed=True, bpm=100)
+'''
+
+
+def cmd_new(a):
+    work = os.path.join(REPO, "work", a.slug)
+    if os.path.exists(work) and not a.force:
+        sys.exit(f"{work} exists (use --force)")
+    for d in ("anim", "script", "el", "sfx", "out", "stills", "voice"):
+        os.makedirs(os.path.join(work, d), exist_ok=True)
+    for f in ("index.html", "lib.js", "main.js", "render.mjs"):
+        shutil.copy(os.path.join(TEMPLATE, f), os.path.join(work, "anim", f))
+    w = lambda p, s: open(os.path.join(work, p), "w", encoding="utf-8").write(s)
+    if a.from_slug:
+        src = os.path.join(REPO, "content", a.from_slug, "scenes.js")
+        shutil.copy(src, os.path.join(work, "anim/scenes.js"))
+    else:
+        w("anim/scenes.js", SCENES_SKELETON)
+    w("anim/timeline.json", json.dumps({"fps": 30, "scenes": [{"id": f"S{i}", "start": (i - 1) * 5, "end": i * 5}
+                                                             for i in range(1, 7)], "total": 30, "captions": []}, indent=2))
+    sk = dict(SCRIPT_SKELETON, voice={k: CONFIG["voice"][k] for k in ("provider", "voice_id", "model")})
+    w("script/script.json", json.dumps(sk, ensure_ascii=False, indent=2) + "\n")
+    w("script/narration_tags.txt", "")
+    w("sfx/make_sfx.py", SFX_SKELETON)
+    print(f"created {work}\nnext: write script/script.json + script/narration_tags.txt, then "
+          f"python3 pipeline/reel.py voice {os.path.relpath(work)}")
+
+
+def narration(work):
+    """narration_tags.txt (with tags) or the scenes' vo joined; checks it matches the script"""
+    sc = json.load(open(W(work, "script/script.json"), encoding="utf-8"))
+    vo = " ".join(s["vo"].strip() for s in sc["scenes"])
+    p = W(work, "script/narration_tags.txt")
+    txt = open(p, encoding="utf-8").read().strip() if os.path.exists(p) else ""
+    if not txt:
+        txt = vo
+        open(p, "w", encoding="utf-8").write(txt + "\n")
+    plain = re.sub(r"\s{2,}", " ", re.sub(r"\[[^\]]+\]\s*", "", txt)).strip()
+    if plain != vo:
+        sys.exit("narration_tags.txt without tags must equal the scenes' vo joined by spaces:\n"
+                 f"  tags-free: {plain}\n  scenes:    {vo}")
+    open(W(work, "script/narration.txt"), "w", encoding="utf-8").write(vo + "\n")
+    return p, vo
+
+
+def cmd_voice(a):
+    p, vo = narration(a.work)
+    words = len(vo.split())
+    print(f"{words} words, expected about {words / 2.4:.1f} s of speech")
+    v = CONFIG["voice"]
+    out = W(a.work, "el", a.take)
+    cmd = ["python3", os.path.join(PIPE, "gem_tts.py"), "--text-file", p, "--out", out,
+           "--voice", a.voice or v["voice_id"], "--model", a.model or v["model"]]
+    if a.align_only:
+        cmd.append("--align-only")
+    r = run(cmd, check=False)
+    if r.returncode != 0 and not a.model and v.get("model_fallback") and not a.align_only:
+        print("main model failed, trying", v["model_fallback"])
+        cmd[cmd.index("--model") + 1] = v["model_fallback"]
+        run(cmd)
+    elif r.returncode != 0:
+        sys.exit(r.returncode)
+    run(["python3", os.path.join(PIPE, "check_voice.py"), out + ".wav", "--ref-file", p, "--dnsmos"], check=False)
+
+
+def cmd_timeline(a):
+    run(["python3", os.path.join(PIPE, "assemble_single.py"), f"el/{a.take}", "script/script.json"],
+        cwd=os.path.abspath(a.work))
+
+
+def cmd_stills(a):
+    st = W(a.work, "stills")
+    for f in os.listdir(st):
+        if f.endswith(".png"):
+            os.remove(os.path.join(st, f))
+    tl = json.load(open(W(a.work, "anim/timeline.json"), encoding="utf-8"))
+    if a.times:
+        times = [float(x) for x in a.times.split(",")]
+    else:                                     # 2 per scene + every transition
+        times = []
+        for s in tl["scenes"]:
+            d = s["end"] - s["start"]
+            times += [s["start"] + 0.3 * d, s["start"] + 0.75 * d]
+        times += [s["start"] + 0.12 for s in tl["scenes"][1:]]
+        times = sorted(round(t, 2) for t in times)
+    run(["node", "render.mjs", "--timeline", "timeline.json", "--stills", st, "--times", ",".join(map(str, times))],
+        cwd=W(a.work, "anim"))
+    contact_sheet(st, sorted((f for f in os.listdir(st) if f.startswith("t_") and f.endswith(".png")),
+                             key=lambda f: float(f[2:-4])))
+
+
+def contact_sheet(st, files, cols=6, w=270):
+    from PIL import Image, ImageDraw
+    h = int(w * 1920 / 1080)
+    rows = -(-len(files) // cols)
+    sheet = Image.new("RGB", (cols * w, rows * (h + 26)), (20, 20, 20))
+    d = ImageDraw.Draw(sheet)
+    for i, f in enumerate(files):
+        im = Image.open(os.path.join(st, f)).convert("RGB").resize((w, h))
+        x, y = (i % cols) * w, (i // cols) * (h + 26)
+        sheet.paste(im, (x, y + 26))
+        d.text((x + 6, y + 6), f[2:-4] + " s", fill=(255, 220, 120))
+    out = os.path.join(st, "sheet.png")
+    sheet.save(out)
+    print("contact sheet:", out)
+
+
+def cmd_render(a):
+    run(["node", "render.mjs", "--timeline", "timeline.json", "--out", W(a.work, "out/video_noaudio.mp4")],
+        cwd=W(a.work, "anim"))
+
+
+def cmd_sfx(a):
+    run(["python3", W(a.work, "sfx/make_sfx.py")], cwd=os.path.abspath(a.work))
+
+
+def cmd_mux(a):
+    env = {"REEL_WORK": os.path.abspath(a.work)}
+    have_bed = os.path.exists(W(a.work, "sfx/bed.wav"))
+    if have_bed:
+        run(["python3", os.path.join(PIPE, "assemble.py"), "mux"],
+            env=dict(env, BED="sfx/bed.wav", BED_GAIN=str(a.bed_gain), REEL_OUT="out/reel.mp4"))
+    run(["python3", os.path.join(PIPE, "assemble.py"), "mux"],
+        env=dict(env, BED="", REEL_OUT="out/reel_ohne_musik.mp4" if have_bed else "out/reel.mp4"))
+
+
+def cmd_cover(a):
+    tl = json.load(open(W(a.work, "anim/timeline.json"), encoding="utf-8"))
+    tl["captions"] = []
+    json.dump(tl, open(W(a.work, "anim/timeline_cover.json"), "w", encoding="utf-8"), ensure_ascii=False)
+    png = W(a.work, "out/cover.png")
+    run(["node", "render.mjs", "--timeline", "timeline_cover.json", "--still", str(a.t), "--out", png],
+        cwd=W(a.work, "anim"))
+    run(["ffmpeg", "-v", "error", "-y", "-i", png, "-q:v", "2", W(a.work, "out/cover.jpg")])
+    print("cover:", W(a.work, "out/cover.jpg"))
+
+
+def cmd_verify(a):
+    reel = W(a.work, "out/reel.mp4")
+    pr = json.loads(subprocess.run(["ffprobe", "-v", "error", "-show_streams", "-show_format", "-of", "json", reel],
+                                   capture_output=True, text=True, check=True).stdout)
+    v = next(s for s in pr["streams"] if s["codec_type"] == "video")
+    au = next(s for s in pr["streams"] if s["codec_type"] == "audio")
+    dur = float(pr["format"]["duration"])
+    mb = int(pr["format"]["size"]) / 1e6
+    print(f"video {v['width']}x{v['height']} {v['codec_name']} {v['r_frame_rate']} fps, audio {au['codec_name']} "
+          f"{au['sample_rate']} Hz, {dur:.2f} s, {mb:.1f} MB")
+    problems = []
+    if (v["width"], v["height"]) != (1080, 1920):
+        problems.append("not 1080x1920")
+    if not 3 <= dur <= 90:
+        problems.append("length outside 3..90 s")
+    lo = subprocess.run(["ffmpeg", "-hide_banner", "-i", reel, "-af", "ebur128=peak=true", "-f", "null", "-"],
+                        capture_output=True, text=True).stderr
+    m = re.findall(r"I:\s+(-?[\d.]+) LUFS", lo)
+    if m:
+        print(f"integrated loudness {m[-1]} LUFS (target about -14 to -16)")
+        if not -17.5 <= float(m[-1]) <= -12.5:
+            problems.append("loudness off")
+    r = run(["python3", os.path.join(PIPE, "check_voice.py"), reel, "--ref-file", W(a.work, "script/narration_tags.txt")],
+            check=False)
+    if r.returncode:
+        problems.append("Whisper: transcript differs (check the listed words)")
+    print("OK" if not problems else "PROBLEMS: " + "; ".join(problems))
+
+
+def cmd_save(a):
+    work = os.path.abspath(a.work)
+    slug = os.path.basename(work.rstrip("/"))
+    dst = os.path.join(REPO, "content", slug)
+    os.makedirs(dst, exist_ok=True)
+    pairs = [("script/script.json", "script_de.json"), ("script/narration.txt", "narration.txt"),
+             ("script/narration_tags.txt", "narration_tags.txt"), ("anim/scenes.js", "scenes.js"),
+             ("anim/timeline.json", "timeline_de.json"), ("sfx/make_sfx.py", "make_sfx.py"),
+             ("out/caption.txt", "caption_de.txt")]
+    for s, d in pairs:
+        if os.path.exists(os.path.join(work, s)):
+            shutil.copy(os.path.join(work, s), os.path.join(dst, d))
+    print("saved to", dst)
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    sub = ap.add_subparsers(dest="cmd", required=True)
+    p = sub.add_parser("new"); p.add_argument("slug"); p.add_argument("--from", dest="from_slug",
+                                                                   help="start from content/<slug>/scenes.js")
+    p.add_argument("--force", action="store_true"); p.set_defaults(f=cmd_new)
+    p = sub.add_parser("voice"); p.add_argument("work"); p.add_argument("--voice"); p.add_argument("--model")
+    p.add_argument("--take", default="take"); p.add_argument("--align-only", action="store_true"); p.set_defaults(f=cmd_voice)
+    p = sub.add_parser("timeline"); p.add_argument("work"); p.add_argument("--take", default="take"); p.set_defaults(f=cmd_timeline)
+    p = sub.add_parser("stills"); p.add_argument("work"); p.add_argument("--times"); p.set_defaults(f=cmd_stills)
+    for name, fn in (("render", cmd_render), ("sfx", cmd_sfx), ("verify", cmd_verify), ("save", cmd_save)):
+        p = sub.add_parser(name); p.add_argument("work"); p.set_defaults(f=fn)
+    p = sub.add_parser("mux"); p.add_argument("work"); p.add_argument("--bed-gain", type=float, default=2.2); p.set_defaults(f=cmd_mux)
+    p = sub.add_parser("cover"); p.add_argument("work"); p.add_argument("--t", type=float, default=2.5); p.set_defaults(f=cmd_cover)
+    a = ap.parse_args()
+    a.f(a)
+
+
+if __name__ == "__main__":
+    main()

@@ -1,26 +1,28 @@
 # Pipeline (Stand 2026-12-20)
 
-Arbeitsordner pro Video: `work/<datum-slug>/` (nicht im Repo). Ergebnis-Metadaten nach `content/<datum-slug>/`.
+Ein Befehl pro Schritt: `pipeline/reel.py`. Arbeitsordner `work/<datum-slug>/` (nicht in git),
+Metadaten fürs Repo landen in `content/<datum-slug>/`. Getestet am 20.12. mit den Airbag-Daten:
+gleiche Zeiten, gleiche Whisper-Werte wie das fertige Reel.
 
-1. **Skript** → `content/<slug>/script_<lang>.json` (Felder: `scenes[{id, vo}]`, optional `onscreen`, `labels`, `ui`, `keywords`, `caption`, `hashtags`, `facts[{claim, source_url}]`).
-2. **Stimme (ein Durchgang)**
-   `python3 pipeline/el_tts.py speak --voice <id> --text-file narration.txt --out work/<slug>/take --speed 0.95 --lang de`
-   → `take.wav` + `take.align.json` (Zeitstempel pro Zeichen). Tempo ggf. mit
-   `ffmpeg -af rubberband=tempo=0.94` strecken und die Zeitstempel mit 1/0.94 skalieren.
-3. **Timeline** `python3 pipeline/assemble_single.py work/<slug>/take content/<slug>/script_de.json`
-   (erwartet aktuell `anim/timeline.json` + `voice/placements.json` relativ zum Arbeitsordner – beim nächsten Umbau auf Parameter umstellen).
-4. **Animation** Canvas-Vorlage: `templates/explainer-canvas/` → `node render.mjs --timeline timeline.json --out video_noaudio.mp4` (Playwright + ffmpeg, ~90 s für 30 s Video auf 4 CPUs). Für neue Themen: neue `scenes.js` schreiben oder Remotion-Projekt (Skills `remotion-*`).
-5. **Sounddesign** (optional, empfohlen) `python3 sfx/make_sfx.py` im Arbeitsordner: alle Effekte werden mit numpy
-   synthetisiert (keine Samples, keine Lizenzen), Zeiten kommen aus `anim/timeline.json`. Ergebnis `sfx/sfx.wav`
-   (Effekte) und `sfx/bed.wav` (leiser Beat, unter der Stimme automatisch abgesenkt). Vorlage:
-   `content/2026-12-20-airbag/make_sfx.py`.
-6. **Mix** `BED=sfx/bed.wav BED_GAIN=2.2 REEL_OUT=out/reel.mp4 python3 pipeline/assemble.py mux`
-   (Stimme + `sfx/sfx.wav` + optional Beat; ohne `BED` = Version ohne Musik, z. B. wenn in Instagram/TikTok
-   ein Sound dazukommt). Lautheit zweistufig auf −14 LUFS (linear, kein Pumpen), Limiter −1,5 dBTP, AAC.
-   Ohne `sfx/sfx.wav` gibt es wie früher nur leise Whooshes an den Schnitten.
-7. **Prüfen** Standbilder jeder Szene ansehen; Whisper-Rücktranskription (sherpa-onnx whisper-turbo) ≥ 97 %.
+| Schritt | Befehl | Ergebnis |
+|---|---|---|
+| 1. Anlegen | `python3 pipeline/reel.py new 2026-12-21-esp [--from 2026-12-20-airbag]` | Vorlage, Skelette für Skript, `scenes.js`, `make_sfx.py` |
+| 2. Skript | von Hand: `script/script.json` + `script/narration_tags.txt` | Text ohne Tags muss den `vo` der Szenen entsprechen (wird geprüft) |
+| 3. Stimme | `reel.py voice WORK` | Gemini-Aufnahme `el/take.wav` + Zeitstempel, danach Whisper-Prüfung (WER, abweichende Wörter, DNSMOS) |
+| 4. Timeline | `reel.py timeline WORK` | `anim/timeline.json` (Szenen, Untertitel, Länge = Sprechende + `hold_after_speech`) |
+| 5. Animation | von Hand: `anim/scenes.js`; `reel.py stills WORK` | 2 Bilder pro Szene + jeder Übergang, Übersicht `stills/sheet.png` (ansehen!) |
+| 6. Rendern | `reel.py render WORK` | `out/video_noaudio.mp4` (~1 min für 38 s) |
+| 7. Sound | von Hand: `sfx/make_sfx.py` (Bausteine aus `pipeline/sfx_lib.py`); `reel.py sfx WORK` | `sfx/sfx.wav`, `sfx/bed.wav` |
+| 8. Mix | `reel.py mux WORK [--bed-gain 2.2]` | `out/reel.mp4` (mit Beat), `out/reel_ohne_musik.mp4` |
+| 9. Titelbild | `reel.py cover WORK --t 2.9` | `out/cover.jpg` ohne Untertitel |
+| 10. Prüfen | `reel.py verify WORK` | 1080x1920, Länge, Lautheit (-14 bis -16 LUFS), Whisper auf dem fertigen Mix |
+| 11. Sichern | `reel.py save WORK` | `content/<datum-slug>/` (Skript, Texte, scenes.js, Timeline, Sound, Caption) |
 
-Bekannte Lücken: Pfade in den Skripten sind noch auf den alten Arbeitsordner zugeschnitten; TikTok-Upload noch nicht angebunden.
+Caption: `out/caption.txt` (endet mit „Animation und Stimme KI-generiert.“). Danach Instagram-Prüfung:
+`python3 pipeline/ig_outbox.py WORK/out/reel.mp4 <datum-slug> WORK/out/caption.txt --cover WORK/out/cover.jpg`
+(siehe docs/INSTAGRAM.md, docs/DAILY.md).
+
+Whisper-Modell (~1 GB) lädt `pipeline/check_voice.py` beim ersten Mal nach `~/.cache/reel-factory`.
 
 ## Stimme (Stand 19.12.2026)
 - Standard: Gemini TTS, Stimme **Sadaltager** (Modell `gemini-3.1-flash-tts-preview`; vom Nutzer aus 16 Stimmen gewählt) (`pipeline/gem_tts.py --text-file narration.txt --out work/x --voice Sadaltager --model gemini-3.1-flash-tts-preview`).

@@ -1,14 +1,17 @@
 #!/usr/bin/env python3
-"""Build anim/timeline.json + voice/placements.json from ONE continuous ElevenLabs take.
+"""Build anim/timeline.json + voice/placements.json from ONE continuous take
+(gem_tts.py or el_tts.py: take.wav + take.align.json with character times).
 
-  python3 el/assemble_single.py el/take      (expects take.wav + take.align.json)
-Then: render (anim/render.mjs) and `python3 assemble.py mux`.
+  cd work/<slug> && python3 ../../pipeline/assemble_single.py el/take [script/script.json]
+  (or set REEL_WORK=work/<slug>; paths are relative to the work folder)
+Scene cuts fall into the pause between two scenes' speech; reel length = end of speech +
+hold_after_speech (script, default 2.2 s). onscreen/labels/ui from the script go into the timeline.
 """
 import json, os, re, sys
 
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-sys.path.insert(0, ROOT)
-from assemble import chunk_caption, highlight, TOTAL  # noqa: E402
+ROOT = os.path.abspath(os.environ.get("REEL_WORK") or os.getcwd())
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from assemble import chunk_caption, highlight  # noqa: E402
 
 LEAD_IN = 0.25
 take = sys.argv[1]
@@ -77,13 +80,15 @@ for x, y in zip(caps, caps[1:]):           # no blinking between captions
         x["end"] = y["start"]
 caps[-1]["end"] = round(min(TOTAL, caps[-1]["end"] + 0.6), 3)
 
-tl = json.load(open(os.path.join(ROOT, "anim/timeline.json"), encoding="utf-8"))
+tlp = os.path.join(ROOT, "anim/timeline.json")
+tl = json.load(open(tlp, encoding="utf-8")) if os.path.exists(tlp) else {}
 tl.update({"fps": 30, "total": TOTAL, "scenes": tl_scenes, "captions": caps})
 for key in ("onscreen", "labels", "ui"):
     if key in SCRIPT:
         tl[key] = SCRIPT[key]
 json.dump(tl, open(os.path.join(ROOT, "anim/timeline.json"), "w", encoding="utf-8"),
           ensure_ascii=False, indent=2)
+os.makedirs(os.path.join(ROOT, "voice"), exist_ok=True)
 json.dump([{"id": "take", "wav": take + ".wav", "at": LEAD_IN}],
           open(os.path.join(ROOT, "voice/placements.json"), "w"), indent=2)
 for sc in tl_scenes:
