@@ -3,7 +3,7 @@
   "topics": [
     {"id": "abs", "title": "Wie funktioniert ABS?", "wiki": "Antiblockiersystem", "cat": "sicherheit", "season": [11, 12, 1, 2], "keys": ["abs", "glätte", "glatteis", "bremsen"]},
     {"id": "esp", "title": "ESP: Warum schleudert dein Auto nicht?", "wiki": "Fahrdynamikregelung", "cat": "sicherheit", "season": [11, 12, 1, 2], "keys": ["esp", "schleudern", "glätte", "glatteis"]},
-    {"id": "knautschzone", "title": "Warum dein Auto beim Crash zerknüllen soll", "wiki": "Knautschzone", "cat": "sicherheit", "season": [], "keys": ["crash", "unfall", "crashtest"]},
+    {"id": "knautschzone", "title": "Warum dein Auto beim Crash zerknüllen soll", "wiki": "Knautschzone", "cat": "sicherheit", "season": [], "keys": ["knautschzone", "crashtest"]},
     {"id": "gurt", "title": "Was der Gurtstraffer in Millisekunden macht", "wiki": "Sicherheitsgurt", "cat": "sicherheit", "season": [], "keys": ["gurt", "anschnallen"]},
     {"id": "crashtest", "title": "Was passiert beim Crashtest?", "wiki": "Crashtest", "cat": "sicherheit", "season": [], "keys": ["crashtest", "euro ncap", "ncap"]},
     {"id": "notbremsassistent", "title": "Wie bremst dein Auto von selbst?", "wiki": "Notbremsassistent", "cat": "assistenz", "season": [], "keys": ["notbrems", "assistent", "autonom"]},
@@ -48,7 +48,7 @@
     {"id": "keyless-go", "title": "Keyless Go: Wie dein Auto dich erkennt", "wiki": "Keyless Go", "cat": "komfort", "season": [], "keys": ["keyless", "autodiebstahl", "diebstahl"]},
     {"id": "zapfpistole", "title": "Warum stoppt die Zapfpistole von allein?", "wiki": "Zapfpistole", "cat": "alltag", "season": [], "keys": ["tanken", "tankstelle", "spritpreis", "benzinpreis", "dieselpreis"]},
     {"id": "blitzer", "title": "Wie misst ein Blitzer deine Geschwindigkeit?", "wiki": "Geschwindigkeitsüberwachung", "cat": "alltag", "season": [4, 8], "keys": ["blitzer", "blitzermarathon", "speedmarathon", "radar"]},
-    {"id": "gps-navi", "title": "Woher weiß dein Navi, wo du bist?", "wiki": "Global Positioning System", "cat": "alltag", "season": [6, 7, 8], "keys": ["navi", "gps", "stau", "urlaub"]},
+    {"id": "gps-navi", "title": "Woher weiß dein Navi, wo du bist?", "wiki": "Global Positioning System", "cat": "alltag", "season": [6, 7, 8], "keys": ["navi", "gps", "navigation"]},
     {"id": "drs", "title": "DRS: Der Überhol-Trick der Formel 1", "wiki": "Drag Reduction System", "cat": "motorsport", "season": [3, 4, 5, 6, 7, 8, 9, 10, 11], "keys": ["formel 1", "f1", "grand prix", "verstappen", "hamilton", "leclerc", "norris"]},
     {"id": "mikrowelle", "title": "Wie macht die Mikrowelle dein Essen heiß?", "wiki": "Mikrowellenherd", "cat": "technik", "season": [], "keys": ["mikrowelle"]},
     {"id": "kuehlschrank", "title": "Wie macht ein Kühlschrank Kälte?", "wiki": "Kühlschrank", "cat": "technik", "season": [6, 7, 8], "keys": ["kühlschrank", "hitze"]},

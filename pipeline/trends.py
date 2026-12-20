@@ -14,7 +14,7 @@ Signals (all free, official, no scraping of TikTok/Instagram):
 Topics made in the last 120 days (content/log.json, slug ends with the topic id) are left out.
 Writes <out>/latest.json and <out>/<date>.json. Runs in GitHub Actions (.github/workflows/trends.yml).
 """
-import argparse, datetime, json, math, os, re, statistics, sys, urllib.parse, urllib.request
+import argparse, datetime, json, math, os, re, statistics, sys, time, urllib.error, urllib.parse, urllib.request
 import xml.etree.ElementTree as ET
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -30,10 +30,23 @@ CAR_WORDS = ["auto", "kfz", "pkw", "fahr", "reifen", "motor", "tesla", "bmw", "m
              "f1", "grand prix", "maut", "parken", "werkstatt", "lkw", "bahn", "flug"]
 
 
-def get(url, timeout=30):
+def get(url, timeout=30, tries=4):
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/json, application/xml"})
-    with urllib.request.urlopen(req, timeout=timeout) as r:
-        return r.read()
+    for k in range(tries):
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as r:
+                return r.read()
+        except urllib.error.HTTPError as e:
+            if e.code != 429 or k == tries - 1:
+                raise
+            wait = float(e.headers.get("Retry-After") or 0) or 5 * 2 ** k
+            time.sleep(min(wait, 60))
+
+
+def has_word(text, key):
+    """key as a whole word (short keys) or as a word start (longer keys): 'esp' must not hit 'ESPN'"""
+    pat = r"(?<![\wäöüß])" + re.escape(key) + (r"(?![\wäöüß])" if len(key) <= 3 else "")
+    return re.search(pat, text) is not None
 
 
 def wiki_views(title, today):
@@ -62,19 +75,21 @@ def google_trends():
 
 
 def own_performance(topics):
-    """views per category of our own reels (matched by topic id / wiki words in the caption)"""
+    """views per category of our own reels (matched by topic id / wiki words in the caption).
+    Without the insights permission Meta gives no views; then likes are used instead."""
     p = os.path.join(REPO, "content/instagram/insights.json")
     if not os.path.exists(p):
         return {}, []
     ins = json.load(open(p, encoding="utf-8"))
     rows = []
+    metric = "views" if any((m.get("insights") or {}).get("views") is not None for m in ins.get("media", [])) else "likes"
     for m in ins.get("media", []):
-        views = (m.get("insights") or {}).get("views")
+        views = (m.get("insights") or {}).get("views") if metric == "views" else m.get("like_count")
         if views is None:
             continue
         cap = (m.get("caption") or "").lower()
         hit = next((t for t in topics if t["id"].split("-")[0] in cap or t["wiki"].lower() in cap), None)
-        rows.append({"id": m.get("id"), "views": views, "topic": hit and hit["id"], "cat": hit and hit["cat"],
+        rows.append({"id": m.get("id"), metric: views, "views": views, "topic": hit and hit["id"], "cat": hit and hit["cat"],
                      "first_line": (m.get("caption") or "").split("\n")[0][:80], "timestamp": m.get("timestamp")})
     allv = [r["views"] for r in rows]
     if len(allv) < 3:                         # too little data for a verdict
@@ -109,7 +124,7 @@ def main():
     except Exception as e:
         gt, errors = [], errors + [f"Google Trends: {e}"]
     gt_text = [(g["title"] + " " + " ".join(g["news"])).lower() for g in gt]
-    car_trends = [g for g, txt in zip(gt, gt_text) if any(w in txt for w in CAR_WORDS)]
+    car_trends = [g for g, txt in zip(gt, gt_text) if any(has_word(txt, w.strip()) for w in CAR_WORDS)]
 
     cat_perf, own_rows = own_performance(topics)
     res = []
@@ -120,6 +135,7 @@ def main():
             continue
         r = {"id": t["id"], "title": t["title"], "cat": t["cat"], "score": 0.0, "reasons": []}
         try:
+            time.sleep(1.0)                   # Wikimedia asks for gentle request rates
             w = wiki_views(t["wiki"], today)
             r["wiki"] = w
             interest = min(3.5, math.log10(w["views_per_day_7d"] + 1))
@@ -133,7 +149,7 @@ def main():
         if today.month in t.get("season", []):
             r["score"] += 1.0
             r["reasons"].append("Saison")
-        hits = [g["title"] for g, txt in zip(gt, gt_text) if any(k in txt for k in t.get("keys", []))]
+        hits = [g["title"] for g, txt in zip(gt, gt_text) if any(has_word(txt, k) for k in t.get("keys", []))]
         if hits:
             r["score"] += 2.0
             r["reasons"].append("Google-Trend: " + ", ".join(hits[:3]))
