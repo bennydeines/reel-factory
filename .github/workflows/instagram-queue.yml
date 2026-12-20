@@ -1,0 +1,61 @@
+name: Instagram-Warteschlange
+# Veröffentlicht freigegebene Reels aus queue/instagram/*.json, sobald ihre Zeit da ist.
+# Einträge entstehen nur mit pipeline/ig_queue.py approve – nach Freigabe durch den Besitzer.
+# Läuft stündlich und sofort, wenn ein Eintrag auf main gepusht wird.
+on:
+  push:
+    branches: [main]
+    paths: ["queue/instagram/**"]
+  schedule:
+    - cron: "7 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: instagram
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      IG_KEY: ${{ secrets.IG_ACCESS_TOKEN }}
+      IG_API_VERSION: ${{ vars.IG_API_VERSION }}
+      IG_USER_ID: ${{ vars.IG_USER_ID }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 1
+      - name: Fällige Reels suchen
+        id: due
+        run: |
+          python3 pipeline/ig_queue.py due > "$RUNNER_TEMP/due.txt"
+          echo "n=$(grep -c . "$RUNNER_TEMP/due.txt" || true)" >> "$GITHUB_OUTPUT"
+          cat "$RUNNER_TEMP/due.txt"
+      - name: Veröffentlichen
+        if: steps.due.outputs.n != '0'
+        run: |
+          set -uo pipefail
+          umask 077
+          TOKEN="$IG_KEY"
+          if [ -f secrets/ig_token.enc ] && T=$(openssl enc -d -aes-256-cbc -pbkdf2 -iter 200000 -pass env:IG_KEY -in secrets/ig_token.enc 2>/dev/null) && [ -n "$T" ]; then
+            TOKEN="$T"
+          fi
+          echo "::add-mask::$TOKEN"
+          FAIL=0
+          while read -r SLUG; do
+            [ -n "$SLUG" ] || continue
+            IG_TOKEN="$TOKEN" python3 pipeline/ig_queue.py publish "$SLUG" || FAIL=1
+          done < "$RUNNER_TEMP/due.txt"
+          exit $FAIL
+      - name: Ergebnis auf main speichern
+        if: always() && steps.due.outputs.n != '0'
+        run: |
+          set -euo pipefail
+          git config user.name "reel-factory-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add queue content/instagram content/log.json
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -q -m "Instagram veröffentlicht: $(tr '\n' ' ' < "$RUNNER_TEMP/due.txt")"
+          for i in 1 2 3; do git push -q origin HEAD:main && break; git pull -q --rebase origin main; done
+          { echo "### Instagram-Warteschlange"; python3 pipeline/ig_queue.py list; } >> "$GITHUB_STEP_SUMMARY"

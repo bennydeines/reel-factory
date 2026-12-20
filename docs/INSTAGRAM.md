@@ -21,6 +21,24 @@ einer Rolle in der App (also deinen). Eine App-Prüfung durch Meta wäre nur fü
 - `--mode check` (Standard): Instagram lädt und prüft das Video, **nichts wird veröffentlicht**
   (der Container verfällt nach 24 h). Zum Testen.
 
+## Warteschlange: veröffentlichen nach Freigabe
+1. Prüfung: `pipeline/ig_outbox.py … --mode check` (Instagram verarbeitet das Video, nichts wird gepostet).
+2. Der Besitzer gibt Video **und** Caption frei (im Chat).
+3. `python3 pipeline/ig_queue.py approve <datum-slug>` → `queue/instagram/<datum-slug>.json` mit dem nächsten
+   freien Termin (`config.json` → `instagram.slots`, Standard 12:00 und 18:00 Uhr Berlin; `--at "JJJJ-MM-TT HH:MM"`
+   oder `--now` möglich), dann committen und auf main pushen.
+4. Workflow „Instagram-Warteschlange“ (stündlich um :07 und sofort beim Push) veröffentlicht fällige Einträge,
+   schreibt Link und Status in den Eintrag, nach `content/instagram/<datum-slug>.json` und `content/log.json`.
+- Zurückziehen vor dem Termin: `ig_queue.py cancel <datum-slug>`, committen, pushen.
+- Übersicht: `ig_queue.py list`. Captions ohne KI-Hinweis werden abgelehnt.
+- Das Video liegt 3 Tage öffentlich bereit; bei späterer Freigabe die Prüfung wiederholen.
+
+## Statistik
+`instagram.py insights` (täglich im Trend-Radar) schreibt `content/instagram/insights.json`. Aktuell fehlt dem
+Token die Statistik-Berechtigung („Application does not have permission“): Likes und Kommentare kommen an, Aufrufe,
+Reichweite, Speichern und Teilen nicht. Abhilfe: in der Meta-App beim Anwendungsfall die Berechtigung
+`instagram_business_manage_insights` (bzw. `instagram_manage_insights`) hinzufügen und den Token neu erzeugen.
+
 ## Zugang (Token)
 Beide Token-Arten von Meta funktionieren; `pipeline/instagram.py` erkennt sie am Anfang:
 - **EAA…** (aktuell bei uns): „API-Einrichtung mit Unified Login“, die Meta neuen Apps mit
