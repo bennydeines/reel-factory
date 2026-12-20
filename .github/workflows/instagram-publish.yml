@@ -1,0 +1,109 @@
+name: Instagram Reel
+# Startet, sobald ein Zweig ig-outbox/<slug> gepusht wird (pipeline/ig_outbox.py).
+# Der Zweig basiert auf main und enthält zusätzlich ig-outbox/post.json + caption.txt.
+# Das Video selbst liegt öffentlich in reel-factory-site (Zweig media-<slug>), weil Instagram
+# es bei "Instagram Login" von einer öffentlichen Adresse abholt.
+#   mode "check":   Instagram lädt und prüft das Video, es wird NICHT veröffentlicht.
+#   mode "publish": wird veröffentlicht. Nur nach Freigabe durch den Menschen verwenden.
+# Ergebnis (ohne Geheimnisse): content/instagram/<slug>.json auf main.
+on:
+  push:
+    branches: ["ig-outbox/**"]
+  schedule:
+    - cron: "41 4 * * 2"   # dienstags: Zugang erneuern (gilt 60 Tage)
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: instagram
+  cancel-in-progress: false
+jobs:
+  instagram:
+    if: github.event.deleted != true
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      IG_KEY: ${{ secrets.IG_ACCESS_TOKEN }}
+      IG_API_VERSION: ${{ vars.IG_API_VERSION }}
+      BRANCH: ${{ github.ref_name }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - name: Zugang laden und bei Bedarf erneuern
+        run: |
+          set -euo pipefail
+          [ -n "${IG_KEY}" ] || { echo "::error::Secret IG_ACCESS_TOKEN fehlt"; exit 1; }
+          umask 077
+          git fetch -q --depth 1 origin main
+          mkdir -p "$RUNNER_TEMP/main"
+          git archive FETCH_HEAD secrets | tar -x -C "$RUNNER_TEMP/main" 2>/dev/null || true
+          ENC="$RUNNER_TEMP/main/secrets/ig_token.enc"
+          TOKEN="$IG_KEY"
+          if [ -f "$ENC" ] && T=$(openssl enc -d -aes-256-cbc -pbkdf2 -iter 200000 -pass env:IG_KEY -in "$ENC" 2>/dev/null) && [ -n "$T" ]; then
+            TOKEN="$T"; echo "gespeicherter, erneuerter Zugang wird benutzt"
+          else
+            echo "Zugang aus dem Secret wird benutzt"
+          fi
+          echo "::add-mask::$TOKEN"
+          LAST=$(cat "$RUNNER_TEMP/main/secrets/ig_token.refreshed" 2>/dev/null || echo 0)
+          NOW=$(date +%s)
+          : > "$RUNNER_TEMP/token_changed"
+          if [ "${{ github.event_name }}" = "schedule" ] || [ $((NOW - LAST)) -gt 518400 ]; then
+            if NEW=$(IG_TOKEN="$TOKEN" python3 pipeline/instagram.py refresh) && [ -n "$NEW" ]; then
+              echo "::add-mask::$NEW"
+              TOKEN="$NEW"
+              echo "$NOW" > "$RUNNER_TEMP/token_refreshed"
+              echo yes > "$RUNNER_TEMP/token_changed"
+            else
+              echo "::warning::Zugang konnte nicht erneuert werden (jünger als 24 h?). Der bisherige wird benutzt."
+            fi
+          fi
+          printf '%s' "$TOKEN" > "$RUNNER_TEMP/ig_token"
+          IG_TOKEN="$TOKEN" python3 pipeline/instagram.py whoami
+      - name: Reel an Instagram geben
+        id: reel
+        if: github.event_name == 'push'
+        run: |
+          set -euo pipefail
+          SLUG=$(printf '%s' "${BRANCH#ig-outbox/}" | tr -cd 'A-Za-z0-9._-')
+          echo "slug=$SLUG" >> "$GITHUB_OUTPUT"
+          test -f ig-outbox/post.json || { echo "::error::ig-outbox/post.json fehlt im Zweig"; exit 1; }
+          MODE=$(python3 -c "import json;print(json.load(open('ig-outbox/post.json')).get('mode','check'))")
+          ARGS=()
+          [ "$MODE" = "publish" ] && ARGS+=(--publish)
+          echo "Modus: $MODE"
+          IG_TOKEN="$(cat "$RUNNER_TEMP/ig_token")" python3 pipeline/instagram.py reel \
+            --post ig-outbox/post.json --caption-file ig-outbox/caption.txt \
+            --status-out "$RUNNER_TEMP/status.json" "${ARGS[@]}"
+      - name: Ergebnis und Zugang auf main speichern
+        if: always()
+        run: |
+          set -euo pipefail
+          git config user.name "reel-factory-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch -q origin main && git checkout -q -B main FETCH_HEAD
+          CHANGED=0
+          if [ -s "$RUNNER_TEMP/token_changed" ] && [ -s "$RUNNER_TEMP/ig_token" ]; then
+            mkdir -p secrets
+            openssl enc -aes-256-cbc -pbkdf2 -iter 200000 -salt -pass env:IG_KEY -in "$RUNNER_TEMP/ig_token" -out secrets/ig_token.enc
+            cp "$RUNNER_TEMP/token_refreshed" secrets/ig_token.refreshed
+            git add secrets/ig_token.enc secrets/ig_token.refreshed; CHANGED=1
+          fi
+          SLUG="${{ steps.reel.outputs.slug }}"
+          if [ -n "$SLUG" ] && [ -f "$RUNNER_TEMP/status.json" ]; then
+            mkdir -p content/instagram
+            cp "$RUNNER_TEMP/status.json" "content/instagram/$SLUG.json"
+            git add "content/instagram/$SLUG.json"; CHANGED=1
+            { echo "### Instagram: $SLUG"; echo; echo '```json'; cat "$RUNNER_TEMP/status.json"; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+          fi
+          if [ "$CHANGED" = 1 ]; then
+            git commit -q -m "Instagram: ${SLUG:-Zugang erneuert}"
+            for i in 1 2 3; do git push -q origin HEAD:main && break; git pull -q --rebase origin main; done
+          fi
+      - name: Zweig löschen
+        if: always() && github.event_name == 'push'
+        run: git push -q origin --delete "$BRANCH" || true
+      - name: Zugang löschen
+        if: always()
+        run: rm -f "$RUNNER_TEMP/ig_token" "$RUNNER_TEMP/main/secrets/ig_token.enc"

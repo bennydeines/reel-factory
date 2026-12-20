@@ -3,10 +3,11 @@
 
   python3 pipeline/outbox.py out/reel.mp4 2026-12-19-turbo [caption.txt]
 
-Pushes a new branch outbox/<slug> that holds only the MP4 (and the caption). The push starts the
+Pushes a new branch outbox/<slug> = main + the MP4 (and caption.txt) in the root. The push starts the
 GitHub workflow "TikTok hochladen", which puts the video into the TikTok inbox as a draft and then
-deletes the branch again. (Releases and the Actions API are not reachable from the cloud session;
-a plain git push is.)
+deletes the branch again. The branch must be based on main: GitHub only runs push workflows that
+exist in the pushed commit (an orphan branch with just the video started nothing).
+(Releases and workflow dispatch are not reachable from the cloud session; a plain git push is.)
 """
 import os, shutil, subprocess, sys, tempfile
 
@@ -26,14 +27,18 @@ def main():
     d = tempfile.mkdtemp(prefix="outbox-")
     try:
         run("git", "init", "-q", cwd=d)
-        run("git", "checkout", "-q", "--orphan", branch, cwd=d)
-        shutil.copy(video, os.path.join(d, os.path.basename(video)))
+        run("git", "fetch", "-q", "--depth", "1", REMOTE, "main", cwd=d)
+        run("git", "checkout", "-q", "-b", branch, "FETCH_HEAD", cwd=d)
+        name = os.path.basename(video)
+        shutil.copy(video, os.path.join(d, name))
+        files = [name]
         if caption:
             shutil.copy(caption, os.path.join(d, "caption.txt"))
-        run("git", "add", "-A", cwd=d)
+            files.append("caption.txt")
+        run("git", "add", "-f", *files, cwd=d)
         run("git", "-c", "user.name=reel-factory", "-c", "user.email=reel-factory@users.noreply.github.com",
             "commit", "-q", "-m", f"Outbox {slug}", cwd=d)
-        run("git", "push", "-q", REMOTE, f"HEAD:refs/heads/{branch}", cwd=d)
+        run("git", "push", "-q", "-f", REMOTE, f"HEAD:refs/heads/{branch}", cwd=d)
         print(f"pushed {branch} -> GitHub workflow 'TikTok hochladen' starts")
     finally:
         shutil.rmtree(d, ignore_errors=True)

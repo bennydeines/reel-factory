@@ -1,0 +1,174 @@
+#!/usr/bin/env python3
+"""Instagram API with Instagram Login: post a Reel from a public video URL.
+
+The access token comes from the environment variable IG_TOKEN and is never printed
+(except by `refresh`, whose stdout is meant to be captured by the workflow).
+
+  python3 pipeline/instagram.py whoami
+  python3 pipeline/instagram.py refresh                 # prints the renewed long-lived token
+  python3 pipeline/instagram.py reel --post post.json --caption-file caption.txt \
+          [--publish] [--status-out content/instagram/<slug>.json]
+
+post.json: {"video_url": "...", "cover_url": "..." (optional), "share_to_feed": true}
+Without --publish only the media container is created and checked (status FINISHED) and
+nothing appears on Instagram; unpublished containers expire after 24 hours.
+
+Host graph.instagram.com, permissions instagram_business_basic +
+instagram_business_content_publish. Env IG_API_VERSION (e.g. v24.0) pins a version;
+empty = unversioned (the app's default version).
+"""
+import argparse, datetime, json, os, sys, time, urllib.error, urllib.parse, urllib.request
+
+HOST = "https://graph.instagram.com"
+TOKEN = os.environ.get("IG_TOKEN", "").strip()
+VER = os.environ.get("IG_API_VERSION", "").strip().strip("/")
+
+
+class ApiError(Exception):
+    pass
+
+
+def _scrub(text):
+    return text.replace(TOKEN, "***") if TOKEN else text
+
+
+def call(method, path, params=None, versioned=True):
+    params = dict(params or {})
+    params["access_token"] = TOKEN
+    base = f"{HOST}/{VER}/{path}" if (VER and versioned) else f"{HOST}/{path}"
+    data = urllib.parse.urlencode(params)
+    if method == "GET":
+        req = urllib.request.Request(base + "?" + data)
+    else:
+        req = urllib.request.Request(base, data=data.encode(), method="POST",
+                                     headers={"Content-Type": "application/x-www-form-urlencoded"})
+    for attempt in range(4):
+        try:
+            with urllib.request.urlopen(req, timeout=90) as r:
+                return json.load(r)
+        except urllib.error.HTTPError as e:
+            body = _scrub(e.read().decode(errors="replace"))
+            if e.code >= 500 and attempt < 3:
+                time.sleep(5 * (attempt + 1))
+                continue
+            raise ApiError(f"HTTP {e.code} {path.split('?')[0]}: {body[:800]}")
+        except urllib.error.URLError as e:
+            if attempt < 3:
+                time.sleep(5 * (attempt + 1))
+                continue
+            raise ApiError(f"network error {path}: {e}")
+
+
+def whoami():
+    me = call("GET", "me", {"fields": "user_id,username,account_type"})
+    uid = me.get("user_id") or me.get("id")
+    if not uid:
+        raise ApiError(f"no user_id in /me: {me}")
+    return str(uid), me
+
+
+def cmd_whoami(_):
+    uid, me = whoami()
+    print(json.dumps({"user_id": uid, "username": me.get("username"), "account_type": me.get("account_type")}))
+
+
+def cmd_refresh(_):
+    r = call("GET", "refresh_access_token", {"grant_type": "ig_refresh_token"}, versioned=False)
+    tok = r.get("access_token")
+    if not tok:
+        sys.exit("refresh: no access_token in answer")
+    days = int(r.get("expires_in", 0)) // 86400
+    print(f"refresh ok, valid for {days} days", file=sys.stderr)
+    sys.stdout.write(tok)
+
+
+def cmd_reel(a):
+    post = json.load(open(a.post, encoding="utf-8"))
+    caption = open(a.caption_file, encoding="utf-8").read().strip() if a.caption_file else post.get("caption", "")
+    if len(caption) > 2200:
+        sys.exit(f"caption too long ({len(caption)} > 2200 characters)")
+    status = {"time": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+              "mode": "publish" if a.publish else "check", "video_url": post["video_url"]}
+
+    def save():
+        if a.status_out:
+            os.makedirs(os.path.dirname(a.status_out) or ".", exist_ok=True)
+            json.dump(status, open(a.status_out, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
+
+    try:
+        uid, me = whoami()
+        status["username"] = me.get("username")
+        print(f"account: @{me.get('username')} ({me.get('account_type')})")
+        try:
+            lim = call("GET", f"{uid}/content_publishing_limit", {"fields": "quota_usage,config"})
+            status["quota"] = lim.get("data", [{}])[0]
+            print("publishing quota (24 h):", json.dumps(status["quota"]))
+        except ApiError as e:
+            print("quota not readable:", e)
+        params = {"media_type": "REELS", "video_url": post["video_url"], "caption": caption,
+                  "share_to_feed": "true" if post.get("share_to_feed", True) else "false"}
+        if post.get("cover_url"):
+            params["cover_url"] = post["cover_url"]
+        elif post.get("thumb_offset_ms") is not None:
+            params["thumb_offset"] = str(int(post["thumb_offset_ms"]))
+        c = call("POST", f"{uid}/media", params)
+        cid = c["id"]
+        status["container_id"] = cid
+        print("container", cid)
+        t0 = time.time()
+        code = "IN_PROGRESS"
+        while time.time() - t0 < a.timeout:
+            s = call("GET", cid, {"fields": "status_code,status"})
+            code = s.get("status_code", "?")
+            status["status_code"], status["status"] = code, s.get("status")
+            print(f"{int(time.time() - t0):4d}s  {code}  {s.get('status', '')}")
+            if code in ("FINISHED", "ERROR", "EXPIRED", "PUBLISHED"):
+                break
+            time.sleep(10)
+        if code != "FINISHED":
+            raise ApiError(f"container not ready: {code} {status.get('status')}")
+        if not a.publish:
+            status["result"] = "checked: video accepted by Instagram, NOT published"
+            print(status["result"])
+            return
+        p = call("POST", f"{uid}/media_publish", {"creation_id": cid})
+        mid = p["id"]
+        status["media_id"] = mid
+        try:
+            info = call("GET", mid, {"fields": "permalink,timestamp"})
+            status["permalink"] = info.get("permalink")
+        except ApiError as e:
+            print("permalink not readable:", e)
+        status["result"] = "published"
+        print("published", status.get("permalink") or mid)
+    except (ApiError, KeyError) as e:
+        status["result"] = "error"
+        status["error"] = _scrub(str(e))
+        print("ERROR:", status["error"], file=sys.stderr)
+        save()
+        sys.exit(1)
+    finally:
+        if status.get("result") != "error":
+            save()
+
+
+def main():
+    if not TOKEN:
+        sys.exit("IG_TOKEN is not set")
+    ap = argparse.ArgumentParser()
+    sub = ap.add_subparsers(dest="cmd", required=True)
+    sub.add_parser("whoami").set_defaults(f=cmd_whoami)
+    sub.add_parser("refresh").set_defaults(f=cmd_refresh)
+    r = sub.add_parser("reel")
+    r.add_argument("--post", required=True)
+    r.add_argument("--caption-file")
+    r.add_argument("--publish", action="store_true")
+    r.add_argument("--status-out")
+    r.add_argument("--timeout", type=int, default=900)
+    r.set_defaults(f=cmd_reel)
+    a = ap.parse_args()
+    a.f(a)
+
+
+if __name__ == "__main__":
+    main()
