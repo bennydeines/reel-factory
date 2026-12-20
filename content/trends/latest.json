@@ -3,19 +3,18 @@
   "how_to_read": "suggestions = Themen aus content/topics.json, nach Punkten sortiert (Wikipedia-Interesse 0-3.5, steigendes Interesse bis +2, Saison +1, Google-Trend-Treffer +2, eigene Kategorie -0.5..+1). google_trends_car = heutige Suchtrends in DE mit Auto-/Technikbezug (Anlass für ein aktuelles Thema außerhalb der Liste).",
   "suggestions": [
     {
-      "id": "esp",
-      "title": "ESP: Warum schleudert dein Auto nicht?",
-      "cat": "sicherheit",
-      "score": 4.56,
+      "id": "waermepumpe",
+      "title": "Wärmepumpe: Heizen mit kalter Luft",
+      "cat": "technik",
+      "score": 3.51,
       "reasons": [
-        "Wikipedia 36 Aufrufe/Tag",
-        "Saison",
-        "Google-Trend: titans – colts"
+        "Wikipedia 322 Aufrufe/Tag",
+        "Saison"
       ],
       "wiki": {
-        "views_per_day_7d": 35.6,
-        "views_per_day_before": 34.6,
-        "momentum": 1.03
+        "views_per_day_7d": 322.1,
+        "views_per_day_before": 495.1,
+        "momentum": 0.65
       }
     },
     {
@@ -34,18 +33,33 @@
       }
     },
     {
-      "id": "knautschzone",
-      "title": "Warum dein Auto beim Crash zerknüllen soll",
-      "cat": "sicherheit",
-      "score": 3.0,
+      "id": "starterbatterie",
+      "title": "Warum streikt die Batterie im Winter?",
+      "cat": "elektrik",
+      "score": 2.78,
       "reasons": [
-        "Wikipedia 9 Aufrufe/Tag",
-        "Google-Trend: buffett-indikator"
+        "Wikipedia 60 Aufrufe/Tag",
+        "Saison"
       ],
       "wiki": {
-        "views_per_day_7d": 9.1,
-        "views_per_day_before": 10.4,
-        "momentum": 0.88
+        "views_per_day_7d": 59.9,
+        "views_per_day_before": 65.6,
+        "momentum": 0.91
+      }
+    },
+    {
+      "id": "allrad",
+      "title": "Allrad: Wann treiben alle vier Räder an?",
+      "cat": "fahrwerk",
+      "score": 2.76,
+      "reasons": [
+        "Wikipedia 57 Aufrufe/Tag",
+        "Saison"
+      ],
+      "wiki": {
+        "views_per_day_7d": 56.6,
+        "views_per_day_before": 53.6,
+        "momentum": 1.06
       }
     },
     {
@@ -64,131 +78,152 @@
       }
     },
     {
-      "id": "gps-navi",
-      "title": "Woher weiß dein Navi, wo du bist?",
-      "cat": "alltag",
-      "score": 2.0,
-      "reasons": [
-        "Google-Trend: besten filme 2026"
-      ]
-    },
-    {
-      "id": "gurt",
-      "title": "Was der Gurtstraffer in Millisekunden macht",
-      "cat": "sicherheit",
-      "score": 1.73,
-      "reasons": [
-        "Wikipedia 53 Aufrufe/Tag"
-      ],
-      "wiki": {
-        "views_per_day_7d": 53.1,
-        "views_per_day_before": 49.8,
-        "momentum": 1.07
-      }
-    },
-    {
-      "id": "crashtest",
-      "title": "Was passiert beim Crashtest?",
-      "cat": "sicherheit",
-      "score": 1.31,
-      "reasons": [
-        "Wikipedia 19 Aufrufe/Tag"
-      ],
-      "wiki": {
-        "views_per_day_7d": 19.4,
-        "views_per_day_before": 19.8,
-        "momentum": 0.98
-      }
-    },
-    {
-      "id": "spurhalteassistent",
-      "title": "Wie sieht dein Auto die Fahrbahn?",
-      "cat": "assistenz",
-      "score": 1.03,
-      "reasons": [
-        "Wikipedia 10 Aufrufe/Tag"
-      ],
-      "wiki": {
-        "views_per_day_7d": 9.7,
-        "views_per_day_before": 11.3,
-        "momentum": 0.86
-      }
-    },
-    {
-      "id": "anlasser",
-      "title": "Was passiert, wenn du den Motor startest?",
-      "cat": "elektrik",
-      "score": 1.0,
-      "reasons": [
-        "Saison"
-      ]
-    },
-    {
-      "id": "starterbatterie",
-      "title": "Warum streikt die Batterie im Winter?",
-      "cat": "elektrik",
-      "score": 1.0,
-      "reasons": [
-        "Saison"
-      ]
-    },
-    {
       "id": "schnellladen",
       "title": "Warum lädt ein E-Auto nicht immer gleich schnell?",
       "cat": "elektro",
-      "score": 1.0,
+      "score": 2.6,
       "reasons": [
+        "Wikipedia 38 Aufrufe/Tag",
         "Saison"
-      ]
+      ],
+      "wiki": {
+        "views_per_day_7d": 38.4,
+        "views_per_day_before": 38.1,
+        "momentum": 1.01
+      }
     },
     {
-      "id": "winterreifen",
-      "title": "Warum Winterreifen auf Schnee greifen",
-      "cat": "fahrwerk",
-      "score": 1.0,
+      "id": "esp",
+      "title": "ESP: Warum schleudert dein Auto nicht?",
+      "cat": "sicherheit",
+      "score": 2.56,
       "reasons": [
+        "Wikipedia 36 Aufrufe/Tag",
         "Saison"
-      ]
+      ],
+      "wiki": {
+        "views_per_day_7d": 35.6,
+        "views_per_day_before": 34.6,
+        "momentum": 1.03
+      }
     },
     {
-      "id": "allrad",
-      "title": "Allrad: Wann treiben alle vier Räder an?",
-      "cat": "fahrwerk",
-      "score": 1.0,
+      "id": "flugzeug-auftrieb",
+      "title": "Warum fliegt ein Flugzeug?",
+      "cat": "technik",
+      "score": 2.54,
       "reasons": [
+        "Wikipedia 34 Aufrufe/Tag",
         "Saison"
-      ]
-    },
-    {
-      "id": "standheizung",
-      "title": "Standheizung: Warmes Auto ohne Motor",
-      "cat": "komfort",
-      "score": 1.0,
-      "reasons": [
-        "Saison"
-      ]
+      ],
+      "wiki": {
+        "views_per_day_7d": 33.7,
+        "views_per_day_before": 42.8,
+        "momentum": 0.79
+      }
     },
     {
       "id": "scheinwerfer",
       "title": "Matrix-LED: Fernlicht, das niemanden blendet",
       "cat": "komfort",
-      "score": 1.0,
+      "score": 2.5,
       "reasons": [
+        "Wikipedia 31 Aufrufe/Tag",
         "Saison"
-      ]
-    }
-  ],
-  "google_trends_car": [
+      ],
+      "wiki": {
+        "views_per_day_7d": 30.6,
+        "views_per_day_before": 24.4,
+        "momentum": 1.25
+      }
+    },
     {
-      "title": "besten filme 2026",
-      "traffic": "5000+",
-      "news": [
-        "Die besten Filme 2026: Nicht einmal Christopher Nolans \"Die Odyssee\" hatte eine Chance gegen dieses außergewöhnliche Kino-Meisterwerk!",
-        "Heimkino-Jahresrückblick: Die besten Restaurationen 2026",
-        "Die 10 besten Kinofilme des Jahres 2026"
-      ]
+      "id": "diesel",
+      "title": "Warum braucht ein Diesel keine Zündkerze?",
+      "cat": "antrieb",
+      "score": 2.39,
+      "reasons": [
+        "Wikipedia 244 Aufrufe/Tag"
+      ],
+      "wiki": {
+        "views_per_day_7d": 243.7,
+        "views_per_day_before": 259.2,
+        "momentum": 0.94
+      }
+    },
+    {
+      "id": "standheizung",
+      "title": "Standheizung: Warmes Auto ohne Motor",
+      "cat": "komfort",
+      "score": 2.3,
+      "reasons": [
+        "Wikipedia 19 Aufrufe/Tag",
+        "Saison"
+      ],
+      "wiki": {
+        "views_per_day_7d": 18.9,
+        "views_per_day_before": 23.9,
+        "momentum": 0.79
+      }
+    },
+    {
+      "id": "eauto-akku",
+      "title": "Was steckt im Akku eines E-Autos?",
+      "cat": "elektro",
+      "score": 2.23,
+      "reasons": [
+        "Wikipedia 171 Aufrufe/Tag"
+      ],
+      "wiki": {
+        "views_per_day_7d": 170.6,
+        "views_per_day_before": 185.7,
+        "momentum": 0.92
+      }
+    },
+    {
+      "id": "elektromotor",
+      "title": "Wie funktioniert ein Elektromotor?",
+      "cat": "elektro",
+      "score": 2.16,
+      "reasons": [
+        "Wikipedia 144 Aufrufe/Tag"
+      ],
+      "wiki": {
+        "views_per_day_7d": 143.9,
+        "views_per_day_before": 164.9,
+        "momentum": 0.87
+      }
+    },
+    {
+      "id": "wankelmotor",
+      "title": "Der Motor ohne Kolben: Wankelmotor",
+      "cat": "antrieb",
+      "score": 2.14,
+      "reasons": [
+        "Wikipedia 138 Aufrufe/Tag"
+      ],
+      "wiki": {
+        "views_per_day_7d": 137.7,
+        "views_per_day_before": 191.9,
+        "momentum": 0.72
+      }
+    },
+    {
+      "id": "doppelkupplung",
+      "title": "Doppelkupplung: Schalten ohne Pause",
+      "cat": "antrieb",
+      "score": 2.09,
+      "reasons": [
+        "Wikipedia 121 Aufrufe/Tag"
+      ],
+      "wiki": {
+        "views_per_day_7d": 120.7,
+        "views_per_day_before": 142.1,
+        "momentum": 0.85
+      }
     }
   ],
+  "google_trends_car": [],
   "google_trends_top": [
     {
       "title": "psv eindhoven – zwolle",
@@ -233,55 +268,47 @@
   ],
   "own_reels": {
     "category_vs_median": {},
-    "reels": []
+    "reels": [
+      {
+        "id": "18125466757985049",
+        "likes": 4,
+        "views": 4,
+        "topic": null,
+        "cat": null,
+        "first_line": "So funktioniert ein AirBag!",
+        "timestamp": "2026-12-20T18:13:06+0000"
+      },
+      {
+        "id": "18041722145663588",
+        "likes": 14,
+        "views": 14,
+        "topic": null,
+        "cat": null,
+        "first_line": "Wie funktioniert ein Turbo im Auto?",
+        "timestamp": "2026-12-19T10:23:03+0000"
+      },
+      {
+        "id": "18408748117206102",
+        "likes": 1,
+        "views": 1,
+        "topic": null,
+        "cat": null,
+        "first_line": "How do brakes work?",
+        "timestamp": "2026-12-19T09:14:53+0000"
+      },
+      {
+        "id": "18152246506601522",
+        "likes": 1,
+        "views": 1,
+        "topic": null,
+        "cat": null,
+        "first_line": "Wie funktioniert eine Bremse?",
+        "timestamp": "2026-12-19T09:12:41+0000"
+      }
+    ]
   },
   "errors": [
-    "Wikipedia 'Differentialgetriebe': HTTP Error 429: Too Many Requests",
-    "Wikipedia 'Reibungskupplung': HTTP Error 429: Too Many Requests",
-    "Wikipedia 'Automatikgetriebe': HTTP Error 429: Too Many Requests",
-    "Wikipedia 'Doppelkupplungsgetriebe': HTTP Error 429: Too Many Requests",
-    "Wikipedia 'Viertaktmotor': HTTP Error 429: Too Many Requests",
-    "Wikipedia 'Dieselmotor': HTTP Error 429: Too Many Requests",
-    "Wikipedia 'Zündkerze': HTTP Error 429: Too Many Requests",
-    "Wikipedia 'Common-Rail-Einspritzung': HTTP Error 429: Too Many Requests",
-    "Wikipedia 'Fahrzeugkatalysator': HTTP Error 429: Too Many Requests",
-    "Wikipedia 'Dieselrußpartikelfilter': HTTP Error 429: Too Many Requests",
-    "Wikipedia 'AdBlue': HTTP Error 429: Too Many Requests",
-    "Wikipedia 'Wankelmotor': HTTP Error 429: Too Many Requests",
-    "Wikipedia 'Zahnriemen': HTTP Error 429: Too Many Requests",
-    "Wikipedia 'Motoröl': HTTP Error 429: Too Many Requests",
-    "Wikipedia 'Lichtmaschine': HTTP Error 429: Too Many Requests",
-    "Wikipedia 'Anlasser': HTTP Error 429: Too Many Requests",
-    "Wikipedia 'Starterbatterie': HTTP Error 429: Too Many Requests",
-    "Wikipedia 'Lithium-Ionen-Akkumulator': HTTP Error 429: Too Many Requests",
-    "Wikipedia 'Nutzbremse': HTTP Error 429: Too Many Requests",
-    "Wikipedia 'Elektromotor': HTTP Error 429: Too Many Requests",
-    "Wikipedia 'Hybridelektrokraftfahrzeug': HTTP Error 429: Too Many Requests",
-    "Wikipedia 'Brennstoffzellenfahrzeug': HTTP Error 429: Too Many Requests",
-    "Wikipedia 'Ladestation (Elektrofahrzeug)': HTTP Error 429: Too Many Requests",
-    "Wikipedia 'Luftreifen': HTTP Error 429: Too Many Requests",
-    "Wikipedia 'Winterreifen': HTTP Error 429: Too Many Requests",
-    "Wikipedia 'Aquaplaning': HTTP Error 429: Too Many Requests",
-    "Wikipedia 'Allradantrieb': HTTP Error 429: Too Many Requests",
-    "Wikipedia 'Servolenkung': HTTP Error 429: Too Many Requests",
-    "Wikipedia 'Stoßdämpfer': HTTP Error 429: Too Many Requests",
-    "Wikipedia 'Fahrzeugklimaanlage': HTTP Error 429: Too Many Requests",
-    "Wikipedia 'Standheizung': HTTP Error 429: Too Many Requests",
-    "Wikipedia 'Regensensor': HTTP Error 429: Too Many Requests",
-    "Wikipedia 'Scheinwerfer': HTTP Error 429: Too Many Requests",
-    "Wikipedia 'Head-up-Display': HTTP Error 429: Too Many Requests",
-    "Wikipedia 'Keyless Go': HTTP Error 429: Too Many Requests",
-    "Wikipedia 'Zapfpistole': HTTP Error 429: Too Many Requests",
-    "Wikipedia 'Geschwindigkeitsüberwachung': HTTP Error 429: Too Many Requests",
-    "Wikipedia 'Global Positioning System': HTTP Error 429: Too Many Requests",
-    "Wikipedia 'Drag Reduction System': HTTP Error 429: Too Many Requests",
-    "Wikipedia 'Mikrowellenherd': HTTP Error 429: Too Many Requests",
-    "Wikipedia 'Kühlschrank': HTTP Error 429: Too Many Requests",
-    "Wikipedia 'Wärmepumpe': HTTP Error 429: Too Many Requests",
-    "Wikipedia 'Solarzelle': HTTP Error 429: Too Many Requests",
-    "Wikipedia 'Induktionskochfeld': HTTP Error 429: Too Many Requests",
-    "Wikipedia 'Touchscreen': HTTP Error 429: Too Many Requests",
-    "Wikipedia 'Antischall': HTTP Error 429: Too Many Requests",
-    "Wikipedia 'Dynamischer Auftrieb': HTTP Error 429: Too Many Requests"
+    "Wikipedia 'Reibungskupplung': HTTP Error 404: Not Found",
+    "Wikipedia 'Fahrzeugklimaanlage': HTTP Error 404: Not Found"
   ]
 }
