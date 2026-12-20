@@ -7,5 +7,14 @@
     "voice": "gemini/Sadaltager",
     "status": "rendered, wartet auf Freigabe",
     "posted": null
+  },
+  {
+    "date": "2026-12-20",
+    "slug": "airbag",
+    "topic": "Wie funktioniert ein Airbag?",
+    "lang": "de",
+    "voice": "gemini/Sadaltager (Audio-Tags, Normaltempo)",
+    "status": "fertig, Nutzer lädt selbst auf Instagram hoch",
+    "posted": null
   }
 ]

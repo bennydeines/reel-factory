@@ -58,9 +58,9 @@ for s in scenes:
     pos = i1
 
 speech_end = LEAD_IN + spans[-1][1]
-print(f"speech ends at {speech_end:.2f}s of {TOTAL}s")
-if speech_end > TOTAL - 0.4:
-    print("WARNING: narration too long for the reel; lower words or raise speed")
+HOLD = float(SCRIPT.get("hold_after_speech", 2.2))     # CTA stays on screen after the last word
+TOTAL = max(float(SCRIPT.get("min_total", 0)), round(speech_end + HOLD, 2))
+print(f"speech ends at {speech_end:.2f}s -> reel length {TOTAL}s")
 
 # scene cuts in the middle of the pause between two scenes' speech
 tl_scenes, start = [], 0.0
@@ -78,7 +78,7 @@ for x, y in zip(caps, caps[1:]):           # no blinking between captions
 caps[-1]["end"] = round(min(TOTAL, caps[-1]["end"] + 0.6), 3)
 
 tl = json.load(open(os.path.join(ROOT, "anim/timeline.json"), encoding="utf-8"))
-tl.update({"fps": 30, "scenes": tl_scenes, "captions": caps})
+tl.update({"fps": 30, "total": TOTAL, "scenes": tl_scenes, "captions": caps})
 for key in ("onscreen", "labels", "ui"):
     if key in SCRIPT:
         tl[key] = SCRIPT[key]

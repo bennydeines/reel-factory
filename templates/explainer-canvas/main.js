@@ -189,6 +189,14 @@
     ctx.setTransform(1, 0, 0, 1, 0, 0);
     ctx.setTransform(SCALE, 0, 0, SCALE, 0, 0);
     drawBackground(ctx, t);
+    // optional scene effects: camera shake [dx, dy, rot, scale] and a full-screen flash [alpha, color]
+    const fx = window.SCENE_FX;
+    const sh = fx && fx.shake ? fx.shake(t) : null;
+    if (sh) {
+      ctx.save();
+      ctx.translate(540 + sh[0], 960 + sh[1]); ctx.rotate(sh[2] || 0);
+      const zs = sh[3] || 1; ctx.scale(zs, zs); ctx.translate(-540, -960);
+    }
     const sc = TL.scenes;
     let k = -1, u = 0;
     for (let i = 0; i < sc.length - 1; i++) {
@@ -203,7 +211,10 @@
       drawSceneLayer(layerA, sceneIndexAt(t), t);
       ctx.drawImage(layerA, 0, 0, W, H);
     }
+    if (sh) ctx.restore();
     drawVignette(ctx);
+    const fl = fx && fx.flash ? fx.flash(t) : null;
+    if (fl && fl[0] > 0.002) { ctx.fillStyle = L.rgba(fl[1] || '#ffffff', L.clamp(fl[0])); ctx.fillRect(0, 0, W, H); }
     drawCaptions(ctx, t);
     return true;
   }

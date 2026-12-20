@@ -42,7 +42,7 @@ def chunk_caption(text, max_words=8):
             merged.append(p)
     if len(merged) > 1 and len(merged[-1].split()) < 3:
         merged[-2] = merged[-2] + " " + merged.pop()
-    stop = {"mehr", "sehr", "und", "oder", "die", "der", "das", "auf", "den", "dem", "ein", "eine",
+    stop = {"mehr", "sehr", "ist", "sind", "wird", "und", "oder", "die", "der", "das", "auf", "den", "dem", "ein", "eine",
             "the", "a", "an", "to", "of", "on", "onto", "and", "so", "in", "from"}
     chunks = []
     for p in merged:
@@ -146,10 +146,13 @@ def cmd_voice():
 
 
 def cmd_mux():
+    """voice + optional sound-design tracks (env SFX, BED: wav paths; SFX_GAIN, BED_GAIN: linear),
+    two-pass loudnorm to -14 LUFS (linear gain, no pumping). Output: env REEL_OUT."""
     placements = json.load(open(os.path.join(ROOT, "voice/placements.json")))
     tl = json.load(open(os.path.join(ROOT, "anim/timeline.json"), encoding="utf-8"))
+    TOTAL = tl.get("total", tl["scenes"][-1]["end"])
     video = os.path.join(ROOT, "out/video_noaudio.mp4")
-    out = os.path.join(ROOT, "out/reel_bremse.mp4")
+    out = os.path.join(ROOT, os.environ.get("REEL_OUT", "out/reel.mp4"))
     inputs, filters, labels = [], [], []
     for i, p in enumerate(placements):
         inputs += ["-i", os.path.join(ROOT, p["wav"])]
@@ -157,26 +160,38 @@ def cmd_mux():
         filters.append(f"[{i + 1}:a]aresample=48000,adelay={ms}|{ms}[v{i}]")
         labels.append(f"[v{i}]")
     n = len(placements)
-    # soft whoosh at each scene cut (filtered noise, short fade in/out)
-    cuts = [s["start"] for s in tl["scenes"][1:]]
-    for j, c in enumerate(cuts):
-        k = n + j + 1
-        inputs += ["-f", "lavfi", "-t", "0.45", "-i",
-                   "anoisesrc=color=pink:amplitude=0.5:sample_rate=48000"]
-        ms = max(0, int((c - 0.22) * 1000))
-        filters.append(
-            f"[{k}:a]highpass=f=400,lowpass=f=5000,"
-            f"afade=t=in:d=0.2,afade=t=out:st=0.2:d=0.25,volume=0.10,"
-            f"adelay={ms}|{ms}[w{j}]")
-        labels.append(f"[w{j}]")
-    filters.append("".join(labels) + f"amix=inputs={len(labels)}:normalize=0,"
-                   f"apad,atrim=0:{TOTAL},loudnorm=I=-14:TP=-1.5:LRA=11[aout]")
-    cmd = (["ffmpeg", "-y", "-i", video] + inputs +
-           ["-filter_complex", ";".join(filters), "-map", "0:v", "-map", "[aout]",
-            "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", "48000",
+    extra = [(os.environ.get("SFX", "sfx/sfx.wav"), float(os.environ.get("SFX_GAIN", "0.6"))),
+             (os.environ.get("BED", ""), float(os.environ.get("BED_GAIN", "1.0")))]
+    have_sfx = False
+    for k, (path, gain) in enumerate(extra):
+        if path and os.path.exists(os.path.join(ROOT, path)):
+            inputs += ["-i", os.path.join(ROOT, path)]
+            n += 1
+            filters.append(f"[{n}:a]aresample=48000,volume={gain}[x{k}]")
+            labels.append(f"[x{k}]")
+            have_sfx = have_sfx or k == 0
+    if not have_sfx:                      # fallback: soft whoosh at each scene cut
+        for j, c in enumerate([s["start"] for s in tl["scenes"][1:]]):
+            k = n + j + 1
+            inputs += ["-f", "lavfi", "-t", "0.45", "-i", "anoisesrc=color=pink:amplitude=0.5:sample_rate=48000"]
+            ms = max(0, int((c - 0.22) * 1000))
+            filters.append(f"[{k}:a]highpass=f=400,lowpass=f=5000,afade=t=in:d=0.2,afade=t=out:st=0.2:d=0.25,"
+                           f"volume=0.10,adelay={ms}|{ms}[w{j}]")
+            labels.append(f"[w{j}]")
+    mix = "".join(labels) + f"amix=inputs={len(labels)}:normalize=0,apad,atrim=0:{TOTAL}"
+    target = "I=-14:TP=-1.5:LRA=11"
+    probe = subprocess.run(["ffmpeg", "-hide_banner", "-i", video] + inputs +
+                           ["-filter_complex", ";".join(filters + [mix + f",loudnorm={target}:print_format=json[aout]"]),
+                            "-map", "[aout]", "-f", "null", "-"], capture_output=True, text=True)
+    m = json.loads(probe.stderr[probe.stderr.rindex("{"):probe.stderr.rindex("}") + 1])
+    ln = (f"loudnorm={target}:measured_I={m['input_i']}:measured_TP={m['input_tp']}:measured_LRA={m['input_lra']}:"
+          f"measured_thresh={m['input_thresh']}:offset={m['target_offset']}:linear=true")
+    cmd = (["ffmpeg", "-v", "error", "-y", "-i", video] + inputs +
+           ["-filter_complex", ";".join(filters + [mix + "," + ln + ",alimiter=limit=0.84:level=false[aout]"]),
+            "-map", "0:v", "-map", "[aout]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", "48000",
             "-t", str(TOTAL), "-movflags", "+faststart", out])
     subprocess.run(cmd, check=True)
-    print(out, duration(out))
+    print(out, duration(out), "measured input", m["input_i"], "LUFS")
 
 
 if __name__ == "__main__":

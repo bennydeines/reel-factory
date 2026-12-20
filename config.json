@@ -5,13 +5,14 @@
         "de"
     ],
     "platforms": [
-        "tiktok"
+        "tiktok",
+        "instagram"
     ],
     "voice": {
         "provider": "gemini",
         "voice_id": "Sadaltager",
         "model": "gemini-3.1-flash-tts-preview",
-        "tempo": 0.9,
+        "tempo": 1.0,
         "model_fallback": "gemini-2.5-flash-preview-tts",
         "fallback": {
             "provider": "elevenlabs",

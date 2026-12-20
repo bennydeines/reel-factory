@@ -5,10 +5,14 @@
       [--model gemini-3.8-flash-tts] [--style "Sprich ruhig ..."]
   -> take.wav (48 kHz mono, -16 LUFS) and take.align.json (sentence times from pauses)
 
-Gemini returns no timestamps. Sentence times are found from the pauses between sentences
-(ffmpeg silencedetect) and written in the same character-alignment format as el_tts.py,
-so pipeline/assemble_single.py works unchanged (characters inside a sentence are spread
-linearly over the sentence's time span).
+Gemini returns no timestamps. Every punctuation mark is matched to the pause (ffmpeg silencedetect)
+that best fits its expected time (dynamic programming), characters between two anchors are spread
+by weight. Output uses the same character-alignment format as el_tts.py, so
+pipeline/assemble_single.py works unchanged.
+
+Audio tags such as [excited] or [short pause] in the text file are sent to the model but removed
+for alignment and word counts. --prefix puts one short instruction before the text ("Say warmly:").
+--align-only re-aligns an existing OUT.raw.wav without a new request.
 """
 import argparse, base64, json, re, subprocess, sys, time, urllib.error, urllib.request
 
@@ -23,10 +27,22 @@ DEFAULT_STYLE = ("# AUDIO PROFILE: Erzähler\n"
                  "Keine Begrüßung, kein Einleitungswort, nichts hinzufügen, nichts weglassen, kein Wort verändern.")
 
 
-def tts(text, voice, model, style):
+TAG = re.compile(r"\[[^\]]+\]\s*")
+
+
+def spoken(text):
+    """Text without Gemini audio tags like [short pause] -- what is actually said."""
+    return re.sub(r"\s{2,}", " ", TAG.sub("", text)).strip()
+
+
+def tts(text, voice, model, style, prefix=""):
     # Without a style the bare text is sent: in tests that is the only form the model
     # never read aloud or extended. A style prompt can make it read the instructions.
-    prompt = f"{style}\n\n#### TRANSCRIPT\n{text}" if style.strip() else text
+    # prefix: one short natural-language line ("Say warmly: ") put directly before the text.
+    if style.strip():
+        prompt = f"{style}\n\n#### TRANSCRIPT\n{text}"
+    else:
+        prompt = f"{prefix.strip()} {text}" if prefix.strip() else text
     body = {"contents": [{"parts": [{"text": prompt}]}],
             "generationConfig": {"responseModalities": ["AUDIO"],
                                  "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": voice}}}}}
@@ -64,37 +80,87 @@ def duration(wav):
                                 capture_output=True, text=True).stdout)
 
 
+def _weight(ch):
+    """rough speaking-time weight of one character"""
+    if ch.isdigit():
+        return 3.0
+    if ch.isalpha():
+        return 1.0
+    return 0.15
+
+
+# how costly it is to NOT find a pause at a punctuation mark
+BOUNDARY_COST = {".": 2.5, "!": 2.5, "?": 2.5, ":": 0.7, ";": 0.7, "–": 0.7, "—": 0.7, ",": 0.35}
+
+
 def align(text, wav):
-    sents = [m for m in re.finditer(r"[^.!?]+[.!?]+", text)]
+    """Character times from pauses: every punctuation mark is matched (in order) to the pause
+    that fits its expected time best (dynamic programming), so pauses after a colon or a
+    comma are not mistaken for sentence ends. Characters between two anchors are spread by
+    weight. Returns (alignment, sentence_spans)."""
     total = duration(wav)
-    sil = silences(wav)
+    sil = silences(wav, d=0.12)
     lead = sil[0][1] if sil and sil[0][0] < 0.05 else 0.0
     tail = sil[-1][0] if sil and sil[-1][1] >= total - 0.05 else total
-    inner = [s for s in sil if s[0] > lead + 0.1 and s[1] < tail - 0.1]
-    need = len(sents) - 1
-    # take the `need` longest inner pauses as sentence boundaries, in time order
-    cuts = sorted(sorted(inner, key=lambda s: s[1] - s[0], reverse=True)[:need])
-    if len(cuts) < need:
-        print(f"warning: found {len(cuts)} pauses for {need} sentence breaks; timing is approximate")
-    bounds = [lead] + [x for c in cuts for x in c] + [tail]
-    spans = [(bounds[2 * i], bounds[2 * i + 1]) for i in range(len(cuts) + 1)]
-    while len(spans) < len(sents):          # fallback: split the last span evenly
-        a, b = spans.pop()
-        spans += [(a, (a + b) / 2), ((a + b) / 2, b)]
+    pauses = [s for s in sil if s[0] > lead + 0.1 and s[1] < tail - 0.1]
+    # boundaries: char index right after a punctuation mark (not at the very end)
+    bnds = [(m.end(), BOUNDARY_COST[m.group()[0]]) for m in re.finditer(r"[.!?:;,–—]+", text)
+            if m.end() < len(text.rstrip())]
+    w = [_weight(c) for c in text]
+    cum = [0.0]
+    for x in w:
+        cum.append(cum[-1] + x)
+    W = cum[-1]
+    exp = [lead + (tail - lead) * cum[b] / W for b, _ in bnds]
+    n, m = len(bnds), len(pauses)
+    INF = float("inf")
+    dp = [[INF] * (m + 1) for _ in range(n + 1)]
+    bk = [[None] * (m + 1) for _ in range(n + 1)]
+    dp[0][0] = 0.0
+    for i in range(n + 1):
+        for j in range(m + 1):
+            c = dp[i][j]
+            if c == INF:
+                continue
+            if i < n and j < m:                   # boundary i gets pause j
+                a, b = pauses[j]
+                cost = c + 0.9 * abs((a + b) / 2 - exp[i]) - 0.8 * (b - a)
+                if cost < dp[i + 1][j + 1]:
+                    dp[i + 1][j + 1], bk[i + 1][j + 1] = cost, (i, j, "m")
+            if i < n:                             # boundary without pause
+                cost = c + bnds[i][1]
+                if cost < dp[i + 1][j]:
+                    dp[i + 1][j], bk[i + 1][j] = cost, (i, j, "b")
+            if j < m:                             # pause inside a phrase (breath, emphasis)
+                a, b = pauses[j]
+                cost = c + 3.0 * (b - a)
+                if cost < dp[i][j + 1]:
+                    dp[i][j + 1], bk[i][j + 1] = cost, (i, j, "p")
+    i, j, match = n, m, {}
+    while (i, j) != (0, 0):
+        pi, pj, kind = bk[i][j]
+        if kind == "m":
+            match[pi] = pauses[pj]
+        i, j = pi, pj
+    # anchors: (char index, time end of speech before, time start of speech after)
+    anchors = [(0, lead, lead)] + [(bnds[k][0], match[k][0], match[k][1]) for k in sorted(match)] + \
+              [(len(text), tail, tail)]
     st = [0.0] * len(text)
     en = [0.0] * len(text)
-    prev_end, prev_idx = 0.0, 0
-    for m, (a, b) in zip(sents, spans):
-        i0, i1 = m.start(), m.end()
-        n = max(1, i1 - i0)
-        for k in range(prev_idx, i0):          # spaces between sentences
-            st[k] = en[k] = prev_end
-        for k in range(i0, i1):
-            st[k] = a + (b - a) * (k - i0) / n
-            en[k] = a + (b - a) * (k - i0 + 1) / n
-        prev_end, prev_idx = b, i1
-    for k in range(sents[-1].end(), len(text)):
-        st[k] = en[k] = prev_end
+    for (c0, _, t0), (c1, t1, _) in zip(anchors, anchors[1:]):
+        span_w = (cum[c1] - cum[c0]) or 1.0
+        for k in range(c0, c1):
+            st[k] = t0 + (t1 - t0) * (cum[k] - cum[c0]) / span_w
+            en[k] = t0 + (t1 - t0) * (cum[k + 1] - cum[c0]) / span_w
+    spans = []
+    for s_ in re.finditer(r"[^.!?]+[.!?]+", text):
+        i0, i1 = s_.start(), s_.end()
+        while text[i0].isspace():
+            i0 += 1
+        spans.append((st[i0], en[i1 - 1]))
+    hit = sum(1 for k in match if bnds[k][1] >= 2.5)
+    strong = sum(1 for b in bnds if b[1] >= 2.5)
+    print(f"align: {len(match)}/{n} punctuation marks matched to {m} pauses; sentence ends {hit}/{strong}")
     return {"characters": list(text), "character_start_times_seconds": st,
             "character_end_times_seconds": en}, spans
 
@@ -106,16 +172,22 @@ if __name__ == "__main__":
     ap.add_argument("--voice", default="Charon")
     ap.add_argument("--model", default="gemini-3.8-flash-tts")
     ap.add_argument("--style", default="", help="leer = nur Text senden (empfohlen); \"default\" = DEFAULT_STYLE")
+    ap.add_argument("--prefix", default="", help='kurze Regieanweisung direkt vor dem Text, z. B. "Say warmly:"')
+    ap.add_argument("--align-only", action="store_true", help="keine Anfrage: vorhandenes OUT.raw.wav neu ausrichten")
     a = ap.parse_args()
-    text = open(a.text_file, encoding="utf-8").read().strip()
-    pcm, rate, usage = tts(text, a.voice, a.model, DEFAULT_STYLE if a.style == "default" else a.style)
+    tagged = open(a.text_file, encoding="utf-8").read().strip()
+    text = spoken(tagged)          # audio tags are sent, but not aligned or counted
     raw = a.out + ".raw.wav"
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "s16le", "-ar", str(rate), "-ac", "1", "-i", "-", raw],
-                   input=pcm, check=True)
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", raw, "-ac", "1", "-ar", "48000",
-                    "-af", "highpass=f=70,loudnorm=I=-16:TP=-1.5:LRA=11", a.out + ".wav"], check=True)
+    usage = None
+    if not a.align_only:
+        pcm, rate, usage = tts(tagged, a.voice, a.model, DEFAULT_STYLE if a.style == "default" else a.style, a.prefix)
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "s16le", "-ar", str(rate), "-ac", "1", "-i", "-", raw],
+                       input=pcm, check=True)
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", raw, "-ac", "1", "-ar", "48000",
+                        "-af", "highpass=f=70,loudnorm=I=-16:TP=-1.5:LRA=11", a.out + ".wav"], check=True)
     al, spans = align(text, raw)
-    json.dump({"text": text, "voice": a.voice, "model": a.model, "alignment": al, "sentence_spans": spans},
+    json.dump({"text": text, "sent": tagged, "prefix": a.prefix, "voice": a.voice, "model": a.model,
+               "alignment": al, "sentence_spans": spans},
               open(a.out + ".align.json", "w", encoding="utf-8"), ensure_ascii=False)
     words = len(text.split())
     speech = spans[-1][1] - spans[0][0]

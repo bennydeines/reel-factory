@@ -1,0 +1,152 @@
+{
+  "topic": "Wie funktioniert ein Airbag?",
+  "voice": {
+    "provider": "gemini",
+    "voice_id": "Sadaltager",
+    "model": "gemini-3.1-flash-tts-preview",
+    "tempo": 1.0,
+    "input": "narration_tags.txt (Audio-Tags [excited] [curious] [amazed] [serious] [cheerful], kein Stretch)",
+    "eval": {
+      "takes": {
+        "a_bare": "blinzeln undeutlich ('blinkseln')",
+        "b_prefix": "blinzeln undeutlich, Ende leiser (OVRL 2.97)",
+        "c_tags": "gewählt: alle Wörter korrekt, HNR 8.4-9.0, F0sd 6.8, 2.40 Wörter/s, 36.1 s"
+      },
+      "final_mix_wer": "0 % / 5 % (nur 30 vs. dreißig, Folge vs. Folg)"
+    }
+  },
+  "hold_after_speech": 2.3,
+  "scenes": [
+    {
+      "id": "S1",
+      "vo": "Dein Airbag ist schneller, als du blinzeln kannst. Aber wie macht er das?"
+    },
+    {
+      "id": "S2",
+      "vo": "Bei einem Crash spüren Sensoren, wie brutal das Auto abbremst. Das Steuergerät entscheidet blitzschnell: Airbag – ja oder nein?"
+    },
+    {
+      "id": "S3",
+      "vo": "Bei Ja zündet eine kleine Treibladung, und die erzeugt schlagartig jede Menge Gas."
+    },
+    {
+      "id": "S4",
+      "vo": "Nach rund dreißig Millisekunden ist der Airbag komplett aufgeblasen."
+    },
+    {
+      "id": "S5",
+      "vo": "Und jetzt kommt der Trick: Er lässt das Gas direkt wieder raus. So fängt er dich weich ab."
+    },
+    {
+      "id": "S6",
+      "vo": "Aber richtig funktioniert das nur mit Gurt. Also: anschnallen! Folg uns für mehr Technik!"
+    }
+  ],
+  "onscreen": {
+    "S1": "SCHNELLER ALS *BLINZELN*",
+    "S2": "JA ODER *NEIN*?",
+    "S3": "*ZÜNDUNG*!",
+    "S4": "*30* MILLISEKUNDEN",
+    "S5": "DER *TRICK*",
+    "S6": "*ANSCHNALLEN!*"
+  },
+  "labels": {
+    "S1": [
+      "Airbag",
+      "Blinzeln"
+    ],
+    "S2": [
+      "Crash-Sensor",
+      "Steuergerät",
+      "Verzögerung",
+      "Auslöseschwelle",
+      "*SENSOREN* MESSEN"
+    ],
+    "S3": [
+      "Zündpille",
+      "Treibladung",
+      "Gas",
+      "Airbag-Modul"
+    ],
+    "S4": [
+      "ms",
+      "voll aufgeblasen"
+    ],
+    "S5": [
+      "Gas entweicht",
+      "weich abgefangen"
+    ],
+    "S6": [
+      "Gurt",
+      "Folge für mehr *Technik*"
+    ]
+  },
+  "ui": {
+    "follow": "+  FOLGEN",
+    "cta": "Folge für mehr *Technik*",
+    "ja": "JA",
+    "nein": "NEIN",
+    "slowmo": "ZEITLUPE"
+  },
+  "keywords": [
+    "Airbag",
+    "blinzeln",
+    "Sensoren",
+    "Steuergerät",
+    "Treibladung",
+    "Gas",
+    "dreißig Millisekunden",
+    "Trick",
+    "weich",
+    "Gurt",
+    "anschnallen",
+    "Technik"
+  ],
+  "caption": "Dein Airbag ist schneller, als du blinzeln kannst 👀💥 In rund 30 Millisekunden ist er voll – und dann lässt er das Gas direkt wieder raus, damit er dich weich abfängt. Aber nur mit Gurt! Wusstest du das?\n\nFolg für mehr Technik in 30 Sekunden.\n\nAnimation & Stimme KI-generiert.",
+  "hashtags": [
+    "#airbag",
+    "#autotechnik",
+    "#technikerklärt",
+    "#auto",
+    "#wissen",
+    "#sicherheit",
+    "#lernenaufinstagram",
+    "#physik"
+  ],
+  "facts": [
+    {
+      "claim": "Ein Airbag ist nach etwa 30 ms vollständig aufgeblasen (ein Lidschlag dauert ein Vielfaches davon, ca. 100–400 ms)",
+      "sources": [
+        "https://www.autobild.de/artikel/airbag-funktion-geschichte-tipps-14425373.html",
+        "https://de.wikipedia.org/wiki/Airbag"
+      ]
+    },
+    {
+      "claim": "Crash-Sensoren messen die Verzögerung; das Airbag-Steuergerät entscheidet über die Auslösung (Schwelle grob ab ca. 25–30 km/h Aufprallgeschwindigkeit, abhängig von Fahrzeug und Unfallart)",
+      "sources": [
+        "https://www.carwow.de/ratgeber/wissen/airbag",
+        "https://www.mobile.de/magazin/artikel/airbag",
+        "https://de.wikipedia.org/wiki/Airbag"
+      ]
+    },
+    {
+      "claim": "Zündstrom -> Zündpille -> pyrotechnischer Treibsatz erzeugt schlagartig Gas, das den Sack füllt",
+      "sources": [
+        "https://de.wikipedia.org/wiki/Airbag",
+        "https://www.mein-autolexikon.de/sicherheit/airbag.html"
+      ]
+    },
+    {
+      "claim": "Der Airbag entleert sich während des Aufpralls wieder und baut so Energie ab",
+      "sources": [
+        "https://de.wikipedia.org/wiki/Airbag"
+      ]
+    },
+    {
+      "claim": "Airbags sind als Ergänzung zum Gurt ausgelegt, nicht als Ersatz",
+      "sources": [
+        "https://www.nhtsa.gov/vehicle-safety/air-bags"
+      ]
+    }
+  ]
+}
