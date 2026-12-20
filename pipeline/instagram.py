@@ -15,6 +15,7 @@ the workflow captures).
 
   python3 pipeline/instagram.py kind                    # ig | business | unknown
   python3 pipeline/instagram.py whoami
+  python3 pipeline/instagram.py insights [--out content/instagram/insights.json]   # own numbers
   python3 pipeline/instagram.py refresh                 # IG tokens only: prints the renewed token
   python3 pipeline/instagram.py reel --post post.json --caption-file caption.txt \
           [--publish] [--status-out content/instagram/<slug>.json]
@@ -185,6 +186,57 @@ def cmd_refresh(_):
     sys.stdout.write(tok)
 
 
+REEL_METRICS = ["views", "reach", "likes", "comments", "shares", "saved", "total_interactions",
+                "ig_reels_avg_watch_time", "ig_reels_video_view_total_time"]
+
+
+def media_insights(mid, notes):
+    """all metrics in one call; if Meta refuses one, ask one by one and note what is missing"""
+    try:
+        data = call("GET", f"{mid}/insights", {"metric": ",".join(REEL_METRICS)}).get("data", [])
+        return {d["name"]: (d.get("values") or [{}])[0].get("value", d.get("total_value", {}).get("value"))
+                for d in data}
+    except ApiError as e:
+        first = str(e)
+    out = {}
+    for m in REEL_METRICS:
+        try:
+            d = call("GET", f"{mid}/insights", {"metric": m}).get("data", [])
+            if d:
+                out[m] = (d[0].get("values") or [{}])[0].get("value", d[0].get("total_value", {}).get("value"))
+        except ApiError as e:
+            notes.setdefault(m, str(e)[:200])
+    if not out:
+        notes.setdefault("_all", first[:300])
+    return out
+
+
+def cmd_insights(a):
+    """account numbers + per-post numbers of the latest posts -> JSON (no token in it)"""
+    uid, me = whoami()
+    notes = {}
+    try:
+        acc = call("GET", uid, {"fields": "username,followers_count,media_count"})
+    except ApiError as e:
+        acc, notes["account"] = {"username": me.get("username")}, str(e)[:200]
+    media = call("GET", f"{uid}/media", {"fields": "id,caption,media_type,media_product_type,permalink,timestamp,"
+                                                   "like_count,comments_count", "limit": str(a.limit)}).get("data", [])
+    for m in media:
+        if m.get("media_type") == "VIDEO" or m.get("media_product_type") == "REELS":
+            m["insights"] = media_insights(m["id"], notes)
+    out = {"time": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+           "account": {k: acc.get(k) for k in ("username", "followers_count", "media_count")},
+           "media": media, "notes": notes}
+    os.makedirs(os.path.dirname(a.out) or ".", exist_ok=True)
+    json.dump(out, open(a.out, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
+    print(f"@{acc.get('username')}: {acc.get('followers_count')} followers, {len(media)} posts read"
+          + (f", missing: {sorted(notes)}" if notes else ""))
+    for m in media[:10]:
+        i = m.get("insights") or {}
+        print(f"  {m.get('timestamp', '')[:10]}  views {i.get('views', '-'):>6}  likes {m.get('like_count', '-'):>4}  "
+              f"saved {i.get('saved', '-'):>4}  shares {i.get('shares', '-'):>4}  {(m.get('caption') or '').split(chr(10))[0][:50]}")
+
+
 def cmd_reel(a):
     post = json.load(open(a.post, encoding="utf-8"))
     caption = open(a.caption_file, encoding="utf-8").read().strip() if a.caption_file else post.get("caption", "")
@@ -264,6 +316,10 @@ def main():
     sub.add_parser("kind").set_defaults(f=cmd_kind)
     sub.add_parser("whoami").set_defaults(f=cmd_whoami)
     sub.add_parser("refresh").set_defaults(f=cmd_refresh)
+    i = sub.add_parser("insights")
+    i.add_argument("--out", default="content/instagram/insights.json")
+    i.add_argument("--limit", type=int, default=25)
+    i.set_defaults(f=cmd_insights)
     r = sub.add_parser("reel")
     r.add_argument("--post", required=True)
     r.add_argument("--caption-file")

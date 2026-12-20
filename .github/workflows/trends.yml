@@ -1,0 +1,56 @@
+name: Trend-Radar
+# Täglich vor der Reel-Produktion: eigene Instagram-Zahlen + Themen-Ranking.
+# Ergebnis auf main: content/trends/latest.json (+ Datei pro Tag), content/instagram/insights.json.
+# Läuft auch, wenn trends.py, topics.json oder diese Datei auf main geändert werden (zum Testen).
+on:
+  schedule:
+    - cron: "17 3 * * *"
+  push:
+    branches: [main]
+    paths: ["pipeline/trends.py", "content/topics.json", ".github/workflows/trends.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: trends
+  cancel-in-progress: false
+jobs:
+  radar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      IG_KEY: ${{ secrets.IG_ACCESS_TOKEN }}
+      IG_API_VERSION: ${{ vars.IG_API_VERSION }}
+      IG_USER_ID: ${{ vars.IG_USER_ID }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 1
+      - name: Eigene Instagram-Zahlen
+        continue-on-error: true
+        run: |
+          set -euo pipefail
+          [ -n "${IG_KEY}" ] || { echo "kein IG_ACCESS_TOKEN, übersprungen"; exit 0; }
+          umask 077
+          TOKEN="$IG_KEY"
+          if [ -f secrets/ig_token.enc ] && T=$(openssl enc -d -aes-256-cbc -pbkdf2 -iter 200000 -pass env:IG_KEY -in secrets/ig_token.enc 2>/dev/null) && [ -n "$T" ]; then
+            TOKEN="$T"
+          fi
+          echo "::add-mask::$TOKEN"
+          IG_TOKEN="$TOKEN" python3 pipeline/instagram.py insights --out content/instagram/insights.json
+      - name: Themen-Ranking
+        run: python3 pipeline/trends.py --out content/trends
+      - name: Auf main speichern
+        run: |
+          set -euo pipefail
+          git config user.name "reel-factory-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add content/trends content/instagram/insights.json 2>/dev/null || git add content/trends
+          if git diff --cached --quiet; then echo "nichts Neues"; exit 0; fi
+          git commit -q -m "Trend-Radar $(date -u +%F)"
+          for i in 1 2 3; do git push -q origin HEAD:main && break; git pull -q --rebase origin main; done
+          { echo "### Trend-Radar $(date -u +%F)"; echo; python3 -c "
+          import json; r=json.load(open('content/trends/latest.json'))
+          for s in r['suggestions'][:8]: print(f\"- **{s['score']}** {s['title']} – {'; '.join(s['reasons'])}\")
+          print(); print('Auto/Technik-Trends heute:', ', '.join(g['title'] for g in r['google_trends_car']) or 'keine')
+          print('Fehler:', len(r['errors']))"; } >> "$GITHUB_STEP_SUMMARY"
