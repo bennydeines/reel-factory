@@ -34,10 +34,10 @@ einer Rolle in der App (also deinen). Eine App-Prüfung durch Meta wäre nur fü
 - Das Video liegt 3 Tage öffentlich bereit; bei späterer Freigabe die Prüfung wiederholen.
 
 ## Statistik
-`instagram.py insights` (täglich im Trend-Radar) schreibt `content/instagram/insights.json`. Aktuell fehlt dem
-Token die Statistik-Berechtigung („Application does not have permission“): Likes und Kommentare kommen an, Aufrufe,
-Reichweite, Speichern und Teilen nicht. Abhilfe: in der Meta-App beim Anwendungsfall die Berechtigung
-`instagram_business_manage_insights` (bzw. `instagram_manage_insights`) hinzufügen und den Token neu erzeugen.
+`instagram.py insights` (täglich im Trend-Radar) schreibt `content/instagram/insights.json`: pro Reel Aufrufe,
+Reichweite, Likes, Kommentare, Teilen, Speichern, durchschnittliche Wiedergabezeit (ms). Berechtigung
+`instagram_manage_insights` ist seit 20.12. im Token. Posts von vor der Umstellung auf ein Business-Konto haben
+keine Statistik (`insights_error`, z. B. die beiden Bremsen-Reels).
 
 ## Zugang (Token)
 Beide Token-Arten von Meta funktionieren; `pipeline/instagram.py` erkennt sie am Anfang:
