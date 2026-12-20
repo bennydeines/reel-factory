@@ -37,10 +37,14 @@ def get(url, timeout=30, tries=4):
             with urllib.request.urlopen(req, timeout=timeout) as r:
                 return r.read()
         except urllib.error.HTTPError as e:
-            if e.code != 429 or k == tries - 1:
+            if e.code not in (429, 500, 502, 503, 504) or k == tries - 1:
                 raise
             wait = float(e.headers.get("Retry-After") or 0) or 5 * 2 ** k
             time.sleep(min(wait, 60))
+        except (urllib.error.URLError, TimeoutError, OSError):
+            if k == tries - 1:
+                raise
+            time.sleep(5 * 2 ** k)          # network hiccup (e.g. TLS handshake timeout)
 
 
 def has_word(text, key):
