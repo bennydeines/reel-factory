@@ -190,25 +190,32 @@ REEL_METRICS = ["views", "reach", "likes", "comments", "shares", "saved", "total
                 "ig_reels_avg_watch_time", "ig_reels_video_view_total_time"]
 
 
-def media_insights(mid, notes):
-    """all metrics in one call; if Meta refuses one, ask one by one and note what is missing"""
+def _metric_value(d):
+    return (d.get("values") or [{}])[0].get("value", d.get("total_value", {}).get("value"))
+
+
+def _short(err):
+    """Meta's user-facing message if there is one (e.g. 'posted before the switch to a business account')"""
+    m = re.search(r'"error_user_msg":"([^"]*)', err)
+    return (m.group(1) if m else err)[:300]
+
+
+def media_insights(mid):
+    """all metrics in one call; if Meta refuses, ask one by one. Returns (values, {metric: error})"""
     try:
         data = call("GET", f"{mid}/insights", {"metric": ",".join(REEL_METRICS)}).get("data", [])
-        return {d["name"]: (d.get("values") or [{}])[0].get("value", d.get("total_value", {}).get("value"))
-                for d in data}
-    except ApiError as e:
-        first = str(e)
-    out = {}
+        return {d["name"]: _metric_value(d) for d in data}, {}
+    except ApiError:
+        pass
+    out, errs = {}, {}
     for m in REEL_METRICS:
         try:
             d = call("GET", f"{mid}/insights", {"metric": m}).get("data", [])
             if d:
-                out[m] = (d[0].get("values") or [{}])[0].get("value", d[0].get("total_value", {}).get("value"))
+                out[m] = _metric_value(d[0])
         except ApiError as e:
-            notes.setdefault(m, str(e)[:200])
-    if not out:
-        notes.setdefault("_all", first[:300])
-    return out
+            errs[m] = _short(str(e))
+    return out, errs
 
 
 def cmd_insights(a):
@@ -223,18 +230,25 @@ def cmd_insights(a):
                                                    "like_count,comments_count", "limit": str(a.limit)}).get("data", [])
     for m in media:
         if m.get("media_type") == "VIDEO" or m.get("media_product_type") == "REELS":
-            m["insights"] = media_insights(m["id"], notes)
+            vals, errs = media_insights(m["id"])
+            m["insights"] = vals
+            if not vals and errs:                  # e.g. posted before the account became professional
+                m["insights_error"] = next(iter(errs.values()))
+            for k, v in errs.items():
+                if vals:                           # metric missing although others work: worth a note
+                    notes.setdefault(k, v)
     out = {"time": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
            "account": {k: acc.get(k) for k in ("username", "followers_count", "media_count")},
            "media": media, "notes": notes}
     os.makedirs(os.path.dirname(a.out) or ".", exist_ok=True)
     json.dump(out, open(a.out, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
     print(f"@{acc.get('username')}: {acc.get('followers_count')} followers, {len(media)} posts read"
-          + (f", missing: {sorted(notes)}" if notes else ""))
+          + (f", metrics missing: {sorted(notes)}" if notes else ""))
     for m in media[:10]:
         i = m.get("insights") or {}
         print(f"  {m.get('timestamp', '')[:10]}  views {i.get('views', '-'):>6}  likes {m.get('like_count', '-'):>4}  "
-              f"saved {i.get('saved', '-'):>4}  shares {i.get('shares', '-'):>4}  {(m.get('caption') or '').split(chr(10))[0][:50]}")
+              f"saved {i.get('saved', '-'):>4}  shares {i.get('shares', '-'):>4}  {(m.get('caption') or '').split(chr(10))[0][:50]}"
+              + ("  [keine Statistik: " + m["insights_error"][:60] + "]" if m.get("insights_error") else ""))
 
 
 def cmd_reel(a):
