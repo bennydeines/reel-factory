@@ -1,0 +1,17 @@
+{
+  "time": "2026-12-21T11:58:48Z",
+  "mode": "check",
+  "video_url": "https://raw.githubusercontent.com/bennydeines/reel-factory-site/media-2026-12-21-auto-bauen/reel.mp4",
+  "username": "wissenmitben",
+  "quota": {
+    "quota_usage": 1,
+    "config": {
+      "quota_total": 100,
+      "quota_duration": 86400
+    }
+  },
+  "container_id": "17979065021981924",
+  "status_code": "FINISHED",
+  "status": "Finished: Media has been uploaded and it is ready to be published.",
+  "result": "checked: video accepted by Instagram, NOT published"
+}
