@@ -1,0 +1,69 @@
+# Qualitätsstandard und ständige Verbesserung
+
+Vorgabe des Besitzers (21.12.2026): *„Die Animation muss krass und detailreich sein. … Ich will, dass du dich stetig selber
+verbesserst und nach Verbesserungen suchst. … Ab morgen machst du alles dementsprechend besser (viel besser).“*
+Diese Datei gilt für **jedes** Reel ab dem 22.12.2026.
+
+## 1. Standard: echtes 3D
+Vorlage `templates/explainer-3d` (three.js 0.188 im Headless-Chromium, Mesa-Softwaretreiber, alles kostenlos, MIT).
+`reel.py new` nimmt sie automatisch. 2D (`--flat`) nur noch für Dinge, die in 3D nicht besser werden (Karten, Diagramme),
+gern gemischt: Alles aus `lib.js` lässt sich über das 3D-Bild zeichnen.
+
+- Bausteine: `kit3d.js` (Materialien, Licht, Schnitte per `K.csg`, Kamerafahrten, Partikel, Tiefenschärfe, Bewegungsunschärfe),
+  fertige Baugruppen in `parts/` (bisher `engine.js`: Vierzylinder, auch als Schnitt durch einen Zylinder).
+  **Jede neue Baugruppe kommt nach `parts/`** (und als Script-Tag in `index.html`), damit die Sammlung wächst.
+- Volles Beispiel: `content/2026-12-22-viertakt/scenes.js` + `make_sfx.py`.
+
+### Checkliste vor dem Vollrender (an Standbildern in voller Größe prüfen)
+- [ ] **Bild 0** ist schon der stärkste Moment: Bewegung, Licht, Titel fertig, nichts baut sich erst auf.
+- [ ] **Echte Mechanik:** Bewegungen aus der richtigen Formel (Kurbeltrieb, Übersetzung, Ventilhub), nicht „ungefähr“.
+- [ ] **Detail:** Schrauben, Fasen, Dichtungen, Rippen, Kabel, Gussstruktur. Jede Großaufnahme hält stand, keine nackten Grundkörper.
+- [ ] **Einblick:** Schnitt, Glas oder Fahrt ins Innere. Etwas zeigen, das man sonst nie sieht.
+- [ ] **Licht:** Hauptlicht, Kantenlicht, Spiegelungen, Kontaktschatten; Leuchten nur an heißen Stellen (Bloom höchstens 0,2).
+- [ ] **Neue Ansicht alle 2–4 s** (Totale → Detail → Schnitt), Kamera steht nie ganz still, Schnitt auf Wort oder Geräusch.
+- [ ] **Stoffe sichtbar:** Luft, Kraftstoff, Rauch, Öl, Strom als Partikel oder Strömung.
+- [ ] **Eine laufende Größe** (Zähler, Temperatur, Druck, Tempo) als offene Schleife, die erst am Ende aufgeht.
+- [ ] **Text:** höchstens 1 Titel + 1 Beschriftung gleichzeitig, lesbar auf hellem Metall (dunkles Band), Schutzzone y 230–1440, x 60–850.
+- [ ] **Ton passt zum Bild:** Treffer aus denselben Formeln wie die Animation, 1 Geräusch pro Ereignis, kurze Stille vor dem größten
+      Moment, kein Dauerton. Fertige CC0-Effekte: `assets/sfx` (`sample("impact-soft-1")`).
+- [ ] **Loop:** letztes Bild = erstes Bild.
+- [ ] **Vergleich:** Sieht es besser aus als das vorige Reel? Wenn nicht, wo ist die eine Szene, die es besser macht?
+
+### Zeit- und Rechenplan (4 Kerne, 2 Render-Prozesse)
+- Standbild ~1 s pro Bild, Vollrender 30 s Video ~25 min. Bewegungsunschärfe `mb: 4` kostet das Vierfache, also nur bei schnellen
+  Fahrten. Zuerst Standbilder, bei schwierigen Bewegungen eine
+  Vorschau in halber Größe (`cd WORK/anim && node render.mjs --timeline timeline.json --preview --from S4 --to S4 --out /tmp/x.mp4`),
+  erst danach den Vollrender im Hintergrund.
+- Zwei Reels nacheinander rendern, nicht gleichzeitig. Während des Renders Ton, Caption und Texte machen.
+- Ohne Mesa-Pakete nimmt das Skript SwiftShader: gleiches Bild, ungefähr doppelte Zeit.
+
+## 2. Tägliche Verbesserungsrunde (15 min, vor der Themenwahl)
+1. **Zahlen ansehen:** `content/instagram/insights.json`: Ø Wiedergabe in % der Länge, Weiterleitungen, Reichweite je Reel. 3D gegen 2D.
+2. **Eine Schwachstelle benennen** (z. B. „Zuschauer springen bei 9 s ab“, „Ton dünn“, „Hintergrund leer“).
+3. **Eine Sache neu lernen oder einbauen:** Technik, Skill, Bibliothek, Effekt oder Schnittidee aus der Liste unten oder frisch gesucht
+   (GitHub, Fachartikel). Skills und Pakete erst ganz lesen, Lizenz prüfen, nichts Kostenpflichtiges ohne Frage.
+4. **Im Reel des Tages anwenden** und in `content/learnings.md` festhalten: was, warum, Ergebnis nach 2–3 Tagen.
+   Was nichts bringt, fliegt wieder raus. Pro Reel höchstens zwei Dinge ändern, sonst weiß man nicht, was gewirkt hat.
+
+### Ideenliste (oben = als Nächstes)
+- [ ] Baugruppen: Bremse (belüftete Scheibe, Sattel, ABS-Ring), Turbolader, Kupplung + Getriebe, Differenzial, E-Motor, Stoßdämpfer.
+- [ ] Ganzes Auto als Glaskörper („Röntgenblick“), in dem die Baugruppe an der richtigen Stelle sitzt: Fahrt von außen ins Innere.
+- [ ] Explosionszeichnung (Teile fliegen auseinander und wieder zusammen) als Einstieg.
+- [ ] Vergleich nebeneinander (mit/ohne Bauteil), z. B. mit und ohne ABS.
+- [ ] Flüssigkeit und Verformung (Reifen auf nasser Straße, Öl zwischen Lagerflächen).
+- [ ] Echte Instrumente statt synthetischem Beat (CC0-Sampler, siehe unten), wenn der Ton zur Schwachstelle wird.
+- [ ] Titelbild als Einzelbild in höherer Qualität (mehr Abtastungen, Tiefenschärfe).
+
+## 3. Geprüfte Skills und Quellen (21.12.2026)
+| Quelle | Lizenz | Wofür | Stand |
+|---|---|---|---|
+| [three.js](https://github.com/mrdoob/three.js), [three-bvh-csg](https://github.com/gkjohnson/three-bvh-csg) | MIT | 3D-Bild und echte Schnitte | **eingebaut** |
+| [claude-animation-skills](https://github.com/artemnovitckii/claude-animation-skills) | MIT | Aufbau „reine Funktion der Zeit“, Schnittregeln | Regeln übernommen |
+| [ai-3d-animator-skill](https://github.com/matinsizen/ai-3d-animator-skill) | MIT | Kamera- und Lichtregeln | Regeln übernommen |
+| [agent-video-editor](https://github.com/kmilo93sd/agent-video-editor) | MIT, Audio CC0 | Schnitt- und Tonregeln, Effekte | 34 Effekte in `assets/sfx` |
+| [wish-motion/skills](https://github.com/wish-motion/skills) `real-music` | MIT, Klänge CC0 | Musik mit echten Instrumenten | vorgemerkt |
+| [viral-video-decomposer](https://github.com/sharon-laicc/viral-video-decomposer) | MIT | Analyseraster für Referenzvideos | Raster gelesen |
+| [awesome-claude-video-skills](https://github.com/zhuyansen/awesome-claude-video-skills) | CC0 | Liste mit über 700 geprüften Video-Skills | Suchquelle |
+| Blender 5.3 (`bpy`) | GPL | Einzelbilder in Studioqualität | getestet: 7–46 s pro Bild, zu langsam für Videos |
+
+KI-Videogeneratoren (Kling, Runway, Veo …) kosten Guthaben und erfinden Technikdetails. Für Erklärvideos deshalb nicht im Einsatz.

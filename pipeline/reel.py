@@ -20,7 +20,8 @@ import argparse, json, os, re, shutil, subprocess, sys
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PIPE = os.path.join(REPO, "pipeline")
-TEMPLATE = os.path.join(REPO, "templates", "explainer-canvas")
+TEMPLATE = os.path.join(REPO, "templates", "explainer-canvas")      # 2D (canvas)
+TEMPLATE_3D = os.path.join(REPO, "templates", "explainer-3d")        # real 3D (three.js), the default since 2026-12-22
 CONFIG = json.load(open(os.path.join(REPO, "config.json"), encoding="utf-8"))
 
 
@@ -102,23 +103,37 @@ m.save(bed=True, bpm=100)
 '''
 
 
+def install_template(work, flat):
+    """copies the renderer into WORK/anim (scenes.js is never touched)"""
+    for f in ("index.html", "main.js", "render.mjs"):
+        shutil.copy(os.path.join(TEMPLATE if flat else TEMPLATE_3D, f), os.path.join(work, "anim", f))
+    shutil.copy(os.path.join(TEMPLATE, "lib.js"), os.path.join(work, "anim", "lib.js"))
+    if not flat:
+        shutil.copy(os.path.join(TEMPLATE_3D, "kit3d.js"), os.path.join(work, "anim", "kit3d.js"))
+        for d in ("vendor", "parts"):
+            shutil.copytree(os.path.join(TEMPLATE_3D, d), os.path.join(work, "anim", d), dirs_exist_ok=True)
+
+
 def cmd_new(a):
     work = os.path.join(REPO, "work", a.slug)
     if os.path.exists(work) and not a.force:
         sys.exit(f"{work} exists (use --force)")
     for d in ("anim", "script", "el", "sfx", "out", "stills", "voice"):
         os.makedirs(os.path.join(work, d), exist_ok=True)
-    for f in ("index.html", "lib.js", "main.js", "render.mjs"):
-        shutil.copy(os.path.join(TEMPLATE, f), os.path.join(work, "anim", f))
+    flat = a.flat
+    if a.from_slug:                          # reuse the engine the source reel was made with
+        flat = not os.path.exists(os.path.join(REPO, "content", a.from_slug, "script_de.json")) or json.load(
+            open(os.path.join(REPO, "content", a.from_slug, "script_de.json"), encoding="utf-8")).get("template") != "3d"
+    install_template(work, flat)
     w = lambda p, s: open(os.path.join(work, p), "w", encoding="utf-8").write(s)
     if a.from_slug:
         src = os.path.join(REPO, "content", a.from_slug, "scenes.js")
         shutil.copy(src, os.path.join(work, "anim/scenes.js"))
     else:
-        w("anim/scenes.js", SCENES_SKELETON)
+        w("anim/scenes.js", SCENES_SKELETON if flat else open(os.path.join(TEMPLATE_3D, "scenes.js"), encoding="utf-8").read())
     w("anim/timeline.json", json.dumps({"fps": 30, "scenes": [{"id": f"S{i}", "start": (i - 1) * 5, "end": i * 5}
                                                              for i in range(1, 7)], "total": 30, "captions": []}, indent=2))
-    sk = dict(SCRIPT_SKELETON, voice={k: CONFIG["voice"][k] for k in ("provider", "voice_id", "model")})
+    sk = dict(SCRIPT_SKELETON, template="2d" if flat else "3d", voice={k: CONFIG["voice"][k] for k in ("provider", "voice_id", "model")})
     w("script/script.json", json.dumps(sk, ensure_ascii=False, indent=2) + "\n")
     w("script/narration_tags.txt", "")
     w("sfx/make_sfx.py", SFX_SKELETON)
@@ -340,6 +355,7 @@ def main():
     sub = ap.add_subparsers(dest="cmd", required=True)
     p = sub.add_parser("new"); p.add_argument("slug"); p.add_argument("--from", dest="from_slug",
                                                                    help="start from content/<slug>/scenes.js")
+    p.add_argument("--flat", action="store_true", help="old 2D canvas template instead of 3D")
     p.add_argument("--force", action="store_true"); p.set_defaults(f=cmd_new)
     p = sub.add_parser("voice"); p.add_argument("work"); p.add_argument("--voice"); p.add_argument("--model")
     p.add_argument("--take", default="take"); p.add_argument("--align-only", action="store_true")

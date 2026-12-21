@@ -1,4 +1,4 @@
-# Pipeline (Stand 2026-12-20)
+# Pipeline (Stand 2026-12-21)
 
 Ein Befehl pro Schritt: `pipeline/reel.py`. Arbeitsordner `work/<datum-slug>/` (nicht in git),
 Metadaten fürs Repo landen in `content/<datum-slug>/`. Getestet am 20.12. mit den Airbag-Daten:
@@ -6,13 +6,13 @@ gleiche Zeiten, gleiche Whisper-Werte wie das fertige Reel.
 
 | Schritt | Befehl | Ergebnis |
 |---|---|---|
-| 1. Anlegen | `python3 pipeline/reel.py new 2026-12-21-esp [--from 2026-12-20-airbag]` | Vorlage, Skelette für Skript, `scenes.js`, `make_sfx.py` |
+| 1. Anlegen | `python3 pipeline/reel.py new 2026-12-21-esp [--from 2026-12-20-airbag] [--flat]` | 3D-Vorlage (Standard; `--flat` = 2D), Skelette für Skript, `scenes.js`, `make_sfx.py` |
 | 2. Skript | von Hand: `script/script.json` + `script/narration_tags.txt` | Text ohne Tags muss den `vo` der Szenen entsprechen (wird geprüft) |
 | 3. Stimme | `reel.py voice WORK` | Gemini-Aufnahme `el/take.wav` + Zeitstempel, danach Whisper-Prüfung (WER, abweichende Wörter, DNSMOS) |
 | 4. Timeline | `reel.py timeline WORK` | `anim/timeline.json` (Szenen, Untertitel, Länge = Sprechende + `hold_after_speech`) |
 | 4b. Szenen-Check | `reel.py scenecheck WORK` | Whisper je Szene; bei Fehlern `voice --align-only --pin "Satzende.=Sekunde"` |
 | 5. Animation | von Hand: `anim/scenes.js`; `reel.py stills WORK` | 2 Bilder pro Szene + jeder Übergang, Übersicht `stills/sheet.png` (ansehen!) |
-| 6. Rendern | `reel.py render WORK` | `out/video_noaudio.mp4` (~1 min für 38 s) |
+| 6. Rendern | `reel.py render WORK` | `out/video_noaudio.mp4` (2D ~1 min; 3D ~25 min für 30 s, `WORKERS=2`) |
 | 7. Sound | von Hand: `sfx/make_sfx.py` (Bausteine aus `pipeline/sfx_lib.py`); `reel.py sfx WORK` | `sfx/sfx.wav`, `sfx/bed.wav` |
 | 8. Mix | `reel.py mux WORK [--bed-gain 2.2]` | `out/reel.mp4` (mit Beat), `out/reel_ohne_musik.mp4` |
 | 9. Titelbild | `reel.py cover WORK --t 2.9` | `out/cover.jpg` ohne Untertitel |
@@ -22,6 +22,9 @@ gleiche Zeiten, gleiche Whisper-Werte wie das fertige Reel.
 Caption: `out/caption.txt` (endet mit „Animation und Stimme KI-generiert.“). Danach Instagram-Prüfung:
 `python3 pipeline/ig_outbox.py WORK/out/reel.mp4 <datum-slug> WORK/out/caption.txt --cover WORK/out/cover.jpg`
 (siehe docs/INSTAGRAM.md, docs/DAILY.md).
+
+3D (Vorlage `templates/explainer-3d`, Aufbau, Checkliste, Rechenzeit): `docs/QUALITAET.md`. Schneller mit Mesa
+(`apt-get install libegl1 libgl1-mesa-dri libegl-mesa0`); `GL=swiftshader` erzwingt den langsameren Weg.
 
 Whisper-Modell (~1 GB) lädt `pipeline/check_voice.py` beim ersten Mal nach `~/.cache/reel-factory`.
 

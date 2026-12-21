@@ -5,3 +5,4 @@ work/
 *.mp3
 *.mp4
 __pycache__/
+!assets/sfx/*.wav

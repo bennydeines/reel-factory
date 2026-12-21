@@ -2,6 +2,14 @@
 
 Quelle: `content/instagram/insights.json` (täglich). Neue Einträge oben. Erst ab mehreren Reels belastbar.
 
+## 2026-12-21 nachts: Neuer Standard 3D (Vorgabe des Besitzers)
+„Die Animation muss krass und detailreich sein … stetig selber verbessern.“ Ab 22.12. echtes 3D statt 2D-Zeichnung, Ablauf und
+Checkliste: `docs/QUALITAET.md`. Erstes Reel: `2026-12-22-viertakt` (Motor von innen, laufender Zündungszähler als offene Schleife).
+- **Annahme, die wir testen:** Mehr Detail und Einblicke ins Innere halten die Zuschauer länger als flache Zeichnungen.
+  Messwert: Ø Wiedergabe in % der Länge (2D bisher 26–29 %) und Weiterleitungen. Auswertung ab 24.12..
+- Technik gelernt: Mesa statt SwiftShader halbiert die Renderzeit; echte boolesche Schnitte (three-bvh-csg) statt gemalter
+  Querschnitte; Geräusche aus derselben Kurbelwinkel-Formel wie das Bild, dadurch exakt synchron.
+
 ## 2026-12-21 abends: Warum jedes Reel bei ~150 Aufrufen stehen bleibt
 Muster laut Besitzer: ~140 Aufrufe in der ersten Stunde, danach fast nichts mehr. Konto: **1 Follower**, also ist jeder Aufruf
 der Test bei Nicht-Followern. Instagram zeigt ein neues Reel zuerst einer kleinen Testgruppe und verteilt es nur weiter,

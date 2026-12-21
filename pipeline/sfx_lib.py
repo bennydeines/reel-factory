@@ -1,4 +1,4 @@
-"""Synthesized sound design (numpy only: no samples, no licences).
+"""Sound design: synthesized building blocks (numpy) plus CC0 recordings from assets/sfx (`sample("impact-soft-1")`).
 
 Use in work/<slug>/sfx/make_sfx.py (created by `pipeline/reel.py new`):
 
@@ -19,7 +19,7 @@ SR = 48000
 rng = np.random.default_rng(7)
 
 __all__ = ["SR", "Mix", "db", "noise", "t_", "svf", "norm", "env", "expdec", "sweep", "whoosh",
-           "ping", "click", "boom", "riser", "tick", "beep", "np"]
+           "ping", "click", "boom", "riser", "tick", "beep", "sample", "np"]
 
 
 def db(x):
@@ -34,19 +34,35 @@ def t_(d):
     return np.arange(int(d * SR)) / SR
 
 
-def svf(x, fc, q=0.7, mode="bp"):
-    """state-variable filter; fc may be an array (per sample). mode bp | lp | hp"""
-    fc = np.broadcast_to(np.asarray(fc, dtype=float), x.shape)
-    f = 2 * np.sin(np.pi * np.clip(fc, 20, SR / 6) / SR)
-    damp = 1 / q
+def _svf_loop(x, f, damp, mode):
     lo = bp = 0.0
     out = np.empty_like(x)
     for i in range(len(x)):
         hi = x[i] - lo - damp * bp
         bp += f[i] * hi
         lo += f[i] * bp
-        out[i] = bp if mode == "bp" else (lo if mode == "lp" else hi)
+        out[i] = bp if mode == 0 else (lo if mode == 1 else hi)
     return out
+
+
+try:                                        # ~100x faster; plain Python still works without numba
+    from numba import njit
+    _svf_loop = njit(cache=True)(_svf_loop)
+except ImportError:
+    pass
+
+
+def svf(x, fc, q=0.7, mode="bp"):
+    """state-variable filter; fc may be an array (per sample). mode bp | lp | hp"""
+    fc = np.broadcast_to(np.asarray(fc, dtype=float), x.shape)
+    f = 2 * np.sin(np.pi * np.clip(fc, 20, SR / 6) / SR)
+    return _svf_loop(np.asarray(x, dtype=np.float64), np.ascontiguousarray(f), 1 / q, {"bp": 0, "lp": 1, "hp": 2}[mode])
+
+
+def boxcar(x, n):
+    """moving average, same result as np.convolve(x, ones(n)/n, "same") but O(len)"""
+    c = np.cumsum(np.concatenate([[0.0], np.pad(x, (n - 1 - (n - 1) // 2, (n - 1) // 2 + 0))]))
+    return (c[n:] - c[:-n]) / n
 
 
 def norm(x):
@@ -118,6 +134,16 @@ def tick(freq=2000):
     return norm(ping(0.05, [freq], 0.008))
 
 
+def sample(name, speed=1.0, reverse=False):
+    """CC0 recording from assets/sfx (mono 48 kHz), normalised; speed < 1 = deeper and longer"""
+    with wave.open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "assets", "sfx", name + ".wav")) as w:
+        assert w.getframerate() == SR and w.getnchannels() == 1 and w.getsampwidth() == 2, name
+        x = np.frombuffer(w.readframes(w.getnframes()), "<i2").astype(float)
+    if speed != 1.0:
+        x = np.interp(np.arange(0, len(x) - 1, speed), np.arange(len(x)), x)
+    return norm(x[::-1] if reverse else x)
+
+
 def beep(freq=880, d=0.18):
     return norm(np.sin(2 * np.pi * freq * t_(d)) * env(d, 0.004, 0.06))
 
@@ -155,9 +181,7 @@ class Mix:
         vv = np.zeros(length)
         seg = np.abs(v[:max(0, length - off)])
         vv[off:off + len(seg)] = seg
-        e = np.convolve(vv, np.ones(int(0.08 * SR)) / int(0.08 * SR), mode="same")
-        e = np.convolve(e, np.ones(int(0.25 * SR)) / int(0.25 * SR), mode="same")
-        return e
+        return boxcar(boxcar(vv, int(0.08 * SR)), int(0.25 * SR))
 
     def beat_bed(self, bpm=100, start=None):
         """quiet kick/hat/pluck bed, ducked under the voice.
