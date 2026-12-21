@@ -26,8 +26,10 @@
     "topic": "Wie funktioniert der Notbremsassistent?",
     "lang": "de",
     "voice": "gemini/Sadaltager (Audio-Tags, Normaltempo)",
-    "status": "freigegeben, geplant 2026-12-21 12:00",
-    "posted": null,
+    "status": "auf Instagram veröffentlicht (API, nach Freigabe)",
+    "posted": {
+      "instagram": "https://www.instagram.com/reel/DhNUhaZoyOm/"
+    },
     "length_s": 33.2,
     "trend": "Platz 1 im Trend-Radar: Wikipedia-Interesse x1,98, Auto-Schwerpunkt; seit Juli 2026 Pflicht mit Fußgänger-/Radfahrererkennung"
   },

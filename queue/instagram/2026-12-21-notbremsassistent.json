@@ -1,6 +1,6 @@
 {
   "slug": "2026-12-21-notbremsassistent",
-  "status": "approved",
+  "status": "published",
   "publish_at": "2026-12-21T11:00:00Z",
   "publish_at_local": "2026-12-21 12:00",
   "video_url": "https://raw.githubusercontent.com/bennydeines/reel-factory-site/media-2026-12-21-notbremsassistent/reel.mp4",
@@ -11,5 +11,8 @@
     "by": "owner",
     "note": "Freigabe durch Besitzer im Chat am 21.12.2026"
   },
-  "cover_url": "https://raw.githubusercontent.com/bennydeines/reel-factory-site/media-2026-12-21-notbremsassistent/cover.jpg"
+  "cover_url": "https://raw.githubusercontent.com/bennydeines/reel-factory-site/media-2026-12-21-notbremsassistent/cover.jpg",
+  "published_at": "2026-12-21T11:00:48Z",
+  "permalink": "https://www.instagram.com/reel/DhNUhaZoyOm/",
+  "media_id": "18144124591648692"
 }
