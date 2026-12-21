@@ -1,5 +1,5 @@
 {
-    "approval": "manual",
+    "approval": "auto",
     "per_day": 2,
     "languages": [
         "de"

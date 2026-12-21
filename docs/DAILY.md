@@ -1,11 +1,13 @@
 # Tägliche Produktion (Ablauf für die geplante Sitzung)
 
 Ein geplanter Auftrag weckt jeden Morgen die Claude-Sitzung mit „Tägliche Reel-Produktion“. Die Sitzung arbeitet
-diese Liste ab. Ziel: **2 Reels pro Tag**, fertig geprüft und bei Instagram vorgeprüft, **zur Freigabe beim Besitzer**.
-Veröffentlicht wird nur, was der Besitzer freigibt (`config.json` → `"approval": "manual"`).
+diese Liste ab. Ziel: **2 Reels pro Tag**, fertig geprüft, bei Instagram vorgeprüft und **selbst eingeplant**.
+**Dauerfreigabe des Besitzers (21.12.2026):** „Dann nicht mehr Freigabe abfragen, sondern selber machen, aber Videos trotzdem in
+den Chat, damit ich schauen kann.“ (`config.json` → `"approval": "auto"`). Sie gilt nur für Reels aus dieser Pipeline auf
+@wissenmitben, die alle Prüfungen bestanden haben. Sagt der Besitzer „Stopp“, wird das Reel sofort herausgenommen.
 
-Zeitplan: 03:17 UTC Trend-Radar (GitHub Actions) → 05:43 Uhr Berlin Produktion (geplanter Auftrag „Tägliche Reel-Produktion“, weckt diese Claude-Sitzung) → Freigabe durch den
-Besitzer im Chat → Veröffentlichung zum nächsten freien Termin (12:00 / 18:00 Uhr Berlin) durch die Warteschlange.
+Zeitplan: 03:17 UTC Trend-Radar (GitHub Actions) → 05:43 Uhr Berlin Produktion (geplanter Auftrag „Tägliche Reel-Produktion“, weckt diese Claude-Sitzung) → Videos in den
+Chat, selbst einplanen → Veröffentlichung zum nächsten freien Termin (12:00 / 18:00 Uhr Berlin) durch die Warteschlange.
 
 **Qualität:** `docs/QUALITAET.md` ist Pflicht für jedes Reel (Vorgabe des Besitzers vom 21.12.: krasse, detailreiche Animation,
 jeden Tag ein Stück besser). Erst lesen, dann anfangen.
@@ -19,8 +21,7 @@ python3 pipeline/ig_queue.py list
 ```
 (Mesa halbiert die Renderzeit; numba macht den Ton schnell. Ohne beides läuft alles, nur langsamer.)
 Fehlt das Repo: `bennydeines/reel-factory` mit add_repo (push) holen und nach `/home/user/reel-factory` klonen.
-**Stau-Bremse:** Liegen schon 4 oder mehr fertige Reels ohne Antwort des Besitzers vor (log.json-Status
-„wartet auf Freigabe“), keine neuen produzieren, sondern freundlich erinnern und die offenen noch einmal zeigen.
+**Stau-Bremse:** Sind schon 4 oder mehr Reels in der Warteschlange eingeplant, heute nur verbessern statt neu produzieren.
 
 ## 0b. Verbesserungsrunde (15 min)
 Ablauf in `docs/QUALITAET.md`, Abschnitt 2: Zahlen ansehen, eine Schwachstelle benennen, eine Technik neu einbauen, notieren.
@@ -59,32 +60,26 @@ Ablauf in `docs/QUALITAET.md`, Abschnitt 2: Zahlen ansehen, eine Schwachstelle b
    `reel.py sfx`, `reel.py mux`, `reel.py cover --t <starkes Bild>`, `reel.py verify` (muss „OK“ sagen).
 7. **Caption** `out/caption.txt`: Hook-Zeile mit Emoji, 2–3 kurze Absätze, eine Frage für Kommentare,
    „Animation und Stimme KI-generiert.“, 4–6 passende Hashtags (#autotechnik #technikerklärt …). Unter 2200 Zeichen.
-8. `reel.py save`, Eintrag in `content/log.json` (date, slug = Themen-id, topic, voice, status „wartet auf
-   Freigabe“, posted null, trend = Gründe aus dem Radar), commit + push auf main.
+8. `reel.py save`, Eintrag in `content/log.json` (date, slug = Themen-id, topic, voice, status „fertig“, posted null, trend = Gründe aus dem Radar), commit + push auf main.
 9. Instagram-Vorprüfung: `python3 pipeline/ig_outbox.py work/<s>/out/reel.mp4 <s> work/<s>/out/caption.txt
    --cover work/<s>/out/cover.jpg` (Modus check). Ergebnis nach ~2 min in `content/instagram/<s>.json`
    (git pull): `status_code` FINISHED.
 
-## 3. Zur Freigabe vorlegen
-- Beide Reels (`out/reel.mp4`) und Titelbilder dem Besitzer schicken (SendUserFile, status proactive).
-- Kurz dazu: Thema + warum (Radar-Gründe), wichtigste Quellen, die Caption im Wortlaut, geplanter Termin
-  (`ig_queue.py` nimmt den nächsten freien: 12:00 / 18:00 Uhr), Auffälligkeiten ehrlich nennen.
-- Frage mit Knöpfen: beide freigeben / nur eins / Änderungen. **Nie selbst freigeben.**
+## 3. Einplanen und zeigen
+Nur wenn **alles** stimmt: `reel.py verify` = OK, Instagram-Prüfung FINISHED, jede Zahl mit Quelle, KI-Hinweis in der Caption,
+Checkliste aus `docs/QUALITAET.md` erfüllt. Fehlt etwas: reparieren. Geht das nicht, nicht einplanen und dem Besitzer sagen, warum.
+1. Video (`out/reel.mp4`) und Titelbild dem Besitzer schicken (SendUserFile, status proactive).
+2. `python3 pipeline/ig_queue.py approve <s>` (nächster freier Termin, 12:00 / 18:00 Uhr), commit + push. Der Workflow
+   „Instagram-Warteschlange“ veröffentlicht zum Termin und trägt den Link ein. Status in log.json: „eingeplant <Termin>“.
+3. Kurz dazuschreiben: Thema + warum, Caption im Wortlaut, Termin, wichtigste Quellen, Auffälligkeiten ehrlich. **Keine
+   Freigabefrage stellen**, nur der Hinweis: „Stopp“ nimmt es wieder raus.
 
-## 4. Nach der Antwort des Besitzers
-- Freigabe: `python3 pipeline/ig_queue.py approve <s>` je Reel (Caption = `content/<s>/caption_de.txt`), commit +
-  push. Der Workflow „Instagram-Warteschlange“ veröffentlicht zum Termin und trägt den Link ein.
-  Status in log.json: „freigegeben, geplant <Termin>“.
-- Änderungswunsch: umsetzen, neu prüfen (Schritt 2.9), erneut vorlegen.
-- Ablehnung: Status „verworfen“ + Grund in log.json (daraus lernen: `content/learnings.md`).
+## 4. Wenn der Besitzer sich meldet
+- „Stopp“ / Ablehnung: `ig_queue.py cancel <s>`, commit + push, Status „verworfen“ + Grund in log.json (`content/learnings.md`).
+- Änderungswunsch: herausnehmen, umsetzen, neu prüfen (Schritt 2.9), neu einplanen, neue Fassung schicken.
+- Schon veröffentlicht: Löschen geht nur in der App, das ehrlich sagen.
 - Selbst hochgeladen: Status entsprechend, nicht über die API posten.
-
-## Umstellung auf automatisch (später)
-Besitzer am 20.12.: die ersten Tage selbst freigeben. Sobald **3 Reels über die Warteschlange erfolgreich
-veröffentlicht** sind (Link in `queue/instagram/*.json`), einmal fragen, ob auf „automatisch mit Einspruchsfrist“
-umgestellt werden soll: Reels gehen nach bestandener Prüfung selbst in die Warteschlange, der Besitzer sieht sie
-morgens und kann bis zum Termin „Stopp“ sagen (`ig_queue.py cancel`). Erst nach seinem Ja `config.json` →
-`"approval"` ändern und diesen Ablauf anpassen.
+- Neue Plattform, anderes Konto oder etwas Kostenpflichtiges fällt nicht unter die Dauerfreigabe: vorher fragen.
 
 ## Lernen
 Wöchentlich (montags) `content/instagram/insights.json` + Kommentare ansehen: Was lief besser (Thema, Hook,

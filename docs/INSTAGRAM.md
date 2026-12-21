@@ -21,7 +21,7 @@ einer Rolle in der App (also deinen). Eine App-Prüfung durch Meta wäre nur fü
 - `--mode check` (Standard): Instagram lädt und prüft das Video, **nichts wird veröffentlicht**
   (der Container verfällt nach 24 h). Zum Testen.
 
-## Warteschlange: veröffentlichen nach Freigabe
+## Warteschlange: veröffentlichen (seit 21.12. mit Dauerfreigabe des Besitzers, siehe DAILY.md)
 1. Prüfung: `pipeline/ig_outbox.py … --mode check` (Instagram verarbeitet das Video, nichts wird gepostet).
 2. Der Besitzer gibt Video **und** Caption frei (im Chat).
 3. `python3 pipeline/ig_queue.py approve <datum-slug>` → `queue/instagram/<datum-slug>.json` mit dem nächsten

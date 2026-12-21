@@ -2,7 +2,10 @@
 """Instagram queue: approved reels are published at the next free time slot by GitHub Actions.
 
   python3 pipeline/ig_queue.py approve <date-slug> [--at "2026-12-21 18:00" | --now] [--caption-file F]
-      ONLY after the owner approved exactly this video and caption. Needs a successful check run
+      config.json approval "manual": ONLY after the owner approved exactly this video and caption.
+      approval "auto" (owner's standing approval, 2026-12-21): for reels made by this pipeline that passed
+      `reel.py verify` and the check run, after the video was sent to the owner in chat. "Stopp" -> cancel.
+      Needs a successful check run
       (content/instagram/<date-slug>.json, status FINISHED; made by pipeline/ig_outbox.py --mode check).
       Writes queue/instagram/<date-slug>.json; commit + push it to main -> workflow "Instagram-Warteschlange".
   python3 pipeline/ig_queue.py list
@@ -19,7 +22,9 @@ from zoneinfo import ZoneInfo
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 QDIR = os.path.join(REPO, "queue", "instagram")
-CFG = json.load(open(os.path.join(REPO, "config.json"), encoding="utf-8")).get("instagram", {})
+_CONFIG = json.load(open(os.path.join(REPO, "config.json"), encoding="utf-8"))
+AUTO = _CONFIG.get("approval") == "auto"
+CFG = _CONFIG.get("instagram", {})
 TZ = ZoneInfo(CFG.get("timezone", "Europe/Berlin"))
 SLOTS = CFG.get("slots", ["12:00", "18:00"])
 UTC = datetime.timezone.utc
@@ -81,7 +86,8 @@ def cmd_approve(a):
     item = {"slug": slug, "status": "approved", "publish_at": iso(when),
             "publish_at_local": when.astimezone(TZ).strftime("%Y-%m-%d %H:%M"),
             "video_url": st["video_url"], "share_to_feed": True, "caption": caption,
-            "approved": {"at": iso(now()), "by": "owner", "note": a.note or "Freigabe durch den Besitzer"}}
+            "approved": {"at": iso(now()), "by": "owner" if a.note or not AUTO else "owner (standing approval)",
+                         "note": a.note or ("Dauerfreigabe des Besitzers vom 21.12.2026" if AUTO else "Freigabe durch den Besitzer")}}
     cover = st["video_url"].rsplit("/", 1)[0] + "/cover.jpg"
     if head(cover):
         item["cover_url"] = cover
