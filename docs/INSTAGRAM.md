@@ -31,6 +31,8 @@ einer Rolle in der App (also deinen). Eine App-Prüfung durch Meta wäre nur fü
    nächsten 5 Stunden fällig sind, wartet bis zum Termin (GitHubs Stundenplan läuft oft Stunden zu spät), liest
    main direkt davor neu (Absagen gelten also bis zuletzt) und veröffentlicht dann fällige Einträge,
    schreibt Link und Status in den Eintrag, nach `content/instagram/<datum-slug>.json` und `content/log.json`.
+   Gibt es danach noch freigegebene Termine, startet der Lauf am Ende selbst den nächsten Lauf (Staffel per
+   `workflow_dispatch`, `ig_queue.py relay`), rund 4 h 50 min vor dem nächsten Termin. Der Stundenplan ist nur noch Reserve.
 - Zurückziehen vor dem Termin: `ig_queue.py cancel <datum-slug>`, committen, pushen.
 - Übersicht: `ig_queue.py list`. Captions ohne KI-Hinweis werden abgelehnt.
 - Das Video liegt 3 Tage öffentlich bereit; bei späterer Freigabe die Prüfung wiederholen.

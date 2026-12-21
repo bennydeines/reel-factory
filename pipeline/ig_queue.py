@@ -122,6 +122,18 @@ def cmd_wait(a):
         time.sleep(sec)
 
 
+def cmd_relay(a):
+    """seconds the workflow should sleep before it starts its own next run (workflow_dispatch), or 'none'.
+    The next run should start --lead minutes before the earliest future approved item, so that its
+    'due --within' window catches it; never sleep longer than --budget seconds (job time limit)."""
+    fut = [parse(i["publish_at"]) for i in items() if i.get("status") == "approved" and parse(i["publish_at"]) > now()]
+    if not fut:
+        print("none")
+        return
+    sec = (min(fut) - datetime.timedelta(minutes=a.lead) - now()).total_seconds()
+    print(int(max(0, min(sec, a.budget))))
+
+
 def cmd_state(a):
     p = os.path.join(QDIR, f"{a.slug}.json")
     print(json.load(open(p, encoding="utf-8")).get("status", "missing") if os.path.exists(p) else "missing")
@@ -190,6 +202,8 @@ def main():
     p.set_defaults(f=cmd_due)
     p = sub.add_parser("wait"); p.add_argument("slug"); p.set_defaults(f=cmd_wait)
     p = sub.add_parser("state"); p.add_argument("slug"); p.set_defaults(f=cmd_state)
+    p = sub.add_parser("relay"); p.add_argument("--lead", type=float, default=290, help="Minuten vor dem Termin")
+    p.add_argument("--budget", type=float, default=20000, help="höchstens so viele Sekunden warten"); p.set_defaults(f=cmd_relay)
     p = sub.add_parser("publish"); p.add_argument("slug"); p.set_defaults(f=cmd_publish)
     a = ap.parse_args()
     a.f(a)

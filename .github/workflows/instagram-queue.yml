@@ -2,6 +2,8 @@ name: Instagram-Warteschlange
 # Veröffentlicht freigegebene Reels aus queue/instagram/*.json, sobald ihre Zeit da ist.
 # Einträge entstehen nur mit pipeline/ig_queue.py approve – nach Freigabe durch den Besitzer.
 # Läuft stündlich und sofort, wenn ein Eintrag auf main gepusht wird; wartet bis zu 5 Stunden auf den Termin.
+# Staffel: Gibt es danach noch freigegebene Termine, startet der Lauf am Ende selbst den nächsten
+# (workflow_dispatch geht auch mit GITHUB_TOKEN), rechtzeitig vor dem nächsten Termin. So hängt nichts am Stundenplan.
 on:
   push:
     branches: [main]
@@ -11,6 +13,7 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+  actions: write
 concurrency:
   group: instagram
   cancel-in-progress: false
@@ -29,6 +32,8 @@ jobs:
       - uses: actions/checkout@v5
         with:
           fetch-depth: 1
+      - name: Startzeit merken
+        run: echo "JOB_START=$(date +%s)" >> "$GITHUB_ENV"
       - name: Reels suchen (fällig oder in den nächsten 5 Stunden)
         id: due
         run: |
@@ -63,3 +68,15 @@ jobs:
           done < "$RUNNER_TEMP/due.txt"
           { echo "### Instagram-Warteschlange"; python3 pipeline/ig_queue.py list; } >> "$GITHUB_STEP_SUMMARY"
           exit $FAIL
+      - name: Nächsten Lauf vor dem nächsten Termin starten
+        if: ${{ !cancelled() }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git pull -q --rebase origin main || true
+          BUDGET=$(( 340 * 60 - ( $(date +%s) - JOB_START ) ))
+          S=$(python3 pipeline/ig_queue.py relay --lead 290 --budget "$BUDGET")
+          if [ "$S" = "none" ]; then echo "Keine weiteren freigegebenen Termine."; exit 0; fi
+          echo "Nächster Lauf in $(( S / 60 )) min."
+          sleep "$S"
+          gh workflow run instagram-queue.yml --ref main

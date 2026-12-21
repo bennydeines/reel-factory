@@ -1,0 +1,15 @@
+{
+  "slug": "2026-12-21-auto-bauen",
+  "status": "approved",
+  "publish_at": "2026-12-22T11:00:00Z",
+  "publish_at_local": "2026-12-22 12:00",
+  "video_url": "https://raw.githubusercontent.com/bennydeines/reel-factory-site/media-2026-12-21-auto-bauen/reel.mp4",
+  "share_to_feed": true,
+  "caption": "🔧 Du willst ein Auto bauen? Motor rein, Räder dran, fertig? Leider nein.\n\nProblem 1: Ein Verbrennungsmotor muss auch im Stand weiterlaufen. Hängt er starr an den Rädern, stirbt er ab, sobald das Auto steht.\n→ Kupplung: Sie trennt Motor und Getriebe.\n\nProblem 2: Richtig Kraft hat der Motor nur in einem begrenzten Drehzahlbereich.\n→ Getriebe: Es übersetzt so, dass der Motor in diesem Bereich bleibt, egal wie schnell du fährst.\n\nProblem 3: In der Kurve legt das äußere Rad einen längeren Weg zurück als das innere. Wären beide starr verbunden, würde ein Reifen radieren.\n→ Differenzial: Es lässt beide Räder unterschiedlich schnell drehen.\n\nZusammen ist das dein Antriebsstrang.\n\nBonus: Beim E-Auto fallen Kupplung und Schaltgetriebe meist weg, weil der Elektromotor schon aus dem Stand Kraft hat. Das Differenzial bleibt.\n\nKennst du jemanden, der gerade Führerschein macht? Schick's weiter 📩\nWas sollen wir als Nächstes bauen? 👇\n\nAnimation und Stimme KI-generiert.\n\n#autotechnik #antriebsstrang #führerschein #technikerklärt #autowissen",
+  "approved": {
+    "at": "2026-12-21T13:02:19Z",
+    "by": "owner",
+    "note": "Freigabe durch Besitzer im Chat am 21.12.2026: Batterie bleibt um 18:00, Auto bauen morgen als erstes Video"
+  },
+  "cover_url": "https://raw.githubusercontent.com/bennydeines/reel-factory-site/media-2026-12-21-auto-bauen/cover.jpg"
+}
