@@ -13,7 +13,7 @@ ROOT = os.path.abspath(os.environ.get("REEL_WORK") or os.getcwd())
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from assemble import chunk_caption, highlight  # noqa: E402
 
-LEAD_IN = 0.25
+LEAD_IN = 0.05   # voice almost at once: the first second decides whether people swipe away
 take = sys.argv[1]
 script_path = sys.argv[2] if len(sys.argv) > 2 else "script/script.json"
 al = json.load(open(os.path.join(ROOT, take + ".align.json"), encoding="utf-8"))

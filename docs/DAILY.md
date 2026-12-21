@@ -31,7 +31,7 @@ Fehlt das Repo: `bennydeines/reel-factory` mit add_repo (push) holen und nach `/
 1. `python3 pipeline/reel.py new <JJJJ-MM-TT>-<id>` (`--from <älteres Reel>`, wenn dessen Zeichnungen passen).
 2. **Fakten zuerst:** jede Zahl und Aussage mit mindestens einer seriösen Quelle (Hersteller, ADAC, TÜV, Fachpresse,
    Wikipedia mit Beleg) in `facts`. Unsicher → weglassen. Nichts übertreiben.
-3. **Skript** (`script/script.json`; Regeln für Reichweite: `content/learnings.md`, z. B. Format „Du willst X bauen?“, offene Schleife, Send-CTA): 6 Szenen, 60–75 Wörter (Ziel 28–32 s; siehe `content/learnings.md`), Hook in den ersten 2 s (Frage, Überraschung, „Dein
+3. **Skript** (`script/script.json`; Regeln für Reichweite: `content/learnings.md`, z. B. Format „Du willst X bauen?“, offene Schleife, Send-CTA): 6 Szenen, 60–75 Wörter (Ziel 28–32 s; seit 22.12. A/B-Test: ein Reel pro Tag 15–20 s / 35–45 Wörter, 3–4 Szenen; siehe `content/learnings.md`). Das erste Bild zeigt schon den stärksten Moment, nichts baut sich erst auf, Hook in den ersten 2 s (Frage, Überraschung, „Dein
    Auto …“), eine Idee, Alltagssprache, Du-Form, Ende mit „Folg uns für mehr Technik!“ und optischem Loop.
    `onscreen` (kurz, GROSS, *Akzent*), `labels`, `keywords`, `hold_after_speech` 2.3.
    `script/narration_tags.txt`: gleicher Text mit wenigen englischen Tags am Satzanfang

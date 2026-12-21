@@ -2,6 +2,21 @@
 
 Quelle: `content/instagram/insights.json` (täglich). Neue Einträge oben. Erst ab mehreren Reels belastbar.
 
+## 2026-12-21 abends: Warum jedes Reel bei ~150 Aufrufen stehen bleibt
+Muster laut Besitzer: ~140 Aufrufe in der ersten Stunde, danach fast nichts mehr. Konto: **1 Follower**, also ist jeder Aufruf
+der Test bei Nicht-Followern. Instagram zeigt ein neues Reel zuerst einer kleinen Testgruppe und verteilt es nur weiter,
+wenn diese lange zuschaut und es weiterschickt (Testgröße und Zeitfenster sind nicht offiziell, nur Erfahrungswerte).
+Unsere Testgruppe schaut im Schnitt 9–11 s von 37 s (26–29 %), Shares ~0, Likes ~2,7 % der Reichweite → Test nicht bestanden.
+
+Änderungen ab 22.12.:
+- **Bild 0 = stärkster Moment.** Kein leerer Bildschirm, der sich erst aufbaut. Ergebnis/Action zuerst, Erklärung danach.
+- **Stimme ab ~0,4 s** (LEAD_IN 0,25 → 0,05 s in assemble_single.py).
+- **A/B-Test Länge:** pro Tag ein Reel mit 15–20 s (eine Idee, eine Überraschung) und eines mit 28–32 s. Ziel: Ø Wiedergabe > 50 %.
+- **Themen als Neugier-Frage** statt Schulbuch („Was passiert, wenn …?“, „Warum …?“, Irrtum/Mythos, Geld/Fehler im Alltag)
+  statt „So funktioniert X“.
+- Profil (Name mit Stichwort, Bio, Bild) und Kontostatus → Empfehlungen prüfen (Besitzer, in der App).
+- Erste Stunde: Besitzer teilt das Reel in seiner Story / schickt es echten Bekannten, die das Thema mögen (keine gekauften Aufrufe).
+
 ## 2026-12-21 Reichweiten-Plan (Recherche + eigene Zahlen)
 Was Instagram laut Meta/Fachartikeln am stärksten gewichtet: **Wiedergabedauer**, **Likes** und **Sends (Weiterschicken per DM)**;
 Sends zählen besonders für die Reichweite bei Nicht-Followern. Unser Problem bisher: Ø ~10 s von 37 s.
