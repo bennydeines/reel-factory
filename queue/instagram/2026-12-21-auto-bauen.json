@@ -1,6 +1,6 @@
 {
   "slug": "2026-12-21-auto-bauen",
-  "status": "approved",
+  "status": "cancelled",
   "publish_at": "2026-12-22T11:00:00Z",
   "publish_at_local": "2026-12-22 12:00",
   "video_url": "https://raw.githubusercontent.com/bennydeines/reel-factory-site/media-2026-12-21-auto-bauen/reel.mp4",
@@ -11,5 +11,9 @@
     "by": "owner",
     "note": "Freigabe durch Besitzer im Chat am 21.12.2026: Batterie bleibt um 18:00, Auto bauen morgen als erstes Video"
   },
-  "cover_url": "https://raw.githubusercontent.com/bennydeines/reel-factory-site/media-2026-12-21-auto-bauen/cover.jpg"
+  "cover_url": "https://raw.githubusercontent.com/bennydeines/reel-factory-site/media-2026-12-21-auto-bauen/cover.jpg",
+  "cancelled": {
+    "at": "2026-12-21T22:17:00Z",
+    "note": "Besitzer im Chat: neu und cooler machen"
+  }
 }
