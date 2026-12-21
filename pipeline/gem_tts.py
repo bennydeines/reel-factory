@@ -93,11 +93,13 @@ def _weight(ch):
 BOUNDARY_COST = {".": 2.5, "!": 2.5, "?": 2.5, ":": 0.7, ";": 0.7, "–": 0.7, "—": 0.7, ",": 0.35}
 
 
-def align(text, wav):
+def align(text, wav, pins=()):
     """Character times from pauses: every punctuation mark is matched (in order) to the pause
     that fits its expected time best (dynamic programming), so pauses after a colon or a
     comma are not mistaken for sentence ends. Characters between two anchors are spread by
-    weight. Returns (alignment, sentence_spans)."""
+    weight. pins: ["Batterie.=10.2", ...] forces the punctuation mark that ends the snippet
+    onto the pause at that time (when the speaker was much slower or faster than average and
+    `reel.py scenecheck` shows words in the wrong scene). Returns (alignment, sentence_spans)."""
     total = duration(wav)
     sil = silences(wav, d=0.12)
     lead = sil[0][1] if sil and sil[0][0] < 0.05 else 0.0
@@ -113,6 +115,21 @@ def align(text, wav):
     W = cum[-1]
     exp = [lead + (tail - lead) * cum[b] / W for b, _ in bnds]
     n, m = len(bnds), len(pauses)
+    forced = {}                                   # boundary index -> pause index
+    for pin in pins:
+        snip, _, t = pin.rpartition("=")
+        t = float(t)
+        if text.count(snip) != 1:
+            sys.exit(f"pin {pin!r}: snippet must occur exactly once in the text")
+        c = text.index(snip) + len(snip)
+        k = next((k for k, (b, _) in enumerate(bnds) if b == c), None)
+        if k is None:
+            sys.exit(f"pin {pin!r}: snippet must end with a punctuation mark inside the text")
+        if not pauses:
+            sys.exit("pin: no pauses found")
+        forced[k] = min(range(m), key=lambda j: 0 if pauses[j][0] - 0.08 <= t <= pauses[j][1] + 0.08
+                        else min(abs(t - pauses[j][0]), abs(t - pauses[j][1])))
+    pinned = set(forced.values())
     INF = float("inf")
     dp = [[INF] * (m + 1) for _ in range(n + 1)]
     bk = [[None] * (m + 1) for _ in range(n + 1)]
@@ -122,16 +139,16 @@ def align(text, wav):
             c = dp[i][j]
             if c == INF:
                 continue
-            if i < n and j < m:                   # boundary i gets pause j
+            if i < n and j < m and forced.get(i, j) == j:   # boundary i gets pause j
                 a, b = pauses[j]
                 cost = c + 0.9 * abs((a + b) / 2 - exp[i]) - 0.8 * (b - a)
                 if cost < dp[i + 1][j + 1]:
                     dp[i + 1][j + 1], bk[i + 1][j + 1] = cost, (i, j, "m")
-            if i < n:                             # boundary without pause
+            if i < n and i not in forced:         # boundary without pause
                 cost = c + bnds[i][1]
                 if cost < dp[i + 1][j]:
                     dp[i + 1][j], bk[i + 1][j] = cost, (i, j, "b")
-            if j < m:                             # pause inside a phrase (breath, emphasis)
+            if j < m and j not in pinned:         # pause inside a phrase (breath, emphasis)
                 a, b = pauses[j]
                 cost = c + 3.0 * (b - a)
                 if cost < dp[i][j + 1]:
@@ -160,7 +177,8 @@ def align(text, wav):
         spans.append((st[i0], en[i1 - 1]))
     hit = sum(1 for k in match if bnds[k][1] >= 2.5)
     strong = sum(1 for b in bnds if b[1] >= 2.5)
-    print(f"align: {len(match)}/{n} punctuation marks matched to {m} pauses; sentence ends {hit}/{strong}")
+    print(f"align: {len(match)}/{n} punctuation marks matched to {m} pauses; sentence ends {hit}/{strong}"
+          + (f"; pinned {len(forced)}" if forced else ""))
     return {"characters": list(text), "character_start_times_seconds": st,
             "character_end_times_seconds": en}, spans
 
@@ -174,6 +192,7 @@ if __name__ == "__main__":
     ap.add_argument("--style", default="", help="leer = nur Text senden (empfohlen); \"default\" = DEFAULT_STYLE")
     ap.add_argument("--prefix", default="", help='kurze Regieanweisung direkt vor dem Text, z. B. "Say warmly:"')
     ap.add_argument("--align-only", action="store_true", help="keine Anfrage: vorhandenes OUT.raw.wav neu ausrichten")
+    ap.add_argument("--pin", action="append", default=[], help='"Textstück.=Sekunde": Satzzeichen auf die Pause dort festlegen')
     a = ap.parse_args()
     tagged = open(a.text_file, encoding="utf-8").read().strip()
     text = spoken(tagged)          # audio tags are sent, but not aligned or counted
@@ -185,8 +204,8 @@ if __name__ == "__main__":
                        input=pcm, check=True)
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", raw, "-ac", "1", "-ar", "48000",
                         "-af", "highpass=f=70,loudnorm=I=-16:TP=-1.5:LRA=11", a.out + ".wav"], check=True)
-    al, spans = align(text, raw)
-    json.dump({"text": text, "sent": tagged, "prefix": a.prefix, "voice": a.voice, "model": a.model,
+    al, spans = align(text, raw, a.pin)
+    json.dump({"text": text, "sent": tagged, "prefix": a.prefix, "voice": a.voice, "model": a.model, "pins": a.pin,
                "alignment": al, "sentence_spans": spans},
               open(a.out + ".align.json", "w", encoding="utf-8"), ensure_ascii=False)
     words = len(text.split())

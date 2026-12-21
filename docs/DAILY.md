@@ -39,7 +39,9 @@ Fehlt das Repo: `bennydeines/reel-factory` mit add_repo (push) holen und nach `/
 4. `reel.py voice` → Whisper-Abweichungen ansehen. Erlaubt: Zahl als Ziffer („30“/„dreißig“), Endungen
    („Folg“/„Folge“). Sonst eine zweite Aufnahme (`--take take2`); Gemini erlaubt nur ~10 Aufnahmen pro Tag und
    Modell, also höchstens 2 pro Reel. Klappt es nicht: `--model` aus `voice.model_fallback`.
-5. `reel.py timeline`, dann **eigene Animation** in `anim/scenes.js` (keine Platzhalter!): jede Szene zeigt, was
+5. `reel.py timeline`, dann `reel.py scenecheck` (Whisper hört jede Szene einzeln: steckt in jeder Szene genau ihr Text?
+   Wenn nicht: die passende Pause aus der Ausgabe nehmen, `reel.py voice WORK --align-only --pin "…Satzende.=Sekunde"`,
+   Timeline neu, wieder scenecheck). Danach **eigene Animation** in `anim/scenes.js` (keine Platzhalter!): jede Szene zeigt, was
    gesagt wird, mit Bewegung (Teile bewegen sich, Pfeile/Flüsse, Zahlen zählen hoch, Kamera-Zoom), Beschriftungen
    per `L.callout`, Titel per `L.title`. Zeichnungen aus früheren `content/*/scenes.js` wiederverwenden.
    `reel.py stills` → `stills/sheet.png` **ansehen** (Safe Zone, Überlappungen, leere Bilder, Lesbarkeit),

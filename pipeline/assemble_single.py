@@ -28,7 +28,7 @@ scenes = SCRIPT["scenes"]
 if "keywords" in SCRIPT:                      # language-specific highlight words
     def highlight(chunk, _kws=SCRIPT["keywords"]):
         for kw in _kws:
-            m = re.search(r"(?<![\w*])(" + re.escape(kw) + r")", chunk, re.IGNORECASE)
+            m = re.search(r"(?<![\w*])(" + re.escape(kw) + r"\w*)", chunk, re.IGNORECASE)   # whole word
             if m:
                 return chunk[:m.start()] + "*" + m.group(1) + "*" + chunk[m.end():]
         return chunk

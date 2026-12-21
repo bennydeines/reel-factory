@@ -10,6 +10,7 @@ gleiche Zeiten, gleiche Whisper-Werte wie das fertige Reel.
 | 2. Skript | von Hand: `script/script.json` + `script/narration_tags.txt` | Text ohne Tags muss den `vo` der Szenen entsprechen (wird geprüft) |
 | 3. Stimme | `reel.py voice WORK` | Gemini-Aufnahme `el/take.wav` + Zeitstempel, danach Whisper-Prüfung (WER, abweichende Wörter, DNSMOS) |
 | 4. Timeline | `reel.py timeline WORK` | `anim/timeline.json` (Szenen, Untertitel, Länge = Sprechende + `hold_after_speech`) |
+| 4b. Szenen-Check | `reel.py scenecheck WORK` | Whisper je Szene; bei Fehlern `voice --align-only --pin "Satzende.=Sekunde"` |
 | 5. Animation | von Hand: `anim/scenes.js`; `reel.py stills WORK` | 2 Bilder pro Szene + jeder Übergang, Übersicht `stills/sheet.png` (ansehen!) |
 | 6. Rendern | `reel.py render WORK` | `out/video_noaudio.mp4` (~1 min für 38 s) |
 | 7. Sound | von Hand: `sfx/make_sfx.py` (Bausteine aus `pipeline/sfx_lib.py`); `reel.py sfx WORK` | `sfx/sfx.wav`, `sfx/bed.wav` |

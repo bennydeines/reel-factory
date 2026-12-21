@@ -151,6 +151,17 @@ def cmd_voice(a):
     out = W(a.work, "el", a.take)
     cmd = ["python3", os.path.join(PIPE, "gem_tts.py"), "--text-file", p, "--out", out,
            "--voice", a.voice or v["voice_id"], "--model", a.model or v["model"]]
+    pin_file = out + ".pins.json"            # pins belong to one recording
+    pins = json.load(open(pin_file, encoding="utf-8")) if a.align_only and os.path.exists(pin_file) else []
+    for pin in a.pin or []:
+        snip = pin.rpartition("=")[0]
+        pins = [x for x in pins if x.rpartition("=")[0] != snip] + [pin]
+    if pins:
+        json.dump(pins, open(pin_file, "w", encoding="utf-8"), ensure_ascii=False)
+    elif os.path.exists(pin_file):
+        os.remove(pin_file)
+    for pin in pins:
+        cmd += ["--pin", pin]
     if a.align_only:
         cmd.append("--align-only")
     r = run(cmd, check=False)
@@ -166,6 +177,49 @@ def cmd_voice(a):
 def cmd_timeline(a):
     run(["python3", os.path.join(PIPE, "assemble_single.py"), f"el/{a.take}", "script/script.json"],
         cwd=os.path.abspath(a.work))
+
+
+def cmd_scenecheck(a):
+    """Whisper every scene's slice of the take: does each scene hold exactly its own sentences?"""
+    sys.path.insert(0, PIPE)
+    import difflib
+    import sherpa_onnx
+    from check_voice import fetch_models, load16k, words, TAG
+    tl = json.load(open(W(a.work, "anim/timeline.json"), encoding="utf-8"))
+    sc = json.load(open(W(a.work, "script/script.json"), encoding="utf-8"))["scenes"]
+    lead = 0.25
+    af = W(a.work, "anim/audio.json")
+    if os.path.exists(af):
+        lead = float(json.load(open(af, encoding="utf-8"))[0].get("at", lead))
+    wd, _ = fetch_models()
+    rec = sherpa_onnx.OfflineRecognizer.from_whisper(
+        encoder=os.path.join(wd, "turbo-encoder.int8.onnx"), decoder=os.path.join(wd, "turbo-decoder.int8.onnx"),
+        tokens=os.path.join(wd, "turbo-tokens.txt"), language="de", task="transcribe", num_threads=4)
+    x = load16k(W(a.work, "el", a.take + ".wav"))
+    bad = 0
+    for s_, ref in zip(tl["scenes"], sc):
+        i0 = max(0, int((s_["start"] - lead) * 16000))
+        i1 = min(len(x), int((s_["end"] - lead) * 16000))
+        st = rec.create_stream()
+        st.accept_waveform(16000, x[i0:i1])
+        rec.decode_stream(st)
+        hyp = st.result.text.strip()
+        r, h = words(TAG.sub("", ref["vo"])), words(hyp)
+        sm = difflib.SequenceMatcher(a=r, b=h, autojunk=False)
+        errs = sum(max(i2 - i1_, j2 - j1) for op, i1_, i2, j1, j2 in sm.get_opcodes() if op != "equal")
+        wer = errs / max(1, len(r))
+        ok = wer <= 0.25
+        bad += not ok
+        print(f"{s_['id']} {s_['start']:6.2f}-{s_['end']:6.2f}  WER {wer:.2f}  {'ok' if ok else 'CHECK'}")
+        print(f"     script: {TAG.sub('', ref['vo'])}\n     heard:  {hyp}")
+    if bad:
+        print(f"\n{bad} scene(s) do not hold their own sentences. Pauses in the take (s):")
+        from gem_tts import silences
+        print("  " + "  ".join(f"{p0:.2f}-{p1:.2f}" for p0, p1 in silences(W(a.work, "el", a.take + ".raw.wav"), d=0.12)))
+        print('Fix: reel.py voice WORK --align-only --pin "<last words of the sentence>.=<time inside the right pause>"')
+        print("     then reel.py timeline WORK and scenecheck again.")
+        sys.exit(1)
+    print("scenecheck OK")
 
 
 def cmd_stills(a):
@@ -286,7 +340,10 @@ def main():
                                                                    help="start from content/<slug>/scenes.js")
     p.add_argument("--force", action="store_true"); p.set_defaults(f=cmd_new)
     p = sub.add_parser("voice"); p.add_argument("work"); p.add_argument("--voice"); p.add_argument("--model")
-    p.add_argument("--take", default="take"); p.add_argument("--align-only", action="store_true"); p.set_defaults(f=cmd_voice)
+    p.add_argument("--take", default="take"); p.add_argument("--align-only", action="store_true")
+    p.add_argument("--pin", action="append", help='"Textstück.=Sekunde" (nur mit --align-only sinnvoll)'); p.set_defaults(f=cmd_voice)
+    p = sub.add_parser("scenecheck"); p.add_argument("work"); p.add_argument("--take", default="take")
+    p.set_defaults(f=cmd_scenecheck)
     p = sub.add_parser("timeline"); p.add_argument("work"); p.add_argument("--take", default="take"); p.set_defaults(f=cmd_timeline)
     p = sub.add_parser("stills"); p.add_argument("work"); p.add_argument("--times"); p.set_defaults(f=cmd_stills)
     for name, fn in (("render", cmd_render), ("sfx", cmd_sfx), ("verify", cmd_verify), ("save", cmd_save)):
