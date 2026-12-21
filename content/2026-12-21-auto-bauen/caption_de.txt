@@ -1,0 +1,21 @@
+🔧 Du willst ein Auto bauen? Motor rein, Räder dran, fertig? Leider nein.
+
+Problem 1: Ein Verbrennungsmotor muss auch im Stand weiterlaufen. Hängt er starr an den Rädern, stirbt er ab, sobald das Auto steht.
+→ Kupplung: Sie trennt Motor und Getriebe.
+
+Problem 2: Richtig Kraft hat der Motor nur in einem begrenzten Drehzahlbereich.
+→ Getriebe: Es übersetzt so, dass der Motor in diesem Bereich bleibt, egal wie schnell du fährst.
+
+Problem 3: In der Kurve legt das äußere Rad einen längeren Weg zurück als das innere. Wären beide starr verbunden, würde ein Reifen radieren.
+→ Differenzial: Es lässt beide Räder unterschiedlich schnell drehen.
+
+Zusammen ist das dein Antriebsstrang.
+
+Bonus: Beim E-Auto fallen Kupplung und Schaltgetriebe meist weg, weil der Elektromotor schon aus dem Stand Kraft hat. Das Differenzial bleibt.
+
+Kennst du jemanden, der gerade Führerschein macht? Schick's weiter 📩
+Was sollen wir als Nächstes bauen? 👇
+
+Animation und Stimme KI-generiert.
+
+#autotechnik #antriebsstrang #führerschein #technikerklärt #autowissen

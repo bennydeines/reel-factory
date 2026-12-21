@@ -1,0 +1,180 @@
+{
+  "fps": 30,
+  "scenes": [
+    {
+      "id": "S1",
+      "start": 0.0,
+      "end": 5.429
+    },
+    {
+      "id": "S2",
+      "start": 5.429,
+      "end": 11.145
+    },
+    {
+      "id": "S3",
+      "start": 11.145,
+      "end": 16.636
+    },
+    {
+      "id": "S4",
+      "start": 16.636,
+      "end": 22.782
+    },
+    {
+      "id": "S5",
+      "start": 22.782,
+      "end": 25.825
+    },
+    {
+      "id": "S6",
+      "start": 25.825,
+      "end": 31.98
+    }
+  ],
+  "total": 31.98,
+  "captions": [
+    {
+      "start": 0.579,
+      "end": 2.351,
+      "text": "Du willst ein *Auto* bauen?"
+    },
+    {
+      "start": 2.351,
+      "end": 3.91,
+      "text": "Easy: *Motor* rein,"
+    },
+    {
+      "start": 3.91,
+      "end": 5.686,
+      "text": "*Räder* dran, fertig."
+    },
+    {
+      "start": 5.686,
+      "end": 5.936,
+      "text": "*Falsch*."
+    },
+    {
+      "start": 5.936,
+      "end": 7.831,
+      "text": "Der *Motor* muss auch laufen,"
+    },
+    {
+      "start": 7.831,
+      "end": 9.421,
+      "text": "wenn das *Auto* steht."
+    },
+    {
+      "start": 9.421,
+      "end": 11.352,
+      "text": "Also brauchst du eine *Kupplung*."
+    },
+    {
+      "start": 11.352,
+      "end": 12.049,
+      "text": "Und er hat nur"
+    },
+    {
+      "start": 12.049,
+      "end": 14.913,
+      "text": "in einem engen *Drehzahlbereich* richtig Kraft."
+    },
+    {
+      "start": 14.913,
+      "end": 16.921,
+      "text": "Also brauchst du ein *Getriebe*."
+    },
+    {
+      "start": 16.921,
+      "end": 18.135,
+      "text": "In der *Kurve* fährt"
+    },
+    {
+      "start": 18.135,
+      "end": 20.842,
+      "text": "das *äußere* Rad einen längeren Weg."
+    },
+    {
+      "start": 20.842,
+      "end": 22.337,
+      "text": "Also brauchst du ein *Differenzial*."
+    },
+    {
+      "start": 23.228,
+      "end": 25.467,
+      "text": "Glückwunsch: Das ist dein *Antriebsstrang*."
+    },
+    {
+      "start": 26.183,
+      "end": 27.072,
+      "text": "Schick das jemandem,"
+    },
+    {
+      "start": 27.072,
+      "end": 28.422,
+      "text": "der gerade *Führerschein* macht."
+    },
+    {
+      "start": 28.422,
+      "end": 30.28,
+      "text": "Und folg uns für mehr *Technik*!"
+    }
+  ],
+  "onscreen": {
+    "S1": "DU WILLST EIN *AUTO* BAUEN?",
+    "S2": "*PROBLEM 1:* STILLSTAND",
+    "S3": "*PROBLEM 2:* DREHZAHL",
+    "S4": "*PROBLEM 3:* DIE KURVE",
+    "S5": "= *ANTRIEBSSTRANG*",
+    "S6": "SCHICK DAS *WEITER*"
+  },
+  "labels": {
+    "S1": [
+      "Motor",
+      "Räder",
+      "FERTIG?"
+    ],
+    "S2": [
+      "Auto steht",
+      "Motor aus",
+      "Kupplung",
+      "Motor dreht",
+      "Räder stehen"
+    ],
+    "S3": [
+      "Drehzahl",
+      "Kraft",
+      "Getriebe",
+      "1. Gang",
+      "5. Gang"
+    ],
+    "S4": [
+      "außen: länger",
+      "innen: kürzer",
+      "Reifen radiert",
+      "Differenzial"
+    ],
+    "S5": [
+      "Motor",
+      "Kupplung",
+      "Getriebe",
+      "Kardanwelle",
+      "Differenzial"
+    ],
+    "S6": [
+      "Führerschein?"
+    ]
+  },
+  "ui": {
+    "follow": "+  FOLGEN",
+    "cta": "Folge für mehr *Technik*",
+    "list": [
+      "Motor",
+      "Räder",
+      "Kupplung",
+      "Getriebe",
+      "Differenzial"
+    ],
+    "list_title": "BAULISTE"
+  }
+}

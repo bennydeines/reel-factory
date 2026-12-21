@@ -43,5 +43,16 @@
     "posted": null,
     "length_s": 35.8,
     "trend": "Platz 3 im Trend-Radar: Saison (Dezember), Wikipedia ~60 Aufrufe/Tag, Auto-Schwerpunkt; Batterie = häufigste Pannenursache"
+  },
+  {
+    "date": "2026-12-21",
+    "slug": "auto-bauen",
+    "topic": "Du willst ein Auto bauen? (Antriebsstrang in 3 Problemen)",
+    "lang": "de",
+    "voice": "gemini/Sadaltager (Audio-Tags, Normaltempo)",
+    "status": "wartet auf Freigabe (Alternative zum 18-Uhr-Slot)",
+    "posted": null,
+    "length_s": 32.0,
+    "trend": "Format-Test 'Du willst X bauen?' (Problem -> Lösung -> nächstes Problem, Bauliste mit offenen Plätzen); Send-CTA Führerschein"
   }
 ]

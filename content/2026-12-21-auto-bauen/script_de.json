@@ -1,0 +1,153 @@
+{
+  "topic": "Du willst ein Auto bauen? (Antriebsstrang in 3 Problemen)",
+  "voice": {
+    "provider": "gemini",
+    "voice_id": "Sadaltager",
+    "model": "gemini-3.1-flash-tts-preview"
+  },
+  "hold_after_speech": 2.3,
+  "scenes": [
+    {
+      "id": "S1",
+      "vo": "Du willst ein Auto bauen? Easy: Motor rein, Räder dran, fertig."
+    },
+    {
+      "id": "S2",
+      "vo": "Falsch. Der Motor muss auch laufen, wenn das Auto steht. Also brauchst du eine Kupplung."
+    },
+    {
+      "id": "S3",
+      "vo": "Und er hat nur in einem engen Drehzahlbereich richtig Kraft. Also brauchst du ein Getriebe."
+    },
+    {
+      "id": "S4",
+      "vo": "In der Kurve fährt das äußere Rad einen längeren Weg. Also brauchst du ein Differenzial."
+    },
+    {
+      "id": "S5",
+      "vo": "Glückwunsch: Das ist dein Antriebsstrang."
+    },
+    {
+      "id": "S6",
+      "vo": "Schick das jemandem, der gerade Führerschein macht. Und folg uns für mehr Technik!"
+    }
+  ],
+  "onscreen": {
+    "S1": "DU WILLST EIN *AUTO* BAUEN?",
+    "S2": "*PROBLEM 1:* STILLSTAND",
+    "S3": "*PROBLEM 2:* DREHZAHL",
+    "S4": "*PROBLEM 3:* DIE KURVE",
+    "S5": "= *ANTRIEBSSTRANG*",
+    "S6": "SCHICK DAS *WEITER*"
+  },
+  "labels": {
+    "S1": [
+      "Motor",
+      "Räder",
+      "FERTIG?"
+    ],
+    "S2": [
+      "Auto steht",
+      "Motor aus",
+      "Kupplung",
+      "Motor dreht",
+      "Räder stehen"
+    ],
+    "S3": [
+      "Drehzahl",
+      "Kraft",
+      "Getriebe",
+      "1. Gang",
+      "5. Gang"
+    ],
+    "S4": [
+      "außen: länger",
+      "innen: kürzer",
+      "Reifen radiert",
+      "Differenzial"
+    ],
+    "S5": [
+      "Motor",
+      "Kupplung",
+      "Getriebe",
+      "Kardanwelle",
+      "Differenzial"
+    ],
+    "S6": [
+      "Führerschein?"
+    ]
+  },
+  "ui": {
+    "follow": "+  FOLGEN",
+    "cta": "Folge für mehr *Technik*",
+    "list": [
+      "Motor",
+      "Räder",
+      "Kupplung",
+      "Getriebe",
+      "Differenzial"
+    ],
+    "list_title": "BAULISTE"
+  },
+  "keywords": [
+    "Auto",
+    "Motor",
+    "Räder",
+    "Falsch",
+    "Kupplung",
+    "Drehzahlbereich",
+    "Kraft",
+    "Getriebe",
+    "Kurve",
+    "äußere",
+    "Differenzial",
+    "Antriebsstrang",
+    "Führerschein",
+    "Technik"
+  ],
+  "caption": "",
+  "hashtags": [
+    "#autotechnik",
+    "#antriebsstrang",
+    "#führerschein",
+    "#technikerklärt",
+    "#autowissen"
+  ],
+  "facts": [
+    {
+      "claim": "Ein Verbrennungsmotor braucht eine Mindestdrehzahl (Leerlauf); die Kupplung trennt Motor und Getriebe, damit das Auto stehen und schalten kann, ohne dass der Motor abstirbt",
+      "sources": [
+        "https://www.autobild.de/artikel/kupplung-wechseln-kosten-funktion-und-schaeden-8562101.html",
+        "https://www.mobile.de/magazin/artikel/richtig-anfahren-mit-benziner-und-diesel-so-geht-s--6278",
+        "https://autorevue.at/glossar/begriff-kupplung"
+      ]
+    },
+    {
+      "claim": "Verbrennungsmotoren liefern nur in einem begrenzten Drehzahlbereich nutzbares Drehmoment/Leistung; das Getriebe passt die Übersetzung an",
+      "sources": [
+        "https://kfz-dietrich.com/blog/getriebe-uebersetzung-arten-vergleich-werkstatt/",
+        "https://www.auto-motor-und-sport.de/tech-zukunft/antriebstechnik-das-schaltgetriebe-im-pkw/"
+      ]
+    },
+    {
+      "claim": "In der Kurve legt das kurvenäußere Rad einen längeren Weg zurück; das Differenzial gleicht die Drehzahlen aus, sonst radiert ein Reifen",
+      "sources": [
+        "https://www.volkswagen.at/modelle/technologie/differential",
+        "https://www.autobild.de/artikel/differenzial-14627193.html"
+      ]
+    },
+    {
+      "claim": "Elektroautos haben meist nur eine feste Übersetzung und keine Kupplung zum Anfahren; ein Differenzial haben sie trotzdem",
+      "sources": [
+        "https://carvago.com/de/artikel/sonstiges/hat-ein-elektroauto-ein-getriebe"
+      ]
+    }
+  ],
+  "trend": {
+    "why_this_topic": "Format-Test: 'Du willst X bauen?' (Problem -> Lösung -> nächstes Problem); Ziel: mehr Wiedergabedauer und Sends; Führerschein-Zielgruppe zum Weiterschicken",
+    "signals": [
+      "format: build-it problem chain",
+      "sends CTA"
+    ]
+  }
+}

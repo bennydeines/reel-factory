@@ -2,6 +2,20 @@
 
 Quelle: `content/instagram/insights.json` (täglich). Neue Einträge oben. Erst ab mehreren Reels belastbar.
 
+## 2026-12-21 Reichweiten-Plan (Recherche + eigene Zahlen)
+Was Instagram laut Meta/Fachartikeln am stärksten gewichtet: **Wiedergabedauer**, **Likes** und **Sends (Weiterschicken per DM)**;
+Sends zählen besonders für die Reichweite bei Nicht-Followern. Unser Problem bisher: Ø ~10 s von 37 s.
+
+Regeln ab jetzt:
+- **Hook in 1–2 s, visuell + gesprochen**, keine Einleitung. Bewegung ab Frame 1.
+- **Offene Schleife**: früh etwas Unvollständiges zeigen (z. B. Bauliste mit „???“, „Problem 1/3“), das erst am Ende aufgelöst wird.
+- **Format „Du willst X bauen?“** (Problem → „also brauchst du …“ → nächstes Problem) als Serie testen;
+  Test 1: `2026-12-21-auto-bauen` (32 s). Weitere Ideen: Bremse, Motor, Turbo, Lenkung, Ampel, Flugzeug.
+- **Send-CTA mit Zielperson** („Schick das jemandem, der gerade Führerschein macht“) statt nur „Folg uns“.
+- 28–32 s, Ende als Loop zum Anfang. Kein Dauerton im Musikbett (klang wie Brummen; seit 21.12. entfernt).
+- Messen: Ø Wiedergabedauer, Sends, Reichweite Nicht-Follower – Format-Test gegen die Erklär-Reels vergleichen.
+Quellen: buffer.com/resources/instagram-algorithms, later.com/blog/instagram-reels-algorithm, metricool.com/viral-video-hooks
+
 ## 2026-12-20 (erste Zahlen, noch wenig Daten)
 | Reel | Länge | Aufrufe | Reichweite | Ø Wiedergabe | Likes | Teilen | Speichern |
 |---|---|---|---|---|---|---|---|
