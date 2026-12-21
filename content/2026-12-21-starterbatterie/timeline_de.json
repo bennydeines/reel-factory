@@ -1,0 +1,143 @@
+{
+  "fps": 30,
+  "scenes": [
+    {
+      "id": "S1",
+      "start": 0.0,
+      "end": 7.216
+    },
+    {
+      "id": "S2",
+      "start": 7.216,
+      "end": 12.206
+    },
+    {
+      "id": "S3",
+      "start": 12.206,
+      "end": 17.168
+    },
+    {
+      "id": "S4",
+      "start": 17.168,
+      "end": 24.292
+    },
+    {
+      "id": "S5",
+      "start": 24.292,
+      "end": 27.354
+    },
+    {
+      "id": "S6",
+      "start": 27.354,
+      "end": 35.75
+    }
+  ],
+  "total": 35.75,
+  "captions": [
+    {
+      "start": 0.536,
+      "end": 4.851,
+      "text": "Fast jede zweite *Panne*: die Batterie!"
+    },
+    {
+      "start": 4.851,
+      "end": 7.435,
+      "text": "Und warum ausgerechnet im *Winter*?"
+    },
+    {
+      "start": 7.435,
+      "end": 10.627,
+      "text": "Kälte bremst die Chemie in der *Batterie*."
+    },
+    {
+      "start": 10.627,
+      "end": 12.483,
+      "text": "Sie liefert weniger *Strom*."
+    },
+    {
+      "start": 12.483,
+      "end": 14.597,
+      "text": "Gleichzeitig wird das *Motoröl* zäh,"
+    },
+    {
+      "start": 14.597,
+      "end": 16.782,
+      "text": "und der *Anlasser* braucht mehr Kraft."
+    },
+    {
+      "start": 17.555,
+      "end": 19.048,
+      "text": "Und jetzt kommt's:"
+    },
+    {
+      "start": 19.048,
+      "end": 21.824,
+      "text": "Der Schaden beginnt oft im *Sommer*."
+    },
+    {
+      "start": 21.824,
+      "end": 24.457,
+      "text": "Hitze lässt *Batterien* schneller altern."
+    },
+    {
+      "start": 24.457,
+      "end": 26.985,
+      "text": "Dazu *Kurzstrecken*: Da wird sie kaum nachgeladen."
+    },
+    {
+      "start": 27.723,
+      "end": 30.529,
+      "text": "Zeigt sie unter zwölf Komma vier *Volt*,"
+    },
+    {
+      "start": 30.529,
+      "end": 31.335,
+      "text": "lass sie testen."
+    },
+    {
+      "start": 32.074,
+      "end": 34.053,
+      "text": "Folg uns für mehr *Technik*!"
+    }
+  ],
+  "onscreen": {
+    "S1": "FAST JEDE *2.* PANNE",
+    "S2": "KÄLTE *BREMST* DIE CHEMIE",
+    "S3": "ÖL WIRD *ZÄH*",
+    "S4": "DER *SOMMER* IST SCHULD",
+    "S5": "*KURZSTRECKE* = KAUM LADUNG",
+    "S6": "*12,4 VOLT* CHECKEN"
+  },
+  "labels": {
+    "S1": [
+      "45 % der ADAC-Pannenhilfen 2025"
+    ],
+    "S2": [
+      "Bleiplatten",
+      "Säure",
+      "Strom"
+    ],
+    "S3": [
+      "Motoröl",
+      "Anlasser",
+      "mehr Strom nötig"
+    ],
+    "S4": [
+      "Hitze",
+      "Alterung"
+    ],
+    "S5": [
+      "Lichtmaschine",
+      "Ladung"
+    ],
+    "S6": [
+      "Ruhespannung",
+      "OK",
+      "testen"
+    ]
+  },
+  "ui": {
+    "follow": "+  FOLGEN",
+    "cta": "Folge für mehr *Technik*"
+  }
+}

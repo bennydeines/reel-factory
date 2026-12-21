@@ -1,0 +1,140 @@
+{
+  "topic": "Warum streikt die Autobatterie im Winter?",
+  "voice": {
+    "provider": "gemini",
+    "voice_id": "Sadaltager",
+    "model": "gemini-3.1-flash-tts-preview"
+  },
+  "hold_after_speech": 2.3,
+  "scenes": [
+    {
+      "id": "S1",
+      "vo": "Fast jede zweite Panne: die Batterie! Und warum ausgerechnet im Winter?"
+    },
+    {
+      "id": "S2",
+      "vo": "Kälte bremst die Chemie in der Batterie. Sie liefert weniger Strom."
+    },
+    {
+      "id": "S3",
+      "vo": "Gleichzeitig wird das Motoröl zäh, und der Anlasser braucht mehr Kraft."
+    },
+    {
+      "id": "S4",
+      "vo": "Und jetzt kommt's: Der Schaden beginnt oft im Sommer. Hitze lässt Batterien schneller altern."
+    },
+    {
+      "id": "S5",
+      "vo": "Dazu Kurzstrecken: Da wird sie kaum nachgeladen."
+    },
+    {
+      "id": "S6",
+      "vo": "Zeigt sie unter zwölf Komma vier Volt, lass sie testen. Folg uns für mehr Technik!"
+    }
+  ],
+  "onscreen": {
+    "S1": "FAST JEDE *2.* PANNE",
+    "S2": "KÄLTE *BREMST* DIE CHEMIE",
+    "S3": "ÖL WIRD *ZÄH*",
+    "S4": "DER *SOMMER* IST SCHULD",
+    "S5": "*KURZSTRECKE* = KAUM LADUNG",
+    "S6": "*12,4 VOLT* CHECKEN"
+  },
+  "labels": {
+    "S1": [
+      "45 % der ADAC-Pannenhilfen 2025"
+    ],
+    "S2": [
+      "Bleiplatten",
+      "Säure",
+      "Strom"
+    ],
+    "S3": [
+      "Motoröl",
+      "Anlasser",
+      "mehr Strom nötig"
+    ],
+    "S4": [
+      "Hitze",
+      "Alterung"
+    ],
+    "S5": [
+      "Lichtmaschine",
+      "Ladung"
+    ],
+    "S6": [
+      "Ruhespannung",
+      "OK",
+      "testen"
+    ]
+  },
+  "ui": {
+    "follow": "+  FOLGEN",
+    "cta": "Folge für mehr *Technik*"
+  },
+  "keywords": [
+    "Panne",
+    "Batterie",
+    "Winter",
+    "Kälte",
+    "Chemie",
+    "Strom",
+    "Motoröl",
+    "Anlasser",
+    "Sommer",
+    "Hitze",
+    "Kurzstrecken",
+    "Volt",
+    "Technik"
+  ],
+  "caption": "",
+  "hashtags": [
+    "#autobatterie",
+    "#winter",
+    "#autotechnik",
+    "#technikerklärt",
+    "#autowissen"
+  ],
+  "facts": [
+    {
+      "claim": "Starterbatterie war 2025 häufigste Pannenursache: 45,4 % aller Einsätze der ADAC Straßenwacht",
+      "sources": [
+        "https://www.auto-motor-und-sport.de/verkehr/adac-pannenstatistik-2026-immer-mehr-elektroauto-pannen-wegen-batterieproblemen/",
+        "https://www.adac.de/der-adac/verein/aktuelles/pannenhilfe-winter/"
+      ]
+    },
+    {
+      "claim": "Je kälter, desto langsamer die chemischen Reaktionen, desto geringer die Kapazität; gleichzeitig zähes Motoröl, Start braucht mehr Kraft",
+      "sources": [
+        "https://www.chemie.de/lexikon/Fahrzeugbatterie.html",
+        "https://www.tcs.ch/de/der-tcs/sektionen/bern/news/mobilitaetswissen-dezember.php"
+      ]
+    },
+    {
+      "claim": "Hitze lässt Batterien schneller altern (Selbstentladung); der Ausfall beginnt oft im Sommer und zeigt sich im Winter",
+      "sources": [
+        "https://de.motor1.com/news/302032/wenn-der-batterie-der-kaltetod-droht/",
+        "https://web.de/magazine/auto/mobil-winter-autobatterie-kaelte-regelmaessig-ueberpruefen-32657504"
+      ]
+    },
+    {
+      "claim": "Kurzstrecken: Batterie wird nicht ausreichend geladen, Defekt kommt früher",
+      "sources": [
+        "https://www.adac.de/rund-ums-fahrzeug/reparatur-pflege-wartung/wartung-inspektion/autobatterie-testen/"
+      ]
+    },
+    {
+      "claim": "Ruhespannung unter 12,4 V: bei Frost droht schneller Ausfall",
+      "sources": [
+        "https://www.autobild.de/artikel/autobatterie-testen-28465187.html"
+      ]
+    }
+  ],
+  "trend": {
+    "why_this_topic": "Platz 3 im Trend-Radar: Saison (Dezember), Wikipedia ~60 Aufrufe/Tag, Auto-Schwerpunkt; Batterie = häufigste Pannenursache",
+    "signals": [
+      "season",
+      "wikipedia 60/day"
+    ]
+  }
+}
