@@ -14,8 +14,10 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+# eigene Sperre: Die Warteschlange (Gruppe "instagram") wartet oft stundenlang auf einen Termin. In derselben Gruppe
+# würde die Prüfung so lange hängen, und GitHub bricht wartende Läufe ab, sobald ein neuerer dazukommt.
 concurrency:
-  group: instagram
+  group: instagram-reel
   cancel-in-progress: false
 jobs:
   instagram:
