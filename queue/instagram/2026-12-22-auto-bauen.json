@@ -1,0 +1,15 @@
+{
+  "slug": "2026-12-22-auto-bauen",
+  "status": "approved",
+  "publish_at": "2026-12-22T11:00:00Z",
+  "publish_at_local": "2026-12-22 12:00",
+  "video_url": "https://raw.githubusercontent.com/bennydeines/reel-factory-site/media-2026-12-22-auto-bauen/reel.mp4",
+  "share_to_feed": true,
+  "caption": "🔧 Du willst ein Auto bauen? Motor rein, Räder dran, fertig? Leider nein.\n\nProblem 1: Ein Verbrennungsmotor muss auch im Stand weiterlaufen. Hängt er starr an den Rädern, stirbt er ab, sobald das Auto steht.\n→ Kupplung: Sie trennt Motor und Getriebe.\n\nProblem 2: Richtig Kraft hat der Motor nur in einem begrenzten Drehzahlbereich.\n→ Getriebe: Es passt die Übersetzung an, damit der Motor in diesem Bereich bleibt.\n\nProblem 3: In der Kurve legt das äußere Rad einen längeren Weg zurück als das innere. Beispiel: 90-Grad-Kurve, 5,5 m Radius, 1,5 m Spurweite → 9,8 m außen, 7,5 m innen.\n→ Differenzial: Es lässt beide Räder unterschiedlich schnell drehen.\n\nJetzt fährt es. Nur: Wie hältst du es wieder an? 😅\nTeil 2: Bremsen. Folg uns, dann verpasst du ihn nicht.\n\nKennst du jemanden, der gerade Führerschein macht? Schick's weiter 📩\n\nAnimation und Stimme KI-generiert.\n\n#autotechnik #antriebsstrang #führerschein #technikerklärt #autowissen",
+  "approved": {
+    "at": "2026-12-21T23:14:04Z",
+    "by": "owner (standing approval)",
+    "note": "Dauerfreigabe des Besitzers vom 21.12.2026"
+  },
+  "cover_url": "https://raw.githubusercontent.com/bennydeines/reel-factory-site/media-2026-12-22-auto-bauen/cover.jpg"
+}
