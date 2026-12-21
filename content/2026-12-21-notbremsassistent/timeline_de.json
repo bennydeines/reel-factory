@@ -1,0 +1,156 @@
+{
+  "fps": 30,
+  "scenes": [
+    {
+      "id": "S1",
+      "start": 0.0,
+      "end": 4.239
+    },
+    {
+      "id": "S2",
+      "start": 4.239,
+      "end": 8.573
+    },
+    {
+      "id": "S3",
+      "start": 8.573,
+      "end": 11.711
+    },
+    {
+      "id": "S4",
+      "start": 11.711,
+      "end": 18.001
+    },
+    {
+      "id": "S5",
+      "start": 18.001,
+      "end": 24.813
+    },
+    {
+      "id": "S6",
+      "start": 24.813,
+      "end": 33.23
+    }
+  ],
+  "total": 33.23,
+  "captions": [
+    {
+      "start": 0.514,
+      "end": 3.207,
+      "text": "Dein Auto *bremst* schneller als du."
+    },
+    {
+      "start": 3.207,
+      "end": 4.418,
+      "text": "Wie geht das?"
+    },
+    {
+      "start": 4.418,
+      "end": 6.411,
+      "text": "Meist messen *Radar* und Kamera"
+    },
+    {
+      "start": 6.411,
+      "end": 8.741,
+      "text": "ständig den Abstand nach vorn."
+    },
+    {
+      "start": 8.741,
+      "end": 10.153,
+      "text": "Ein *Computer* rechnet:"
+    },
+    {
+      "start": 10.153,
+      "end": 12.047,
+      "text": "Wann würde es *knallen*?"
+    },
+    {
+      "start": 12.047,
+      "end": 12.959,
+      "text": "Wird es eng,"
+    },
+    {
+      "start": 12.959,
+      "end": 14.162,
+      "text": "*warnt* er dich."
+    },
+    {
+      "start": 14.162,
+      "end": 15.274,
+      "text": "Reagierst du nicht,"
+    },
+    {
+      "start": 15.274,
+      "end": 18.199,
+      "text": "*bremst* er selbst – erst leicht, dann voll."
+    },
+    {
+      "start": 18.199,
+      "end": 21.538,
+      "text": "Denn du brauchst rund eine *Sekunde* zum Reagieren."
+    },
+    {
+      "start": 21.538,
+      "end": 25.09,
+      "text": "Bei Tempo fünfzig sind das *vierzehn Meter*."
+    },
+    {
+      "start": 25.09,
+      "end": 26.797,
+      "text": "Seit Juli muss er bei Neuwagen"
+    },
+    {
+      "start": 26.797,
+      "end": 29.552,
+      "text": "auch *Fußgänger* und Radfahrer erkennen."
+    },
+    {
+      "start": 29.552,
+      "end": 31.534,
+      "text": "Folg uns für mehr *Technik*!"
+    }
+  ],
+  "onscreen": {
+    "S1": "BREMST *SCHNELLER* ALS DU",
+    "S2": "*RADAR* + *KAMERA*",
+    "S3": "WANN *KNALLT'S*?",
+    "S4": "WARNEN → *BREMSEN*",
+    "S5": "1 SEKUNDE = *14 METER*",
+    "S6": "SEIT JULI *PFLICHT*"
+  },
+  "labels": {
+    "S1": [
+      "Notbremsung"
+    ],
+    "S2": [
+      "Radar",
+      "Kamera",
+      "Abstand",
+      "Tempo"
+    ],
+    "S3": [
+      "Zeit bis zum Aufprall",
+      "s"
+    ],
+    "S4": [
+      "Warnung",
+      "Teilbremsung",
+      "Vollbremsung"
+    ],
+    "S5": [
+      "Reaktionsweg",
+      "50 km/h",
+      "Bremsweg"
+    ],
+    "S6": [
+      "Fußgänger",
+      "Radfahrer",
+      "Neuwagen ab 7.7.2026"
+    ]
+  },
+  "ui": {
+    "follow": "+  FOLGEN",
+    "cta": "Folge für mehr *Technik*",
+    "slowmo": "ZEITLUPE"
+  }
+}

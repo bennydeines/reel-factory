@@ -5,7 +5,7 @@
     "topic": "Wie funktioniert ein Turbolader?",
     "lang": "de",
     "voice": "gemini/Sadaltager",
-    "status": "rendered, wartet auf Freigabe",
+    "status": "auf Instagram veröffentlicht (laut Statistik vom 20.12.)",
     "posted": null
   },
   {
@@ -19,5 +19,16 @@
       "instagram": "manuell (Nutzer), 2026-12-20"
     },
     "instagram_api_check": "Container FINISHED, nicht über die API veröffentlicht"
+  },
+  {
+    "date": "2026-12-21",
+    "slug": "notbremsassistent",
+    "topic": "Wie funktioniert der Notbremsassistent?",
+    "lang": "de",
+    "voice": "gemini/Sadaltager (Audio-Tags, Normaltempo)",
+    "status": "wartet auf Freigabe",
+    "posted": null,
+    "length_s": 33.2,
+    "trend": "Platz 1 im Trend-Radar: Wikipedia-Interesse x1,98, Auto-Schwerpunkt; seit Juli 2026 Pflicht mit Fußgänger-/Radfahrererkennung"
   }
 ]

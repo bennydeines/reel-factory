@@ -311,7 +311,9 @@ def cmd_verify(a):
         print(f"integrated loudness {m[-1]} LUFS (target about -14 to -16)")
         if not -17.5 <= float(m[-1]) <= -12.5:
             problems.append("loudness off")
-    r = run(["python3", os.path.join(PIPE, "check_voice.py"), reel, "--ref-file", W(a.work, "script/narration_tags.txt")],
+    cuts = ",".join(str(round(s_["end"], 2)) for s_ in json.load(open(W(a.work, "anim/timeline.json"), encoding="utf-8"))["scenes"][:-1])
+    r = run(["python3", os.path.join(PIPE, "check_voice.py"), reel, "--ref-file", W(a.work, "script/narration_tags.txt"),
+             "--cuts", cuts],
             check=False)
     if r.returncode:
         problems.append("Whisper: transcript differs (check the listed words)")

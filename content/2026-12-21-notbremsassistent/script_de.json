@@ -1,0 +1,142 @@
+{
+  "topic": "Wie funktioniert der Notbremsassistent?",
+  "voice": {
+    "provider": "gemini",
+    "voice_id": "Sadaltager",
+    "model": "gemini-3.1-flash-tts-preview"
+  },
+  "hold_after_speech": 2.3,
+  "scenes": [
+    {
+      "id": "S1",
+      "vo": "Dein Auto bremst schneller als du. Wie geht das?"
+    },
+    {
+      "id": "S2",
+      "vo": "Meist messen Radar und Kamera ständig den Abstand nach vorn."
+    },
+    {
+      "id": "S3",
+      "vo": "Ein Computer rechnet: Wann würde es knallen?"
+    },
+    {
+      "id": "S4",
+      "vo": "Wird es eng, warnt er dich. Reagierst du nicht, bremst er selbst – erst leicht, dann voll."
+    },
+    {
+      "id": "S5",
+      "vo": "Denn du brauchst rund eine Sekunde zum Reagieren. Bei Tempo fünfzig sind das vierzehn Meter."
+    },
+    {
+      "id": "S6",
+      "vo": "Seit Juli muss er bei Neuwagen auch Fußgänger und Radfahrer erkennen. Folg uns für mehr Technik!"
+    }
+  ],
+  "onscreen": {
+    "S1": "BREMST *SCHNELLER* ALS DU",
+    "S2": "*RADAR* + *KAMERA*",
+    "S3": "WANN *KNALLT'S*?",
+    "S4": "WARNEN → *BREMSEN*",
+    "S5": "1 SEKUNDE = *14 METER*",
+    "S6": "SEIT JULI *PFLICHT*"
+  },
+  "labels": {
+    "S1": [
+      "Notbremsung"
+    ],
+    "S2": [
+      "Radar",
+      "Kamera",
+      "Abstand",
+      "Tempo"
+    ],
+    "S3": [
+      "Zeit bis zum Aufprall",
+      "s"
+    ],
+    "S4": [
+      "Warnung",
+      "Teilbremsung",
+      "Vollbremsung"
+    ],
+    "S5": [
+      "Reaktionsweg",
+      "50 km/h",
+      "Bremsweg"
+    ],
+    "S6": [
+      "Fußgänger",
+      "Radfahrer",
+      "Neuwagen ab 7.7.2026"
+    ]
+  },
+  "ui": {
+    "follow": "+  FOLGEN",
+    "cta": "Folge für mehr *Technik*",
+    "slowmo": "ZEITLUPE"
+  },
+  "keywords": [
+    "bremst",
+    "Radar",
+    "Kamera",
+    "Computer",
+    "knallen",
+    "warnt",
+    "selbst",
+    "Sekunde",
+    "vierzehn Meter",
+    "Fußgänger",
+    "Radfahrer",
+    "Technik"
+  ],
+  "caption": "",
+  "hashtags": [
+    "#notbremsassistent",
+    "#autotechnik",
+    "#technikerklärt",
+    "#verkehrssicherheit",
+    "#autowissen"
+  ],
+  "facts": [
+    {
+      "claim": "Notbremsassistent: meist Kamera und Radar kombiniert (Sensorfusion), teils Lidar oder nur Stereokamera",
+      "sources": [
+        "https://www.adac.de/rund-ums-fahrzeug/ausstattung-technik-zubehoer/assistenzsysteme/test-notbremsassistenten-bei-starkregen-und-nebel/",
+        "https://www.mobile.de/magazin/artikel/so-funktioniert-der-notbremsassistent-9774"
+      ]
+    },
+    {
+      "claim": "Ablauf: Warnung optisch/akustisch, dann Teilbremsung, ohne Reaktion Vollbremsung",
+      "sources": [
+        "https://www.mobile.de/magazin/artikel/so-funktioniert-der-notbremsassistent-9774"
+      ]
+    },
+    {
+      "claim": "Reaktionszeit etwa 1 s (Faustformel Reaktionsweg); 50 km/h = 13,9 m/s -> rund 14 m in einer Sekunde",
+      "sources": [
+        "https://www.adac.de/verkehr/rund-um-den-fuehrerschein/erwerb/reaktionsweg-berechnen/",
+        "https://www.bussgeldkatalog.org/reaktionsweg/"
+      ]
+    },
+    {
+      "claim": "Seit 7. Juli 2026 müssen alle neu zugelassenen Pkw (M1/N1) in der EU Notbremsassistenten haben, die auch Fußgänger und Radfahrer erkennen (VO (EU) 2019/2144)",
+      "sources": [
+        "https://www.oeamtc.at/presse/oeamtc-weitere-assistenzsysteme-fuer-neuwagen-ab-7-juli-2026-pflicht-87947443",
+        "https://www.t-online.de/mobilitaet/aktuelles/id_101297154/auto-bremsassistent-neuwagen-erkennen-ab-juli-auch-radfahrer.html",
+        "https://www.auto-motor-und-sport.de/verkehr/diese-assistenzsysteme-im-auto-sind-2026-pflicht-fuer-neue-pkw-und-leichte-nutzfahrzeuge/"
+      ]
+    },
+    {
+      "claim": "Grenzen: Nebel, Starkregen, Schnee können die Sensoren stören (nur in der Caption erwähnt)",
+      "sources": [
+        "https://www.adac.de/rund-ums-fahrzeug/ausstattung-technik-zubehoer/assistenzsysteme/test-notbremsassistenten-bei-starkregen-und-nebel/"
+      ]
+    }
+  ],
+  "trend": {
+    "why_this_topic": "Platz 1 im Trend-Radar: Wikipedia-Interesse am Notbremsassistenten verdoppelt (x1,98), Auto-Schwerpunkt; seit Juli 2026 Pflicht mit Fußgänger-/Radfahrererkennung",
+    "signals": [
+      "wikipedia momentum 1.98"
+    ]
+  }
+}

@@ -58,6 +58,21 @@ def pieces(x, sr=16000, lo=18.0, hi=28.0):
     return out
 
 
+def pieces_at(x, cuts, sr=16000, hi=28.0):
+    """cut at given pause times (e.g. scene cuts), each piece at most hi seconds; quietest-point fallback"""
+    out, start = [], 0
+    cuts = sorted(c * sr for c in cuts)
+    while len(x) - start > hi * sr:
+        ok = [int(c) for c in cuts if start + 2 * sr < c <= start + hi * sr]
+        if not ok:
+            rest = pieces(x[start:], sr)
+            return out + rest
+        out.append(x[start:ok[-1]])
+        start = ok[-1]
+    out.append(x[start:])
+    return out
+
+
 def words(t):
     t = t.lower().replace("ß", "ss")
     return re.sub(r"[^a-zäöü0-9 ]+", " ", t).split()
@@ -69,6 +84,8 @@ def main():
     ap.add_argument("--ref-file", required=True)
     ap.add_argument("--dnsmos", action="store_true")
     ap.add_argument("--max-wer", type=float, default=0.05)
+    ap.add_argument("--cuts", default="", help="Schnittzeiten in Pausen (s, Komma-getrennt), z. B. Szenengrenzen; "
+                    "nötig beim fertigen Mix, wo die Musik die leisesten Stellen verdeckt")
     a = ap.parse_args()
     import numpy as np
     import sherpa_onnx
@@ -79,7 +96,8 @@ def main():
         tokens=os.path.join(wd, "turbo-tokens.txt"), language="de", task="transcribe", num_threads=4)
     x = load16k(a.audio)
     hyp = []
-    for p in pieces(x):
+    cuts = [float(c) for c in a.cuts.split(",") if c.strip()]
+    for p in (pieces_at(x, cuts) if cuts else pieces(x)):
         st = rec.create_stream()
         st.accept_waveform(16000, p)
         rec.decode_stream(st)
