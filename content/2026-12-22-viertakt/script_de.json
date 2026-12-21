@@ -1,0 +1,130 @@
+{
+  "topic": "100 Zündungen pro Sekunde: Der Motor von innen (3D)",
+  "hold_after_speech": 1.5,
+  "scenes": [
+    {
+      "id": "S1",
+      "vo": "In deinem Motor zündet es hundertmal pro Sekunde. Wir bremsen die Zeit."
+    },
+    {
+      "id": "S2",
+      "vo": "Erst saugt der Kolben Luft und Benzin an."
+    },
+    {
+      "id": "S3",
+      "vo": "Dann presst er alles auf rund ein Zehntel zusammen."
+    },
+    {
+      "id": "S4",
+      "vo": "Ein Funke! Über zweitausend Grad. Der Druck schießt den Kolben nach unten."
+    },
+    {
+      "id": "S5",
+      "vo": "Dann raus mit dem Abgas, und alles von vorn. Vier Zylinder, immer abwechselnd."
+    },
+    {
+      "id": "S6",
+      "vo": "Und während du zugeschaut hast? Über zweitausend Zündungen. Schick das jemandem, der Motoren liebt!"
+    }
+  ],
+  "onscreen": {
+    "S1": "*100×* PRO SEKUNDE",
+    "S2": "1 · *ANSAUGEN*",
+    "S3": "2 · *VERDICHTEN*",
+    "S4": "3 · *ZÜNDEN*",
+    "S5": "4 · *AUSSTOSSEN*",
+    "S6": "SCHICK DAS *WEITER*"
+  },
+  "labels": {
+    "S1": [
+      "4 Zylinder · 3.000 U/min"
+    ],
+    "S2": [
+      "Einlassventil",
+      "Luft + Benzin"
+    ],
+    "S3": [
+      "beide Ventile zu",
+      "ca. 10 : 1"
+    ],
+    "S4": [
+      "Zündkerze",
+      "> 2.000 °C"
+    ],
+    "S5": [
+      "Auslassventil",
+      "Zündfolge 1-3-4-2"
+    ],
+    "S6": [
+      "Zündungen seit Videostart"
+    ]
+  },
+  "ui": {
+    "follow": "+  FOLGEN",
+    "cta": "Folge für mehr *Technik*"
+  },
+  "keywords": [
+    "Motor",
+    "hundertmal",
+    "bremsen",
+    "saugt",
+    "Benzin",
+    "presst",
+    "Zehntel",
+    "Funke",
+    "zweitausend",
+    "Druck",
+    "Abgas",
+    "Vier",
+    "abwechselnd",
+    "Zündungen"
+  ],
+  "caption": "",
+  "hashtags": [
+    "#motor",
+    "#autotechnik",
+    "#technikerklärt",
+    "#viertakt",
+    "#autowissen"
+  ],
+  "facts": [
+    {
+      "claim": "Viertakt-Prinzip: Ansaugen, Verdichten, Arbeiten, Ausstoßen; die Nockenwelle dreht halb so schnell wie die Kurbelwelle",
+      "sources": [
+        "https://austria-forum.org/af/AustriaWiki/Ottomotor",
+        "https://de.wikibooks.org/wiki/Motoren_aus_technischer_Sicht/_Viertaktmotor"
+      ]
+    },
+    {
+      "claim": "100 Zündungen pro Sekunde bei 3.000 U/min und 4 Zylindern (3000/60 = 50 Umdrehungen/s, 2 Zündungen je Umdrehung)",
+      "sources": [
+        "eigene Rechnung nach dem Viertakt-Prinzip"
+      ]
+    },
+    {
+      "claim": "Verdichtung typischer Benziner rund 10:1",
+      "sources": [
+        "https://austria-forum.org/af/AustriaWiki/Ottomotor",
+        "https://de.wikibooks.org/wiki/Motoren_aus_technischer_Sicht/_Vergleich_zwischen_dem_Otto-_und_dem_Dieselmotor"
+      ]
+    },
+    {
+      "claim": "Verbrennungstemperatur über 2.000 °C",
+      "sources": [
+        "https://www.lernhelfer.de/schuelerlexikon/physik/artikel/ottomotor"
+      ]
+    }
+  ],
+  "trend": {
+    "why_this_topic": "Erstes 3D-Reel; bewegte Technik mit Zahl-Hook und Zähler als offene Schleife",
+    "signals": [
+      "eigene Zahlen: Turbo (bewegte Technik) lief mit 587 Aufrufen am besten"
+    ]
+  },
+  "template": "3d",
+  "voice": {
+    "provider": "gemini",
+    "voice_id": "Sadaltager",
+    "model": "gemini-3.1-flash-tts-preview"
+  }
+}

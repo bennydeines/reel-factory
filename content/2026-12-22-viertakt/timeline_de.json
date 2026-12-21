@@ -1,0 +1,149 @@
+{
+  "fps": 30,
+  "scenes": [
+    {
+      "id": "S1",
+      "start": 0.0,
+      "end": 5.469
+    },
+    {
+      "id": "S2",
+      "start": 5.469,
+      "end": 8.584
+    },
+    {
+      "id": "S3",
+      "start": 8.584,
+      "end": 11.988
+    },
+    {
+      "id": "S4",
+      "start": 11.988,
+      "end": 17.116
+    },
+    {
+      "id": "S5",
+      "start": 17.116,
+      "end": 22.868
+    },
+    {
+      "id": "S6",
+      "start": 22.868,
+      "end": 31.57
+    }
+  ],
+  "total": 31.57,
+  "captions": [
+    {
+      "start": 0.346,
+      "end": 3.944,
+      "text": "In deinem *Motor* zündet es hundertmal pro Sekunde."
+    },
+    {
+      "start": 3.944,
+      "end": 5.627,
+      "text": "Wir *bremsen* die Zeit."
+    },
+    {
+      "start": 5.627,
+      "end": 8.683,
+      "text": "Erst *saugt* der Kolben Luft und Benzin an."
+    },
+    {
+      "start": 8.683,
+      "end": 9.925,
+      "text": "Dann *presst* er alles"
+    },
+    {
+      "start": 9.925,
+      "end": 12.234,
+      "text": "auf rund ein *Zehntel* zusammen."
+    },
+    {
+      "start": 12.234,
+      "end": 13.126,
+      "text": "Ein *Funke*!"
+    },
+    {
+      "start": 13.126,
+      "end": 14.844,
+      "text": "Über *zweitausend* Grad."
+    },
+    {
+      "start": 14.844,
+      "end": 17.336,
+      "text": "Der *Druck* schießt den Kolben nach unten."
+    },
+    {
+      "start": 17.336,
+      "end": 18.956,
+      "text": "Dann raus mit dem *Abgas*,"
+    },
+    {
+      "start": 18.956,
+      "end": 20.46,
+      "text": "und alles von vorn."
+    },
+    {
+      "start": 20.46,
+      "end": 22.466,
+      "text": "*Vier* Zylinder, immer abwechselnd."
+    },
+    {
+      "start": 23.269,
+      "end": 25.285,
+      "text": "Und während du zugeschaut hast?"
+    },
+    {
+      "start": 25.285,
+      "end": 28.188,
+      "text": "Über *zweitausend* Zündungen."
+    },
+    {
+      "start": 28.188,
+      "end": 29.189,
+      "text": "Schick das jemandem,"
+    },
+    {
+      "start": 29.189,
+      "end": 30.667,
+      "text": "der *Motoren* liebt!"
+    }
+  ],
+  "onscreen": {
+    "S1": "*100×* PRO SEKUNDE",
+    "S2": "1 · *ANSAUGEN*",
+    "S3": "2 · *VERDICHTEN*",
+    "S4": "3 · *ZÜNDEN*",
+    "S5": "4 · *AUSSTOSSEN*",
+    "S6": "SCHICK DAS *WEITER*"
+  },
+  "labels": {
+    "S1": [
+      "4 Zylinder · 3.000 U/min"
+    ],
+    "S2": [
+      "Einlassventil",
+      "Luft + Benzin"
+    ],
+    "S3": [
+      "beide Ventile zu",
+      "ca. 10 : 1"
+    ],
+    "S4": [
+      "Zündkerze",
+      "> 2.000 °C"
+    ],
+    "S5": [
+      "Auslassventil",
+      "Zündfolge 1-3-4-2"
+    ],
+    "S6": [
+      "Zündungen seit Videostart"
+    ]
+  },
+  "ui": {
+    "follow": "+  FOLGEN",
+    "cta": "Folge für mehr *Technik*"
+  }
+}
