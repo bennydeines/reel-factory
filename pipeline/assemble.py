@@ -81,7 +81,7 @@ def cmd_mux():
         if path and os.path.exists(os.path.join(ROOT, path)):
             inputs += ["-i", os.path.join(ROOT, path)]
             n += 1
-            filters.append(f"[{n}:a]aresample=48000,volume={gain}[x{k}]")
+            filters.append(f"[{n}:a]aresample=48000,highpass=f=90,highpass=f=90,volume={gain}[x{k}]")   # no low rumble/hum
             labels.append(f"[x{k}]")
             have_sfx = have_sfx or k == 0
     if not have_sfx:                      # fallback: soft whoosh at each scene cut

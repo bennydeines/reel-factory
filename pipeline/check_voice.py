@@ -73,9 +73,54 @@ def pieces_at(x, cuts, sr=16000, hi=28.0):
     return out
 
 
+_UNITS = {"null": 0, "ein": 1, "eins": 1, "eine": 1, "zwei": 2, "drei": 3, "vier": 4, "fünf": 5, "sechs": 6,
+          "sieben": 7, "acht": 8, "neun": 9}
+_TEENS = {"zehn": 10, "elf": 11, "zwölf": 12, "dreizehn": 13, "vierzehn": 14, "fünfzehn": 15, "sechzehn": 16,
+          "siebzehn": 17, "achtzehn": 18, "neunzehn": 19}
+_TENS = {"zwanzig": 20, "dreissig": 30, "vierzig": 40, "fünfzig": 50, "sechzig": 60, "siebzig": 70, "achtzig": 80,
+         "neunzig": 90}
+
+
+def _num(w):
+    """German number word (0-9999, written as one word) -> int, else None"""
+    if w in ("ein", "eine"):          # articles stay words
+        return None
+    def below100(x):
+        if x in _UNITS: return _UNITS[x]
+        if x in _TEENS: return _TEENS[x]
+        if x in _TENS: return _TENS[x]
+        if "und" in x:
+            a, _, b = x.partition("und")
+            if (a in _UNITS or a == "ein") and b in _TENS:
+                return _UNITS.get(a, 1) + _TENS[b]
+        return None
+    def below1000(x):
+        if "hundert" in x:
+            a, _, b = x.partition("hundert")
+            h = 1 if a in ("", "ein") else _UNITS.get(a)
+            r = 0 if b == "" else below100(b)
+            return None if h is None or r is None else h * 100 + r
+        return below100(x)
+    if "tausend" in w:
+        a, _, b = w.partition("tausend")
+        t = 1 if a in ("", "ein") else below1000(a)
+        r = 0 if b == "" else below1000(b)
+        return None if t is None or r is None else t * 1000 + r
+    return below1000(w)
+
+
 def words(t):
-    t = t.lower().replace("ß", "ss")
-    return re.sub(r"[^a-zäöü0-9 ]+", " ", t).split()
+    """lower-case word list; number words become digits and 'komma' between numbers is dropped,
+    so 'zwölf komma vier' == '12,4' and 'fünfundvierzig prozent' == '45 %'"""
+    t = t.lower().replace("ß", "ss").replace("%", " prozent ")
+    ws = re.sub(r"[^a-zäöü0-9 ]+", " ", t).split()
+    ws = [str(_num(w)) if _num(w) is not None else w for w in ws]
+    out = []
+    for i, w in enumerate(ws):
+        if w == "komma" and 0 < i < len(ws) - 1 and ws[i - 1].isdigit() and ws[i + 1].isdigit():
+            continue
+        out.append("folge" if w == "folg" else w)
+    return out
 
 
 def main():

@@ -160,27 +160,36 @@ class Mix:
         return e
 
     def beat_bed(self, bpm=100, start=None):
-        """quiet kick/hat/pad bed, ducked under the voice"""
+        """quiet kick/hat/pluck bed, ducked under the voice.
+        No sustained tones: a held low chord (the old 55-130 Hz pad) sounds like a hum on phones.
+        Everything is high-passed at 90 Hz, notes decay within ~0.3 s."""
         length = int(self.total * SR)
         beat = 60 / bpm
         bed = np.zeros(length)
         start = self.tl["scenes"][0]["start"] + 0.95 if start is None else start
-        kick = norm(sweep(0.3, 130, 48, curve=0.4) * expdec(0.3, 0.09))
+        kick = norm(sweep(0.16, 170, 85, curve=0.5) * expdec(0.16, 0.045))
         hat = norm(svf(noise(0.05), 9000, 0.7, "hp") * expdec(0.05, 0.012))
+        notes = [440.0, 523.3, 659.3, 523.3, 392.0, 523.3, 587.3, 493.9]   # A4 C5 E5 C5 G4 C5 D5 B4
+
+        def pluck(f, d=0.32):
+            tt = t_(d)
+            return norm((np.sin(2 * np.pi * f * tt) + 0.3 * np.sin(4 * np.pi * f * tt)) * expdec(d, 0.09, 0.003))
         tt, k = start, 0
         while tt < self.total - 0.2:
             i = int(tt * SR)
             seg = kick[:length - i]
-            bed[i:i + len(seg)] += seg * (1.0 if k % 4 == 0 else 0.75)
+            bed[i:i + len(seg)] += seg * (0.8 if k % 4 == 0 else 0.55)
             j = int((tt + beat / 2) * SR)
             if j < length:
                 seg = hat[:length - j]
-                bed[j:j + len(seg)] += seg * 0.25
+                bed[j:j + len(seg)] += seg * 0.3
+                if k % 2 == 0:
+                    seg = pluck(notes[(k // 2) % len(notes)])[:length - j]
+                    bed[j:j + len(seg)] += seg * 0.22
             tt += beat
             k += 1
+        bed = svf(bed, 90, 0.7, "hp")
         t = np.arange(length) / SR
-        pad = sum(np.sin(2 * np.pi * f * t + p) for f, p in [(55, 0), (82.4, 1), (110, 2), (130.8, 0.5)])
-        bed = bed + svf(pad, 300, 0.7, "lp") * 0.35
         bed *= np.clip((t - start) / 1.5, 0, 1) * np.clip((self.total - t) / 1.2, 0, 1)
         e = self._voice_envelope(length)
         duck = 1 - 0.55 * np.clip(e / (np.percentile(e[e > 0], 70) + 1e-9), 0, 1)
