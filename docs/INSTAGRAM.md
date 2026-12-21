@@ -27,7 +27,9 @@ einer Rolle in der App (also deinen). Eine App-Prüfung durch Meta wäre nur fü
 3. `python3 pipeline/ig_queue.py approve <datum-slug>` → `queue/instagram/<datum-slug>.json` mit dem nächsten
    freien Termin (`config.json` → `instagram.slots`, Standard 12:00 und 18:00 Uhr Berlin; `--at "JJJJ-MM-TT HH:MM"`
    oder `--now` möglich), dann committen und auf main pushen.
-4. Workflow „Instagram-Warteschlange“ (stündlich um :07 und sofort beim Push) veröffentlicht fällige Einträge,
+4. Workflow „Instagram-Warteschlange“ (stündlich um :07 und sofort beim Push) nimmt alle Einträge, die in den
+   nächsten 5 Stunden fällig sind, wartet bis zum Termin (GitHubs Stundenplan läuft oft Stunden zu spät), liest
+   main direkt davor neu (Absagen gelten also bis zuletzt) und veröffentlicht dann fällige Einträge,
    schreibt Link und Status in den Eintrag, nach `content/instagram/<datum-slug>.json` und `content/log.json`.
 - Zurückziehen vor dem Termin: `ig_queue.py cancel <datum-slug>`, committen, pushen.
 - Übersicht: `ig_queue.py list`. Captions ohne KI-Hinweis werden abgelehnt.

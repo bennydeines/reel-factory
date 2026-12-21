@@ -14,7 +14,7 @@ Slots: config.json instagram.slots (local times, Europe/Berlin), default 12:00 a
 The video stays at its public URL in reel-factory-site for 3 days (media-* cleanup), so approve
 within 2 days of the check or run the check again.
 """
-import argparse, datetime, json, os, subprocess, sys, tempfile, urllib.request
+import argparse, datetime, json, os, subprocess, sys, tempfile, time, urllib.request
 from zoneinfo import ZoneInfo
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -105,10 +105,26 @@ def cmd_cancel(a):
     print("cancelled", a.slug)
 
 
-def cmd_due(_):
-    for i in items():
-        if i.get("status") == "approved" and parse(i["publish_at"]) <= now():
+def cmd_due(a):
+    """approved items due now, or within --within minutes (sorted by time)"""
+    lim = now() + datetime.timedelta(minutes=a.within)
+    for i in sorted(items(), key=lambda i: i["publish_at"]):
+        if i.get("status") == "approved" and parse(i["publish_at"]) <= lim:
             print(i["slug"])
+
+
+def cmd_wait(a):
+    """sleep until the item's publish time (GitHub's hourly schedule often runs hours late)"""
+    i = json.load(open(os.path.join(QDIR, f"{a.slug}.json"), encoding="utf-8"))
+    sec = (parse(i["publish_at"]) - now()).total_seconds()
+    if sec > 0:
+        print(f"{a.slug}: waiting {sec / 60:.0f} min until {i.get('publish_at_local', i['publish_at'])}", flush=True)
+        time.sleep(sec)
+
+
+def cmd_state(a):
+    p = os.path.join(QDIR, f"{a.slug}.json")
+    print(json.load(open(p, encoding="utf-8")).get("status", "missing") if os.path.exists(p) else "missing")
 
 
 def head(url):
@@ -170,7 +186,10 @@ def main():
     p.add_argument("--caption-file"); p.add_argument("--note"); p.set_defaults(f=cmd_approve)
     sub.add_parser("list").set_defaults(f=cmd_list)
     p = sub.add_parser("cancel"); p.add_argument("slug"); p.set_defaults(f=cmd_cancel)
-    sub.add_parser("due").set_defaults(f=cmd_due)
+    p = sub.add_parser("due"); p.add_argument("--within", type=float, default=0, help="Minuten Vorlauf")
+    p.set_defaults(f=cmd_due)
+    p = sub.add_parser("wait"); p.add_argument("slug"); p.set_defaults(f=cmd_wait)
+    p = sub.add_parser("state"); p.add_argument("slug"); p.set_defaults(f=cmd_state)
     p = sub.add_parser("publish"); p.add_argument("slug"); p.set_defaults(f=cmd_publish)
     a = ap.parse_args()
     a.f(a)
