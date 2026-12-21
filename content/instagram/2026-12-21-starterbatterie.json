@@ -1,6 +1,6 @@
 {
-  "time": "2026-12-21T11:40:55Z",
-  "mode": "check",
+  "time": "2026-12-21T17:00:01Z",
+  "mode": "publish",
   "video_url": "https://raw.githubusercontent.com/bennydeines/reel-factory-site/media-2026-12-21-starterbatterie/reel.mp4",
   "username": "wissenmitben",
   "quota": {
@@ -10,8 +10,10 @@
       "quota_duration": 86400
     }
   },
-  "container_id": "17979060941981924",
+  "container_id": "17979144839981924",
   "status_code": "FINISHED",
   "status": "Finished: Media has been uploaded and it is ready to be published.",
-  "result": "checked: video accepted by Instagram, NOT published"
+  "media_id": "18355597648284218",
+  "permalink": "https://www.instagram.com/reel/DhN9t4lg2FP/",
+  "result": "published"
 }

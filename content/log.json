@@ -39,8 +39,10 @@
     "topic": "Warum streikt die Autobatterie im Winter?",
     "lang": "de",
     "voice": "gemini/Sadaltager (Audio-Tags, Normaltempo)",
-    "status": "freigegeben, geplant 2026-12-21 18:00",
-    "posted": null,
+    "status": "auf Instagram veröffentlicht (API, nach Freigabe)",
+    "posted": {
+      "instagram": "https://www.instagram.com/reel/DhN9t4lg2FP/"
+    },
     "length_s": 35.8,
     "trend": "Platz 3 im Trend-Radar: Saison (Dezember), Wikipedia ~60 Aufrufe/Tag, Auto-Schwerpunkt; Batterie = häufigste Pannenursache"
   },
