@@ -1,5 +1,5 @@
 {
-  "time": "2026-12-20T19:25:35Z",
+  "time": "2026-12-21T10:46:54Z",
   "account": {
     "username": "wissenmitben",
     "followers_count": 1,
@@ -16,15 +16,15 @@
       "permalink": "https://www.instagram.com/reel/DhLhOxCh7Oz/",
       "timestamp": "2026-12-20T18:13:06+0000",
       "insights": {
-        "views": 145,
-        "reach": 132,
+        "views": 153,
+        "reach": 141,
         "likes": 4,
         "comments": 0,
         "shares": 0,
         "saved": 0,
         "total_interactions": 4,
-        "ig_reels_avg_watch_time": 10255,
-        "ig_reels_video_view_total_time": 1364004
+        "ig_reels_avg_watch_time": 11257,
+        "ig_reels_video_view_total_time": 1621150
       }
     },
     {
@@ -37,15 +37,15 @@
       "permalink": "https://www.instagram.com/reel/DhIGpLlBNLU/",
       "timestamp": "2026-12-19T10:23:03+0000",
       "insights": {
-        "views": 571,
-        "reach": 505,
+        "views": 587,
+        "reach": 518,
         "likes": 14,
         "comments": 0,
         "shares": 1,
-        "saved": 1,
-        "total_interactions": 16,
-        "ig_reels_avg_watch_time": 9596,
-        "ig_reels_video_view_total_time": 4913353
+        "saved": 2,
+        "total_interactions": 17,
+        "ig_reels_avg_watch_time": 9483,
+        "ig_reels_video_view_total_time": 4978936
       }
     },
     {
@@ -57,7 +57,8 @@
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/DhH-1yphF9a/",
       "timestamp": "2026-12-19T09:14:53+0000",
-      "insights": {}
+      "insights": {},
+      "insights_error": "Die Medien wurden gepostet, bevor das Konto des Nutzers zuletzt von einem persönlichen Konto in ein Unternehmenskonto umgewandelt wurde."
     },
     {
       "id": "18152246506601522",
@@ -68,19 +69,9 @@
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/DhH-lw7hV4a/",
       "timestamp": "2026-12-19T09:12:41+0000",
-      "insights": {}
+      "insights": {},
+      "insights_error": "Die Medien wurden gepostet, bevor das Konto des Nutzers zuletzt von einem persönlichen Konto in ein Unternehmenskonto umgewandelt wurde."
     }
   ],
-  "notes": {
-    "views": "HTTP 400 18408748117206102/insights: {\"error\":{\"message\":\"Invalid parameter\",\"code\":100,\"type\":\"OAuthException\",\"error_data\":{\"blame_field_specs\":[[\"\"]]},\"error_subcode\":2108006,\"is_transient\":false,\"",
-    "reach": "HTTP 400 18408748117206102/insights: {\"error\":{\"message\":\"Invalid parameter\",\"code\":100,\"type\":\"OAuthException\",\"error_data\":{\"blame_field_specs\":[[\"\"]]},\"error_subcode\":2108006,\"is_transient\":false,\"",
-    "likes": "HTTP 400 18408748117206102/insights: {\"error\":{\"message\":\"Invalid parameter\",\"code\":100,\"type\":\"OAuthException\",\"error_data\":{\"blame_field_specs\":[[\"\"]]},\"error_subcode\":2108006,\"is_transient\":false,\"",
-    "comments": "HTTP 400 18408748117206102/insights: {\"error\":{\"message\":\"Invalid parameter\",\"code\":100,\"type\":\"OAuthException\",\"error_data\":{\"blame_field_specs\":[[\"\"]]},\"error_subcode\":2108006,\"is_transient\":false,\"",
-    "shares": "HTTP 400 18408748117206102/insights: {\"error\":{\"message\":\"Invalid parameter\",\"code\":100,\"type\":\"OAuthException\",\"error_data\":{\"blame_field_specs\":[[\"\"]]},\"error_subcode\":2108006,\"is_transient\":false,\"",
-    "saved": "HTTP 400 18408748117206102/insights: {\"error\":{\"message\":\"Invalid parameter\",\"code\":100,\"type\":\"OAuthException\",\"error_data\":{\"blame_field_specs\":[[\"\"]]},\"error_subcode\":2108006,\"is_transient\":false,\"",
-    "total_interactions": "HTTP 400 18408748117206102/insights: {\"error\":{\"message\":\"Invalid parameter\",\"code\":100,\"type\":\"OAuthException\",\"error_data\":{\"blame_field_specs\":[[\"\"]]},\"error_subcode\":2108006,\"is_transient\":false,\"",
-    "ig_reels_avg_watch_time": "HTTP 400 18408748117206102/insights: {\"error\":{\"message\":\"Invalid parameter\",\"code\":100,\"type\":\"OAuthException\",\"error_data\":{\"blame_field_specs\":[[\"\"]]},\"error_subcode\":2108006,\"is_transient\":false,\"",
-    "ig_reels_video_view_total_time": "HTTP 400 18408748117206102/insights: {\"error\":{\"message\":\"Invalid parameter\",\"code\":100,\"type\":\"OAuthException\",\"error_data\":{\"blame_field_specs\":[[\"\"]]},\"error_subcode\":2108006,\"is_transient\":false,\"",
-    "_all": "HTTP 400 18408748117206102/insights: {\"error\":{\"message\":\"Invalid parameter\",\"code\":100,\"type\":\"OAuthException\",\"error_data\":{\"blame_field_specs\":[[\"\"]]},\"error_subcode\":2108006,\"is_transient\":false,\"error_user_msg\":\"Die Medien wurden gepostet, bevor das Konto des Nutzers zuletzt von einem persönlic"
-  }
+  "notes": {}
 }
