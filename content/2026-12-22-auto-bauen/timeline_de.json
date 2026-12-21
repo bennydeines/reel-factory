@@ -1,0 +1,162 @@
+{
+  "fps": 30,
+  "scenes": [
+    {
+      "id": "S1",
+      "start": 0.0,
+      "end": 4.637
+    },
+    {
+      "id": "S2",
+      "start": 4.637,
+      "end": 10.944
+    },
+    {
+      "id": "S3",
+      "start": 10.944,
+      "end": 16.122
+    },
+    {
+      "id": "S4",
+      "start": 16.122,
+      "end": 22.465
+    },
+    {
+      "id": "S5",
+      "start": 22.465,
+      "end": 24.604
+    },
+    {
+      "id": "S6",
+      "start": 24.604,
+      "end": 30.57
+    }
+  ],
+  "total": 30.57,
+  "captions": [
+    {
+      "start": 0.374,
+      "end": 2.228,
+      "text": "Du willst ein *Auto* bauen?"
+    },
+    {
+      "start": 2.228,
+      "end": 3.621,
+      "text": "Easy: *Motor* rein,"
+    },
+    {
+      "start": 3.621,
+      "end": 4.704,
+      "text": "*Räder* dran, fertig."
+    },
+    {
+      "start": 4.704,
+      "end": 5.798,
+      "text": "*Falsch*."
+    },
+    {
+      "start": 5.798,
+      "end": 7.602,
+      "text": "An der ersten *Ampel* stirbt"
+    },
+    {
+      "start": 7.602,
+      "end": 9.054,
+      "text": "dir der *Motor* ab."
+    },
+    {
+      "start": 9.054,
+      "end": 11.082,
+      "text": "Also brauchst du eine *Kupplung*."
+    },
+    {
+      "start": 11.082,
+      "end": 11.76,
+      "text": "Und er hat nur"
+    },
+    {
+      "start": 11.76,
+      "end": 14.315,
+      "text": "in einem engen *Drehzahlbereich* richtig Kraft."
+    },
+    {
+      "start": 14.315,
+      "end": 16.417,
+      "text": "Also brauchst du ein *Getriebe*."
+    },
+    {
+      "start": 16.417,
+      "end": 17.72,
+      "text": "In der *Kurve* fährt"
+    },
+    {
+      "start": 17.72,
+      "end": 20.415,
+      "text": "das *äußere* Rad einen längeren Weg."
+    },
+    {
+      "start": 20.415,
+      "end": 22.758,
+      "text": "Also brauchst du ein *Differenzial*."
+    },
+    {
+      "start": 22.758,
+      "end": 24.841,
+      "text": "Und jetzt *fährt* es!"
+    },
+    {
+      "start": 24.841,
+      "end": 26.081,
+      "text": "Aber wie willst du *bremsen*?"
+    },
+    {
+      "start": 26.809,
+      "end": 28.481,
+      "text": "Das bauen wir in *Teil* zwei."
+    },
+    {
+      "start": 28.481,
+      "end": 29.574,
+      "text": "*Folg* uns!"
+    }
+  ],
+  "onscreen": {
+    "S1": "DU WILLST EIN *AUTO* BAUEN?",
+    "S2": "*PROBLEM 1:* DIE AMPEL",
+    "S3": "*PROBLEM 2:* DREHZAHL",
+    "S4": "*PROBLEM 3:* DIE KURVE",
+    "S5": "ES *FÄHRT!*",
+    "S6": "UND *BREMSEN?*"
+  },
+  "labels": {
+    "S1": [
+      "Motor",
+      "Räder"
+    ],
+    "S2": [
+      "Motor aus",
+      "Kupplung",
+      "Motor dreht",
+      "Räder stehen"
+    ],
+    "S3": [
+      "Kraft",
+      "Getriebe"
+    ],
+    "S4": [
+      "außen",
+      "innen",
+      "Differenzial"
+    ],
+    "S5": [
+      "Motor",
+      "Kupplung",
+      "Getriebe",
+      "Differenzial"
+    ],
+    "S6": [
+      "TEIL 2",
+      "Bremse fehlt"
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+🔧 Du willst ein Auto bauen? Motor rein, Räder dran, fertig? Leider nein.
+
+Problem 1: Ein Verbrennungsmotor muss auch im Stand weiterlaufen. Hängt er starr an den Rädern, stirbt er ab, sobald das Auto steht.
+→ Kupplung: Sie trennt Motor und Getriebe.
+
+Problem 2: Richtig Kraft hat der Motor nur in einem begrenzten Drehzahlbereich.
+→ Getriebe: Es passt die Übersetzung an, damit der Motor in diesem Bereich bleibt.
+
+Problem 3: In der Kurve legt das äußere Rad einen längeren Weg zurück als das innere. Beispiel: 90-Grad-Kurve, 5,5 m Radius, 1,5 m Spurweite → 9,8 m außen, 7,5 m innen.
+→ Differenzial: Es lässt beide Räder unterschiedlich schnell drehen.
+
+Jetzt fährt es. Nur: Wie hältst du es wieder an? 😅
+Teil 2: Bremsen. Folg uns, dann verpasst du ihn nicht.
+
+Kennst du jemanden, der gerade Führerschein macht? Schick's weiter 📩
+
+Animation und Stimme KI-generiert.
+
+#autotechnik #antriebsstrang #führerschein #technikerklärt #autowissen

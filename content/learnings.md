@@ -2,6 +2,13 @@
 
 Quelle: `content/instagram/insights.json` (täglich). Neue Einträge oben. Erst ab mehreren Reels belastbar.
 
+## 2026-12-22: „Auto bauen“ als 3D-Zerlegung, Serie mit Fortsetzung
+`2026-12-22-auto-bauen` ersetzt die 2D-Fassung (der Besitzer wollte sie „neu und cooler“). Das testen wir damit:
+- **Bild 0 = zerlegtes Auto mit laufendem Motor**, Ende faltet sich wieder dorthin zurück (Schleife ohne sichtbaren Schnitt).
+- **Offener Schluss:** Das Auto fährt, hat aber keine Bremse → „Teil 2“. **Teil 2 „Bremsen“ ist den Zuschauern versprochen** und
+  soll in den nächsten 1–2 Tagen kommen (Baugruppe Bremse fehlt noch in `parts/`; Auto aus `scenes.js` übernehmen).
+- Messwerte: Ø Wiedergabe in %, Folgen pro 1.000 Aufrufe (Fortsetzung), Weiterleitungen (Führerschein-Bezug in der Caption).
+
 ## 2026-12-21 nachts: Neuer Standard 3D (Vorgabe des Besitzers)
 „Die Animation muss krass und detailreich sein … stetig selber verbessern.“ Ab 22.12. echtes 3D statt 2D-Zeichnung, Ablauf und
 Checkliste: `docs/QUALITAET.md`. Erstes Reel: `2026-12-22-viertakt` (Motor von innen, laufender Zündungszähler als offene Schleife).

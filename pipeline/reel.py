@@ -4,7 +4,7 @@
   python3 pipeline/reel.py new 2026-12-21-esp            # work folder from the template + skeletons
   python3 pipeline/reel.py voice WORK [--voice Sadaltager] [--model ...]   # Gemini take + Whisper check
   python3 pipeline/reel.py timeline WORK                 # scenes/captions from the take
-  python3 pipeline/reel.py stills WORK [--times 1.2,5.5]  # PNGs + stills/sheet.png (look at it!)
+  python3 pipeline/reel.py stills WORK [--times 1.2,5.5] [--fast]  # PNGs + stills/sheet.png (look at it!)
   python3 pipeline/reel.py render WORK                   # out/video_noaudio.mp4
   python3 pipeline/reel.py sfx WORK                      # sfx/make_sfx.py -> sfx.wav + bed.wav
   python3 pipeline/reel.py mux WORK [--bed-gain 2.2]     # out/reel.mp4 + out/reel_ohne_musik.mp4
@@ -252,10 +252,23 @@ def cmd_stills(a):
             times += [s["start"] + 0.3 * d, s["start"] + 0.75 * d]
         times += [s["start"] + 0.12 for s in tl["scenes"][1:]]
         times = sorted(round(t, 2) for t in times)
-    run(["node", "render.mjs", "--timeline", "timeline.json", "--stills", st, "--times", ",".join(map(str, times))],
-        cwd=W(a.work, "anim"))
+    # two browsers in parallel (own folders), then everything back into stills/
+    half = (len(times) + 1) // 2
+    jobs = []
+    for i, part in enumerate(p for p in (times[:half], times[half:]) if p):
+        sub = os.path.join(st, f"_{i}")
+        os.makedirs(sub, exist_ok=True)
+        cmd = ["node", "render.mjs", "--timeline", "timeline.json", "--stills", sub, "--times", ",".join(map(str, part))]
+        jobs.append((sub, subprocess.Popen(cmd + (["--preview"] if a.fast else []), cwd=W(a.work, "anim"))))
+    codes = [j.wait() for _, j in jobs]
+    for sub, _ in jobs:
+        for f in os.listdir(sub):
+            os.replace(os.path.join(sub, f), os.path.join(st, f))
+        os.rmdir(sub)
+    if any(codes):
+        sys.exit(f"stills: render.mjs failed {codes}")
     contact_sheet(st, sorted((f for f in os.listdir(st) if f.startswith("t_") and f.endswith(".png")),
-                             key=lambda f: float(f[2:-4])))
+                             key=lambda f: float(f[2:-4])), cols=a.cols, w=a.width)
 
 
 def contact_sheet(st, files, cols=6, w=270):
@@ -363,7 +376,8 @@ def main():
     p = sub.add_parser("scenecheck"); p.add_argument("work"); p.add_argument("--take", default="take")
     p.set_defaults(f=cmd_scenecheck)
     p = sub.add_parser("timeline"); p.add_argument("work"); p.add_argument("--take", default="take"); p.set_defaults(f=cmd_timeline)
-    p = sub.add_parser("stills"); p.add_argument("work"); p.add_argument("--times"); p.set_defaults(f=cmd_stills)
+    p = sub.add_parser("stills"); p.add_argument("work"); p.add_argument("--times"); p.add_argument("--fast", action="store_true", help="half size")
+    p.add_argument("--cols", type=int, default=5); p.add_argument("--width", type=int, default=400); p.set_defaults(f=cmd_stills)
     for name, fn in (("render", cmd_render), ("sfx", cmd_sfx), ("verify", cmd_verify), ("save", cmd_save)):
         p = sub.add_parser(name); p.add_argument("work"); p.set_defaults(f=fn)
     p = sub.add_parser("mux"); p.add_argument("work"); p.add_argument("--bed-gain", type=float, default=2.2); p.set_defaults(f=cmd_mux)

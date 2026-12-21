@@ -4,7 +4,8 @@
    - Everything is a pure function of t (frames are rendered by parallel workers). Random = L.hash(i, seed), never Math.random().
    - Build a world once per worker (lazy), animate only in `pose(x)`; x is the sub-frame time when motion blur (mb) is on.
    - 1 unit = about 10 cm works well with K.stage. Text safe zone: y 230-1440, x 60-850; captions sit at y 1330, title at y 268.
-   - Quality list and budget (render time!): docs/QUALITAET.md. Ready parts: parts/engine.js (Engine.build). Full example: content/2026-12-22-viertakt/scenes.js
+   - Quality list and budget (render time!): docs/QUALITAET.md. Ready parts: parts/engine.js (Engine.build), parts/drivetrain.js (Drive.*: clutch, gearbox, differential, wheels, x-ray car).
+     Full examples: content/2026-12-22-viertakt/scenes.js, content/2026-12-22-auto-bauen/scenes.js (whole car: car(), poseCar())
    TOOLS  K.mesh/cyl/box/lathe/extrude/tubeGeo/gear/spring/instances  K.csg(base, [['sub'|'add'|'and', mesh], ...])  K.M.* materials
           K.points/dust/sprite  K.camPath(cam, [[t, pos, look, fov]], t, {shake})  K.project(vec3, cam) -> screen x, y for L.callout */
 (function () {

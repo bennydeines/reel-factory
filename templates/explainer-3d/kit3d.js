@@ -201,7 +201,7 @@
       fragmentShader: 'varying vec3 d; uniform vec3 a,b,c,dir; uniform float k; void main(){ vec3 n = normalize(d); float g = pow(max(0., dot(n, dir)), 5.); vec3 q = mix(c, a, smoothstep(-.25,.35,n.y)); gl_FragColor = vec4(q + b*g*k*.55, 1.); }' }));
     back.renderOrder = -10; back.frustumCulled = false; s.add(back); s.userData.back = back;
     if (o.floor !== false) {
-      const fl = new T.Mesh(new T.CircleGeometry(40, 64), std({ color: o.floorColor || 0x10151f, metalness: .35, roughness: .34, roughnessMap: TX.smudge, transparent: true, alphaMap: K.radialAlpha() }));
+      const fl = new T.Mesh(new T.CircleGeometry(40, 64), std({ color: o.floorColor || 0x10151f, metalness: o.floorMetal == null ? .35 : o.floorMetal, roughness: o.floorRough || .34, roughnessMap: TX.smudge, transparent: true, alphaMap: K.radialAlpha() }));
       fl.rotation.x = -Math.PI / 2; fl.position.y = o.floorY || 0; fl.receiveShadow = true; s.add(fl); s.userData.floor = fl;
     }
     const key = new T.DirectionalLight(o.keyColor || 0xfff7ee, o.key == null ? 2.6 : o.key);
@@ -209,8 +209,9 @@
     const q = o.shadow || 5; Object.assign(key.shadow.camera, { left: -q, right: q, top: q, bottom: -q, near: .5, far: 30 });
     key.shadow.bias = -.0004; key.shadow.normalBias = .02; key.shadow.radius = 5;
     s.add(key, key.target); s.userData.key = key;
-    const rimA = new T.DirectionalLight(0x4d8dff, o.rim == null ? 3 : o.rim); rimA.position.set(-7, 3, -6); s.add(rimA);
-    const rimB = new T.DirectionalLight(0xff8a3c, (o.rim == null ? 3 : o.rim) * .7); rimB.position.set(7, 4, -5); s.add(rimB);
+    if (o.front) { const fr = new T.DirectionalLight(0xe8f0ff, o.front); fr.position.set(...(o.frontPos || [2, 3, 9])); s.add(fr); }
+    const rimA = new T.DirectionalLight(0x4d8dff, o.rim == null ? 3 : o.rim); rimA.position.set(...(o.rimA || [-7, 3, -6])); s.add(rimA);
+    const rimB = new T.DirectionalLight(o.rimBColor || 0xff8a3c, o.rimBI == null ? (o.rim == null ? 3 : o.rim) * .7 : o.rimBI); rimB.position.set(...(o.rimB || [7, 4, -5])); s.add(rimB);
     return s;
   };
   let _ra = null;
