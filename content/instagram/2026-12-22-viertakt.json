@@ -1,6 +1,6 @@
 {
-  "time": "2026-12-22T06:24:13Z",
-  "mode": "check",
+  "time": "2026-12-22T17:00:01Z",
+  "mode": "publish",
   "video_url": "https://raw.githubusercontent.com/bennydeines/reel-factory-site/media-2026-12-22-viertakt/reel.mp4",
   "username": "wissenmitben",
   "quota": {
@@ -10,8 +10,10 @@
       "quota_duration": 86400
     }
   },
-  "container_id": "17979308654981924",
+  "container_id": "17979433004981924",
   "status_code": "FINISHED",
   "status": "Finished: Media has been uploaded and it is ready to be published.",
-  "result": "checked: video accepted by Instagram, NOT published"
+  "media_id": "18035536703916297",
+  "permalink": "https://www.instagram.com/reel/DhQihKDhEi9/",
+  "result": "published"
 }

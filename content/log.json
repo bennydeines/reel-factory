@@ -63,8 +63,10 @@
     "topic": "100 Zündungen pro Sekunde: Der Motor von innen (3D)",
     "lang": "de",
     "voice": "gemini/Sadaltager (Audio-Tags, Normaltempo)",
-    "status": "freigegeben, geplant 2026-12-22 18:00",
-    "posted": null,
+    "status": "auf Instagram veröffentlicht (API, nach Freigabe)",
+    "posted": {
+      "instagram": "https://www.instagram.com/reel/DhQihKDhEi9/"
+    },
     "length_s": 31.6,
     "trend": "Erstes 3D-Reel (Qualitätsvorgabe vom 21.12.); offene Schleife: laufender Zündungszähler; Auto-Schwerpunkt"
   },
