@@ -3,6 +3,22 @@
   "how_to_read": "suggestions = Themen aus content/topics.json, nach Punkten sortiert (Wikipedia-Interesse 0-3.5, steigendes Interesse bis +2, Auto-Thema +0.5, Saison +1, Google-Trend-Treffer +2, eigene Kategorie -0.5..+1). google_trends_car = heutige Suchtrends in DE mit Auto-/Technikbezug (Anlass für ein aktuelles Thema außerhalb der Liste).",
   "suggestions": [
     {
+      "id": "gps-navi",
+      "title": "Woher weiß dein Navi, wo du bist?",
+      "cat": "alltag",
+      "score": 4.54,
+      "reasons": [
+        "Wikipedia 110 Aufrufe/Tag",
+        "Auto-Schwerpunkt",
+        "Google-Trend: el gordo 2026"
+      ],
+      "wiki": {
+        "views_per_day_7d": 109.6,
+        "views_per_day_before": 134.0,
+        "momentum": 0.82
+      }
+    },
+    {
       "id": "waermepumpe",
       "title": "Wärmepumpe: Heizen mit kalter Luft",
       "cat": "technik",
@@ -225,64 +241,68 @@
         "views_per_day_before": 42.2,
         "momentum": 0.82
       }
-    },
-    {
-      "id": "gps-navi",
-      "title": "Woher weiß dein Navi, wo du bist?",
-      "cat": "alltag",
-      "score": 2.54,
-      "reasons": [
-        "Wikipedia 110 Aufrufe/Tag",
-        "Auto-Schwerpunkt"
-      ],
-      "wiki": {
-        "views_per_day_7d": 109.6,
-        "views_per_day_before": 134.0,
-        "momentum": 0.82
-      }
     }
   ],
-  "google_trends_car": [],
+  "google_trends_car": [
+    {
+      "title": "autostrada",
+      "traffic": "100+",
+      "news": [
+        "A9, chiusura notturna tra Lago di Como e tangenziale sud verso Lainate",
+        "Autostrada A9 Lainate Como Chiasso: chiusure notturne per gli svincoli di Saronno, Turate e Lomazzo nord",
+        "A9, cambia il programma delle chiusure a Como: due uscite vietate di notte"
+      ]
+    },
+    {
+      "title": "leutkirch im allgäu",
+      "traffic": "1000+",
+      "news": [
+        "Baum stürzt auf Auto - zwei Schwerverletzte bei Leutkirch",
+        "Baum stürzt bei Arbeiten auf das Fahrzeug: Zwei Verletzte bei schwerem Unfall",
+        "Im Allgäu: Baum fällt auf Auto - zwei Menschen schwer verletzt"
+      ]
+    }
+  ],
   "google_trends_top": [
     {
-      "title": "nfl ergebnisse",
-      "traffic": "100+"
-    },
-    {
-      "title": "nfl spielplan",
-      "traffic": "100+"
-    },
-    {
-      "title": "action",
-      "traffic": "100+"
-    },
-    {
-      "title": "toom",
-      "traffic": "2000+"
-    },
-    {
-      "title": "kongress der vereinigten staaten",
-      "traffic": "2000+"
-    },
-    {
-      "title": "stromausfall",
-      "traffic": "100+"
-    },
-    {
-      "title": "ukraine krieg russland",
+      "title": "jd vance ausgebuht",
       "traffic": "200+"
     },
     {
-      "title": "lakers – pacers",
+      "title": "clippers – nuggets",
+      "traffic": "100+"
+    },
+    {
+      "title": "autostrada",
+      "traffic": "100+"
+    },
+    {
+      "title": "mindestlohn 2027",
+      "traffic": "100+"
+    },
+    {
+      "title": "karl hein",
       "traffic": "200+"
     },
     {
-      "title": "besoldung",
-      "traffic": "2000+"
-    },
-    {
-      "title": "bauer sucht frau bauern",
+      "title": "leutkirch im allgäu",
       "traffic": "1000+"
+    },
+    {
+      "title": "ferien nrw 2026",
+      "traffic": "500+"
+    },
+    {
+      "title": "unter uns",
+      "traffic": "100+"
+    },
+    {
+      "title": "duisburg",
+      "traffic": "2000+"
+    },
+    {
+      "title": "el gordo 2026",
+      "traffic": "100+"
     }
   ],
   "own_reels": {
