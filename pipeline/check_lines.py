@@ -11,7 +11,9 @@ def rows(a, run=240, blk=40):
     """best line strength per inner row and where it starts (box sums over blocks of blk px, fast)"""
     a = a.astype(np.int16)
     up, dn = a[1:-1] - a[:-2], a[1:-1] - a[2:]
-    m = np.where(((up ^ dn) >= 0) & (np.abs(a[:-2] - a[2:]) < 6), np.sign(up) * np.minimum(np.abs(up), np.abs(dn)), 0).clip(-10, 10)
+    flat = np.pad(np.abs(a[1:] - a[:-1]) < 6, ((1, 1), (0, 0)), constant_values=True)      # flat[k]: rows k-1 and k are alike
+    # the rows next to it must be calm as well: that rules out frames, edges and highlights that are 2-3 px thick
+    m = np.where(((up ^ dn) >= 0) & (np.abs(a[:-2] - a[2:]) < 6) & flat[:-3] & flat[3:], np.sign(up) * np.minimum(np.abs(up), np.abs(dn)), 0).clip(-10, 10)
     w = m.shape[1] // blk * blk
     c = m[:, :w].reshape(m.shape[0], -1, blk).sum(2).cumsum(1)
     n = run // blk
