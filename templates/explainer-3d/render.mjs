@@ -44,7 +44,7 @@ async function openPage(browser) {
   const page = await ctx.newPage();
   page.on('pageerror', (e) => console.error('[page error]', e.message));
   page.on('console', (m) => { if (m.type() === 'error') console.error('[console]', m.text()); });
-  await page.goto(pageUrl);
+  await page.goto(pageUrl, { timeout: 180000 });
   await page.evaluate(() => window.__ready);
   if (!openPage.said) { openPage.said = true; console.log('WebGL:', await page.evaluate(() => window.K && window.K.gpu)); }
   await page.evaluate(([tl, s]) => { if (window.K) window.K.resize(s); window.setScale(s); window.setTimeline(tl); }, [tl, scale]);

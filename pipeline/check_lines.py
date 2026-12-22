@@ -2,19 +2,27 @@
 """Finds stray one-pixel lines across the picture (a raster fault of the browser canvas that is easy to miss in small stills).
 Usage: check_lines.py VIDEO|FOLDER [--step 3] [--limit 3.0]      exit code 1 if lines were found
        check_lines.py VIDEO --fix OUT.mp4                        repairs them (row = mean of its neighbours), video track only
-A line = one row that is darker or brighter than the row above AND below, which are equal, over at least 240 px."""
+A line = one row that is darker or brighter than the row above AND below, which are equal, over at least 240 px. Strength 3-5 can also be a real thin edge (frame of a box, a glass edge): look at it."""
 import argparse, glob, os, subprocess, sys
 import numpy as np
 
 
+def rows(a, run=240, blk=40):
+    """best line strength per inner row and where it starts (box sums over blocks of blk px, fast)"""
+    a = a.astype(np.int16)
+    up, dn = a[1:-1] - a[:-2], a[1:-1] - a[2:]
+    m = np.where(((up ^ dn) >= 0) & (np.abs(a[:-2] - a[2:]) < 6), np.sign(up) * np.minimum(np.abs(up), np.abs(dn)), 0).clip(-10, 10)
+    w = m.shape[1] // blk * blk
+    c = m[:, :w].reshape(m.shape[0], -1, blk).sum(2).cumsum(1)
+    n = run // blk
+    s = np.abs(np.concatenate([c[:, n - 1:n], c[:, n:] - c[:, :-n]], 1)) / run
+    return s.max(1), s.argmax(1) * blk
+
+
 def score(a, run=240):
-    a = a.astype(np.float32)
-    up, dn, nb = a[1:-1] - a[:-2], a[1:-1] - a[2:], np.abs(a[:-2] - a[2:])
-    m = np.where((np.sign(up) == np.sign(dn)) & (nb < 6), np.sign(up) * np.minimum(abs(up), abs(dn)), 0)
-    c = np.cumsum(np.pad(np.clip(m, -10, 10), ((0, 0), (1, 0))), 1)
-    s = np.abs(c[:, run:] - c[:, :-run]) / run
-    y, x = np.unravel_index(np.argmax(s), s.shape)
-    return float(s[y, x]), int(y) + 1, int(x)
+    s, x = rows(a, run)
+    y = int(s.argmax())
+    return float(s[y]), y + 1, int(x[y])
 
 
 def frames(src, step):
@@ -38,17 +46,20 @@ def frames(src, step):
 
 
 def repair(a, limit, run=240):
-    """a = luma plane (writable). Replaces the affected part of up to 6 rows, returns how many were changed"""
+    """a = luma plane (writable). Replaces the affected part of single rows, returns how many were changed"""
     n = 0
-    for _ in range(6):
-        s, y, x = score(a, run)
-        if s < limit:
+    for _ in range(3):
+        s, xs = rows(a, run)
+        bad = [y for y in np.nonzero(s >= limit)[0] if s[y] >= s[max(0, y - 1):y + 2].max()]
+        if not bad:
             break
-        r, u, d = a[y].astype(np.int16), a[y - 1].astype(np.int16), a[y + 1].astype(np.int16)
-        sg = np.sign(np.sum(np.sign(r[x:x + run] - u[x:x + run])))
-        ok = (np.sign(r - u) == sg) & (np.sign(r - d) == sg) & (np.abs(u - d) < 14) & (np.abs(r - u) < 40)
-        a[y][ok] = ((u + d + 1) // 2)[ok].astype(np.uint8)
-        n += 1
+        for y0 in bad[:12]:
+            y, x = y0 + 1, xs[y0]
+            r, u, d = a[y].astype(np.int16), a[y - 1].astype(np.int16), a[y + 1].astype(np.int16)
+            sg = np.sign(np.sum(np.sign(r[x:x + run] - u[x:x + run])))
+            ok = (np.sign(r - u) == sg) & (np.sign(r - d) == sg) & (np.abs(u - d) < 14) & (np.abs(r - u) < 110)
+            a[y][ok] = ((u + d + 1) // 2)[ok].astype(np.uint8)
+            n += 1
     return n
 
 
