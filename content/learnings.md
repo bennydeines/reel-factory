@@ -14,6 +14,8 @@ Quelle: `content/instagram/insights.json` (täglich). Neue Einträge oben. Erst 
   geteilt. Der Ausstieg passiert in den ersten Sekunden, nicht am Ende. Das ist die Messlatte für die 3D-Reels ab 22.12. 12:00.
 - **Neu ausprobiert (für den 23.12.):** (1) Fortsetzung mit wiederkehrendem Gag: dreimal dieselbe Ampel, erst beim dritten Mal hält das
   Auto. (2) Kurzes Reel (22 s) mit einer einzigen Frage, einer durchgehenden Kamerafahrt und Weiterleiten-Aufruf.
+- **Bildfehler gefunden und behoben:** hauchdünne Querlinien (1 Pixel) in den ersten 3D-Reels. Alle vier geplanten Reels (22. und 23.12.)
+  sind bereinigt, `reel.py verify` prüft ab jetzt automatisch darauf.
 - **Prüfen am 25.12.:** Ø Wiedergabe in Sekunden und in Prozent der Länge, 3D gegen 2D, 22 s gegen 32 s, Teilen.
 
 ## 2026-12-22: „Auto bauen“ als 3D-Zerlegung, Serie mit Fortsetzung
