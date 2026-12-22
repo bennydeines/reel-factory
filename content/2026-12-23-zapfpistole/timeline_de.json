@@ -1,0 +1,109 @@
+{
+  "fps": 30,
+  "scenes": [
+    {
+      "id": "S1",
+      "start": 0.0,
+      "end": 4.091
+    },
+    {
+      "id": "S2",
+      "start": 4.091,
+      "end": 7.897
+    },
+    {
+      "id": "S3",
+      "start": 7.897,
+      "end": 15.156
+    },
+    {
+      "id": "S4",
+      "start": 15.156,
+      "end": 21.92
+    }
+  ],
+  "total": 21.92,
+  "captions": [
+    {
+      "start": 0.311,
+      "end": 2.244,
+      "text": "Woher weiß die *Zapfpistole*,"
+    },
+    {
+      "start": 2.244,
+      "end": 4.331,
+      "text": "dass dein *Tank* voll ist?"
+    },
+    {
+      "start": 4.331,
+      "end": 6.396,
+      "text": "Durch dieses kleine *Loch* saugt"
+    },
+    {
+      "start": 6.396,
+      "end": 8.116,
+      "text": "sie ständig *Luft* an."
+    },
+    {
+      "start": 8.116,
+      "end": 9.229,
+      "text": "Steigt der *Sprit*,"
+    },
+    {
+      "start": 9.229,
+      "end": 10.482,
+      "text": "ist das *Loch* zu."
+    },
+    {
+      "start": 10.482,
+      "end": 13.307,
+      "text": "Der *Sog* zieht eine Membran hoch,"
+    },
+    {
+      "start": 13.307,
+      "end": 15.482,
+      "text": "und *klack*: Ventil zu."
+    },
+    {
+      "start": 15.482,
+      "end": 16.934,
+      "text": "Ganz ohne *Elektronik*."
+    },
+    {
+      "start": 17.729,
+      "end": 18.722,
+      "text": "Schick das jemandem,"
+    },
+    {
+      "start": 18.722,
+      "end": 21.121,
+      "text": "der nach dem *Klack* noch weiterdrückt."
+    }
+  ],
+  "onscreen": {
+    "S1": "WOHER WEISS SIE, DASS DER TANK *VOLL* IST?",
+    "S2": "DAS *KLEINE LOCH*",
+    "S3": "LOCH ZU = *SOG*",
+    "S4": "OHNE *ELEKTRONIK*"
+  },
+  "labels": {
+    "S1": [
+      "Liter"
+    ],
+    "S2": [
+      "Luft",
+      "Fühlerrohr"
+    ],
+    "S3": [
+      "Loch zu",
+      "Membran",
+      "Ventil zu"
+    ],
+    "S4": [
+      "Luft",
+      "Membran",
+      "Feder",
+      "Nicht weiterdrücken!"
+    ]
+  }
+}

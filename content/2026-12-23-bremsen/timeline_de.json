@@ -1,0 +1,165 @@
+{
+  "fps": 30,
+  "scenes": [
+    {
+      "id": "S1",
+      "start": 0.0,
+      "end": 6.261
+    },
+    {
+      "id": "S2",
+      "start": 6.261,
+      "end": 11.177
+    },
+    {
+      "id": "S3",
+      "start": 11.177,
+      "end": 19.02
+    },
+    {
+      "id": "S4",
+      "start": 19.02,
+      "end": 24.416
+    },
+    {
+      "id": "S5",
+      "start": 24.416,
+      "end": 26.127
+    },
+    {
+      "id": "S6",
+      "start": 26.127,
+      "end": 32.53
+    }
+  ],
+  "total": 32.53,
+  "captions": [
+    {
+      "start": 0.311,
+      "end": 1.686,
+      "text": "Dein *Auto* fährt."
+    },
+    {
+      "start": 1.686,
+      "end": 3.054,
+      "text": "Aber wie *hält* es an?"
+    },
+    {
+      "start": 3.054,
+      "end": 4.703,
+      "text": "Easy: *Scheibe* ans Rad,"
+    },
+    {
+      "start": 4.703,
+      "end": 6.551,
+      "text": "*Zange* drauf, fertig."
+    },
+    {
+      "start": 6.551,
+      "end": 6.995,
+      "text": "*Falsch*."
+    },
+    {
+      "start": 6.995,
+      "end": 8.4,
+      "text": "Dein *Fuß* ist zu schwach."
+    },
+    {
+      "start": 8.4,
+      "end": 11.348,
+      "text": "Also brauchst du *Hydraulik* mit Verstärker."
+    },
+    {
+      "start": 11.348,
+      "end": 15.537,
+      "text": "Eine *Vollbremsung* aus hundert leistet über fünfhundert PS."
+    },
+    {
+      "start": 15.537,
+      "end": 16.88,
+      "text": "Alles wird *Hitze*."
+    },
+    {
+      "start": 16.88,
+      "end": 19.173,
+      "text": "Also brauchst du Kühlkanäle in der *Scheibe*."
+    },
+    {
+      "start": 19.173,
+      "end": 21.183,
+      "text": "Auf *nasser* Straße blockieren die Räder,"
+    },
+    {
+      "start": 21.183,
+      "end": 22.731,
+      "text": "du rutschst *geradeaus*."
+    },
+    {
+      "start": 22.731,
+      "end": 24.557,
+      "text": "Also brauchst du *ABS*."
+    },
+    {
+      "start": 24.557,
+      "end": 26.265,
+      "text": "Und jetzt *hält* es an!"
+    },
+    {
+      "start": 26.265,
+      "end": 28.1,
+      "text": "Aber wie willst du *lenken*?"
+    },
+    {
+      "start": 28.1,
+      "end": 30.385,
+      "text": "Das bauen wir in *Teil* drei."
+    },
+    {
+      "start": 30.385,
+      "end": 31.525,
+      "text": "*Folg* uns!"
+    }
+  ],
+  "onscreen": {
+    "S1": "AUTO BAUEN, TEIL 2: *BREMSEN*",
+    "S2": "*PROBLEM 1:* DEIN FUSS",
+    "S3": "*PROBLEM 2:* DIE HITZE",
+    "S4": "*PROBLEM 3:* NÄSSE",
+    "S5": "ES *HÄLT!*",
+    "S6": "UND *LENKEN?*"
+  },
+  "labels": {
+    "S1": [
+      "Scheibe",
+      "Zange"
+    ],
+    "S2": [
+      "Hauptzylinder",
+      "Verstärker",
+      "Hydraulik",
+      "Bremskraft"
+    ],
+    "S3": [
+      "PS",
+      "°C",
+      "Kühlkanäle",
+      "nach vielen harten Bremsungen"
+    ],
+    "S4": [
+      "Räder blockieren",
+      "Zu weit",
+      "ohne ABS",
+      "mit ABS"
+    ],
+    "S5": [
+      "Hydraulik",
+      "Kühlkanäle",
+      "ABS"
+    ],
+    "S6": [
+      "TEIL 3",
+      "Geradeaus",
+      "Lenkung fehlt"
+    ]
+  }
+}

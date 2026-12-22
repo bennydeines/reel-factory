@@ -1,0 +1,117 @@
+{
+  "topic": "Woher weiß die Zapfpistole, dass dein Tank voll ist? (3D, kurz)",
+  "hold_after_speech": 1.4,
+  "scenes": [
+    {
+      "id": "S1",
+      "vo": "Woher weiß die Zapfpistole, dass dein Tank voll ist?"
+    },
+    {
+      "id": "S2",
+      "vo": "Durch dieses kleine Loch saugt sie ständig Luft an."
+    },
+    {
+      "id": "S3",
+      "vo": "Steigt der Sprit, ist das Loch zu. Der Sog zieht eine Membran hoch, und klack: Ventil zu."
+    },
+    {
+      "id": "S4",
+      "vo": "Ganz ohne Elektronik. Schick das jemandem, der nach dem Klack noch weiterdrückt."
+    }
+  ],
+  "onscreen": {
+    "S1": "WOHER WEISS SIE, DASS DER TANK *VOLL* IST?",
+    "S2": "DAS *KLEINE LOCH*",
+    "S3": "LOCH ZU = *SOG*",
+    "S4": "OHNE *ELEKTRONIK*"
+  },
+  "labels": {
+    "S1": [
+      "Liter"
+    ],
+    "S2": [
+      "Luft",
+      "Fühlerrohr"
+    ],
+    "S3": [
+      "Loch zu",
+      "Membran",
+      "Ventil zu"
+    ],
+    "S4": [
+      "Luft",
+      "Membran",
+      "Feder",
+      "Nicht weiterdrücken!"
+    ]
+  },
+  "keywords": [
+    "Zapfpistole",
+    "Tank",
+    "voll",
+    "Loch",
+    "Luft",
+    "Sprit",
+    "Sog",
+    "Membran",
+    "klack",
+    "Ventil",
+    "Elektronik",
+    "Klack",
+    "weiterdrückt"
+  ],
+  "caption": "",
+  "hashtags": [
+    "#tanken",
+    "#zapfpistole",
+    "#autotechnik",
+    "#technikerklärt",
+    "#wusstestdu"
+  ],
+  "facts": [
+    {
+      "claim": "Ein kleines Fühlerrohr mit Öffnung an der Spitze des Auslaufrohrs saugt beim Tanken Luft an (Venturi-Prinzip: der strömende Kraftstoff erzeugt Unterdruck)",
+      "sources": [
+        "https://www.tsg-solutions.com/de/informationen-zur-zapfpistole/",
+        "https://www.auto-motor-und-sport.de/verkehr/unscheinbar-und-superwichtig-in-der-zapfpistole-das-geheimnis-des-kleinen-lochs/",
+        "https://www.hagerty.com/media/maintenance-and-tech/how-the-venturi-effect-enables-gas-pump-shutoffs-and-carburetors/"
+      ]
+    },
+    {
+      "claim": "Verschließt der Kraftstoff die Öffnung, steigt der Unterdruck, die Membran wird angezogen, löst über Kugeln die Verriegelung und das Hauptventil schließt per Feder",
+      "sources": [
+        "https://www.hagerty.com/media/maintenance-and-tech/how-the-venturi-effect-enables-gas-pump-shutoffs-and-carburetors/",
+        "https://patents.google.com/patent/US3542092A/en",
+        "https://www.scienceabc.com/pure-sciences/how-does-the-gas-pump-automatically-shut-off-when-the-tank-is-full"
+      ]
+    },
+    {
+      "claim": "Die Abschaltung ist rein mechanisch, ohne Elektronik",
+      "sources": [
+        "https://asmr.education/faq/gas-stations/gas-pump-nozzle-automatic-shutoff-how-it-works",
+        "https://hackaday.com/2020/11/12/tech-hidden-in-plain-sight-gas-pumps"
+      ]
+    },
+    {
+      "claim": "Nach dem ersten Klack nicht weitertanken: flüssiger Kraftstoff kann in den Aktivkohlefilter gelangen und ihn beschädigen",
+      "sources": [
+        "https://kfz-dietrich.com/blog/aktivkohlefilter-tank-werkstatt/",
+        "https://www.auto-motor-und-sport.de/verkehr/unscheinbar-und-superwichtig-in-der-zapfpistole-das-geheimnis-des-kleinen-lochs/",
+        "https://www.echo24.de/leben/auto/warum-autofahrer-beim-tanken-niemals-nach-dem-ersten-klick-weitermachen-sollten-sprit-auto-schaden-94181374.html"
+      ]
+    }
+  ],
+  "trend": {
+    "why_this_topic": "Alltagsfrage zum Reisetag 23.12. (ADAC: Höhepunkt des Weihnachtsreiseverkehrs), kurzer Clip für den A/B-Test Länge",
+    "signals": [
+      "occasion: Reiseverkehr 23.12.",
+      "A/B length 15-20 s"
+    ]
+  },
+  "template": "3d",
+  "voice": {
+    "provider": "gemini",
+    "voice_id": "Sadaltager",
+    "model": "gemini-3.1-flash-tts-preview"
+  }
+}

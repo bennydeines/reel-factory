@@ -1,0 +1,156 @@
+{
+  "topic": "Du willst ein Auto bauen? Teil 2: Bremsen (3D)",
+  "hold_after_speech": 1.6,
+  "scenes": [
+    {
+      "id": "S1",
+      "vo": "Dein Auto fährt. Aber wie hält es an? Easy: Scheibe ans Rad, Zange drauf, fertig."
+    },
+    {
+      "id": "S2",
+      "vo": "Falsch. Dein Fuß ist zu schwach. Also brauchst du Hydraulik mit Verstärker."
+    },
+    {
+      "id": "S3",
+      "vo": "Eine Vollbremsung aus hundert leistet über fünfhundert PS. Alles wird Hitze. Also brauchst du Kühlkanäle in der Scheibe."
+    },
+    {
+      "id": "S4",
+      "vo": "Auf nasser Straße blockieren die Räder, du rutschst geradeaus. Also brauchst du ABS."
+    },
+    {
+      "id": "S5",
+      "vo": "Und jetzt hält es an!"
+    },
+    {
+      "id": "S6",
+      "vo": "Aber wie willst du lenken? Das bauen wir in Teil drei. Folg uns!"
+    }
+  ],
+  "onscreen": {
+    "S1": "AUTO BAUEN, TEIL 2: *BREMSEN*",
+    "S2": "*PROBLEM 1:* DEIN FUSS",
+    "S3": "*PROBLEM 2:* DIE HITZE",
+    "S4": "*PROBLEM 3:* NÄSSE",
+    "S5": "ES *HÄLT!*",
+    "S6": "UND *LENKEN?*"
+  },
+  "labels": {
+    "S1": [
+      "Scheibe",
+      "Zange"
+    ],
+    "S2": [
+      "Hauptzylinder",
+      "Verstärker",
+      "Hydraulik",
+      "Bremskraft"
+    ],
+    "S3": [
+      "PS",
+      "°C",
+      "Kühlkanäle",
+      "nach vielen harten Bremsungen"
+    ],
+    "S4": [
+      "Räder blockieren",
+      "Zu weit",
+      "ohne ABS",
+      "mit ABS"
+    ],
+    "S5": [
+      "Hydraulik",
+      "Kühlkanäle",
+      "ABS"
+    ],
+    "S6": [
+      "TEIL 3",
+      "Geradeaus",
+      "Lenkung fehlt"
+    ]
+  },
+  "keywords": [
+    "Auto",
+    "hält",
+    "Scheibe",
+    "Zange",
+    "Falsch",
+    "Fuß",
+    "Hydraulik",
+    "Verstärker",
+    "Vollbremsung",
+    "fünfhundert",
+    "PS",
+    "Hitze",
+    "Kühlkanäle",
+    "nasser",
+    "blockieren",
+    "geradeaus",
+    "ABS",
+    "lenken",
+    "Teil",
+    "Folg"
+  ],
+  "caption": "",
+  "hashtags": [
+    "#autotechnik",
+    "#bremsen",
+    "#abs",
+    "#führerschein",
+    "#technikerklärt"
+  ],
+  "facts": [
+    {
+      "claim": "Hydraulik verstärkt die Kraft über Kolbenflächen (Fläche der Radbremszylinder größer als die des Hauptbremszylinders); der Bremskraftverstärker unterstützt die Fußkraft proportional über eine Membran mit Druckdifferenz",
+      "sources": [
+        "https://de.wikipedia.org/wiki/Bremskraftverst%C3%A4rker",
+        "https://www.mein-autolexikon.de/lexikon/bremse/bremskraftverstaerker",
+        "https://spektrum.de/sixcms/media.php/1308/sdw_2001_2_S108.pdf"
+      ]
+    },
+    {
+      "claim": "Bei einer Vollbremsung übersteigt die Bremsleistung die Motorleistung deutlich (Wikipedia: Pkw über 200 kW; Bremsenhandbuch: rund 340 kW bei 100 km/h). Eigene Rechnung für das Auto im Video: P = m·a·v = 1.500 kg · 10 m/s² · 27,8 m/s = 417 kW = 567 PS im ersten Moment. 10 m/s² ist vorsichtig: ADAC-Schnitt 36,4 m Bremsweg aus 100 km/h entspricht 10,6 m/s²",
+      "sources": [
+        "https://de.wikipedia.org/wiki/Bremse_(Kraftfahrzeug)",
+        "https://www.researchgate.net/publication/321570428_Bremsenhandbuch_Grundlagen_Komponenten_Systeme_Fahrdynamik",
+        "https://www.kfz-betrieb.vogel.de/autos-stehen-im-notfall-immer-schneller-a-553070/"
+      ]
+    },
+    {
+      "claim": "Bewegungsenergie wird in der Bremse zu Wärme; Scheiben erreichen im Alltag 100–300 °C, bei wiederholten starken Bremsungen 500–700 °C (Porsche-Extremtest: bis 750 °C nach 15 Bremsungen)",
+      "sources": [
+        "https://link.springer.com/chapter/10.1007/978-3-8348-2225-3_3",
+        "https://www.fahrzeug-hilfe.de/bremsen-werden-sehr-heiss/",
+        "https://www.porsche.com/germany/aboutporsche/christophorusmagazine/archive/371/articleoverview/article05/"
+      ]
+    },
+    {
+      "claim": "Innenbelüftete Scheiben: zwei Reibringe mit Stegen, wirken beim Drehen wie ein Radiallüfter; Luft wird innen angesaugt und nach außen geschleudert; meist an der Vorderachse",
+      "sources": [
+        "https://de.wikipedia.org/wiki/Scheibenbremse",
+        "https://www.autodoc.de/info/innenbeluftete-bremsscheiben-was-bedeutet-das",
+        "https://www.seat.de/service-zubehoer/technik-lexikon/i/innenbelueftete-scheibenbremsen"
+      ]
+    },
+    {
+      "claim": "Blockierte Räder rutschen, das Auto wird kaum lenkbar; ABS verhindert das Blockieren, das Auto bleibt lenkbar",
+      "sources": [
+        "https://presse.adac.de/regionalclubs/wuerttemberg/files/adac-infobroschuere-durch-den-winter.pdf",
+        "https://www.autozeitung.de/antiblockiersystem-204551.html"
+      ]
+    }
+  ],
+  "trend": {
+    "why_this_topic": "Fortsetzung, in Teil 1 (22.12.) versprochen; ABS auf Platz 3 im Trend-Radar (Saison)",
+    "signals": [
+      "series",
+      "radar: abs 3.21"
+    ]
+  },
+  "template": "3d",
+  "voice": {
+    "provider": "gemini",
+    "voice_id": "Sadaltager",
+    "model": "gemini-3.1-flash-tts-preview"
+  }
+}

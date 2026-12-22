@@ -1,0 +1,20 @@
+🛑 Auto bauen, Teil 2: Es fährt. Aber hält es auch an?
+
+Problem 1: Dein Fuß allein ist zu schwach.
+→ Hydraulik verstärkt deine Kraft über die Kolbenflächen, der Bremskraftverstärker drückt zusätzlich mit.
+
+Problem 2: Die Hitze. Rechenbeispiel: 1.500 kg, 100 km/h, 10 m/s² Verzögerung. Das sind im ersten Moment rund 417 kW, also etwa 567 PS. Und alles davon wird Wärme.
+→ Kühlkanäle: Die Scheibe ist innen hohl und saugt beim Drehen Luft durch, wie ein Lüfter.
+(Rot glüht sie nicht nach einer einzigen Bremsung, sondern erst nach vielen harten hintereinander.)
+
+Problem 3: Auf nasser Straße blockieren die Räder. Dann rutschst du und kannst kaum noch lenken.
+→ ABS verhindert das Blockieren.
+
+Jetzt hält es an. Nur: Lenken kann es immer noch nicht. 😅
+Teil 3: Lenkung. Folg uns, dann verpasst du ihn nicht.
+
+Teil 1 (Kupplung, Getriebe, Differenzial) findest du auf dem Profil.
+
+Animation und Stimme KI-generiert.
+
+#autotechnik #bremsen #abs #führerschein #technikerklärt
