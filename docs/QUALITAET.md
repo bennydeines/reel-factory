@@ -14,6 +14,13 @@ gern gemischt: Alles aus `lib.js` lässt sich über das 3D-Bild zeichnen.
   - `engine.js`: Vierzylinder, auch als Schnitt durch einen Zylinder.
   - `drivetrain.js`: Kupplung (zerlegbar, trennbar), Fünfganggetriebe mit echten Zähnezahlen, Differenzial (Seiten drehen
     verschieden schnell), Kardanwelle, Räder, Rahmen mit Federn, Glaskarosserie („Röntgenauto“), Ampel. Maße in `Drive.CAR`.
+  - `car.js`: das ganze Röntgenauto als fertige Bühne (`Auto.shoot(ctx, t, kamera, zustand)`): fahren, bremsen (Nicken), Kurve,
+    Ampel, Hütchen, Regen, Gischt, zerlegen und zusammensetzen. `Auto.opt = {brakes: 1}` baut die Bremsen ein.
+  - `brake.js`: belüftete Bremsscheibe mit Kühlkanälen, Festsattel (auch im Schnitt), Beläge, Kolben, ABS-Ring mit Sensor, Glühfarbe
+    nach Temperatur; dazu Bremskraftverstärker, Hauptzylinder, Pedal und Schuh.
+  - `nozzle.js`: Zapfpistole im Schnitt mit Tank, Venturi, Fühlerrohr, Membran, Kugelsperre, Ventil; `Nozzle.half()` macht aus jeder
+    Linie ein aufgeschnittenes Rohr, `hatch()` eine technische Schraffur auf Schnittflächen.
+  - `overlay.js` (`OV`): Titel, Beschriftungen, Stempel, große Zahlen, Balken, Folgen- und Senden-Knopf.
   **Jede neue Baugruppe kommt nach `parts/`** (und als Script-Tag in `index.html`), damit die Sammlung wächst.
 - Volle Beispiele: `content/2026-12-22-viertakt/` (eine Baugruppe im Detail) und `content/2026-12-22-auto-bauen/` (ganzes Auto,
   das zerlegt wird und sich zusammensetzt: Funktion `car()`/`poseCar()` übernehmen, statt das Auto neu zu bauen).
@@ -40,8 +47,11 @@ gern gemischt: Alles aus `lib.js` lässt sich über das 3D-Bild zeichnen.
   erst danach den Vollrender im Hintergrund.
 - Standbilder laufen mit zwei Browsern gleichzeitig: `reel.py stills WORK --fast --times 0,2.5,4.5,…` (halbe Größe, 10 Bilder in ~15 s).
   Immer 10 bis 12 Zeitpunkte pro Runde, auch die Übergänge und das letzte Bild.
-- Text im 3D-Bild: Das Zeichen „+“ in großer Schrift zog eine 1 Pixel dünne Linie durchs ganze Bild (Rasterfehler). Symbole als Form
-  zeichnen (`plusChip` in `content/2026-12-22-auto-bauen/scenes.js`) und ein Bild in voller Größe auf solche Linien ansehen.
+- Dünne Linie im Bild (1 Pixel, quer): Der Browser fasst Textbefehle zusammen; ein großer Titel mit Schatten plus weiterer Text ergibt
+  manchmal eine Störlinie. `OV.head()` beendet den Stapel jetzt selbst (`OV.flush`). `reel.py verify` sucht solche Linien
+  (`pipeline/check_lines.py`), `--fix` repariert ein fertiges Video ohne neuen Render (danach neu mischen).
+- Schnelle Drehung mit Löchern oder Schlitzen flimmert (Stroboskop-Effekt): langsamer drehen oder die Löcher ausblenden (`fast: 1`).
+- Regen und Funken entlang ihrer Flugrichtung ausrichten, sonst macht die Bewegungsunschärfe drei Striche daraus.
 - Licht auf dem Boden: Steht die Kamera gegenüber einem Kantenlicht, spiegelt es sich grell. Dann `rimB`, `rimBI`, `floorRough` in
   `K.stage` setzen.
 - Zwei Reels nacheinander rendern, nicht gleichzeitig. Während des Renders Ton, Caption und Texte machen.
@@ -56,12 +66,14 @@ gern gemischt: Alles aus `lib.js` lässt sich über das 3D-Bild zeichnen.
    Was nichts bringt, fliegt wieder raus. Pro Reel höchstens zwei Dinge ändern, sonst weiß man nicht, was gewirkt hat.
 
 ### Ideenliste (oben = als Nächstes)
-- [ ] Baugruppen: **Bremse** (belüftete Scheibe, Sattel, ABS-Ring; für „Du willst ein Auto bauen? Teil 2“ versprochen), Turbolader,
-  E-Motor, Stoßdämpfer.
+- [ ] Baugruppen: **Lenkung** (Zahnstange, Lenksäule, Spurstangen; für „Auto bauen, Teil 3“ versprochen), Turbolader, E-Motor,
+  Stoßdämpfer.
+- [x] Bremse mit Hydraulik, Kühlkanälen, ABS (22.12., `brake.js`); Zapfpistole (22.12., `nozzle.js`).
 - [x] Ganzes Auto als Glaskörper („Röntgenblick“) mit Baugruppen an der richtigen Stelle (22.12., `drivetrain.js`).
 - [x] Explosionszeichnung als Einstieg und nahtlose Schleife (22.12., `auto-bauen`). Ergebnis nach 2–3 Tagen eintragen.
 - [ ] Vergleich nebeneinander (mit/ohne Bauteil), z. B. mit und ohne ABS.
-- [ ] Flüssigkeit und Verformung (Reifen auf nasser Straße, Öl zwischen Lagerflächen).
+- [x] Flüssigkeit im Schnitt: Strahl, Oberfläche mit Wellen, Blasen, Überlaufen (22.12., `nozzle.js`).
+- [ ] Verformung (Reifen auf nasser Straße, Öl zwischen Lagerflächen).
 - [ ] Echte Instrumente statt synthetischem Beat (CC0-Sampler, siehe unten), wenn der Ton zur Schwachstelle wird.
 - [ ] Titelbild als Einzelbild in höherer Qualität (mehr Abtastungen, Tiefenschärfe).
 

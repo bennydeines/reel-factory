@@ -1,82 +1,104 @@
 [
-  {
-    "date": "2026-12-19",
-    "slug": "turbo",
-    "topic": "Wie funktioniert ein Turbolader?",
-    "lang": "de",
-    "voice": "gemini/Sadaltager",
-    "status": "auf Instagram veröffentlicht (laut Statistik vom 20.12.)",
-    "posted": null
+ {
+  "date": "2026-12-19",
+  "slug": "turbo",
+  "topic": "Wie funktioniert ein Turbolader?",
+  "lang": "de",
+  "voice": "gemini/Sadaltager",
+  "status": "auf Instagram veröffentlicht (laut Statistik vom 20.12.)",
+  "posted": null
+ },
+ {
+  "date": "2026-12-20",
+  "slug": "airbag",
+  "topic": "Wie funktioniert ein Airbag?",
+  "lang": "de",
+  "voice": "gemini/Sadaltager (Audio-Tags, Normaltempo)",
+  "status": "vom Nutzer selbst auf Instagram hochgeladen",
+  "posted": {
+   "instagram": "manuell (Nutzer), 2026-12-20"
   },
-  {
-    "date": "2026-12-20",
-    "slug": "airbag",
-    "topic": "Wie funktioniert ein Airbag?",
-    "lang": "de",
-    "voice": "gemini/Sadaltager (Audio-Tags, Normaltempo)",
-    "status": "vom Nutzer selbst auf Instagram hochgeladen",
-    "posted": {
-      "instagram": "manuell (Nutzer), 2026-12-20"
-    },
-    "instagram_api_check": "Container FINISHED, nicht über die API veröffentlicht"
+  "instagram_api_check": "Container FINISHED, nicht über die API veröffentlicht"
+ },
+ {
+  "date": "2026-12-21",
+  "slug": "notbremsassistent",
+  "topic": "Wie funktioniert der Notbremsassistent?",
+  "lang": "de",
+  "voice": "gemini/Sadaltager (Audio-Tags, Normaltempo)",
+  "status": "auf Instagram veröffentlicht (API, nach Freigabe)",
+  "posted": {
+   "instagram": "https://www.instagram.com/reel/DhNUhaZoyOm/"
   },
-  {
-    "date": "2026-12-21",
-    "slug": "notbremsassistent",
-    "topic": "Wie funktioniert der Notbremsassistent?",
-    "lang": "de",
-    "voice": "gemini/Sadaltager (Audio-Tags, Normaltempo)",
-    "status": "auf Instagram veröffentlicht (API, nach Freigabe)",
-    "posted": {
-      "instagram": "https://www.instagram.com/reel/DhNUhaZoyOm/"
-    },
-    "length_s": 33.2,
-    "trend": "Platz 1 im Trend-Radar: Wikipedia-Interesse x1,98, Auto-Schwerpunkt; seit Juli 2026 Pflicht mit Fußgänger-/Radfahrererkennung"
+  "length_s": 33.2,
+  "trend": "Platz 1 im Trend-Radar: Wikipedia-Interesse x1,98, Auto-Schwerpunkt; seit Juli 2026 Pflicht mit Fußgänger-/Radfahrererkennung"
+ },
+ {
+  "date": "2026-12-21",
+  "slug": "starterbatterie",
+  "topic": "Warum streikt die Autobatterie im Winter?",
+  "lang": "de",
+  "voice": "gemini/Sadaltager (Audio-Tags, Normaltempo)",
+  "status": "auf Instagram veröffentlicht (API, nach Freigabe)",
+  "posted": {
+   "instagram": "https://www.instagram.com/reel/DhN9t4lg2FP/"
   },
-  {
-    "date": "2026-12-21",
-    "slug": "starterbatterie",
-    "topic": "Warum streikt die Autobatterie im Winter?",
-    "lang": "de",
-    "voice": "gemini/Sadaltager (Audio-Tags, Normaltempo)",
-    "status": "auf Instagram veröffentlicht (API, nach Freigabe)",
-    "posted": {
-      "instagram": "https://www.instagram.com/reel/DhN9t4lg2FP/"
-    },
-    "length_s": 35.8,
-    "trend": "Platz 3 im Trend-Radar: Saison (Dezember), Wikipedia ~60 Aufrufe/Tag, Auto-Schwerpunkt; Batterie = häufigste Pannenursache"
-  },
-  {
-    "date": "2026-12-21",
-    "slug": "auto-bauen",
-    "topic": "Du willst ein Auto bauen? (Antriebsstrang in 3 Problemen)",
-    "lang": "de",
-    "voice": "gemini/Sadaltager (Audio-Tags, Normaltempo)",
-    "status": "zurückgezogen (Besitzer am 21.12.: neu und cooler machen), Ersatz: 3D-Fassung am 2026-12-22",
-    "posted": null,
-    "length_s": 32.0,
-    "trend": "Format-Test 'Du willst X bauen?' (Problem -> Lösung -> nächstes Problem, Bauliste mit offenen Plätzen); Send-CTA Führerschein"
-  },
-  {
-    "date": "2026-12-22",
-    "slug": "viertakt",
-    "topic": "100 Zündungen pro Sekunde: Der Motor von innen (3D)",
-    "lang": "de",
-    "voice": "gemini/Sadaltager (Audio-Tags, Normaltempo)",
-    "status": "freigegeben, geplant 2026-12-22 18:00",
-    "posted": null,
-    "length_s": 31.6,
-    "trend": "Erstes 3D-Reel (Qualitätsvorgabe vom 21.12.); offene Schleife: laufender Zündungszähler; Auto-Schwerpunkt"
-  },
-  {
-    "date": "2026-12-22",
-    "slug": "auto-bauen",
-    "topic": "Du willst ein Auto bauen? (3D, zerlegtes Röntgenauto; Kupplung, Getriebe, Differenzial)",
-    "lang": "de",
-    "voice": "gemini/Sadaltager (Audio-Tags, Normaltempo)",
-    "status": "geplant 2026-12-22 12:00 (Dauerfreigabe des Besitzers, Instagram-Prüfung FINISHED)",
-    "posted": null,
-    "length_s": 30.6,
-    "trend": "Format-Test 'Du willst X bauen?' in 3D: Explosionszeichnung als erstes Bild, Schleife, offener Schluss 'Teil 2: Bremsen' (Fortsetzung versprochen, bald produzieren)"
-  }
+  "length_s": 35.8,
+  "trend": "Platz 3 im Trend-Radar: Saison (Dezember), Wikipedia ~60 Aufrufe/Tag, Auto-Schwerpunkt; Batterie = häufigste Pannenursache"
+ },
+ {
+  "date": "2026-12-21",
+  "slug": "auto-bauen",
+  "topic": "Du willst ein Auto bauen? (Antriebsstrang in 3 Problemen)",
+  "lang": "de",
+  "voice": "gemini/Sadaltager (Audio-Tags, Normaltempo)",
+  "status": "zurückgezogen (Besitzer am 21.12.: neu und cooler machen), Ersatz: 3D-Fassung am 2026-12-22",
+  "posted": null,
+  "length_s": 32.0,
+  "trend": "Format-Test 'Du willst X bauen?' (Problem -> Lösung -> nächstes Problem, Bauliste mit offenen Plätzen); Send-CTA Führerschein"
+ },
+ {
+  "date": "2026-12-22",
+  "slug": "viertakt",
+  "topic": "100 Zündungen pro Sekunde: Der Motor von innen (3D)",
+  "lang": "de",
+  "voice": "gemini/Sadaltager (Audio-Tags, Normaltempo)",
+  "status": "freigegeben, geplant 2026-12-22 18:00",
+  "posted": null,
+  "length_s": 31.6,
+  "trend": "Erstes 3D-Reel (Qualitätsvorgabe vom 21.12.); offene Schleife: laufender Zündungszähler; Auto-Schwerpunkt"
+ },
+ {
+  "date": "2026-12-22",
+  "slug": "auto-bauen",
+  "topic": "Du willst ein Auto bauen? (3D, zerlegtes Röntgenauto; Kupplung, Getriebe, Differenzial)",
+  "lang": "de",
+  "voice": "gemini/Sadaltager (Audio-Tags, Normaltempo)",
+  "status": "geplant 2026-12-22 12:00 (Dauerfreigabe des Besitzers, Instagram-Prüfung FINISHED)",
+  "posted": null,
+  "length_s": 30.6,
+  "trend": "Format-Test 'Du willst X bauen?' in 3D: Explosionszeichnung als erstes Bild, Schleife, offener Schluss 'Teil 2: Bremsen' (Fortsetzung versprochen, bald produzieren)"
+ },
+ {
+  "date": "2026-12-23",
+  "slug": "bremsen",
+  "topic": "Auto bauen, Teil 2: Bremsen (3D; Hydraulik und Verstärker, Kühlkanäle, ABS)",
+  "lang": "de",
+  "voice": "gemini/Sadaltager (Audio-Tags, Normaltempo)",
+  "status": "in Arbeit",
+  "posted": null,
+  "length_s": 32.5,
+  "trend": "Fortsetzung von Teil 1 (versprochen); ABS auf Platz 4 im Trend-Radar vom 22.12.; Schluss verspricht Teil 3: Lenkung"
+ },
+ {
+  "date": "2026-12-23",
+  "slug": "zapfpistole",
+  "topic": "Woher weiß die Zapfpistole, dass dein Tank voll ist? (3D, kurz)",
+  "lang": "de",
+  "voice": "gemini/Sadaltager (Audio-Tags, Normaltempo)",
+  "status": "in Arbeit",
+  "posted": null,
+  "length_s": 21.9,
+  "trend": "Alltagsfrage zum Reisetag 23.12.; A/B-Test Länge (22 s statt 31 s); Weiterleiten-Aufruf statt Folgen-Aufruf"
+ }
 ]

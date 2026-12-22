@@ -345,6 +345,9 @@ def cmd_verify(a):
             check=False)
     if r.returncode:
         problems.append("Whisper: transcript differs (check the listed words)")
+    r = run(["python3", os.path.join(PIPE, "check_lines.py"), reel, "--step", "6"], check=False)
+    if r.returncode:
+        problems.append("stray 1-px lines (pipeline/check_lines.py --fix, then mux again)")
     print("OK" if not problems else "PROBLEMS: " + "; ".join(problems))
 
 

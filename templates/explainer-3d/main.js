@@ -172,8 +172,9 @@
       for (const w of line.words) {
         const o = words.find(q => q.w === w), hl = w.parts.some(p => p.hl); let px = x;
         for (const p of w.parts) {
-          c.shadowColor = 'rgba(0,0,0,0.75)'; c.shadowBlur = 26; c.shadowOffsetY = 6; c.strokeStyle = 'rgba(4,7,12,0.92)'; c.lineWidth = fit.size * 0.17; c.strokeText(p.t, px, y);
-          c.shadowColor = 'transparent'; c.shadowBlur = 0; c.shadowOffsetY = 0;
+          // soft edge from three wide strokes: a blurred shadow draws a stray 1-px line across the frame with some words
+          for (const [wd, al] of [[.52, .10], [.39, .16], [.28, .26]]) { c.strokeStyle = `rgba(0,0,0,${al})`; c.lineWidth = fit.size * wd; c.strokeText(p.t, px, y + 4); }
+          c.strokeStyle = 'rgba(4,7,12,0.92)'; c.lineWidth = fit.size * 0.17; c.strokeText(p.t, px, y);
           c.fillStyle = o.act ? COL.fluid : hl && o.on ? COL.fluidHot : '#ffffff'; c.fillText(p.t, px, y); px += c.measureText(p.t).width;
         }
         x += w.w + fit.lines.sp;

@@ -1,63 +1,820 @@
 {
-  "_info": "Themenpool für den Trend-Radar (pipeline/trends.py). wiki = Artikeltitel in de.wikipedia (Aufrufzahlen als Interesse-Signal), season = Monate mit Saison-Bonus, keys = Wörter, die in Google-Trends-Schlagzeilen auf das Thema passen. Neue Themen einfach ergänzen; gemachte Themen erkennt der Radar an content/log.json (slug = id).",
-  "topics": [
-    {"id": "abs", "title": "Wie funktioniert ABS?", "wiki": "Antiblockiersystem", "cat": "sicherheit", "season": [11, 12, 1, 2], "keys": ["abs", "glätte", "glatteis", "bremsen"]},
-    {"id": "esp", "title": "ESP: Warum schleudert dein Auto nicht?", "wiki": "Fahrdynamikregelung", "cat": "sicherheit", "season": [11, 12, 1, 2], "keys": ["esp", "schleudern", "glätte", "glatteis"]},
-    {"id": "knautschzone", "title": "Warum dein Auto beim Crash zerknüllen soll", "wiki": "Knautschzone", "cat": "sicherheit", "season": [], "keys": ["knautschzone", "crashtest"]},
-    {"id": "gurt", "title": "Was der Gurtstraffer in Millisekunden macht", "wiki": "Sicherheitsgurt", "cat": "sicherheit", "season": [], "keys": ["gurt", "anschnallen"]},
-    {"id": "crashtest", "title": "Was passiert beim Crashtest?", "wiki": "Crashtest", "cat": "sicherheit", "season": [], "keys": ["crashtest", "euro ncap", "ncap"]},
-    {"id": "notbremsassistent", "title": "Wie bremst dein Auto von selbst?", "wiki": "Notbremsassistent", "cat": "assistenz", "season": [], "keys": ["notbrems", "assistent", "autonom"]},
-    {"id": "abstandstempomat", "title": "Wie hält dein Auto Abstand?", "wiki": "Abstandsregeltempomat", "cat": "assistenz", "season": [], "keys": ["tempomat", "abstand", "autobahn"]},
-    {"id": "spurhalteassistent", "title": "Wie sieht dein Auto die Fahrbahn?", "wiki": "Spurhalteassistent", "cat": "assistenz", "season": [], "keys": ["spurhalte", "kamera"]},
-    {"id": "einparkhilfe", "title": "Warum piept dein Auto beim Einparken?", "wiki": "Einparkhilfe", "cat": "assistenz", "season": [], "keys": ["einparken", "parken"]},
-    {"id": "toter-winkel", "title": "Der tote Winkel: Was dein Spiegel nicht zeigt", "wiki": "Toter Winkel", "cat": "sicherheit", "season": [], "keys": ["toter winkel", "abbiegen", "lkw"]},
-    {"id": "differenzial", "title": "Warum drehen deine Räder in der Kurve verschieden schnell?", "wiki": "Differentialgetriebe", "cat": "antrieb", "season": [], "keys": ["differenzial", "differential"]},
-    {"id": "kupplung", "title": "Was macht die Kupplung?", "wiki": "Kupplung", "cat": "antrieb", "season": [], "keys": ["kupplung", "schaltwagen"]},
-    {"id": "automatikgetriebe", "title": "Wie schaltet ein Automatikgetriebe?", "wiki": "Automatikgetriebe", "cat": "antrieb", "season": [], "keys": ["automatik", "getriebe"]},
-    {"id": "doppelkupplung", "title": "Doppelkupplung: Schalten ohne Pause", "wiki": "Doppelkupplungsgetriebe", "cat": "antrieb", "season": [], "keys": ["dsg", "doppelkupplung"]},
-    {"id": "viertakt", "title": "Wie funktioniert ein Verbrennungsmotor?", "wiki": "Viertaktmotor", "cat": "antrieb", "season": [], "keys": ["verbrenner", "motor", "verbrenner-aus"]},
-    {"id": "diesel", "title": "Warum braucht ein Diesel keine Zündkerze?", "wiki": "Dieselmotor", "cat": "antrieb", "season": [], "keys": ["diesel"]},
-    {"id": "zuendkerze", "title": "Zündkerze: 1000 Blitze pro Minute", "wiki": "Zündkerze", "cat": "antrieb", "season": [], "keys": ["zündkerze", "benziner"]},
-    {"id": "common-rail", "title": "Wie kommt der Sprit in den Motor?", "wiki": "Common-Rail-Einspritzung", "cat": "antrieb", "season": [], "keys": ["einspritzung", "common rail"]},
-    {"id": "katalysator", "title": "Was macht der Katalysator mit deinen Abgasen?", "wiki": "Fahrzeugkatalysator", "cat": "antrieb", "season": [], "keys": ["katalysator", "abgas"]},
-    {"id": "partikelfilter", "title": "Wie fängt der Partikelfilter Ruß?", "wiki": "Dieselrußpartikelfilter", "cat": "antrieb", "season": [], "keys": ["partikelfilter", "feinstaub", "fahrverbot"]},
-    {"id": "adblue", "title": "Warum Diesel AdBlue brauchen", "wiki": "AdBlue", "cat": "antrieb", "season": [], "keys": ["adblue", "harnstoff"]},
-    {"id": "wankelmotor", "title": "Der Motor ohne Kolben: Wankelmotor", "wiki": "Wankelmotor", "cat": "antrieb", "season": [], "keys": ["wankel", "mazda"]},
-    {"id": "zahnriemen", "title": "Warum ein gerissener Zahnriemen den Motor killt", "wiki": "Zahnriemen", "cat": "antrieb", "season": [], "keys": ["zahnriemen"]},
-    {"id": "motoroel", "title": "Was macht das Öl im Motor?", "wiki": "Motoröl", "cat": "antrieb", "season": [], "keys": ["motoröl", "ölwechsel"]},
-    {"id": "lichtmaschine", "title": "Wie lädt dein Auto seine Batterie?", "wiki": "Lichtmaschine", "cat": "elektrik", "season": [], "keys": ["lichtmaschine"]},
-    {"id": "anlasser", "title": "Was passiert, wenn du den Motor startest?", "wiki": "Anlasser", "cat": "elektrik", "season": [11, 12, 1, 2], "keys": ["anlasser", "starthilfe"]},
-    {"id": "starterbatterie", "title": "Warum streikt die Batterie im Winter?", "wiki": "Starterbatterie", "cat": "elektrik", "season": [11, 12, 1, 2], "keys": ["batterie", "starthilfe", "kälte", "frost"]},
-    {"id": "eauto-akku", "title": "Was steckt im Akku eines E-Autos?", "wiki": "Lithium-Ionen-Akkumulator", "cat": "elektro", "season": [], "keys": ["e-auto", "elektroauto", "akku", "batterie", "tesla", "byd"]},
-    {"id": "rekuperation", "title": "Wie ein E-Auto beim Bremsen Strom macht", "wiki": "Nutzbremse", "cat": "elektro", "season": [], "keys": ["rekuperation", "e-auto", "elektroauto"]},
-    {"id": "elektromotor", "title": "Wie funktioniert ein Elektromotor?", "wiki": "Elektromotor", "cat": "elektro", "season": [], "keys": ["elektromotor", "e-auto", "elektroauto"]},
-    {"id": "hybrid", "title": "Hybrid: Zwei Motoren, ein Auto", "wiki": "Hybridelektrokraftfahrzeug", "cat": "elektro", "season": [], "keys": ["hybrid", "plug-in"]},
-    {"id": "brennstoffzelle", "title": "Wasserstoffauto: Strom aus Wasserstoff", "wiki": "Brennstoffzellenfahrzeug", "cat": "elektro", "season": [], "keys": ["wasserstoff", "brennstoffzelle", "toyota mirai"]},
-    {"id": "schnellladen", "title": "Warum lädt ein E-Auto nicht immer gleich schnell?", "wiki": "Ladestation (Elektrofahrzeug)", "cat": "elektro", "season": [12, 1, 2], "keys": ["laden", "ladesäule", "schnellladen", "ladestation"]},
-    {"id": "luftreifen", "title": "Was dein Reifen alles aushält", "wiki": "Luftreifen", "cat": "fahrwerk", "season": [], "keys": ["reifen"]},
-    {"id": "winterreifen", "title": "Warum Winterreifen auf Schnee greifen", "wiki": "Winterreifen", "cat": "fahrwerk", "season": [10, 11, 12, 1, 2, 3], "keys": ["winterreifen", "schnee", "reifenwechsel", "o bis o"]},
-    {"id": "aquaplaning", "title": "Aquaplaning: Wenn dein Auto aufschwimmt", "wiki": "Aquaplaning", "cat": "fahrwerk", "season": [4, 5, 6, 7, 8, 9], "keys": ["aquaplaning", "starkregen", "unwetter"]},
-    {"id": "allrad", "title": "Allrad: Wann treiben alle vier Räder an?", "wiki": "Allradantrieb", "cat": "fahrwerk", "season": [11, 12, 1, 2], "keys": ["allrad", "quattro", "4matic", "xdrive"]},
-    {"id": "servolenkung", "title": "Warum du dein Lenkrad mit einem Finger drehst", "wiki": "Servolenkung", "cat": "fahrwerk", "season": [], "keys": ["lenkung"]},
-    {"id": "stossdaempfer", "title": "Was macht der Stoßdämpfer?", "wiki": "Stoßdämpfer", "cat": "fahrwerk", "season": [], "keys": ["stoßdämpfer", "fahrwerk"]},
-    {"id": "klimaanlage", "title": "Wie kühlt die Klimaanlage dein Auto?", "wiki": "Klimaanlage", "cat": "komfort", "season": [5, 6, 7, 8], "keys": ["klimaanlage", "hitze", "hitzewelle"]},
-    {"id": "standheizung", "title": "Standheizung: Warmes Auto ohne Motor", "wiki": "Standheizung", "cat": "komfort", "season": [11, 12, 1, 2], "keys": ["standheizung", "frost", "kälte", "eiskratzen"]},
-    {"id": "scheibenwischer", "title": "Woher weiß dein Auto, dass es regnet?", "wiki": "Regensensor", "cat": "komfort", "season": [3, 4, 10, 11], "keys": ["regen", "scheibenwischer"]},
-    {"id": "scheinwerfer", "title": "Matrix-LED: Fernlicht, das niemanden blendet", "wiki": "Scheinwerfer", "cat": "komfort", "season": [10, 11, 12, 1], "keys": ["scheinwerfer", "fernlicht", "led"]},
-    {"id": "head-up-display", "title": "Wie kommt das Bild in die Windschutzscheibe?", "wiki": "Head-up-Display", "cat": "komfort", "season": [], "keys": ["head-up", "hud"]},
-    {"id": "keyless-go", "title": "Keyless Go: Wie dein Auto dich erkennt", "wiki": "Keyless Go", "cat": "komfort", "season": [], "keys": ["keyless", "autodiebstahl", "diebstahl"]},
-    {"id": "zapfpistole", "title": "Warum stoppt die Zapfpistole von allein?", "wiki": "Zapfpistole", "cat": "alltag", "season": [], "keys": ["tanken", "tankstelle", "spritpreis", "benzinpreis", "dieselpreis"]},
-    {"id": "blitzer", "title": "Wie misst ein Blitzer deine Geschwindigkeit?", "wiki": "Geschwindigkeitsüberwachung", "cat": "alltag", "season": [4, 8], "keys": ["blitzer", "blitzermarathon", "speedmarathon", "radar"]},
-    {"id": "gps-navi", "title": "Woher weiß dein Navi, wo du bist?", "wiki": "Global Positioning System", "cat": "alltag", "season": [6, 7, 8], "keys": ["navi", "gps", "navigation"]},
-    {"id": "drs", "title": "DRS: Der Überhol-Trick der Formel 1", "wiki": "Drag Reduction System", "cat": "motorsport", "season": [3, 4, 5, 6, 7, 8, 9, 10, 11], "keys": ["formel 1", "f1", "grand prix", "verstappen", "hamilton", "leclerc", "norris"]},
-    {"id": "mikrowelle", "title": "Wie macht die Mikrowelle dein Essen heiß?", "wiki": "Mikrowellenherd", "cat": "technik", "season": [], "keys": ["mikrowelle"]},
-    {"id": "kuehlschrank", "title": "Wie macht ein Kühlschrank Kälte?", "wiki": "Kühlschrank", "cat": "technik", "season": [6, 7, 8], "keys": ["kühlschrank", "hitze"]},
-    {"id": "waermepumpe", "title": "Wärmepumpe: Heizen mit kalter Luft", "wiki": "Wärmepumpe", "cat": "technik", "season": [10, 11, 12, 1, 2], "keys": ["wärmepumpe", "heizung", "heizungsgesetz"]},
-    {"id": "solarzelle", "title": "Wie macht eine Solarzelle Strom?", "wiki": "Solarzelle", "cat": "technik", "season": [4, 5, 6, 7, 8], "keys": ["solar", "photovoltaik", "balkonkraftwerk"]},
-    {"id": "induktionskochfeld", "title": "Warum wird beim Induktionsherd nur der Topf heiß?", "wiki": "Induktionskochfeld", "cat": "technik", "season": [], "keys": ["induktion", "herd"]},
-    {"id": "touchscreen", "title": "Woher weiß dein Handy, wo du tippst?", "wiki": "Touchscreen", "cat": "technik", "season": [9], "keys": ["iphone", "smartphone", "samsung", "display"]},
-    {"id": "noise-cancelling", "title": "Wie Kopfhörer Lärm mit Lärm löschen", "wiki": "Antischall", "cat": "technik", "season": [], "keys": ["kopfhörer", "airpods", "noise cancelling"]},
-    {"id": "flugzeug-auftrieb", "title": "Warum fliegt ein Flugzeug?", "wiki": "Dynamischer Auftrieb", "cat": "technik", "season": [6, 7, 8, 12], "keys": ["flugzeug", "flug", "lufthansa", "airbus", "boeing"]},
-    {"id": "reifendruck", "title": "Warum dein Auto bei Kälte Luftdruck-Alarm gibt", "wiki": "Reifendruckkontrollsystem", "cat": "sicherheit", "season": [10, 11, 12, 1, 2, 3], "keys": ["reifendruck", "luftdruck"]}
-  ]
+ "_info": "Themenpool für den Trend-Radar (pipeline/trends.py). wiki = Artikeltitel in de.wikipedia (Aufrufzahlen als Interesse-Signal), season = Monate mit Saison-Bonus, keys = Wörter, die in Google-Trends-Schlagzeilen auf das Thema passen. Neue Themen einfach ergänzen; gemachte Themen erkennt der Radar an content/log.json (slug = id).",
+ "topics": [
+  {
+   "id": "bremsen",
+   "title": "Auto bauen, Teil 2: Bremsen",
+   "wiki": "Scheibenbremse",
+   "cat": "fahrwerk",
+   "season": [],
+   "keys": [
+    "bremse",
+    "bremsen",
+    "bremsscheibe"
+   ]
+  },
+  {
+   "id": "lenkung",
+   "title": "Auto bauen, Teil 3: Lenkung (versprochen)",
+   "wiki": "Lenkung",
+   "cat": "fahrwerk",
+   "season": [],
+   "keys": [
+    "lenkung",
+    "lenkrad"
+   ]
+  },
+  {
+   "id": "abs",
+   "title": "Wie funktioniert ABS?",
+   "wiki": "Antiblockiersystem",
+   "cat": "sicherheit",
+   "season": [
+    11,
+    12,
+    1,
+    2
+   ],
+   "keys": [
+    "abs",
+    "glätte",
+    "glatteis",
+    "bremsen"
+   ]
+  },
+  {
+   "id": "esp",
+   "title": "ESP: Warum schleudert dein Auto nicht?",
+   "wiki": "Fahrdynamikregelung",
+   "cat": "sicherheit",
+   "season": [
+    11,
+    12,
+    1,
+    2
+   ],
+   "keys": [
+    "esp",
+    "schleudern",
+    "glätte",
+    "glatteis"
+   ]
+  },
+  {
+   "id": "knautschzone",
+   "title": "Warum dein Auto beim Crash zerknüllen soll",
+   "wiki": "Knautschzone",
+   "cat": "sicherheit",
+   "season": [],
+   "keys": [
+    "knautschzone",
+    "crashtest"
+   ]
+  },
+  {
+   "id": "gurt",
+   "title": "Was der Gurtstraffer in Millisekunden macht",
+   "wiki": "Sicherheitsgurt",
+   "cat": "sicherheit",
+   "season": [],
+   "keys": [
+    "gurt",
+    "anschnallen"
+   ]
+  },
+  {
+   "id": "crashtest",
+   "title": "Was passiert beim Crashtest?",
+   "wiki": "Crashtest",
+   "cat": "sicherheit",
+   "season": [],
+   "keys": [
+    "crashtest",
+    "euro ncap",
+    "ncap"
+   ]
+  },
+  {
+   "id": "notbremsassistent",
+   "title": "Wie bremst dein Auto von selbst?",
+   "wiki": "Notbremsassistent",
+   "cat": "assistenz",
+   "season": [],
+   "keys": [
+    "notbrems",
+    "assistent",
+    "autonom"
+   ]
+  },
+  {
+   "id": "abstandstempomat",
+   "title": "Wie hält dein Auto Abstand?",
+   "wiki": "Abstandsregeltempomat",
+   "cat": "assistenz",
+   "season": [],
+   "keys": [
+    "tempomat",
+    "abstand",
+    "autobahn"
+   ]
+  },
+  {
+   "id": "spurhalteassistent",
+   "title": "Wie sieht dein Auto die Fahrbahn?",
+   "wiki": "Spurhalteassistent",
+   "cat": "assistenz",
+   "season": [],
+   "keys": [
+    "spurhalte",
+    "kamera"
+   ]
+  },
+  {
+   "id": "einparkhilfe",
+   "title": "Warum piept dein Auto beim Einparken?",
+   "wiki": "Einparkhilfe",
+   "cat": "assistenz",
+   "season": [],
+   "keys": [
+    "einparken",
+    "parken"
+   ]
+  },
+  {
+   "id": "toter-winkel",
+   "title": "Der tote Winkel: Was dein Spiegel nicht zeigt",
+   "wiki": "Toter Winkel",
+   "cat": "sicherheit",
+   "season": [],
+   "keys": [
+    "toter winkel",
+    "abbiegen",
+    "lkw"
+   ]
+  },
+  {
+   "id": "differenzial",
+   "title": "Warum drehen deine Räder in der Kurve verschieden schnell?",
+   "wiki": "Differentialgetriebe",
+   "cat": "antrieb",
+   "season": [],
+   "keys": [
+    "differenzial",
+    "differential"
+   ]
+  },
+  {
+   "id": "kupplung",
+   "title": "Was macht die Kupplung?",
+   "wiki": "Kupplung",
+   "cat": "antrieb",
+   "season": [],
+   "keys": [
+    "kupplung",
+    "schaltwagen"
+   ]
+  },
+  {
+   "id": "automatikgetriebe",
+   "title": "Wie schaltet ein Automatikgetriebe?",
+   "wiki": "Automatikgetriebe",
+   "cat": "antrieb",
+   "season": [],
+   "keys": [
+    "automatik",
+    "getriebe"
+   ]
+  },
+  {
+   "id": "doppelkupplung",
+   "title": "Doppelkupplung: Schalten ohne Pause",
+   "wiki": "Doppelkupplungsgetriebe",
+   "cat": "antrieb",
+   "season": [],
+   "keys": [
+    "dsg",
+    "doppelkupplung"
+   ]
+  },
+  {
+   "id": "viertakt",
+   "title": "Wie funktioniert ein Verbrennungsmotor?",
+   "wiki": "Viertaktmotor",
+   "cat": "antrieb",
+   "season": [],
+   "keys": [
+    "verbrenner",
+    "motor",
+    "verbrenner-aus"
+   ]
+  },
+  {
+   "id": "diesel",
+   "title": "Warum braucht ein Diesel keine Zündkerze?",
+   "wiki": "Dieselmotor",
+   "cat": "antrieb",
+   "season": [],
+   "keys": [
+    "diesel"
+   ]
+  },
+  {
+   "id": "zuendkerze",
+   "title": "Zündkerze: 1000 Blitze pro Minute",
+   "wiki": "Zündkerze",
+   "cat": "antrieb",
+   "season": [],
+   "keys": [
+    "zündkerze",
+    "benziner"
+   ]
+  },
+  {
+   "id": "common-rail",
+   "title": "Wie kommt der Sprit in den Motor?",
+   "wiki": "Common-Rail-Einspritzung",
+   "cat": "antrieb",
+   "season": [],
+   "keys": [
+    "einspritzung",
+    "common rail"
+   ]
+  },
+  {
+   "id": "katalysator",
+   "title": "Was macht der Katalysator mit deinen Abgasen?",
+   "wiki": "Fahrzeugkatalysator",
+   "cat": "antrieb",
+   "season": [],
+   "keys": [
+    "katalysator",
+    "abgas"
+   ]
+  },
+  {
+   "id": "partikelfilter",
+   "title": "Wie fängt der Partikelfilter Ruß?",
+   "wiki": "Dieselrußpartikelfilter",
+   "cat": "antrieb",
+   "season": [],
+   "keys": [
+    "partikelfilter",
+    "feinstaub",
+    "fahrverbot"
+   ]
+  },
+  {
+   "id": "adblue",
+   "title": "Warum Diesel AdBlue brauchen",
+   "wiki": "AdBlue",
+   "cat": "antrieb",
+   "season": [],
+   "keys": [
+    "adblue",
+    "harnstoff"
+   ]
+  },
+  {
+   "id": "wankelmotor",
+   "title": "Der Motor ohne Kolben: Wankelmotor",
+   "wiki": "Wankelmotor",
+   "cat": "antrieb",
+   "season": [],
+   "keys": [
+    "wankel",
+    "mazda"
+   ]
+  },
+  {
+   "id": "zahnriemen",
+   "title": "Warum ein gerissener Zahnriemen den Motor killt",
+   "wiki": "Zahnriemen",
+   "cat": "antrieb",
+   "season": [],
+   "keys": [
+    "zahnriemen"
+   ]
+  },
+  {
+   "id": "motoroel",
+   "title": "Was macht das Öl im Motor?",
+   "wiki": "Motoröl",
+   "cat": "antrieb",
+   "season": [],
+   "keys": [
+    "motoröl",
+    "ölwechsel"
+   ]
+  },
+  {
+   "id": "lichtmaschine",
+   "title": "Wie lädt dein Auto seine Batterie?",
+   "wiki": "Lichtmaschine",
+   "cat": "elektrik",
+   "season": [],
+   "keys": [
+    "lichtmaschine"
+   ]
+  },
+  {
+   "id": "anlasser",
+   "title": "Was passiert, wenn du den Motor startest?",
+   "wiki": "Anlasser",
+   "cat": "elektrik",
+   "season": [
+    11,
+    12,
+    1,
+    2
+   ],
+   "keys": [
+    "anlasser",
+    "starthilfe"
+   ]
+  },
+  {
+   "id": "starterbatterie",
+   "title": "Warum streikt die Batterie im Winter?",
+   "wiki": "Starterbatterie",
+   "cat": "elektrik",
+   "season": [
+    11,
+    12,
+    1,
+    2
+   ],
+   "keys": [
+    "batterie",
+    "starthilfe",
+    "kälte",
+    "frost"
+   ]
+  },
+  {
+   "id": "eauto-akku",
+   "title": "Was steckt im Akku eines E-Autos?",
+   "wiki": "Lithium-Ionen-Akkumulator",
+   "cat": "elektro",
+   "season": [],
+   "keys": [
+    "e-auto",
+    "elektroauto",
+    "akku",
+    "batterie",
+    "tesla",
+    "byd"
+   ]
+  },
+  {
+   "id": "rekuperation",
+   "title": "Wie ein E-Auto beim Bremsen Strom macht",
+   "wiki": "Nutzbremse",
+   "cat": "elektro",
+   "season": [],
+   "keys": [
+    "rekuperation",
+    "e-auto",
+    "elektroauto"
+   ]
+  },
+  {
+   "id": "elektromotor",
+   "title": "Wie funktioniert ein Elektromotor?",
+   "wiki": "Elektromotor",
+   "cat": "elektro",
+   "season": [],
+   "keys": [
+    "elektromotor",
+    "e-auto",
+    "elektroauto"
+   ]
+  },
+  {
+   "id": "hybrid",
+   "title": "Hybrid: Zwei Motoren, ein Auto",
+   "wiki": "Hybridelektrokraftfahrzeug",
+   "cat": "elektro",
+   "season": [],
+   "keys": [
+    "hybrid",
+    "plug-in"
+   ]
+  },
+  {
+   "id": "brennstoffzelle",
+   "title": "Wasserstoffauto: Strom aus Wasserstoff",
+   "wiki": "Brennstoffzellenfahrzeug",
+   "cat": "elektro",
+   "season": [],
+   "keys": [
+    "wasserstoff",
+    "brennstoffzelle",
+    "toyota mirai"
+   ]
+  },
+  {
+   "id": "schnellladen",
+   "title": "Warum lädt ein E-Auto nicht immer gleich schnell?",
+   "wiki": "Ladestation (Elektrofahrzeug)",
+   "cat": "elektro",
+   "season": [
+    12,
+    1,
+    2
+   ],
+   "keys": [
+    "laden",
+    "ladesäule",
+    "schnellladen",
+    "ladestation"
+   ]
+  },
+  {
+   "id": "luftreifen",
+   "title": "Was dein Reifen alles aushält",
+   "wiki": "Luftreifen",
+   "cat": "fahrwerk",
+   "season": [],
+   "keys": [
+    "reifen"
+   ]
+  },
+  {
+   "id": "winterreifen",
+   "title": "Warum Winterreifen auf Schnee greifen",
+   "wiki": "Winterreifen",
+   "cat": "fahrwerk",
+   "season": [
+    10,
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "keys": [
+    "winterreifen",
+    "schnee",
+    "reifenwechsel",
+    "o bis o"
+   ]
+  },
+  {
+   "id": "aquaplaning",
+   "title": "Aquaplaning: Wenn dein Auto aufschwimmt",
+   "wiki": "Aquaplaning",
+   "cat": "fahrwerk",
+   "season": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "keys": [
+    "aquaplaning",
+    "starkregen",
+    "unwetter"
+   ]
+  },
+  {
+   "id": "allrad",
+   "title": "Allrad: Wann treiben alle vier Räder an?",
+   "wiki": "Allradantrieb",
+   "cat": "fahrwerk",
+   "season": [
+    11,
+    12,
+    1,
+    2
+   ],
+   "keys": [
+    "allrad",
+    "quattro",
+    "4matic",
+    "xdrive"
+   ]
+  },
+  {
+   "id": "servolenkung",
+   "title": "Warum du dein Lenkrad mit einem Finger drehst",
+   "wiki": "Servolenkung",
+   "cat": "fahrwerk",
+   "season": [],
+   "keys": [
+    "lenkung"
+   ]
+  },
+  {
+   "id": "stossdaempfer",
+   "title": "Was macht der Stoßdämpfer?",
+   "wiki": "Stoßdämpfer",
+   "cat": "fahrwerk",
+   "season": [],
+   "keys": [
+    "stoßdämpfer",
+    "fahrwerk"
+   ]
+  },
+  {
+   "id": "klimaanlage",
+   "title": "Wie kühlt die Klimaanlage dein Auto?",
+   "wiki": "Klimaanlage",
+   "cat": "komfort",
+   "season": [
+    5,
+    6,
+    7,
+    8
+   ],
+   "keys": [
+    "klimaanlage",
+    "hitze",
+    "hitzewelle"
+   ]
+  },
+  {
+   "id": "standheizung",
+   "title": "Standheizung: Warmes Auto ohne Motor",
+   "wiki": "Standheizung",
+   "cat": "komfort",
+   "season": [
+    11,
+    12,
+    1,
+    2
+   ],
+   "keys": [
+    "standheizung",
+    "frost",
+    "kälte",
+    "eiskratzen"
+   ]
+  },
+  {
+   "id": "scheibenwischer",
+   "title": "Woher weiß dein Auto, dass es regnet?",
+   "wiki": "Regensensor",
+   "cat": "komfort",
+   "season": [
+    3,
+    4,
+    10,
+    11
+   ],
+   "keys": [
+    "regen",
+    "scheibenwischer"
+   ]
+  },
+  {
+   "id": "scheinwerfer",
+   "title": "Matrix-LED: Fernlicht, das niemanden blendet",
+   "wiki": "Scheinwerfer",
+   "cat": "komfort",
+   "season": [
+    10,
+    11,
+    12,
+    1
+   ],
+   "keys": [
+    "scheinwerfer",
+    "fernlicht",
+    "led"
+   ]
+  },
+  {
+   "id": "head-up-display",
+   "title": "Wie kommt das Bild in die Windschutzscheibe?",
+   "wiki": "Head-up-Display",
+   "cat": "komfort",
+   "season": [],
+   "keys": [
+    "head-up",
+    "hud"
+   ]
+  },
+  {
+   "id": "keyless-go",
+   "title": "Keyless Go: Wie dein Auto dich erkennt",
+   "wiki": "Keyless Go",
+   "cat": "komfort",
+   "season": [],
+   "keys": [
+    "keyless",
+    "autodiebstahl",
+    "diebstahl"
+   ]
+  },
+  {
+   "id": "zapfpistole",
+   "title": "Warum stoppt die Zapfpistole von allein?",
+   "wiki": "Zapfpistole",
+   "cat": "alltag",
+   "season": [],
+   "keys": [
+    "tanken",
+    "tankstelle",
+    "spritpreis",
+    "benzinpreis",
+    "dieselpreis"
+   ]
+  },
+  {
+   "id": "blitzer",
+   "title": "Wie misst ein Blitzer deine Geschwindigkeit?",
+   "wiki": "Geschwindigkeitsüberwachung",
+   "cat": "alltag",
+   "season": [
+    4,
+    8
+   ],
+   "keys": [
+    "blitzer",
+    "blitzermarathon",
+    "speedmarathon",
+    "radar"
+   ]
+  },
+  {
+   "id": "gps-navi",
+   "title": "Woher weiß dein Navi, wo du bist?",
+   "wiki": "Global Positioning System",
+   "cat": "alltag",
+   "season": [
+    6,
+    7,
+    8
+   ],
+   "keys": [
+    "navi",
+    "gps",
+    "navigation"
+   ]
+  },
+  {
+   "id": "drs",
+   "title": "DRS: Der Überhol-Trick der Formel 1",
+   "wiki": "Drag Reduction System",
+   "cat": "motorsport",
+   "season": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "keys": [
+    "formel 1",
+    "f1",
+    "grand prix",
+    "verstappen",
+    "hamilton",
+    "leclerc",
+    "norris"
+   ]
+  },
+  {
+   "id": "mikrowelle",
+   "title": "Wie macht die Mikrowelle dein Essen heiß?",
+   "wiki": "Mikrowellenherd",
+   "cat": "technik",
+   "season": [],
+   "keys": [
+    "mikrowelle"
+   ]
+  },
+  {
+   "id": "kuehlschrank",
+   "title": "Wie macht ein Kühlschrank Kälte?",
+   "wiki": "Kühlschrank",
+   "cat": "technik",
+   "season": [
+    6,
+    7,
+    8
+   ],
+   "keys": [
+    "kühlschrank",
+    "hitze"
+   ]
+  },
+  {
+   "id": "waermepumpe",
+   "title": "Wärmepumpe: Heizen mit kalter Luft",
+   "wiki": "Wärmepumpe",
+   "cat": "technik",
+   "season": [
+    10,
+    11,
+    12,
+    1,
+    2
+   ],
+   "keys": [
+    "wärmepumpe",
+    "heizung",
+    "heizungsgesetz"
+   ]
+  },
+  {
+   "id": "solarzelle",
+   "title": "Wie macht eine Solarzelle Strom?",
+   "wiki": "Solarzelle",
+   "cat": "technik",
+   "season": [
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "keys": [
+    "solar",
+    "photovoltaik",
+    "balkonkraftwerk"
+   ]
+  },
+  {
+   "id": "induktionskochfeld",
+   "title": "Warum wird beim Induktionsherd nur der Topf heiß?",
+   "wiki": "Induktionskochfeld",
+   "cat": "technik",
+   "season": [],
+   "keys": [
+    "induktion",
+    "herd"
+   ]
+  },
+  {
+   "id": "touchscreen",
+   "title": "Woher weiß dein Handy, wo du tippst?",
+   "wiki": "Touchscreen",
+   "cat": "technik",
+   "season": [
+    9
+   ],
+   "keys": [
+    "iphone",
+    "smartphone",
+    "samsung",
+    "display"
+   ]
+  },
+  {
+   "id": "noise-cancelling",
+   "title": "Wie Kopfhörer Lärm mit Lärm löschen",
+   "wiki": "Antischall",
+   "cat": "technik",
+   "season": [],
+   "keys": [
+    "kopfhörer",
+    "airpods",
+    "noise cancelling"
+   ]
+  },
+  {
+   "id": "flugzeug-auftrieb",
+   "title": "Warum fliegt ein Flugzeug?",
+   "wiki": "Dynamischer Auftrieb",
+   "cat": "technik",
+   "season": [
+    6,
+    7,
+    8,
+    12
+   ],
+   "keys": [
+    "flugzeug",
+    "flug",
+    "lufthansa",
+    "airbus",
+    "boeing"
+   ]
+  },
+  {
+   "id": "reifendruck",
+   "title": "Warum dein Auto bei Kälte Luftdruck-Alarm gibt",
+   "wiki": "Reifendruckkontrollsystem",
+   "cat": "sicherheit",
+   "season": [
+    10,
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "keys": [
+    "reifendruck",
+    "luftdruck"
+   ]
+  }
+ ]
 }
