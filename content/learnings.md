@@ -2,6 +2,20 @@
 
 Quelle: `content/instagram/insights.json` (täglich). Neue Einträge oben. Erst ab mehreren Reels belastbar.
 
+## 2026-12-22 Zahlen vor dem ersten 3D-Reel + Technik des Tages
+| Reel (alle noch 2D) | Länge | Aufrufe | Ø Wiedergabe | Likes | Teilen |
+|---|---|---|---|---|---|
+| Batterie (21.12.) | 35,8 s | 110 | 4,3 s (12 %) | 1 | 0 |
+| Notbremsassistent (21.12.) | 33,2 s | 147 | 6,1 s (18 %) | 2 | 0 |
+| Airbag (20.12.) | – | 153 | 11,3 s | 4 | 0 |
+| Turbo (19.12.) | – | 587 | 9,5 s | 14 | 1 |
+
+- **Befund:** Die beiden Reels vom 21.12. wurden kürzer angesehen als Turbo und Airbag (4–6 s statt rund 10 s), kaum geliked und nie
+  geteilt. Der Ausstieg passiert in den ersten Sekunden, nicht am Ende. Das ist die Messlatte für die 3D-Reels ab 22.12. 12:00.
+- **Neu ausprobiert (für den 23.12.):** (1) Fortsetzung mit wiederkehrendem Gag: dreimal dieselbe Ampel, erst beim dritten Mal hält das
+  Auto. (2) Kurzes Reel (22 s) mit einer einzigen Frage, einer durchgehenden Kamerafahrt und Weiterleiten-Aufruf.
+- **Prüfen am 25.12.:** Ø Wiedergabe in Sekunden und in Prozent der Länge, 3D gegen 2D, 22 s gegen 32 s, Teilen.
+
 ## 2026-12-22: „Auto bauen“ als 3D-Zerlegung, Serie mit Fortsetzung
 `2026-12-22-auto-bauen` ersetzt die 2D-Fassung (der Besitzer wollte sie „neu und cooler“). Das testen wir damit:
 - **Bild 0 = zerlegtes Auto mit laufendem Motor**, Ende faltet sich wieder dorthin zurück (Schleife ohne sichtbaren Schnitt).
