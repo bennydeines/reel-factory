@@ -1,11 +1,53 @@
 {
-  "time": "2026-12-21T10:46:54Z",
+  "time": "2026-12-22T04:45:12Z",
   "account": {
     "username": "wissenmitben",
     "followers_count": 1,
-    "media_count": 4
+    "media_count": 6
   },
   "media": [
+    {
+      "id": "18355597648284218",
+      "caption": "🔋 Fast jede zweite Panne: die Batterie. Und warum ausgerechnet im Winter?\n\nLaut ADAC-Pannenstatistik ging 2025 fast jeder zweite Einsatz der Straßenwacht (45,4 %) auf die Starterbatterie zurück.\n\nKälte bremst die Chemie in der Batterie, sie liefert weniger Strom. Gleichzeitig wird das Motoröl zäh, und der Anlasser braucht beim Start mehr Kraft.\n\nDer Twist: Der Schaden beginnt oft schon im Sommer. Hitze lässt Batterien schneller altern, und auf Kurzstrecken wird kaum nachgeladen. Im Winter kommt dann die Quittung.\n\nTipp: Zeigt sie im Ruhezustand (Motor aus) unter 12,4 Volt, lass sie testen.\n\nWelche Winterpanne hattest du schon? 👇\n\nAnimation und Stimme KI-generiert.\n\n#autobatterie #winter #autotechnik #technikerklärt #autowissen",
+      "comments_count": 0,
+      "like_count": 1,
+      "media_product_type": "REELS",
+      "media_type": "VIDEO",
+      "permalink": "https://www.instagram.com/reel/DhN9t4lg2FP/",
+      "timestamp": "2026-12-21T17:00:39+0000",
+      "insights": {
+        "views": 110,
+        "reach": 103,
+        "likes": 1,
+        "comments": 0,
+        "shares": 0,
+        "saved": 1,
+        "total_interactions": 2,
+        "ig_reels_avg_watch_time": 4262,
+        "ig_reels_video_view_total_time": 439027
+      }
+    },
+    {
+      "id": "18144124591648692",
+      "caption": "🚗 Dein Auto bremst schneller als du. So funktioniert der Notbremsassistent.\n\nRadar und Kamera messen ständig den Abstand nach vorn. Ein Computer rechnet daraus, wann es knallen würde. Wird es eng, warnt er zuerst. Reagierst du nicht, bremst er selbst: erst leicht, dann voll.\n\nWarum das zählt: Du brauchst rund eine Sekunde, bis du reagierst. Bei 50 km/h rollst du in dieser Zeit etwa 14 Meter weiter, ungebremst.\n\nSeit dem 7. Juli 2026 müssen alle neu zugelassenen Autos in der EU dabei auch Fußgänger und Radfahrer erkennen. Aber: Nebel, Starkregen oder Schnee können Radar und Kamera stören. Mitdenken bleibt Pflicht.\n\nHat dein Auto schon mal für dich gebremst? 👇\n\nAnimation und Stimme KI-generiert.\n\n#notbremsassistent #autotechnik #technikerklärt #fahrerassistenz #autowissen",
+      "comments_count": 0,
+      "like_count": 2,
+      "media_product_type": "REELS",
+      "media_type": "VIDEO",
+      "permalink": "https://www.instagram.com/reel/DhNUhaZoyOm/",
+      "timestamp": "2026-12-21T11:00:40+0000",
+      "insights": {
+        "views": 147,
+        "reach": 143,
+        "likes": 2,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 2,
+        "ig_reels_avg_watch_time": 6132,
+        "ig_reels_video_view_total_time": 895300
+      }
+    },
     {
       "id": "18125466757985049",
       "caption": "So funktioniert ein AirBag!\n#Auto #Wissenwert #technologie",

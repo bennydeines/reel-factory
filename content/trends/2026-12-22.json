@@ -1,0 +1,329 @@
+{
+  "date": "2026-12-22",
+  "how_to_read": "suggestions = Themen aus content/topics.json, nach Punkten sortiert (Wikipedia-Interesse 0-3.5, steigendes Interesse bis +2, Auto-Thema +0.5, Saison +1, Google-Trend-Treffer +2, eigene Kategorie -0.5..+1). google_trends_car = heutige Suchtrends in DE mit Auto-/Technikbezug (Anlass für ein aktuelles Thema außerhalb der Liste).",
+  "suggestions": [
+    {
+      "id": "waermepumpe",
+      "title": "Wärmepumpe: Heizen mit kalter Luft",
+      "cat": "technik",
+      "score": 3.5,
+      "reasons": [
+        "Wikipedia 317 Aufrufe/Tag",
+        "Saison"
+      ],
+      "wiki": {
+        "views_per_day_7d": 316.9,
+        "views_per_day_before": 490.0,
+        "momentum": 0.65
+      }
+    },
+    {
+      "id": "wankelmotor",
+      "title": "Der Motor ohne Kolben: Wankelmotor",
+      "cat": "antrieb",
+      "score": 3.3,
+      "reasons": [
+        "Wikipedia 254 Aufrufe/Tag",
+        "Interesse steigt (x1.33)",
+        "Auto-Schwerpunkt",
+        "eigene Reels in 'antrieb': x0.73 vom Median"
+      ],
+      "wiki": {
+        "views_per_day_7d": 253.6,
+        "views_per_day_before": 190.6,
+        "momentum": 1.33
+      }
+    },
+    {
+      "id": "allrad",
+      "title": "Allrad: Wann treiben alle vier Räder an?",
+      "cat": "fahrwerk",
+      "score": 3.22,
+      "reasons": [
+        "Wikipedia 52 Aufrufe/Tag",
+        "Auto-Schwerpunkt",
+        "Saison"
+      ],
+      "wiki": {
+        "views_per_day_7d": 51.6,
+        "views_per_day_before": 53.3,
+        "momentum": 0.97
+      }
+    },
+    {
+      "id": "abs",
+      "title": "Wie funktioniert ABS?",
+      "cat": "sicherheit",
+      "score": 3.18,
+      "reasons": [
+        "Wikipedia 49 Aufrufe/Tag",
+        "Auto-Schwerpunkt",
+        "Saison",
+        "eigene Reels in 'sicherheit': x0.98 vom Median"
+      ],
+      "wiki": {
+        "views_per_day_7d": 49.0,
+        "views_per_day_before": 54.2,
+        "momentum": 0.9
+      }
+    },
+    {
+      "id": "schnellladen",
+      "title": "Warum lädt ein E-Auto nicht immer gleich schnell?",
+      "cat": "elektro",
+      "score": 3.06,
+      "reasons": [
+        "Wikipedia 35 Aufrufe/Tag",
+        "Auto-Schwerpunkt",
+        "Saison"
+      ],
+      "wiki": {
+        "views_per_day_7d": 35.0,
+        "views_per_day_before": 37.8,
+        "momentum": 0.93
+      }
+    },
+    {
+      "id": "esp",
+      "title": "ESP: Warum schleudert dein Auto nicht?",
+      "cat": "sicherheit",
+      "score": 2.99,
+      "reasons": [
+        "Wikipedia 31 Aufrufe/Tag",
+        "Auto-Schwerpunkt",
+        "Saison",
+        "eigene Reels in 'sicherheit': x0.98 vom Median"
+      ],
+      "wiki": {
+        "views_per_day_7d": 31.3,
+        "views_per_day_before": 34.6,
+        "momentum": 0.9
+      }
+    },
+    {
+      "id": "scheinwerfer",
+      "title": "Matrix-LED: Fernlicht, das niemanden blendet",
+      "cat": "komfort",
+      "score": 2.99,
+      "reasons": [
+        "Wikipedia 30 Aufrufe/Tag",
+        "Auto-Schwerpunkt",
+        "Saison"
+      ],
+      "wiki": {
+        "views_per_day_7d": 29.6,
+        "views_per_day_before": 24.9,
+        "momentum": 1.19
+      }
+    },
+    {
+      "id": "reifendruck",
+      "title": "Warum dein Auto bei Kälte Luftdruck-Alarm gibt",
+      "cat": "sicherheit",
+      "score": 2.91,
+      "reasons": [
+        "Wikipedia 26 Aufrufe/Tag",
+        "Auto-Schwerpunkt",
+        "Saison",
+        "eigene Reels in 'sicherheit': x0.98 vom Median"
+      ],
+      "wiki": {
+        "views_per_day_7d": 26.1,
+        "views_per_day_before": 49.7,
+        "momentum": 0.53
+      }
+    },
+    {
+      "id": "standheizung",
+      "title": "Standheizung: Warmes Auto ohne Motor",
+      "cat": "komfort",
+      "score": 2.75,
+      "reasons": [
+        "Wikipedia 17 Aufrufe/Tag",
+        "Auto-Schwerpunkt",
+        "Saison"
+      ],
+      "wiki": {
+        "views_per_day_7d": 16.6,
+        "views_per_day_before": 24.0,
+        "momentum": 0.69
+      }
+    },
+    {
+      "id": "eauto-akku",
+      "title": "Was steckt im Akku eines E-Autos?",
+      "cat": "elektro",
+      "score": 2.72,
+      "reasons": [
+        "Wikipedia 163 Aufrufe/Tag",
+        "Auto-Schwerpunkt"
+      ],
+      "wiki": {
+        "views_per_day_7d": 163.3,
+        "views_per_day_before": 183.8,
+        "momentum": 0.89
+      }
+    },
+    {
+      "id": "elektromotor",
+      "title": "Wie funktioniert ein Elektromotor?",
+      "cat": "elektro",
+      "score": 2.64,
+      "reasons": [
+        "Wikipedia 136 Aufrufe/Tag",
+        "Auto-Schwerpunkt"
+      ],
+      "wiki": {
+        "views_per_day_7d": 136.3,
+        "views_per_day_before": 164.5,
+        "momentum": 0.83
+      }
+    },
+    {
+      "id": "diesel",
+      "title": "Warum braucht ein Diesel keine Zündkerze?",
+      "cat": "antrieb",
+      "score": 2.6,
+      "reasons": [
+        "Wikipedia 234 Aufrufe/Tag",
+        "Auto-Schwerpunkt",
+        "eigene Reels in 'antrieb': x0.73 vom Median"
+      ],
+      "wiki": {
+        "views_per_day_7d": 234.4,
+        "views_per_day_before": 259.4,
+        "momentum": 0.9
+      }
+    },
+    {
+      "id": "anlasser",
+      "title": "Was passiert, wenn du den Motor startest?",
+      "cat": "elektrik",
+      "score": 2.59,
+      "reasons": [
+        "Wikipedia 11 Aufrufe/Tag",
+        "Auto-Schwerpunkt",
+        "Saison"
+      ],
+      "wiki": {
+        "views_per_day_7d": 11.3,
+        "views_per_day_before": 9.3,
+        "momentum": 1.22
+      }
+    },
+    {
+      "id": "flugzeug-auftrieb",
+      "title": "Warum fliegt ein Flugzeug?",
+      "cat": "technik",
+      "score": 2.55,
+      "reasons": [
+        "Wikipedia 35 Aufrufe/Tag",
+        "Saison"
+      ],
+      "wiki": {
+        "views_per_day_7d": 34.7,
+        "views_per_day_before": 42.2,
+        "momentum": 0.82
+      }
+    },
+    {
+      "id": "gps-navi",
+      "title": "Woher weiß dein Navi, wo du bist?",
+      "cat": "alltag",
+      "score": 2.54,
+      "reasons": [
+        "Wikipedia 110 Aufrufe/Tag",
+        "Auto-Schwerpunkt"
+      ],
+      "wiki": {
+        "views_per_day_7d": 109.6,
+        "views_per_day_before": 134.0,
+        "momentum": 0.82
+      }
+    }
+  ],
+  "google_trends_car": [],
+  "google_trends_top": [
+    {
+      "title": "nfl ergebnisse",
+      "traffic": "100+"
+    },
+    {
+      "title": "nfl spielplan",
+      "traffic": "100+"
+    },
+    {
+      "title": "action",
+      "traffic": "100+"
+    },
+    {
+      "title": "toom",
+      "traffic": "2000+"
+    },
+    {
+      "title": "kongress der vereinigten staaten",
+      "traffic": "2000+"
+    },
+    {
+      "title": "stromausfall",
+      "traffic": "100+"
+    },
+    {
+      "title": "ukraine krieg russland",
+      "traffic": "200+"
+    },
+    {
+      "title": "lakers – pacers",
+      "traffic": "200+"
+    },
+    {
+      "title": "besoldung",
+      "traffic": "2000+"
+    },
+    {
+      "title": "bauer sucht frau bauern",
+      "traffic": "1000+"
+    }
+  ],
+  "own_reels": {
+    "category_vs_median": {
+      "antrieb": 0.73,
+      "sicherheit": 0.98
+    },
+    "reels": [
+      {
+        "id": "18355597648284218",
+        "views": 110,
+        "topic": "motoroel",
+        "cat": "antrieb",
+        "first_line": "🔋 Fast jede zweite Panne: die Batterie. Und warum ausgerechnet im Winter?",
+        "timestamp": "2026-12-21T17:00:39+0000"
+      },
+      {
+        "id": "18144124591648692",
+        "views": 147,
+        "topic": "abs",
+        "cat": "sicherheit",
+        "first_line": "🚗 Dein Auto bremst schneller als du. So funktioniert der Notbremsassistent.",
+        "timestamp": "2026-12-21T11:00:40+0000"
+      },
+      {
+        "id": "18125466757985049",
+        "views": 153,
+        "topic": null,
+        "cat": null,
+        "first_line": "So funktioniert ein AirBag!",
+        "timestamp": "2026-12-20T18:13:06+0000"
+      },
+      {
+        "id": "18041722145663588",
+        "views": 587,
+        "topic": null,
+        "cat": null,
+        "first_line": "Wie funktioniert ein Turbo im Auto?",
+        "timestamp": "2026-12-19T10:23:03+0000"
+      }
+    ]
+  },
+  "errors": []
+}
