@@ -1,0 +1,15 @@
+{
+  "slug": "2026-12-23-bremsen",
+  "status": "approved",
+  "publish_at": "2026-12-23T11:00:00Z",
+  "publish_at_local": "2026-12-23 12:00",
+  "video_url": "https://raw.githubusercontent.com/bennydeines/reel-factory-site/media-2026-12-23-bremsen/reel.mp4",
+  "share_to_feed": true,
+  "caption": "🛑 Auto bauen, Teil 2: Es fährt. Aber hält es auch an?\n\nProblem 1: Dein Fuß allein ist zu schwach.\n→ Hydraulik verstärkt deine Kraft über die Kolbenflächen, der Bremskraftverstärker drückt zusätzlich mit.\n\nProblem 2: Die Hitze. Rechenbeispiel: 1.500 kg, 100 km/h, 10 m/s² Verzögerung. Das sind im ersten Moment rund 417 kW, also etwa 567 PS. Und alles davon wird Wärme.\n→ Kühlkanäle: Die Scheibe ist innen hohl und saugt beim Drehen Luft durch, wie ein Lüfter.\n(Rot glüht sie nicht nach einer einzigen Bremsung, sondern erst nach vielen harten hintereinander.)\n\nProblem 3: Auf nasser Straße blockieren die Räder. Dann rutschst du und kannst kaum noch lenken.\n→ ABS verhindert das Blockieren.\n\nJetzt hält es an. Nur: Lenken kann es immer noch nicht. 😅\nTeil 3: Lenkung. Folg uns, dann verpasst du ihn nicht.\n\nTeil 1 (Kupplung, Getriebe, Differenzial) findest du auf dem Profil.\n\nAnimation und Stimme KI-generiert.\n\n#autotechnik #bremsen #abs #führerschein #technikerklärt",
+  "approved": {
+    "at": "2026-12-22T06:14:59Z",
+    "by": "owner (standing approval)",
+    "note": "Dauerfreigabe des Besitzers vom 21.12.2026"
+  },
+  "cover_url": "https://raw.githubusercontent.com/bennydeines/reel-factory-site/media-2026-12-23-bremsen/cover.jpg"
+}
