@@ -1,0 +1,15 @@
+{
+  "slug": "2026-12-23-zapfpistole",
+  "status": "approved",
+  "publish_at": "2026-12-23T17:00:00Z",
+  "publish_at_local": "2026-12-23 18:00",
+  "video_url": "https://raw.githubusercontent.com/bennydeines/reel-factory-site/media-2026-12-23-zapfpistole/reel.mp4",
+  "share_to_feed": true,
+  "caption": "⛽ Klack. Und der Tank ist voll. Aber woher weiß die Zapfpistole das?\n\nGanz vorne im Rohr sitzt ein kleines Loch. Solange du tankst, saugt die Pistole dort Luft an. Den Sog macht der fließende Sprit selbst (Venturi-Prinzip).\n\nSteigt der Sprit bis zum Loch, kommt keine Luft mehr nach. Der Sog zieht eine Membran hoch, die löst die Sperre, und eine Feder drückt das Ventil zu. Klack. Ganz ohne Elektronik.\n\nUnd danach? Aufhören. Wer weiterdrückt, kann flüssigen Sprit in den Aktivkohlefilter der Tankentlüftung drücken und ihn beschädigen.\n\nMal ehrlich: Drückst du nach dem Klack noch weiter? 👇\n\nAnimation und Stimme KI-generiert.\n\n#tanken #zapfpistole #autotechnik #technikerklärt #wusstestdu",
+  "approved": {
+    "at": "2026-12-22T06:19:46Z",
+    "by": "owner (standing approval)",
+    "note": "Dauerfreigabe des Besitzers vom 21.12.2026"
+  },
+  "cover_url": "https://raw.githubusercontent.com/bennydeines/reel-factory-site/media-2026-12-23-zapfpistole/cover.jpg"
+}
