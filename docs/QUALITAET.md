@@ -50,11 +50,14 @@ gern gemischt: Alles aus `lib.js` lässt sich über das 3D-Bild zeichnen.
 - Dünne Linie im Bild (1 Pixel, quer): Der Browser fasst Textbefehle zusammen; ein großer Titel mit Schatten plus weiterer Text ergibt
   manchmal eine Störlinie. `OV.head()` beendet den Stapel jetzt selbst (`OV.flush`). `reel.py verify` sucht solche Linien
   (`pipeline/check_lines.py`), `--fix` repariert ein fertiges Video ohne neuen Render (danach neu mischen).
+  Der Detektor meldet nur Zeilen, deren Nachbarn ruhig sind; ab Stärke 4 ist es fast sicher eine Störlinie, darunter ansehen.
 - Schnelle Drehung mit Löchern oder Schlitzen flimmert (Stroboskop-Effekt): langsamer drehen oder die Löcher ausblenden (`fast: 1`).
 - Regen und Funken entlang ihrer Flugrichtung ausrichten, sonst macht die Bewegungsunschärfe drei Striche daraus.
 - Licht auf dem Boden: Steht die Kamera gegenüber einem Kantenlicht, spiegelt es sich grell. Dann `rimB`, `rimBI`, `floorRough` in
   `K.stage` setzen.
-- Zwei Reels nacheinander rendern, nicht gleichzeitig. Während des Renders Ton, Caption und Texte machen.
+- Zwei Reels nacheinander rendern, nicht gleichzeitig. Während des Renders Ton, Caption und Texte machen, keine Standbilder:
+  Am 22.12. dauerte „Bremsen“ (32 s) mit Standbildern nebenher 45 min, „Zapfpistole“ (22 s) allein 18 min. Mit `WORKERS=3`.
+- Nacheinander starten: im zweiten Auftrag auf die Prozessnummer des ersten warten (`while kill -0 PID`), nicht auf einen Namen.
 - Ohne Mesa-Pakete nimmt das Skript SwiftShader: gleiches Bild, ungefähr doppelte Zeit.
 
 ## 2. Tägliche Verbesserungsrunde (15 min, vor der Themenwahl)
