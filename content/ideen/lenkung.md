@@ -1,3 +1,5 @@
+**Erledigt:** Reel vom 24.12.2026 (`content/2026-12-24-lenkung`). Übrig als eigenes Kurz-Reel: „Warum dreht das Lenkrad von selbst zurück?“ (Nachlauf).
+
 # Vorarbeit: „Auto bauen, Teil 3: Lenkung“ (in Teil 2 versprochen)
 Stand 22.12.2026, nur Suchergebnisse gelesen. **Vor dem Text jede Aussage an der Quelle prüfen.**
 

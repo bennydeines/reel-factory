@@ -66,6 +66,7 @@ gern gemischt: Alles aus `lib.js` lässt sich über das 3D-Bild zeichnen.
   `K.stage` setzen.
 - Zwei Reels nacheinander rendern, nicht gleichzeitig. Während des Renders Ton, Caption und Texte machen, keine Standbilder:
   Am 22.12. dauerte „Bremsen“ (32 s) mit Standbildern nebenher 45 min, „Zapfpistole“ (22 s) allein 18 min. Mit `WORKERS=3`.
+  Am 23.12.: „Lenkung“ (31 s, Nachtstraße, viele Partikel) 56 min, anfangs mit Standbildern nebenher; „Wankelmotor“ (22 s) allein 32 min.
 - Nacheinander starten: im zweiten Auftrag auf die Prozessnummer des ersten warten (`while kill -0 PID`), nicht auf einen Namen.
 - Ohne Mesa-Pakete nimmt das Skript SwiftShader: gleiches Bild, ungefähr doppelte Zeit.
 
