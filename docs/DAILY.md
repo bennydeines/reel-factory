@@ -67,7 +67,8 @@ Ablauf in `docs/QUALITAET.md`, Abschnitt 2: Zahlen ansehen, eine Schwachstelle b
    Wird es knapp: lieber **ein** starkes Reel als zwei halbe (dem Besitzer sagen).
 6. `sfx/make_sfx.py` mit Effekten zu dem, was passiert (`pipeline/sfx_lib.py`, CC0-Aufnahmen per `sample()`), dann `reel.py render`
    (30 s Reel: 60–90 min, im Hintergrund, nie zwei gleichzeitig, setzt nach einem Abbruch fort),
-   `reel.py sfx`, `reel.py mux`, `reel.py cover --t <starkes Bild>`, `reel.py verify` (muss „OK“ sagen).
+   danach `pipeline/finish.sh WORK <Titelbild-Sekunde>` im Hintergrund: wartet auf den Render, setzt ihn bei Abbruch fort, macht Ton, Mischung, Titelbild
+   und `reel.py verify` (muss „OK“ sagen).
 7. **Caption** `out/caption.txt`: Hook-Zeile mit Emoji, 2–3 kurze Absätze, eine Frage für Kommentare,
    Quellen in einer Zeile, Bildnachweise (Lizenz!), „Animation und Stimme KI-generiert.“, 4–5 passende Hashtags. Unter 2200 Zeichen.
    Das offizielle KI-Label setzt `pipeline/instagram.py` automatisch beim Veröffentlichen.
