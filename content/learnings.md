@@ -2,6 +2,25 @@
 
 Quelle: `content/instagram/insights.json` (täglich). Neue Einträge oben. Erst ab mehreren Reels belastbar.
 
+## 2026-12-23 abends: Zapfpistole über 1000, was war anders?
+| Reel (Stand 22:23 Uhr) | Länge | Aufrufe | Reichweite | Ø Wiedergabe | Likes | Teilen |
+|---|---|---|---|---|---|---|
+| **Zapfpistole (23.12. 18 Uhr, nach 3,5 h)** | 21,9 s | **1275** | 1054 | **10,8 s (49 %)** | 7 | 2 |
+| Bremsen, Teil 2 (23.12. 12 Uhr) | 32,5 s | 909 | 810 | 14,4 s (44 %) | 10 | 0 |
+| Auto bauen, Teil 1 (22.12.) | 30,6 s | 372 | 333 | 10,9 s (36 %) | 3 | 0 |
+| Viertakt (22.12.) | 31,6 s | 366 | 315 | 9,8 s (31 %) | 4 | 0 |
+
+- **Befund:** Die Reihenfolge der Aufrufe folgt dem angesehenen Anteil (49 > 44 > 36 > 31 %). Nur 4 Reels, aber genau das erwartet man, wenn Wiedergabedauer zählt.
+- **Was die Zapfpistole hat:** kurz (22 s), ein **Alltagsrätsel** („Klack. Woher weiß die das?“): Gegenstand, den jeder in der Hand hatte, ein Geräusch, das
+  jeder kennt, ein verstecktes Teil, das niemand kennt, Schnitt durch das Innere. → **Serie „Klack“**: Wasserkocher, Aufzug, Kugelschreiber, Reißverschluss, Türschloss.
+- Vorsicht: Beide Reels vom 23.12. liefen in 3D-Technik-Look mit der Stimme Sadaltager. Ob der neue Look und Achird besser sind, zeigt erst das Gehirn-Reel.
+- **Stimmen:** Achird und Sadaltager im Wechsel (Besitzer). Damit lassen sie sich vergleichen: im Log steht, welche es war.
+- **Musik:** Rückmeldung zur berechneten Zupfmusik: „sooo kacke“. Messung bestätigt es (Ähnlichkeit mit „cooler Beat“ 0,07; echtes Funk-Stück 0,52). Seitdem echte CC0-Musik.
+- **Nächste Themen (Reihenfolge):** Wasserkocher (nächstes freies Reel, 20–22 s, Sadaltager) → Rentieraugen (bis 26.12.) → **Feuerwerk-Herz (29. oder 30.12., muss vor
+  Silvester raus)** → Aufzug. Feuerwerk: Quellen wissenschaft.de „Was Formen und Farben an den Himmel zaubert“, tuev-nord.de „Wie funktioniert Feuerwerk“,
+  aip.org „Firework shapes“ (Sterne liegen in Herzform auf Pappe in der Kugel, Zerlegerladung treibt sie gleichmäßig auseinander; von der Seite sieht man nur einen Strich).
+  Keine Anleitung zum Bauen, nur das Prinzip.
+
 ## 2026-12-23: Stimme, Look, Themen neu (Rückmeldung von Zuschauern über den Besitzer)
 **Rückmeldung:** Stimme „zu nervig“, Bilder „ein bisschen zu KI-mäßig“, ~200 Aufrufe sind zu wenig, nicht mehr nur Autos.
 

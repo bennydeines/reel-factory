@@ -671,6 +671,32 @@
    "field": "auto"
   },
   {
+   "id": "wasserkocher",
+   "title": "Klack: Woher weiß der Wasserkocher, dass es kocht?",
+   "wiki": "Wasserkocher",
+   "cat": "alltag",
+   "field": "alltag",
+   "season": [],
+   "keys": [
+    "wasserkocher",
+    "tee",
+    "strompreis"
+   ]
+  },
+  {
+   "id": "kugelschreiber",
+   "title": "Klick: Wie merkt sich der Kugelschreiber, ob er offen ist?",
+   "wiki": "Kugelschreiber",
+   "cat": "alltag",
+   "field": "alltag",
+   "season": [],
+   "keys": [
+    "kugelschreiber",
+    "stift",
+    "schule"
+   ]
+  },
+  {
    "id": "blitzer",
    "title": "Wie misst ein Blitzer deine Geschwindigkeit?",
    "wiki": "Geschwindigkeitsüberwachung",
@@ -1672,7 +1698,7 @@
   },
   {
    "id": "feuerwerk",
-   "title": "Woher hat Feuerwerk seine Farben?",
+   "title": "Wie kommt ein Herz aus Feuerwerk an den Himmel?",
    "wiki": "Feuerwerk",
    "cat": "physik",
    "field": "physik",

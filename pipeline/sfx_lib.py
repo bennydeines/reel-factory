@@ -232,15 +232,37 @@ class Mix:
         self.E = {s["id"]: s["end"] for s in tl["scenes"]}
         self.DUR = {s["id"]: s["end"] - s["start"] for s in tl["scenes"]}
         self.n = int(self.total * SR) + SR
-        self.fx = np.zeros(self.n)
+        self.fx = np.zeros((self.n, 2))                   # stereo
+        self.bed = None
 
-    def add(self, sig, at, gain_db=0.0):
+    def add(self, sig, at, gain_db=0.0, pan=0.0, pan_to=None):
+        """pan -1 = left ... +1 = right (constant power); pan_to = moves there while it sounds (whoosh past the camera)"""
         i = int(at * SR)
         if i < 0:
             sig, i = sig[-i:], 0
         j = min(self.n, i + len(sig))
         if j > i:
-            self.fx[i:j] += sig[:j - i] * db(gain_db)
+            p = np.linspace(pan, pan if pan_to is None else pan_to, j - i); a = (p + 1) * np.pi / 4
+            self.fx[i:j] += (sig[:j - i] * db(gain_db))[:, None] * np.stack([np.cos(a), np.sin(a)], 1)
+
+    def room(self, wet_db=-17, d=0.32, seed=5):
+        """one small room for all effects, so single recordings sound as if they happened at the same desk"""
+        r = np.random.default_rng(seed); n = int(d * SR); t = np.arange(n) / SR
+        ir = r.standard_normal((n, 2)) * np.exp(-t / (d / 5))[:, None]; ir[:int(.006 * SR)] = 0
+        ir = np.stack([svf(svf(ir[:, c], 350, .7, "hp"), 5200, .7, "lp") for c in (0, 1)], 1); ir /= np.sqrt((ir ** 2).sum(0))
+        m = self.n + n; w = np.fft.irfft(np.fft.rfft(self.fx, m, axis=0) * np.fft.rfft(ir, m, axis=0), m, axis=0)[:self.n]
+        self.fx = self.fx + w * db(wet_db)
+
+    def glue(self, drive_db=2.5, under_voice_db=-4):
+        """effects bus: loud hits are rounded a little so quiet details come up, and everything steps back under the voice.
+        Keep drive_db below 4: 8 dB made the whole mix sound cheap (measured 23.12.2026)."""
+        x = self.fx / (np.abs(self.fx).max() or 1) * db(drive_db); self.fx = np.tanh(x) / np.tanh(db(drive_db))
+        e = self._voice_envelope(self.n); w = np.clip(e / (np.percentile(e[e > 0], 60) + 1e-9), 0, 1); self.fx *= (1 - (1 - db(under_voice_db)) * w)[:, None]
+
+    def music(self, name, sections, **kw):
+        """real track from assets/music, cut on the bar (see pipeline/music.py)"""
+        import music
+        self.bed = music.bed(self.work, name, sections, self.total, **kw)
 
     def cut_whooshes(self, gain_db=-18):
         for s in self.tl["scenes"][1:]:
@@ -298,11 +320,14 @@ class Mix:
         x = x / (np.max(np.abs(x)) or 1) * db(peak_db)
         pcm = (np.clip(x, -1, 1) * 32767).astype(np.int16)
         with wave.open(path, "wb") as w:
-            w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes(pcm.tobytes())
+            w.setnchannels(1 if x.ndim == 1 else 2); w.setsampwidth(2); w.setframerate(SR); w.writeframes(pcm.tobytes())
         print(path, f"{len(x) / SR:.2f}s")
 
-    def save(self, bed=True, bpm=100, pizz=False):
+    def save(self, bed=True, bpm=100, pizz=False, peak_db=-3.0):
         os.makedirs(os.path.join(self.work, "sfx"), exist_ok=True)
-        self.write(os.path.join(self.work, "sfx/sfx.wav"), self.fx[:int(self.total * SR)], -3.0)
-        if bed:
+        self.write(os.path.join(self.work, "sfx/sfx.wav"), self.fx[:int(self.total * SR)], peak_db)
+        if self.bed is not None:
+            import music
+            music.write(os.path.join(self.work, "sfx/bed.wav"), self.bed)
+        elif bed:
             self.write(os.path.join(self.work, "sfx/bed.wav"), self.pizz_bed(bpm) if pizz else self.beat_bed(bpm), -22.0)

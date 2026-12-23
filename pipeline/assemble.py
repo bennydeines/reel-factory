@@ -59,6 +59,15 @@ def highlight(chunk):
     return chunk
 
 
+LIMIT = ",aresample=192000,alimiter=limit=0.78:level=false:attack=3:release=60,aresample=48000"   # oversampled: true peaks stay below 0 after AAC
+STEREO = "pan=stereo|c0=c0|c1=c0"      # mono on both ears at full level (ffmpeg's own mono->stereo takes 3 dB off)
+
+
+def channels(path):
+    return int(subprocess.run(["ffprobe", "-v", "error", "-select_streams", "a:0", "-show_entries", "stream=channels", "-of", "csv=p=0", path],
+                              capture_output=True, text=True, check=True).stdout.strip().strip(","))
+
+
 def cmd_mux():
     """voice + optional sound-design tracks (env SFX, BED: wav paths; SFX_GAIN, BED_GAIN: linear),
     two-pass loudnorm to -14 LUFS (linear gain, no pumping). Output: env REEL_OUT."""
@@ -71,7 +80,7 @@ def cmd_mux():
     for i, p in enumerate(placements):
         inputs += ["-i", os.path.join(ROOT, p["wav"])]
         ms = int(p["at"] * 1000)
-        filters.append(f"[{i + 1}:a]aresample=48000,adelay={ms}|{ms}[v{i}]")
+        filters.append(f"[{i + 1}:a]aresample=48000,{STEREO},adelay={ms}|{ms}[v{i}]")
         labels.append(f"[v{i}]")
     n = len(placements)
     extra = [(os.environ.get("SFX", "sfx/sfx.wav"), float(os.environ.get("SFX_GAIN", "0.6"))),
@@ -81,7 +90,8 @@ def cmd_mux():
         if path and os.path.exists(os.path.join(ROOT, path)):
             inputs += ["-i", os.path.join(ROOT, path)]
             n += 1
-            filters.append(f"[{n}:a]aresample=48000,highpass=f=90,highpass=f=90,volume={gain}[x{k}]")   # no low rumble/hum
+            lay = "aformat=channel_layouts=stereo" if channels(os.path.join(ROOT, path)) == 2 else STEREO
+            filters.append(f"[{n}:a]aresample=48000,{lay},highpass=f=90,highpass=f=90,volume={gain}[x{k}]")   # no low rumble/hum
             labels.append(f"[x{k}]")
             have_sfx = have_sfx or k == 0
     if not have_sfx:                      # fallback: soft whoosh at each scene cut
@@ -90,7 +100,7 @@ def cmd_mux():
             inputs += ["-f", "lavfi", "-t", "0.45", "-i", "anoisesrc=color=pink:amplitude=0.5:sample_rate=48000"]
             ms = max(0, int((c - 0.22) * 1000))
             filters.append(f"[{k}:a]highpass=f=400,lowpass=f=5000,afade=t=in:d=0.2,afade=t=out:st=0.2:d=0.25,"
-                           f"volume=0.10,adelay={ms}|{ms}[w{j}]")
+                           f"volume=0.10,{STEREO},adelay={ms}|{ms}[w{j}]")
             labels.append(f"[w{j}]")
     mix = "".join(labels) + f"amix=inputs={len(labels)}:normalize=0,apad,atrim=0:{TOTAL}"
     target = "I=-14:TP=-1.5:LRA=11"
@@ -101,7 +111,7 @@ def cmd_mux():
     ln = (f"loudnorm={target}:measured_I={m['input_i']}:measured_TP={m['input_tp']}:measured_LRA={m['input_lra']}:"
           f"measured_thresh={m['input_thresh']}:offset={m['target_offset']}:linear=true")
     cmd = (["ffmpeg", "-v", "error", "-y", "-i", video] + inputs +
-           ["-filter_complex", ";".join(filters + [mix + "," + ln + ",alimiter=limit=0.84:level=false[aout]"]),
+           ["-filter_complex", ";".join(filters + [mix + "," + ln + LIMIT + "[aout]"]),
             "-map", "0:v", "-map", "[aout]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", "48000",
             "-t", str(TOTAL), "-movflags", "+faststart", out])
     subprocess.run(cmd, check=True)

@@ -71,7 +71,10 @@ gern gemischt: Alles aus `lib.js` lässt sich über das 3D-Bild zeichnen.
 - [ ] **Eine laufende Größe** (Zähler, Temperatur, Druck, Tempo) als offene Schleife, die erst am Ende aufgeht.
 - [ ] **Text:** höchstens 1 Titel + 1 Beschriftung gleichzeitig, lesbar auf hellem Metall (dunkles Band), Schutzzone y 230–1440, x 60–850.
 - [ ] **Ton passt zum Bild:** Treffer aus denselben Formeln wie die Animation, 1 Geräusch pro Ereignis, kurze Stille vor dem größten
-      Moment, kein Dauerton. Fertige CC0-Effekte: `assets/sfx` (`sample("impact-soft-1")`).
+      Moment, kein Dauerton. **Echte Aufnahmen** aus `assets/sfx` (`sample("hit-deep-1")`, `sample("bite-2")` …), geschichtet, links/rechts verteilt
+      (`pan`, `pan_to`), Reihen steigen in der Tonhöhe (Würfelwand, Schlucken). `m.glue()` höchstens 3 dB: mehr klingt billig (gemessen 23.12.).
+- [ ] **Musik:** echtes Stück aus `assets/music`, nie berechnet. Schnitte und Takteins fallen zusammen, und die Musik **macht an der Wendung etwas**
+      (Plattenstopp vor der Pointe, dumpf in der Nacht, voller Einsatz beim Finale). Muster: `content/2026-12-24-gehirn-zucker/make_sfx.py`.
 - [ ] **Loop:** letztes Bild = erstes Bild.
 - [ ] **Vergleich:** Sieht es besser aus als das vorige Reel? Wenn nicht, wo ist die eine Szene, die es besser macht?
 
@@ -117,7 +120,7 @@ gern gemischt: Alles aus `lib.js` lässt sich über das 3D-Bild zeichnen.
 - [ ] Vergleich nebeneinander (mit/ohne Bauteil), z. B. mit und ohne ABS.
 - [x] Flüssigkeit im Schnitt: Strahl, Oberfläche mit Wellen, Blasen, Überlaufen (22.12., `nozzle.js`).
 - [ ] Verformung (Reifen auf nasser Straße, Öl zwischen Lagerflächen).
-- [ ] Echte Instrumente statt synthetischem Beat (CC0-Sampler, siehe unten), wenn der Ton zur Schwachstelle wird.
+- [x] Echte Musik statt synthetischem Beat (23.12., `assets/music`, `pipeline/music.py`), echte Geräusche (45 Aufnahmen), Stereo.
 - [ ] Titelbild als Einzelbild in höherer Qualität (mehr Abtastungen, Tiefenschärfe).
 
 ## 3. Geprüfte Skills und Quellen (21.12.2026)

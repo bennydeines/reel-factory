@@ -41,3 +41,54 @@ Musik daraus wird bewusst nicht benutzt (Content-ID nicht geprüft).
 | whoosh-reverse-1s | 1.1 s | CC0 1.0 | generated for this library (tools/synthesize.py: numpy + ffmpeg) (original, synthesized for this library, dedicated to CC0) |
 | whoosh-short | 0.35 s | CC0 1.0 | generated with ffmpeg (anoisesrc + filters) for this library (original, dedicated to CC0) |
 | whoosh-soft | 0.7 s | CC0 1.0 | generated with ffmpeg (anoisesrc + filters) for this library (original, dedicated to CC0) |
+
+## Echte Aufnahmen von OpenGameArt.org (23.12.2026)
+Über den Spiegel https://huggingface.co/datasets/nyuuzyou/OpenGameArt-CC0 geladen (nur Einträge mit Lizenz CC0). Mono, 48 kHz.
+
+| Datei | Länge | Lizenz | Herkunft |
+|---|---|---|---|
+| hit-deep-1 | 1.79 s | CC0 1.0 | https://opengameart.org/content/50-cc0-sci-fi-sfx ("50 CC0 Sci-Fi SFX" by rubberduck on OpenGameArt.org, file explosion_01.ogg) |
+| hit-deep-2 | 1.11 s | CC0 1.0 | https://opengameart.org/content/25-sounds-from-avalanche-minigame ("25 sounds from Avalanche minigame" by fvcalderan on OpenGameArt.org, file hit1.ogg) |
+| hit-body-1 | 1.05 s | CC0 1.0 | https://opengameart.org/content/37-hitspunches ("37 hits/punches" by Independent.nu on OpenGameArt.org, file hit02.mp3.flac) |
+| hit-body-2 | 1.37 s | CC0 1.0 | https://opengameart.org/content/37-hitspunches ("37 hits/punches" by Independent.nu on OpenGameArt.org, file hit08.mp3.flac) |
+| hit-body-3 | 0.80 s | CC0 1.0 | https://opengameart.org/content/37-hitspunches ("37 hits/punches" by Independent.nu on OpenGameArt.org, file hit36.mp3.flac) |
+| fall-1 | 0.79 s | CC0 1.0 | https://opengameart.org/content/100-cc0-sfx ("100 CC0 SFX" by rubberduck on OpenGameArt.org, file other_01.ogg) |
+| fall-2 | 0.47 s | CC0 1.0 | https://opengameart.org/content/100-cc0-metal-and-wood-sfx ("100 CC0 metal and wood SFX" by rubberduck on OpenGameArt.org, file wood_falling_02.ogg) |
+| fall-3 | 0.81 s | CC0 1.0 | https://opengameart.org/content/75-cc0-breaking-falling-hit-sfx ("75 CC0 breaking / falling / hit sfx" by rubberduck on OpenGameArt.org, file bfh1_falling_03.ogg) |
+| fall-4 | 0.67 s | CC0 1.0 | https://opengameart.org/content/100-cc0-metal-and-wood-sfx ("100 CC0 metal and wood SFX" by rubberduck on OpenGameArt.org, file wood_falling_05.ogg) |
+| fall-5 | 1.03 s | CC0 1.0 | https://opengameart.org/content/75-cc0-breaking-falling-hit-sfx ("75 CC0 breaking / falling / hit sfx" by rubberduck on OpenGameArt.org, file bfh1_falling_02.ogg) |
+| stone-1 | 0.53 s | CC0 1.0 | https://opengameart.org/content/100-cc0-sfx-2 ("100 CC0 SFX #2" by rubberduck on OpenGameArt.org, file sfx100v2_stones_02.ogg) |
+| stone-2 | 0.53 s | CC0 1.0 | https://opengameart.org/content/100-cc0-sfx-2 ("100 CC0 SFX #2" by rubberduck on OpenGameArt.org, file sfx100v2_stones_03.ogg) |
+| swish-1 | 0.11 s | CC0 1.0 | https://opengameart.org/content/swishes-sound-pack ("Swishes Sound Pack" by artisticdude on OpenGameArt.org, file swish-5.wav) |
+| swish-2 | 0.17 s | CC0 1.0 | https://opengameart.org/content/swishes-sound-pack ("Swishes Sound Pack" by artisticdude on OpenGameArt.org, file swish-7.wav) |
+| swish-3 | 0.16 s | CC0 1.0 | https://opengameart.org/content/swishes-sound-pack ("Swishes Sound Pack" by artisticdude on OpenGameArt.org, file swish-9.wav) |
+| swish-4 | 0.11 s | CC0 1.0 | https://opengameart.org/content/swishes-sound-pack ("Swishes Sound Pack" by artisticdude on OpenGameArt.org, file swish-10.wav) |
+| swosh-big-1 | 0.53 s | CC0 1.0 | https://opengameart.org/content/wind-hit-time-morph ("Wind, hit, time morph" by qubodup on OpenGameArt.org, file qubodup-megaswosh1.wav) |
+| swosh-big-2 | 0.58 s | CC0 1.0 | https://opengameart.org/content/wind-hit-time-morph ("Wind, hit, time morph" by qubodup on OpenGameArt.org, file qubodup-megaswosh2.wav) |
+| bite-1 | 0.81 s | CC0 1.0 | https://opengameart.org/content/apple-bite ("Apple Bite" by AntumDeluge on OpenGameArt.org, file apple_bite_0.ogg) |
+| bite-2 | 0.64 s | CC0 1.0 | https://opengameart.org/content/7-eating-crunches ("7 Eating Crunches" by StarNinjas on OpenGameArt.org, file crunch.6.ogg) |
+| bite-3 | 0.83 s | CC0 1.0 | https://opengameart.org/content/7-eating-crunches ("7 Eating Crunches" by StarNinjas on OpenGameArt.org, file crunch.2.ogg) |
+| bite-4 | 0.86 s | CC0 1.0 | https://opengameart.org/content/crunch-sounds-burnt-toast ("Crunch sounds (burnt toast)" by cogitollc on OpenGameArt.org, file crunch_7.ogg) |
+| bite-5 | 0.87 s | CC0 1.0 | https://opengameart.org/content/crunch-sounds-cucumber ("Crunch sounds (cucumber)" by cogitollc on OpenGameArt.org, file crunch_1_0.ogg) |
+| swallow-1 | 0.30 s | CC0 1.0 | https://opengameart.org/content/liquid-bottle-drink-set ("Liquid Bottle Drink Set" by qubodup on OpenGameArt.org, file swallow-01.flac) |
+| plop-1 | 0.26 s | CC0 1.0 | https://opengameart.org/content/3-pop-sounds ("3 Pop Sounds" by wubitog on OpenGameArt.org, file pop1.ogg) |
+| plop-2 | 0.18 s | CC0 1.0 | https://opengameart.org/content/3-pop-sounds ("3 Pop Sounds" by wubitog on OpenGameArt.org, file pop2.ogg) |
+| plop-3 | 0.23 s | CC0 1.0 | https://opengameart.org/content/3-pop-sounds ("3 Pop Sounds" by wubitog on OpenGameArt.org, file pop3.ogg) |
+| spring-1 | 1.26 s | CC0 1.0 | https://opengameart.org/content/75-cc0-breaking-falling-hit-sfx ("75 CC0 breaking / falling / hit sfx" by rubberduck on OpenGameArt.org, file spring_02.ogg) |
+| spring-2 | 0.59 s | CC0 1.0 | https://opengameart.org/content/75-cc0-breaking-falling-hit-sfx ("75 CC0 breaking / falling / hit sfx" by rubberduck on OpenGameArt.org, file spring_07.ogg) |
+| spring-3 | 0.63 s | CC0 1.0 | https://opengameart.org/content/75-cc0-breaking-falling-hit-sfx ("75 CC0 breaking / falling / hit sfx" by rubberduck on OpenGameArt.org, file spring_05.ogg) |
+| snore-1 | 0.98 s | CC0 1.0 | https://opengameart.org/content/action-sounds ("Action sounds" by pauliuw on OpenGameArt.org, file Snorf.wav) |
+| snore-2 | 2.14 s | CC0 1.0 | https://opengameart.org/content/action-sounds ("Action sounds" by pauliuw on OpenGameArt.org, file Sleep Snorf.wav) |
+| wood-1 | 0.23 s | CC0 1.0 | https://opengameart.org/content/100-cc0-metal-and-wood-sfx ("100 CC0 metal and wood SFX" by rubberduck on OpenGameArt.org, file wood_hammer_02.ogg) |
+| wood-2 | 0.25 s | CC0 1.0 | https://opengameart.org/content/100-cc0-metal-and-wood-sfx ("100 CC0 metal and wood SFX" by rubberduck on OpenGameArt.org, file wood_hit_05.ogg) |
+| wood-3 | 0.34 s | CC0 1.0 | https://opengameart.org/content/100-cc0-sfx ("100 CC0 SFX" by rubberduck on OpenGameArt.org, file wooden_02.ogg) |
+| wood-slam | 0.35 s | CC0 1.0 | https://opengameart.org/content/100-cc0-metal-and-wood-sfx ("100 CC0 metal and wood SFX" by rubberduck on OpenGameArt.org, file wood_slam_01.ogg) |
+| wood-squeak | 0.44 s | CC0 1.0 | https://opengameart.org/content/100-cc0-metal-and-wood-sfx ("100 CC0 metal and wood SFX" by rubberduck on OpenGameArt.org, file wood_squeak_01.ogg) |
+| crack-1 | 0.78 s | CC0 1.0 | https://opengameart.org/content/5-break-crunch-impacts ("5 break, crunch impacts" by Independent.nu on OpenGameArt.org, file impactcrunch03.mp3.flac) |
+| crack-2 | 2.81 s | CC0 1.0 | https://opengameart.org/content/35-wooden-crackshitsdestructions ("35 wooden cracks/hits/destructions" by Independent.nu on OpenGameArt.org, file crack03.mp3.flac) |
+| metal-1 | 0.71 s | CC0 1.0 | https://opengameart.org/content/100-cc0-sfx ("100 CC0 SFX" by rubberduck on OpenGameArt.org, file metal_10.ogg) |
+| metal-tick | 0.37 s | CC0 1.0 | https://opengameart.org/content/100-cc0-sfx-2 ("100 CC0 SFX #2" by rubberduck on OpenGameArt.org, file sfx100v2_metal_04.ogg) |
+| plate-1 | 0.70 s | CC0 1.0 | https://opengameart.org/content/100-cc0-sfx ("100 CC0 SFX" by rubberduck on OpenGameArt.org, file dishes_03.ogg) |
+| bell-1 | 0.51 s | CC0 1.0 | https://opengameart.org/content/100-cc0-sfx ("100 CC0 SFX" by rubberduck on OpenGameArt.org, file bell_02.ogg) |
+| glass-1 | 0.29 s | CC0 1.0 | https://opengameart.org/content/75-cc0-breaking-falling-hit-sfx ("75 CC0 breaking / falling / hit sfx" by rubberduck on OpenGameArt.org, file bfh1_glass_hit_01.ogg) |
+| heartbeat | 1.80 s | CC0 1.0 | https://opengameart.org/content/heartbeat-sounds ("Heartbeat sounds" by bart on OpenGameArt.org, file heartbeat_slow_0.wav) |

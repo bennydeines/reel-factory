@@ -8,7 +8,7 @@ gleiche Zeiten, gleiche Whisper-Werte wie das fertige Reel.
 |---|---|---|
 | 1. Anlegen | `python3 pipeline/reel.py new 2026-12-21-esp [--from 2026-12-20-airbag] [--flat]` | 3D-Vorlage (Standard; `--flat` = 2D), Skelette für Skript, `scenes.js`, `make_sfx.py` |
 | 2. Skript | von Hand: `script/script.json` + `script/narration_tags.txt` | Text ohne Tags muss den `vo` der Szenen entsprechen (wird geprüft) |
-| 3. Stimme | `reel.py voice WORK` | Aufnahme `el/take.wav` (Gemini, Achird) + Zeitstempel, danach Whisper-Prüfung (WER, abweichende Wörter, DNSMOS) |
+| 3. Stimme | `reel.py voice WORK` | Aufnahme `el/take.wav` (Gemini, Achird und Sadaltager im Wechsel) + Zeitstempel, danach Whisper-Prüfung (WER, abweichende Wörter, DNSMOS) |
 | 4. Timeline | `reel.py timeline WORK` | `anim/timeline.json` (Szenen, Untertitel, Länge = Sprechende + `hold_after_speech`) |
 | 4b. Szenen-Check | `reel.py scenecheck WORK` | Whisper je Szene; bei Fehlern `voice --align-only --pin "Satzende.=Sekunde"` |
 | 5. Animation | von Hand: `anim/scenes.js`; `reel.py stills WORK` | 2 Bilder pro Szene + jeder Übergang, Übersicht `stills/sheet.png` (ansehen!) |
@@ -29,11 +29,11 @@ Caption: `out/caption.txt` (endet mit „Animation und Stimme KI-generiert.“).
 Whisper-Modell (~1 GB) lädt `pipeline/check_voice.py` beim ersten Mal nach `~/.cache/reel-factory`.
 
 ## Stimme (Stand 23.12.2026, abends)
-- Standard: **Gemini TTS, Stimme Achird**, Modell `gemini-3.8-flash-tts` (vom Besitzer am 23.12. nach Hörproben ausgesucht, Ersatzmodell
+- Standard: **Gemini TTS, Stimmen Achird und Sadaltager im Wechsel** (`config.json` → `voice.rotation`), Modell `gemini-3.8-flash-tts` (Ersatzmodell
   `gemini-3.1-flash-tts-preview`). Kostenlos, rund 10 Aufnahmen pro Tag und Modell. Der Schlüssel liegt nur im Netzwerk-Secret der Umgebung.
 - `reel.py voice WORK` = `gem_tts.py` (Aufnahme) + `tighten.py` (nur Pausen über `voice.max_pause` kürzen, Sprache bleibt unverändert, Original in
   `el/take.full.wav`) + Zeitstempel + `check_voice.py` (Whisper, DNSMOS).
-- Verlauf: Sadaltager bis 23.12. („zu nervig“; 188 Hz, große Tonhöhenspanne, schwächster Klangwert) → Achird.
+- Verlauf: Sadaltager bis 23.12. („zu nervig“; 188 Hz, große Tonhöhenspanne, schwächster Klangwert) → Achird → seit 23.12. abends beide im Wechsel (Besitzer: „kannst ja ab und zu die Stimmen rotieren“).
 - Möglich, sobald der Besitzer es will: eigene Stimme (Aufnahme als `el/take.raw.wav` und `el/take.wav` ablegen, dann `reel.py voice WORK --align-only`).
 
 ## Lokale Ausweichstimme (`reel.py voice WORK --local`)
@@ -60,3 +60,12 @@ Whisper-Modell (~1 GB) lädt `pipeline/check_voice.py` beim ersten Mal nach `~/.
   (Standard 2,2 s, im Skript einstellbar) und schreibt sie als `total` in die Timeline.
 - Jede Aufnahme per Whisper gegen den Text prüfen (`eval_voice.py`); nur Aufnahmen ohne Abweichung verwenden.
 - Ausweichstimme: ElevenLabs Brian (`pipeline/el_tts.py`, liefert echte Zeichen-Zeitstempel).
+
+## Musik und Geräusche (Stand 23.12.2026)
+- `assets/music/` (CC0, von Menschen gemacht, Quelle je Stück in `tracks.json`) und `pipeline/music.py`: Abschnitte beginnen auf einer Takteins, das Stück kann
+  stehen bleiben (`end="stop"`), dumpf werden (`lp=420`, `open=1.1`) und auf den Schnitt wieder einsetzen. Pegel wird gegen die Stimme gemessen und geduckt.
+- Neue Stücke: https://huggingface.co/datasets/nyuuzyou/OpenGameArt-CC0 (Katalog `Music.jsonl.zst`, nur Lizenz genau CC0; einzelne Dateien lassen sich per
+  Range-Request aus den ZIPs lesen). Tempo und Takteins messen, 130 s als OGG ablegen, Quelle eintragen.
+- Bewertung ohne Ohr: `facebook/audiobox-aesthetics` (Gefallen, Produktionsqualität) und `laion/larger_clap_music_and_speech` (Text gegen Klang). Hilft beim
+  Vorsortieren, das letzte Wort hat der Besitzer. PyTorch dafür über conda-forge (`micromamba`), download.pytorch.org ist gesperrt.
+- Der Mix ist seit 23.12. **stereo** (vorher unbemerkt mono) und hat einen überabgetasteten Begrenzer (Spitzen nach AAC unter 0 dB).

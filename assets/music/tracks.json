@@ -1,0 +1,46 @@
+{
+ "make-funk": {
+  "file": "make-funk.ogg",
+  "title": "Make Funk",
+  "author": "Holizna",
+  "source": "https://opengameart.org/content/funk-collection",
+  "license": "CC0 1.0",
+  "bpm": 98.98,
+  "downbeat": 0.57,
+  "length": 130.0,
+  "mood": "lässiger Funk/Hip-Hop, trockene Drums, runder Bass"
+ },
+ "funked-up": {
+  "file": "funked-up.ogg",
+  "title": "Funked Up",
+  "author": "Joth",
+  "source": "https://opengameart.org/content/funked-up",
+  "license": "CC0 1.0",
+  "bpm": 86.99,
+  "downbeat": 2.743,
+  "length": 66.3,
+  "mood": "verspielter Funk, fröhlich, comichaft"
+ },
+ "sleep-funk": {
+  "file": "sleep-funk.ogg",
+  "title": "Sleep",
+  "author": "Holizna",
+  "source": "https://opengameart.org/content/funk-collection",
+  "license": "CC0 1.0",
+  "bpm": 119.98,
+  "downbeat": 0.488,
+  "length": 130.0,
+  "mood": "schneller Hip-Hop-Funk, treibend"
+ },
+ "coins": {
+  "file": "coins.ogg",
+  "title": "Coins",
+  "author": "Holizna",
+  "source": "https://opengameart.org/content/gamer-beats-collection",
+  "license": "CC0 1.0",
+  "bpm": 89.98,
+  "downbeat": 0.16,
+  "length": 130.0,
+  "mood": "Beat mit Trap-Einschlag, modern"
+ }
+}

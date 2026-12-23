@@ -11,11 +11,15 @@
     "voice": {
         "provider": "gemini",
         "voice_id": "Achird",
+        "rotation": [
+            "Achird",
+            "Sadaltager"
+        ],
         "model": "gemini-3.8-flash-tts",
         "model_fallback": "gemini-3.1-flash-tts-preview",
         "tempo": 1.0,
         "max_pause": 0.26,
-        "note": "Vom Besitzer am 23.12.2026 ausgesucht. Nicht ohne Rueckfrage wechseln.",
+        "note": "Beide Stimmen wechseln sich ab (Wunsch des Besitzers am 23.12.2026 abends). reel.py new traegt die naechste ins Skript ein; voice_id gilt nur, wenn dort keine steht.",
         "fallback": {
             "provider": "qwen3-local",
             "voice_id": "erzaehler-lebendig",

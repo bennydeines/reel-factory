@@ -55,7 +55,7 @@ Ablauf in `docs/QUALITAET.md`, Abschnitt 2: Zahlen ansehen, eine Schwachstelle b
    keine Bettel-Sätze (seit 24.12.); die Frage an die Zuschauer steht in der Caption.
    `keywords` (ein Wort pro Untertitel wird rot unterstrichen), `hold_after_speech` 1.0. Vor der Aufnahme laut lesen: kurze Hauptsätze, wie man
    spricht, keine Werbesprache, keine Schachtelsätze, kein „Wusstest du“. Zahlen ausschreiben („rund hundert Gramm“).
-4. `reel.py voice` = **Gemini, Stimme Achird** (vom Besitzer am 23.12. ausgesucht, nicht wechseln), 2–4 sparsame Tags in `script/narration_tags.txt`
+4. `reel.py voice` = **Gemini, abwechselnd Achird und Sadaltager** (Wunsch des Besitzers vom 23.12.; `reel.py new` trägt die nächste Stimme ins Skript ein), 2–4 sparsame Tags in `script/narration_tags.txt`
    (`[casually]`, `[curious]`, `[amused]`, nur am Satzanfang) → Whisper-Abweichungen ansehen. Erlaubt: Zahl als Ziffer, Endungen, zusammengeschriebene
    Wörter. Sonst zweite Lesung: `--take take2`. Gut ist: DNSMOS OVRL über 3,3, 2,4–2,8 Wörter pro Sekunde. Kostenlos sind rund 10 Aufnahmen pro Tag und
    Modell (neu ab 9 Uhr), also höchstens 4 pro Reel. Meldung 503 = überlastet: nach ein paar Minuten noch einmal. Fällt Gemini ganz aus: `--local`.
@@ -69,7 +69,8 @@ Ablauf in `docs/QUALITAET.md`, Abschnitt 2: Zahlen ansehen, eine Schwachstelle b
    Dann **Bewegungsvorschau** (`node anim/render.mjs --timeline anim/timeline.json --out prev/video_noaudio.mp4 --preview --n 2 --workers 3`, ~10 min) und
    `python3 pipeline/motion.py prev/video_noaudio.mp4 --sheet prev/blatt.jpg`: keine „quiet“-Stelle, höchstens 1,6 s pro Einstellung, sonst nachbessern.
    Wird es knapp: lieber **ein** starkes Reel als zwei halbe (dem Besitzer sagen).
-6. `sfx/make_sfx.py` mit Effekten zu dem, was passiert (`pipeline/sfx_lib.py`, CC0-Aufnahmen per `sample()`), dann `reel.py render`
+6. `sfx/make_sfx.py`: echte Aufnahmen zu dem, was passiert, und **echte Musik** (`m.music(…)`, Stücke: `python3 pipeline/music.py list`, jedes Mal ein anderes, im Log als
+   `music` eintragen). Regeln: `docs/QUALITAET.md`, „Ton“. Berechnete Musik ist tabu (Besitzer: „sooo kacke“). Dann `reel.py render`
    (30 s Reel: 60–90 min, im Hintergrund, nie zwei gleichzeitig, setzt nach einem Abbruch fort),
    danach `pipeline/finish.sh WORK <Titelbild-Sekunde>` im Hintergrund: wartet auf den Render, setzt ihn bei Abbruch fort, macht Ton, Mischung, Titelbild
    und `reel.py verify` (muss „OK“ sagen).

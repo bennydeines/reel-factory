@@ -16,7 +16,7 @@ Files in WORK: script/script.json (scenes, onscreen, labels, ui, keywords, capti
 script/narration_tags.txt (spoken text with a few [excited]/[curious]/... tags), anim/scenes.js,
 sfx/make_sfx.py. See docs/PIPELINE.md and docs/DAILY.md.
 """
-import argparse, json, os, re, shutil, subprocess, sys
+import argparse, glob, json, os, re, shutil, subprocess, sys
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PIPE = os.path.join(REPO, "pipeline")
@@ -94,13 +94,16 @@ sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."
 from sfx_lib import *  # noqa: F401,F403
 
 m = Mix(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+# effects: real recordings from assets/sfx (sample("hit-deep-1")), one per visible event, pan -1 ... +1 (full example: content/2026-12-24-gehirn-zucker/make_sfx.py)
+# m.add(sample("hit-deep-2"), m.S["S1"] + 0.05, -4)                         # hit on picture 1
+# m.add(sample("swosh-big-1"), m.S["S3"] - 0.10, -8, pan=-.8, pan_to=.8)    # flies past the lens
 m.cut_whooshes()
-# examples (replace with what happens on screen):
-# m.add(boom(), m.S["S1"] + 1.2, -6)                    # impact
-# m.add(riser(1.0), m.S["S3"] - 1.0, -16)               # build-up into a cut
-# m.add(click(4500), m.S["S6"] + 3.05, -7)              # click
-# m.add(ping(1.2, [1318, 1760, 2093], 0.4), m.E["S6"] - 2.5, -16)   # CTA chime
-m.save(bed=True, bpm=100)
+m.room(); m.glue()
+# music: real CC0 track (python3 pipeline/music.py list). Let it do something at the turning point: stop, silence, back in on the beat
+m.music("TRACK", [
+    dict(at=0.0, bar=4, until=m.S["S4"], end="stop"),
+    dict(at=m.S["S4"] + 0.6, bar=12)])
+m.save(peak_db=-6)
 '''
 
 
@@ -123,6 +126,32 @@ def install_template(work, flat, style="lehrmittel"):
             shutil.copytree(os.path.join(TEMPLATE_3D, d), os.path.join(work, "anim", d), dirs_exist_ok=True)
 
 
+def _log():
+    p = os.path.join(REPO, "content/log.json")
+    return json.load(open(p, encoding="utf-8")) if os.path.exists(p) else []
+
+
+def next_voice(slug=""):
+    """the owner's voices take turns: the one that was not used in the latest reel (log, then newer folders in work/)"""
+    rot = CONFIG["voice"].get("rotation") or [CONFIG["voice"]["voice_id"]]
+    last = [next((v for v in rot if v in e.get("voice", "")), None) for e in _log()]
+    known = {f"{e['date']}-{e['slug']}" for e in _log()} | {slug}; known |= {k[11:] for k in known}
+    new = []
+    for d in glob.glob(os.path.join(REPO, "work", "20*", "script/script.json")):
+        name = d.split(os.sep)[-3]
+        if name not in known and name[11:] not in known and not re.search(r"-v\d$", name):
+            new.append((os.path.getmtime(d), (json.load(open(d, encoding="utf-8")).get("voice") or {}).get("voice_id")))
+    last = [v for v in last + [v for _, v in sorted(new)] if v in rot]
+    return rot[(rot.index(last[-1]) + 1) % len(rot)] if last else rot[0]
+
+
+def next_music():
+    """track from assets/music that was used longest ago"""
+    sys.path.insert(0, PIPE); import music
+    used = [e.get("music") for e in _log()]
+    return min(music.tracks(), key=lambda k: max([i for i, u in enumerate(used) if u == k], default=-1))
+
+
 def cmd_new(a):
     work = os.path.join(REPO, "work", a.slug)
     if os.path.exists(work) and not a.force:
@@ -143,10 +172,11 @@ def cmd_new(a):
         w("anim/scenes.js", SCENES_SKELETON if flat else open(os.path.join(TEMPLATE_LM if style == "lehrmittel" else TEMPLATE_3D, "scenes.js"), encoding="utf-8").read())
     w("anim/timeline.json", json.dumps({"fps": 30, "scenes": [{"id": f"S{i}", "start": (i - 1) * 5, "end": i * 5}
                                                              for i in range(1, 7)], "total": 30, "captions": []}, indent=2))
-    sk = dict(SCRIPT_SKELETON, template="2d" if flat else "lehrmittel" if style == "lehrmittel" else "3d", voice={k: CONFIG["voice"][k] for k in ("provider", "voice_id", "model")})
+    sk = dict(SCRIPT_SKELETON, template="2d" if flat else "lehrmittel" if style == "lehrmittel" else "3d", voice=dict({k: CONFIG["voice"][k] for k in ("provider", "voice_id", "model")}, voice_id=next_voice(a.slug)))
     w("script/script.json", json.dumps(sk, ensure_ascii=False, indent=2) + "\n")
     w("script/narration_tags.txt", "")
-    w("sfx/make_sfx.py", SFX_SKELETON)
+    w("sfx/make_sfx.py", SFX_SKELETON.replace("TRACK", next_music()))
+    print(f"voice: {sk['voice']['voice_id']} (the two voices take turns)")
     print(f"created {work}\nnext: write script/script.json + script/narration_tags.txt, then "
           f"python3 pipeline/reel.py voice {os.path.relpath(work)}")
 
@@ -168,6 +198,12 @@ def narration(work):
     return p, vo
 
 
+def script_voice(work):
+    """voice that reel.py new wrote into the script (only names from the rotation count)"""
+    v = (json.load(open(W(work, "script/script.json"), encoding="utf-8")).get("voice") or {}).get("voice_id")
+    return v if v in (CONFIG["voice"].get("rotation") or []) else None
+
+
 def cmd_voice(a):
     p, vo = narration(a.work)
     words = len(vo.split())
@@ -177,7 +213,7 @@ def cmd_voice(a):
         v = next(x for x in (v, v.get("fallback") or {}) if x.get("provider") == "qwen3-local")
     out = W(a.work, "el", a.take)
     cmd = ["python3", os.path.join(PIPE, "gem_tts.py"), "--text-file", p, "--out", out,
-           "--voice", a.voice or v["voice_id"], "--model", a.model or v["model"]]
+           "--voice", a.voice or script_voice(a.work) or v["voice_id"], "--model", a.model or v["model"]]
     pin_file = out + ".pins.json"            # pins belong to one recording
     pins = json.load(open(pin_file, encoding="utf-8")) if a.align_only and os.path.exists(pin_file) else []
     for pin in a.pin or []:
