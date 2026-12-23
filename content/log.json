@@ -104,5 +104,27 @@
     "posted": null,
     "length_s": 21.9,
     "trend": "Alltagsfrage zum Reisetag 23.12.; A/B-Test Länge (22 s statt 31 s); Weiterleiten-Aufruf statt Folgen-Aufruf"
+  },
+  {
+    "date": "2026-12-24",
+    "slug": "lenkung",
+    "topic": "Auto bauen, Teil 3: Lenkung (3D; Zahnstange, Lenktrapez, elektrische Servolenkung)",
+    "lang": "de",
+    "voice": "gemini/Sadaltager (Audio-Tags, Normaltempo)",
+    "status": "in Arbeit",
+    "posted": null,
+    "length_s": 31.2,
+    "trend": "In Teil 2 versprochen; Teil 1 ist das meistgesehene 3D-Reel (313 Aufrufe, 10,5 s); Schluss fragt nach Teil 4"
+  },
+  {
+    "date": "2026-12-24",
+    "slug": "wankelmotor",
+    "topic": "Motor ohne Zylinder: Wankelmotor (3D, kurz)",
+    "lang": "de",
+    "voice": "gemini/Sadaltager (Audio-Tags, Normaltempo)",
+    "status": "in Arbeit",
+    "posted": null,
+    "length_s": 22.0,
+    "trend": "Platz 3 im Trend-Radar vom 23.12., Wikipedia-Interesse steigt (x1,35, 256 Aufrufe/Tag); A/B-Test Länge (22 s); Abstimmfrage Genial oder Quatsch"
   }
 ]

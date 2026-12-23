@@ -20,6 +20,11 @@ gern gemischt: Alles aus `lib.js` lässt sich über das 3D-Bild zeichnen.
     nach Temperatur; dazu Bremskraftverstärker, Hauptzylinder, Pedal und Schuh.
   - `nozzle.js`: Zapfpistole im Schnitt mit Tank, Venturi, Fühlerrohr, Membran, Kugelsperre, Ventil; `Nozzle.half()` macht aus jeder
     Linie ein aufgeschnittenes Rohr, `hatch()` eine technische Schraffur auf Schnittflächen.
+  - `steering.js` (`Steer`): Zahnstangenlenkung mit Lenkrad, Säule, Ritzel, Spurstangen, Lenktrapez und Servomotor. Beide Radwinkel
+    kommen aus der echten Hebelgeometrie (`Steer.solve`). Im Röntgenauto mit `Auto.opt.steer`, dazu `dash` (Cockpit).
+  - `track.js` (`Track`): Nachtstraße mit Linkskurve, Richtungstafeln und Aufprall (`Auto.opt.track`).
+  - `wankel.js` (`Wankel`): Kreiskolbenmotor mit exakter Gehäusekurve (Epitrochoide), Verzahnung 3:2, Dichtleisten, drei Kammern mit
+    Gas und Feuer, Ein- und Auslass. `Wankel.build().pose({th, ex, hl, oil, …})`, `phase(k)` sagt, was Kammer k gerade tut.
   - `overlay.js` (`OV`): Titel, Beschriftungen, Stempel, große Zahlen, Balken, Folgen- und Senden-Knopf.
   **Jede neue Baugruppe kommt nach `parts/`** (und als Script-Tag in `index.html`), damit die Sammlung wächst.
 - Volle Beispiele: `content/2026-12-22-viertakt/` (eine Baugruppe im Detail) und `content/2026-12-22-auto-bauen/` (ganzes Auto,
@@ -51,6 +56,10 @@ gern gemischt: Alles aus `lib.js` lässt sich über das 3D-Bild zeichnen.
   manchmal eine Störlinie. `OV.head()` beendet den Stapel jetzt selbst (`OV.flush`). `reel.py verify` sucht solche Linien
   (`pipeline/check_lines.py`), `--fix` repariert ein fertiges Video ohne neuen Render (danach neu mischen).
   Der Detektor meldet nur Zeilen, deren Nachbarn ruhig sind; ab Stärke 4 ist es fast sicher eine Störlinie, darunter ansehen.
+- Eine zweite Ursache für die Querlinie: große gezeichnete Formen mit `shadowBlur` (dicke Kreuze, Stempelrahmen). Leuchten dort aus mehreren
+  breiten, durchsichtigen Strichen aufbauen statt mit Schatten (so macht es `OV.stamp` seit 23.12.).
+- Partikel bekommen durch die Bewegungsunschärfe auch Zeiten knapp unter 0. Bruchteile deshalb mit `((x % 1) + 1) % 1` rechnen.
+- Beschriftungslinien: `OV.call` braucht `{lx, ly, side, elbow}`. Mit `x`/`y` erscheint nur ein Punkt.
 - Schnelle Drehung mit Löchern oder Schlitzen flimmert (Stroboskop-Effekt): langsamer drehen oder die Löcher ausblenden (`fast: 1`).
 - Regen und Funken entlang ihrer Flugrichtung ausrichten, sonst macht die Bewegungsunschärfe drei Striche daraus.
 - Licht auf dem Boden: Steht die Kamera gegenüber einem Kantenlicht, spiegelt es sich grell. Dann `rimB`, `rimBI`, `floorRough` in
@@ -69,8 +78,8 @@ gern gemischt: Alles aus `lib.js` lässt sich über das 3D-Bild zeichnen.
    Was nichts bringt, fliegt wieder raus. Pro Reel höchstens zwei Dinge ändern, sonst weiß man nicht, was gewirkt hat.
 
 ### Ideenliste (oben = als Nächstes)
-- [ ] Baugruppen: **Lenkung** (Zahnstange, Lenksäule, Spurstangen; für „Auto bauen, Teil 3“ versprochen), Turbolader, E-Motor,
-  Stoßdämpfer.
+- [ ] Baugruppen: **Turbolader**, **Allrad** (beide stehen als Vorschlag im Schluss von „Auto bauen, Teil 3“), E-Motor, Akku, Stoßdämpfer.
+- [x] Lenkung mit echter Hebelgeometrie, Nachtstraße mit Aufprall, Wankelmotor (23.12., `steering.js`, `track.js`, `wankel.js`).
 - [x] Bremse mit Hydraulik, Kühlkanälen, ABS (22.12., `brake.js`); Zapfpistole (22.12., `nozzle.js`).
 - [x] Ganzes Auto als Glaskörper („Röntgenblick“) mit Baugruppen an der richtigen Stelle (22.12., `drivetrain.js`).
 - [x] Explosionszeichnung als Einstieg und nahtlose Schleife (22.12., `auto-bauen`). Ergebnis nach 2–3 Tagen eintragen.

@@ -3,6 +3,8 @@
    Auto.car()               builds it once: stage, chassis, engine, clutch, gearbox, shaft, diff, wheels, brakes, road, traffic light
    Auto.pose(w, o)          state for one moment (see poseCar), distances in car units, times in s
    Auto.shoot(ctx, t, camKeys, state(t), o)   renders one frame
+   opt.steer: 1 = rack-and-pinion steering (parts/steering.js), opt.dash: 1 = dashboard, opt.track: 1 = road with a bend (parts/track.js)
+     then in the state: rack (travel, turns the front wheels with the real geometry), st: {options for Steer.pose}, track: {options for Track.pose}
    Auto.EXP                 offsets of the exploded view, may be changed by a reel before the first frame */
 (function () {
   const C = L.COL, E = L.E, T = K.T, V = K.V, M = K.M, sm = L.smooth, cl = L.clamp, lp = L.lerp, PI = Math.PI, TAU = PI * 2;
@@ -22,6 +24,7 @@
     df.group.rotation.x = PI; add('df', df.group, CAR.rx, CAR.wy, 0, ES);
     const wheels = []; for (const x of [CAR.fx, CAR.rx]) for (const side of [1, -1]) { const st = new T.Group(), spn = new T.Group(), q = Drive.wheel(); if (side < 0) q.rotation.y = PI; spn.add(q); st.add(spn); const w = add('w' + wheels.length, st, x, CAR.wy, side * CAR.wz); let br = null; if (opt.brakes) { const bs = new T.Group(), bh = new T.Group(), b = Brake.build({ slots: x < 0 }); if (side < 0) bh.rotation.y = PI; bh.position.z = side * -.2; bh.add(b.group); bs.add(bh); add('b' + wheels.length, bs, x, CAR.wy, side * CAR.wz); br = { st: bs, b, bh }; } wheels.push({ st, spn, side, front: x < 0, w, br }); }
     for (const c of eng.cyl) { c.light.distance = 3.2 * SC * ES; }
+    let str = null, dsh = null, trk = null; if (opt.steer) { str = Steer.build({ col: 1, cut: opt.steer.cut }); add('st', str.group, CAR.fx, 0, 0); } if (opt.dash) { dsh = Steer.dash(); add('dash', dsh.group); } if (opt.track) { trk = Track.build(); s.add(trk.group); const h = trk.head = new T.SpotLight(0xdfeaff, 0, 60 * SC * 2, .46, .75, 1.1); h.position.set(CAR.fx - 4.2, 3.6, 0); h.target.position.set(CAR.fx - 40, .2, 0); g.add(h, h.target); }
     // straight road
     const road = new T.Group(); s.add(road); const RL = 60 * SC;
     const dash = Array.from({ length: 14 }, () => K.box(4.2 * SC, .012, .34 * SC, M.glow(0xffffff, .9), { rad: .003, cast: false })); dash.forEach(d => road.add(d));
@@ -43,7 +46,7 @@
     // missing brake: dashed ghost disc and calliper at the front wheel
     const ghost = new T.Group(), gm = new T.MeshBasicMaterial({ color: new T.Color(0xff2a1c).multiplyScalar(2.6), transparent: true, depthTest: false, toneMapped: false, side: T.DoubleSide });
     const arcs = (r, n, w, f = .58) => { for (let i = 0; i < n; i++) { const m = K.mesh(new T.RingGeometry(r - w, r + w, 8, 1, i / n * TAU, TAU / n * f), gm, { cast: false, receive: false }); m.renderOrder = 30; ghost.add(m); } }; arcs(1.18, 22, .035); arcs(.55, 12, .03); const cal = K.mesh(new T.RingGeometry(.72, 1.34, 14, 1, -.42, .84), new T.MeshBasicMaterial({ color: new T.Color(0xff2a1c).multiplyScalar(1.6), transparent: true, opacity: .4, depthTest: false, toneMapped: false, side: T.DoubleSide }), { cast: false, receive: false }); cal.renderOrder = 29; ghost.add(cal); g.add(ghost); ghost.position.set(CAR.fx, CAR.wy, CAR.wz + .55); ghost.userData = { gm, cm: cal.material };
-    _car = { s, g, P, body, eng, clu, gb, sp, df, wheels, road, dash, dash2, post, RL, tl, tg, curve, spark, smoke, flow, dust, streak, rings, ghost, rain, drop, spray, cones, cam: K.cam(34) };
+    _car = { s, g, P, body, eng, clu, gb, sp, df, wheels, road, dash, dash2, post, RL, tl, tg, curve, spark, smoke, flow, dust, streak, rings, ghost, rain, drop, spray, cones, str, dsh, trk, cam: K.cam(34, .05) };
     buildCurve(_car); return _car; };
 
   // where every part hangs when the car is taken apart: offset and tilt; toss: thrown out of the picture ("Easy")
@@ -67,7 +70,8 @@
     placeCar(w, o.k || {}, o.toss || 0, o.tf == null ? t : o.tf);
     w.eng.pose(dg, t, { gasSpeed: 1.2, fire: o.fire == null ? 1 : o.fire, mist: o.fire == null ? 1 : o.fire, sparkSize: .2 }); for (const c of w.eng.cyl) c.light.intensity *= LF * 1.6;
     w.clu.pose({ engine: dg * PI / 180, disc: o.disc == null ? inp : o.disc, rel: o.rel || 0 }); w.gb.pose({ input: inp, output: tp, gear }); w.sp.rotation.x = tp; w.df.pose({ pinion: tp, delta: -(o.delta || 0) });
-    w.wheels.forEach((q) => { q.spn.rotation.z = th * (o.front && q.front ? o.front[q.side > 0 ? 0 : 1] : 1) + (q.front ? 0 : q.side * (o.delta || 0)) + (q.front ? .4 : 0) + (q.side > 0 ? 0 : .7); q.st.rotation.y = q.front ? (o.steer || 0) : 0; if (q.br) { q.br.st.rotation.y = q.st.rotation.y; const i = w.wheels.indexOf(q); q.br.b.pose(Object.assign({ rot: q.side * q.spn.rotation.z, T: o.T || 20, p: o.press || 0 }, o.brake ? o.brake(i, q) : null)); q.br.st.visible = !(o.noBrake && o.noBrake(i)); } });
+    if (w.str) { w.sk = Steer.solve(o.rack || 0); w.str.group.visible = o.st !== null; w.str.pose(Object.assign({ s: o.rack || 0 }, o.st)); } if (w.dsh) { w.dsh.group.visible = o.dash !== 0; if (o.kmh != null) w.dsh.set(o.kmh); } if (w.trk) { w.trk.group.visible = !!o.track; w.trk.head.intensity = o.track ? 26 * (o.headl == null ? 1 : o.headl) : 0; if (o.track) w.trk.pose(Object.assign({ t }, o.track)); }
+    w.wheels.forEach((q) => { q.spn.rotation.z = th * (o.front && q.front ? o.front[q.side > 0 ? 0 : 1] : 1) + (q.front ? 0 : q.side * (o.delta || 0)) + (q.front ? .4 : 0) + (q.side > 0 ? 0 : .7); const sa = q.front ? (w.str && o.rack != null ? (q.side > 0 ? w.sk.l : w.sk.r) : o.steer || 0) : 0; q.st.rotation.y = sa; if (w.str) q.st.position.set(q.side * .55 * Math.sin(sa), 0, q.side * .55 * (Math.cos(sa) - 1)); if (q.br) { q.br.st.position.copy(q.st.position); q.br.st.rotation.y = q.st.rotation.y; const i = w.wheels.indexOf(q); q.br.b.pose(Object.assign({ rot: q.side * q.spn.rotation.z, T: o.T || 20, p: o.press || 0 }, o.brake ? o.brake(i, q) : null)); q.br.st.visible = !(o.noBrake && o.noBrake(i)); } });
     w.body.pose({ k: o.bodyK == null ? 1 : o.bodyK, scan: o.scan, lamps: o.lamps == null ? 1 : o.lamps, beam: o.beam == null ? 1 : o.beam, t });
     const [gx, gz, yaw] = o.x || [0, 0, 0]; w.g.position.set(gx, o.y || 0, gz); w.g.rotation.set(0, yaw, o.pitch || o.dive || 0);
     if (o.dive) for (const n in w.P) if (/^[wb]\d$/.test(n)) w.P[n].w.position.y -= w.P[n].base.x * o.dive;       // the nose goes down, the wheels stay on the road

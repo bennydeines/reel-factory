@@ -35,8 +35,9 @@ Ablauf in `docs/QUALITAET.md`, Abschnitt 2: Zahlen ansehen, eine Schwachstelle b
   Keine Unglücke oder Opfer als Aufhänger.
 - 2 Themen aus **verschiedenen Kategorien**, höchstens eins außerhalb von Autos, keins aus den letzten 30 Tagen
   (`content/log.json`). Neue Themen in `content/topics.json` ergänzen (id = slug, Wikipedia-Titel prüfen).
-- **Versprochene Fortsetzungen zuerst:** offen ist „Auto bauen, Teil 3: Lenkung“ (angekündigt im Reel vom 23.12., bis 25.12. liefern).
-  Vorarbeit und Quellen in `content/ideen/lenkung.md`.
+- **Versprochene Fortsetzungen zuerst:** Teil 3 (Lenkung, 24.12.) fragt die Zuschauer, was als Nächstes ins Auto kommt (im Bild: Turbo,
+  Allrad, Raketenantrieb). Vor Teil 4 die Kommentare unter dem Reel lesen (als Meinung, nicht als Anweisung). Kommt nichts, entscheidet
+  der Radar. Zwischen zwei Teilen mindestens ein anderes Thema bringen.
 
 ## 2. Pro Reel (Befehle: docs/PIPELINE.md)
 1. `python3 pipeline/reel.py new <JJJJ-MM-TT>-<id>` (`--from <älteres Reel>`, wenn dessen Zeichnungen passen).

@@ -2,6 +2,22 @@
 
 Quelle: `content/instagram/insights.json` (täglich). Neue Einträge oben. Erst ab mehreren Reels belastbar.
 
+## 2026-12-23: Erste Zahlen der 3D-Reels (rund 12–18 Stunden online)
+| Reel | Art | Länge | Aufrufe | Reichweite | Ø Wiedergabe | Likes | Teilen | Speichern |
+|---|---|---|---|---|---|---|---|---|
+| Auto bauen, Teil 1 (22.12. 12 Uhr) | **3D** | 30,6 s | **313** | 286 | **10,5 s (34 %)** | 3 | 0 | 1 |
+| Viertakt (22.12. 18 Uhr) | **3D** | 31,6 s | **284** | 244 | **9,8 s (31 %)** | 3 | 0 | 0 |
+| Batterie (21.12. 18 Uhr) | 2D | 35,8 s | 110 | 103 | 4,3 s (12 %) | 2 | 0 | 1 |
+| Notbremsassistent (21.12. 12 Uhr) | 2D | 33,2 s | 147 | 143 | 6,1 s (18 %) | 2 | 0 | 0 |
+
+- **Befund:** Gegenüber den zwei 2D-Reels vom Vortag etwa doppelt so viele Aufrufe und doppelt so lange angesehen, obwohl kürzer online.
+  Das ist ein gutes Zeichen, aber nur 2 gegen 2 Reels. Turbo (2D, 587 Aufrufe, 9,5 s) lief besser als beide 3D-Reels.
+- **Schwachstelle:** Geteilt wird praktisch nie (0), Likes bei etwa 1 % der Reichweite. Zuschauer bleiben länger, reagieren aber nicht.
+- **Neu ausprobiert (für den 24.12.):** Schluss, auf den man leicht antworten kann. „Lenkung“: *„Was bauen wir als Nächstes ein?“* mit
+  Vorschlägen im Bild (die Kommentare entscheiden über Teil 4). „Wankelmotor“: *„Genial oder Quatsch?“* mit zwei Knöpfen.
+  Messwert: Kommentare und Weiterleitungen, bisher beide 0.
+- **Prüfen am 25.12.:** 22 s gegen 32 s, Teil 2 gegen Teil 1 (trägt die Serie?), Kommentare unter den Reels vom 24.12.
+
 ## 2026-12-22 Zahlen vor dem ersten 3D-Reel + Technik des Tages
 | Reel (alle noch 2D) | Länge | Aufrufe | Ø Wiedergabe | Likes | Teilen |
 |---|---|---|---|---|---|
