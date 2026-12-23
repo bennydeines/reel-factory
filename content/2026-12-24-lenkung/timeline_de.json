@@ -1,0 +1,166 @@
+{
+  "fps": 30,
+  "scenes": [
+    {
+      "id": "S1",
+      "start": 0.0,
+      "end": 4.725
+    },
+    {
+      "id": "S2",
+      "start": 4.725,
+      "end": 12.07
+    },
+    {
+      "id": "S3",
+      "start": 12.07,
+      "end": 18.426
+    },
+    {
+      "id": "S4",
+      "start": 18.426,
+      "end": 24.261
+    },
+    {
+      "id": "S5",
+      "start": 24.261,
+      "end": 26.79
+    },
+    {
+      "id": "S6",
+      "start": 26.79,
+      "end": 31.22
+    }
+  ],
+  "total": 31.22,
+  "captions": [
+    {
+      "start": 0.348,
+      "end": 2.622,
+      "text": "Dein *Auto* fährt und bremst."
+    },
+    {
+      "start": 2.622,
+      "end": 3.841,
+      "text": "Aber in der *Kurve*?"
+    },
+    {
+      "start": 3.841,
+      "end": 4.828,
+      "text": "*Geradeaus*!"
+    },
+    {
+      "start": 4.828,
+      "end": 7.207,
+      "text": "Easy: *Lenkrad* rein, fertig."
+    },
+    {
+      "start": 7.207,
+      "end": 8.067,
+      "text": "*Falsch*."
+    },
+    {
+      "start": 8.067,
+      "end": 9.982,
+      "text": "Die Räder müssen *schwenken*."
+    },
+    {
+      "start": 9.982,
+      "end": 12.287,
+      "text": "Also brauchst du eine *Zahnstange*."
+    },
+    {
+      "start": 12.287,
+      "end": 14.905,
+      "text": "Das innere Rad fährt den *engeren* Kreis."
+    },
+    {
+      "start": 14.905,
+      "end": 16.704,
+      "text": "Also brauchst du ein *Lenktrapez*,"
+    },
+    {
+      "start": 16.704,
+      "end": 18.69,
+      "text": "das es *stärker* einschlägt."
+    },
+    {
+      "start": 18.69,
+      "end": 21.631,
+      "text": "Im *Stand* ist Lenken brutal schwer."
+    },
+    {
+      "start": 21.631,
+      "end": 24.521,
+      "text": "Also brauchst du einen *Elektromotor*, der mitlenkt."
+    },
+    {
+      "start": 24.521,
+      "end": 25.687,
+      "text": "Und jetzt?"
+    },
+    {
+      "start": 25.687,
+      "end": 26.937,
+      "text": "*Kurve* geschafft!"
+    },
+    {
+      "start": 26.937,
+      "end": 28.57,
+      "text": "Was bauen wir als *Nächstes* ein?"
+    },
+    {
+      "start": 28.57,
+      "end": 30.223,
+      "text": "Schreib's in die *Kommentare*!"
+    }
+  ],
+  "onscreen": {
+    "S1": "AUTO BAUEN, TEIL 3: *LENKUNG*",
+    "S2": "*PROBLEM 1:* DAS LENKRAD",
+    "S3": "*PROBLEM 2:* DIE KURVE",
+    "S4": "*PROBLEM 3:* DIE KRAFT",
+    "S5": "ES *LENKT!*",
+    "S6": "WAS FEHLT *NOCH?*"
+  },
+  "labels": {
+    "S1": [
+      "Geradeaus",
+      "fährt",
+      "bremst"
+    ],
+    "S2": [
+      "Falsch",
+      "Ritzel",
+      "Zahnstange",
+      "Fertig"
+    ],
+    "S3": [
+      "innen",
+      "außen",
+      "Lenktrapez"
+    ],
+    "S4": [
+      "Sensor",
+      "Elektromotor",
+      "Deine Kraft",
+      "Motor"
+    ],
+    "S5": [
+      "Zahnstange",
+      "Lenktrapez",
+      "Elektromotor",
+      "Geschafft!"
+    ],
+    "S6": [
+      "Deine Idee",
+      "Turbo?",
+      "Allrad?",
+      "Raketenantrieb?"
+    ]
+  },
+  "ui": {
+    "follow": "+  FOLGEN",
+    "cta": "Folge für mehr *Technik*"
+  }
+}

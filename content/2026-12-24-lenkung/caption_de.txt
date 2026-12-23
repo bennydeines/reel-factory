@@ -1,0 +1,18 @@
+🛞 Auto bauen, Teil 3: Es fährt, es bremst. Und in der Kurve? Geradeaus.
+
+Problem 1: Ein Lenkrad allein dreht nur sich selbst.
+→ Unten an der Lenksäule sitzt ein kleines Zahnrad, das Ritzel. Es schiebt die Zahnstange nach links oder rechts, und die Spurstangen schwenken die Räder.
+
+Problem 2: Das innere Rad fährt den engeren Kreis. Stehen beide Räder gleich schräg, schrubben die Reifen über die Straße.
+→ Lenktrapez: Durch die schrägen Hebel schlägt das innere Rad stärker ein. In der Animation sind das 34° innen und 29° außen, gerechnet für dieses 3D-Modell. Bei deinem Auto sind es andere Werte.
+
+Problem 3: Im Stand ist Lenken brutal schwer.
+→ Ein Sensor misst, wie stark du drehst, und ein Elektromotor hilft mit.
+
+Was bauen wir als Nächstes ein? Schreib's in die Kommentare 👇
+
+Teil 1 (Antrieb) und Teil 2 (Bremsen) findest du auf dem Profil.
+
+Animation und Stimme KI-generiert.
+
+#autotechnik #lenkung #führerschein #technikerklärt #autobauen

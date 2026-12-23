@@ -1,0 +1,149 @@
+{
+ "topic": "Du willst ein Auto bauen? Teil 3: Lenkung (3D)",
+ "hold_after_speech": 1.6,
+ "scenes": [
+  {
+   "id": "S1",
+   "vo": "Dein Auto fährt und bremst. Aber in der Kurve? Geradeaus!"
+  },
+  {
+   "id": "S2",
+   "vo": "Easy: Lenkrad rein, fertig. Falsch. Die Räder müssen schwenken. Also brauchst du eine Zahnstange."
+  },
+  {
+   "id": "S3",
+   "vo": "Das innere Rad fährt den engeren Kreis. Also brauchst du ein Lenktrapez, das es stärker einschlägt."
+  },
+  {
+   "id": "S4",
+   "vo": "Im Stand ist Lenken brutal schwer. Also brauchst du einen Elektromotor, der mitlenkt."
+  },
+  {
+   "id": "S5",
+   "vo": "Und jetzt? Kurve geschafft!"
+  },
+  {
+   "id": "S6",
+   "vo": "Was bauen wir als Nächstes ein? Schreib's in die Kommentare!"
+  }
+ ],
+ "onscreen": {
+  "S1": "AUTO BAUEN, TEIL 3: *LENKUNG*",
+  "S2": "*PROBLEM 1:* DAS LENKRAD",
+  "S3": "*PROBLEM 2:* DIE KURVE",
+  "S4": "*PROBLEM 3:* DIE KRAFT",
+  "S5": "ES *LENKT!*",
+  "S6": "WAS FEHLT *NOCH?*"
+ },
+ "labels": {
+  "S1": [
+   "Geradeaus",
+   "fährt",
+   "bremst"
+  ],
+  "S2": [
+   "Falsch",
+   "Ritzel",
+   "Zahnstange",
+   "Fertig"
+  ],
+  "S3": [
+   "innen",
+   "außen",
+   "Lenktrapez"
+  ],
+  "S4": [
+   "Sensor",
+   "Elektromotor",
+   "Deine Kraft",
+   "Motor"
+  ],
+  "S5": [
+   "Zahnstange",
+   "Lenktrapez",
+   "Elektromotor",
+   "Geschafft!"
+  ],
+  "S6": [
+   "Deine Idee",
+   "Turbo?",
+   "Allrad?",
+   "Raketenantrieb?"
+  ]
+ },
+ "ui": {
+  "follow": "+  FOLGEN",
+  "cta": "Folge für mehr *Technik*"
+ },
+ "keywords": [
+  "Auto",
+  "Kurve",
+  "Geradeaus",
+  "Lenkrad",
+  "Falsch",
+  "schwenken",
+  "Zahnstange",
+  "Innen",
+  "enger",
+  "Lenktrapez",
+  "stärker",
+  "Stand",
+  "schwer",
+  "Elektromotor",
+  "mitlenkt",
+  "geschafft",
+  "Nächstes",
+  "Kommentare"
+ ],
+ "caption": "🛞 Auto bauen, Teil 3: Es fährt, es bremst. Und in der Kurve? Geradeaus.\n\nProblem 1: Ein Lenkrad allein dreht nur sich selbst.\n→ Unten an der Lenksäule sitzt ein kleines Zahnrad, das Ritzel. Es schiebt die Zahnstange nach links oder rechts, und die Spurstangen schwenken die Räder.\n\nProblem 2: Das innere Rad fährt den engeren Kreis. Stehen beide Räder gleich schräg, schrubben die Reifen über die Straße.\n→ Lenktrapez: Durch die schrägen Hebel schlägt das innere Rad stärker ein. In der Animation sind das 34° innen und 29° außen, gerechnet für dieses 3D-Modell. Bei deinem Auto sind es andere Werte.\n\nProblem 3: Im Stand ist Lenken brutal schwer.\n→ Ein Sensor misst, wie stark du drehst, und ein Elektromotor hilft mit.\n\nWas bauen wir als Nächstes ein? Schreib's in die Kommentare 👇\n\nTeil 1 (Antrieb) und Teil 2 (Bremsen) findest du auf dem Profil.\n\nAnimation und Stimme KI-generiert.",
+ "hashtags": [
+  "#autotechnik",
+  "#lenkung",
+  "#führerschein",
+  "#technikerklärt",
+  "#autobauen"
+ ],
+ "facts": [
+  {
+   "claim": "Zahnstangenlenkung: Das Ritzel an der Lenksäule verschiebt die Zahnstange seitlich, Spurstangen schwenken darüber die Räder",
+   "sources": [
+    "https://www.autobild.de/artikel/lenkgetriebe-symptome-reparatur-kosten-16113557.html",
+    "https://www.autoparts24.eu/motor/das-lenksystem-des-autos-aufbau-und-funktionsweise/"
+   ]
+  },
+  {
+   "claim": "Das kurveninnere Rad fährt den kleineren Radius und muss stärker eingeschlagen sein; das Lenktrapez (schräge Spurstangenhebel) erreicht das annähernd. Eigene Rechnung für das Auto im Video (Ackermann)",
+   "sources": [
+    "https://gunt.de/images/datasheet/959/KI-160-Kinematikmodell-Ackermann-Lenkmechanismus-gunt-959-pdf_1_de-DE.pdf",
+    "https://en.wikipedia.org/wiki/Ackermann_steering_geometry",
+    "https://www.topagrar.com/technik/aus-dem-heft/eleganter-um-die-ecke-9653513.html"
+   ]
+  },
+  {
+   "claim": "Elektrische Servolenkung: Ein Sensor misst, wie stark du drehst, ein Elektromotor (z. B. an der Zahnstange) unterstützt; am stärksten beim Einparken. Ohne Unterstützung ist Lenken im Stand sehr schwer",
+   "sources": [
+    "https://www.volkswagen.at/modelle/technologie/servolenkung",
+    "https://www.mein-autolexikon.de/lexikon/lenkung/elektrisches-servo-lenksystem.pdf",
+    "https://kfz-dietrich.com/blog/servolenkung-schwergaengig-ursachen-diagnose/"
+   ]
+  },
+  {
+   "claim": "Eingeblendete Winkel 34° innen / 29° außen: aus der Geometrie des 3D-Modells im Video berechnet (parts/steering.js: solve), kein Wert eines echten Fahrzeugs; in der Caption so gekennzeichnet",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ackermann_steering_geometry"
+   ]
+  }
+ ],
+ "trend": {
+  "why_this_topic": "Fortsetzung, in Teil 2 (23.12.) versprochen",
+  "signals": [
+   "series"
+  ]
+ },
+ "template": "3d",
+ "voice": {
+  "provider": "gemini",
+  "voice_id": "Sadaltager",
+  "model": "gemini-3.1-flash-tts-preview"
+ }
+}
