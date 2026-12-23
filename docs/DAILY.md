@@ -66,6 +66,8 @@ Ablauf in `docs/QUALITAET.md`, Abschnitt 2: Zahlen ansehen, eine Schwachstelle b
    (`docs/QUALITAET.md`, Abschnitt 1): jede Szene zeigt, was gesagt wird, als Gegenstand auf dem Schultisch. Bausteine aus
    `templates/lehrmittel-3d/parts/` wiederverwenden, neue dort ablegen. `reel.py stills` → `stills/sheet.png` **ansehen**, Checkliste aus
    `docs/QUALITAET.md` abhaken, korrigieren, mindestens drei Runden, die wichtigsten Bilder in voller Größe.
+   Dann **Bewegungsvorschau** (`node anim/render.mjs --timeline anim/timeline.json --out prev/video_noaudio.mp4 --preview --n 2 --workers 3`, ~10 min) und
+   `python3 pipeline/motion.py prev/video_noaudio.mp4 --sheet prev/blatt.jpg`: keine „quiet“-Stelle, höchstens 1,6 s pro Einstellung, sonst nachbessern.
    Wird es knapp: lieber **ein** starkes Reel als zwei halbe (dem Besitzer sagen).
 6. `sfx/make_sfx.py` mit Effekten zu dem, was passiert (`pipeline/sfx_lib.py`, CC0-Aufnahmen per `sample()`), dann `reel.py render`
    (30 s Reel: 60–90 min, im Hintergrund, nie zwei gleichzeitig, setzt nach einem Abbruch fort),
