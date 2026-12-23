@@ -130,5 +130,16 @@
     "posted": null,
     "length_s": 22.0,
     "trend": "Platz 3 im Trend-Radar vom 23.12., Wikipedia-Interesse steigt (x1,35, 256 Aufrufe/Tag); A/B-Test Länge (22 s); Abstimmfrage Genial oder Quatsch"
+  },
+  {
+    "date": "2026-12-25",
+    "slug": "gehirn-zucker",
+    "topic": "Wie viel Zucker dein Gehirn am Tag verbraucht (Look Lehrmittelsammlung, erstes Wissens-Reel ohne Auto)",
+    "lang": "de",
+    "voice": "gemini/Achird (vom Besitzer am 23.12. ausgesucht)",
+    "status": "geplant 2026-12-25 12:00 (Dauerfreigabe des Besitzers, Instagram-Prüfung FINISHED)",
+    "posted": null,
+    "length_s": 26.4,
+    "trend": "Plätzchenzeit; Test: neuer Look, neue Stimme, 21 Einstellungen (alle 1,3 s eine), Alltagsthema statt Auto"
   }
 ]

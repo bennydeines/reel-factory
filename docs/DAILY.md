@@ -73,6 +73,9 @@ Ablauf in `docs/QUALITAET.md`, Abschnitt 2: Zahlen ansehen, eine Schwachstelle b
    (30 s Reel: 60–90 min, im Hintergrund, nie zwei gleichzeitig, setzt nach einem Abbruch fort),
    danach `pipeline/finish.sh WORK <Titelbild-Sekunde>` im Hintergrund: wartet auf den Render, setzt ihn bei Abbruch fort, macht Ton, Mischung, Titelbild
    und `reel.py verify` (muss „OK“ sagen).
+   **Titelbild:** Titel und Motiv müssen in einer halben Sekunde klar sein. Eine Sekunde aus dem Hook nehmen, in der der Titelstreifen steht
+   und das Motiv ganz zu sehen ist (kein Explosionsbild, kein Detail). Ansehen, auch im Profilraster (Ausschnitt 1080×1440 ab y 240).
+   Neu machen: `reel.py cover WORK --t <Sekunde>` (~1 min).
 7. **Caption** `out/caption.txt`: Hook-Zeile mit Emoji, 2–3 kurze Absätze, eine Frage für Kommentare,
    Quellen in einer Zeile, Bildnachweise (Lizenz!), „Animation und Stimme KI-generiert.“, 4–5 passende Hashtags. Unter 2200 Zeichen.
    Das offizielle KI-Label setzt `pipeline/instagram.py` automatisch beim Veröffentlichen.
