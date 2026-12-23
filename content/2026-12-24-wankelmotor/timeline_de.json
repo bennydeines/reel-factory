@@ -1,0 +1,109 @@
+{
+  "fps": 30,
+  "scenes": [
+    {
+      "id": "S1",
+      "start": 0.0,
+      "end": 5.541
+    },
+    {
+      "id": "S2",
+      "start": 5.541,
+      "end": 10.562
+    },
+    {
+      "id": "S3",
+      "start": 10.562,
+      "end": 13.261
+    },
+    {
+      "id": "S4",
+      "start": 13.261,
+      "end": 21.98
+    }
+  ],
+  "total": 21.98,
+  "captions": [
+    {
+      "start": 0.331,
+      "end": 3.14,
+      "text": "Dieser Motor hat keinen *Zylinder*."
+    },
+    {
+      "start": 3.14,
+      "end": 4.155,
+      "text": "Kein *Ventil*."
+    },
+    {
+      "start": 4.155,
+      "end": 5.62,
+      "text": "Nur ein *Dreieck*."
+    },
+    {
+      "start": 5.62,
+      "end": 7.127,
+      "text": "Eine Kammer *saugt* an,"
+    },
+    {
+      "start": 7.127,
+      "end": 9.219,
+      "text": "eine *zündet*, eine stößt aus."
+    },
+    {
+      "start": 9.219,
+      "end": 10.812,
+      "text": "*Gleichzeitig*!"
+    },
+    {
+      "start": 10.812,
+      "end": 13.476,
+      "text": "Eine *Runde*, dreimal Feuer."
+    },
+    {
+      "start": 13.476,
+      "end": 16.18,
+      "text": "Warum hat ihn *kaum* ein Auto?"
+    },
+    {
+      "start": 16.18,
+      "end": 19.308,
+      "text": "Er säuft *Sprit* und verbrennt sogar Öl."
+    },
+    {
+      "start": 19.308,
+      "end": 21.581,
+      "text": "*Genial* oder Quatsch?"
+    }
+  ],
+  "onscreen": {
+    "S1": "MOTOR *OHNE* ZYLINDER",
+    "S2": "*3 KAMMERN* GLEICHZEITIG",
+    "S3": "1 RUNDE = *3× FEUER*",
+    "S4": "WARUM SO *SELTEN?*"
+  },
+  "labels": {
+    "S1": [
+      "Kein Zylinder",
+      "Kein Ventil"
+    ],
+    "S2": [
+      "Ansaugen",
+      "Zünden",
+      "Ausstoßen"
+    ],
+    "S3": [
+      "Zündungen"
+    ],
+    "S4": [
+      "mehr Sprit",
+      "verbrennt Öl",
+      "Dichtleiste",
+      "Genial",
+      "Quatsch"
+    ]
+  },
+  "ui": {
+    "follow": "+  FOLGEN",
+    "cta": "Folge für mehr *Technik*"
+  }
+}

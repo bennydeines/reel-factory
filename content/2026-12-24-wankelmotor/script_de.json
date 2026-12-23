@@ -1,0 +1,116 @@
+{
+ "topic": "Der Motor ohne Zylinder: Wankelmotor (3D, kurz)",
+ "hold_after_speech": 1.0,
+ "scenes": [
+  {
+   "id": "S1",
+   "vo": "Dieser Motor hat keinen Zylinder. Kein Ventil. Nur ein Dreieck."
+  },
+  {
+   "id": "S2",
+   "vo": "Eine Kammer saugt an, eine zündet, eine stößt aus. Gleichzeitig!"
+  },
+  {
+   "id": "S3",
+   "vo": "Eine Runde, dreimal Feuer."
+  },
+  {
+   "id": "S4",
+   "vo": "Warum hat ihn kaum ein Auto? Er säuft Sprit und verbrennt sogar Öl. Genial oder Quatsch?"
+  }
+ ],
+ "onscreen": {
+  "S1": "MOTOR *OHNE* ZYLINDER",
+  "S2": "*3 KAMMERN* GLEICHZEITIG",
+  "S3": "1 RUNDE = *3× FEUER*",
+  "S4": "WARUM SO *SELTEN?*"
+ },
+ "labels": {
+  "S1": [
+   "Kein Zylinder",
+   "Kein Ventil"
+  ],
+  "S2": [
+   "Ansaugen",
+   "Zünden",
+   "Ausstoßen"
+  ],
+  "S3": [
+   "Zündungen"
+  ],
+  "S4": [
+   "mehr Sprit",
+   "verbrennt Öl",
+   "Dichtleiste",
+   "Genial",
+   "Quatsch"
+  ]
+ },
+ "ui": {
+  "follow": "+  FOLGEN",
+  "cta": "Folge für mehr *Technik*"
+ },
+ "keywords": [
+  "Zylinder",
+  "Ventil",
+  "Dreieck",
+  "Motor",
+  "saugt",
+  "zündet",
+  "stößt",
+  "gleichzeitig",
+  "Runde",
+  "dreimal",
+  "Feuer",
+  "kaum",
+  "Sprit",
+  "Öl",
+  "Genial",
+  "Quatsch"
+ ],
+ "caption": "🔺 Ein Motor ohne Zylinder und ohne Ventile. Und er läuft trotzdem.\n\nBeim Wankelmotor dreht sich ein dreieckiger Läufer in einem ovalen Gehäuse. Dabei entstehen drei Kammern, und jede macht gerade etwas anderes: Eine saugt an, eine zündet, eine stößt aus. Verdichtet wird dazwischen. Die Ein- und Auslässe öffnet und schließt der Läufer selbst, deshalb braucht er keine Ventile.\n\nEine Läuferrunde = drei Zündungen. Die Welle in der Mitte dreht sich dabei dreimal.\n\nWarum hat ihn dann kaum ein Auto?\n⛽ Er verbraucht mehr Sprit als vergleichbare Kolbenmotoren.\n🛢️ Die Dichtleisten an den Ecken müssen geschmiert werden. Dieses Öl verbrennt mit.\n\nGenial oder Quatsch? Schreib's in die Kommentare 👇\n\nAnimation und Stimme KI-generiert.",
+ "hashtags": [
+  "#wankelmotor",
+  "#motor",
+  "#autotechnik",
+  "#technikerklärt",
+  "#rx7"
+ ],
+ "facts": [
+  {
+   "claim": "Dreieckiger Läufer dreht sich exzentrisch im Gehäuse, drei Kammern durchlaufen Ansaugen, Verdichten, Arbeiten, Ausstoßen; der Läufer öffnet und schließt die Schlitze selbst, Ventile gibt es nicht",
+   "sources": [
+    "https://www.lernhelfer.de/schuelerlexikon/physik/artikel/wankelmotor",
+    "https://de.wikibooks.org/wiki/Motoren_aus_technischer_Sicht/_Wankelmotor",
+    "https://www.wissen.de/lexikon/wankelmotor"
+   ]
+  },
+  {
+   "claim": "Zündung bei jeder Umdrehung der Exzenterwelle; der Läufer dreht ein Drittel so schnell, also drei Zündungen pro Läuferumdrehung",
+   "sources": [
+    "https://www.auto.de/ratgeber/autokauf/wankelmotor/",
+    "https://en.wikipedia.org/wiki/Wankel_engine"
+   ]
+  },
+  {
+   "claim": "Höherer Kraftstoffverbrauch als vergleichbare Hubkolbenmotoren; zur Schmierung der Dichtleisten wird Öl eingebracht und mitverbrannt",
+   "sources": [
+    "https://www.auto-motor-und-sport.de/tech-zukunft/kraftzwerg-oder-sorgenkind-vor-und-nachteile-beim-wankelmotor/",
+    "https://www.t-online.de/auto/technik/id_89263738/mut-zum-wankel-kommt-der-kreiskolbenmotor-wieder-.html",
+    "https://www.mobile.de/magazin/artikel/wankelmotor-funktionsweise-vor-und-nachteile-43258"
+   ]
+  }
+ ],
+ "trend": {
+  "why_this_topic": "Wikipedia-Interesse steigt (x1.33), Platz 3 im Radar vom 22.12.; optisch stark, perfekte Schleife",
+  "signals": [
+   "radar: wankelmotor 3.3"
+  ]
+ },
+ "template": "3d",
+ "voice": {
+  "provider": "gemini",
+  "voice_id": "Sadaltager",
+  "model": "gemini-3.1-flash-tts-preview"
+ }
+}
