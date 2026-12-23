@@ -1,5 +1,5 @@
 {
- "_info": "Themenpool für den Trend-Radar (pipeline/trends.py). wiki = Artikeltitel in de.wikipedia (Aufrufzahlen als Interesse-Signal), season = Monate mit Saison-Bonus, keys = Wörter, die in Google-Trends-Schlagzeilen auf das Thema passen. Neue Themen einfach ergänzen; gemachte Themen erkennt der Radar an content/log.json (slug = id).",
+ "_info": "Themenpool für den Trend-Radar (pipeline/trends.py). Seit 23.12.2026: alles Wissenswerte, nicht nur Autos. field = Wissensgebiet (für Abwechslung), wiki = Artikeltitel in de.wikipedia (Aufrufzahlen als Interesse-Signal), season = Monate mit Saison-Bonus, keys = Wörter, die in Google-Trends-Schlagzeilen auf das Thema passen. Titel sind Fragen, keine geprüften Aussagen: Jede Behauptung im Reel braucht eigene Quellen. Neue Themen einfach ergänzen; gemachte Themen erkennt der Radar an content/log.json (slug = id).",
  "topics": [
   {
    "id": "bremsen",
@@ -11,7 +11,8 @@
     "bremse",
     "bremsen",
     "bremsscheibe"
-   ]
+   ],
+   "field": "auto"
   },
   {
    "id": "lenkung",
@@ -22,7 +23,8 @@
    "keys": [
     "lenkung",
     "lenkrad"
-   ]
+   ],
+   "field": "auto"
   },
   {
    "id": "abs",
@@ -40,7 +42,8 @@
     "glätte",
     "glatteis",
     "bremsen"
-   ]
+   ],
+   "field": "auto"
   },
   {
    "id": "esp",
@@ -58,7 +61,8 @@
     "schleudern",
     "glätte",
     "glatteis"
-   ]
+   ],
+   "field": "auto"
   },
   {
    "id": "knautschzone",
@@ -69,7 +73,8 @@
    "keys": [
     "knautschzone",
     "crashtest"
-   ]
+   ],
+   "field": "auto"
   },
   {
    "id": "gurt",
@@ -80,7 +85,8 @@
    "keys": [
     "gurt",
     "anschnallen"
-   ]
+   ],
+   "field": "auto"
   },
   {
    "id": "crashtest",
@@ -92,7 +98,8 @@
     "crashtest",
     "euro ncap",
     "ncap"
-   ]
+   ],
+   "field": "auto"
   },
   {
    "id": "notbremsassistent",
@@ -104,7 +111,8 @@
     "notbrems",
     "assistent",
     "autonom"
-   ]
+   ],
+   "field": "auto"
   },
   {
    "id": "abstandstempomat",
@@ -116,7 +124,8 @@
     "tempomat",
     "abstand",
     "autobahn"
-   ]
+   ],
+   "field": "auto"
   },
   {
    "id": "spurhalteassistent",
@@ -127,7 +136,8 @@
    "keys": [
     "spurhalte",
     "kamera"
-   ]
+   ],
+   "field": "auto"
   },
   {
    "id": "einparkhilfe",
@@ -138,7 +148,8 @@
    "keys": [
     "einparken",
     "parken"
-   ]
+   ],
+   "field": "auto"
   },
   {
    "id": "toter-winkel",
@@ -150,7 +161,8 @@
     "toter winkel",
     "abbiegen",
     "lkw"
-   ]
+   ],
+   "field": "auto"
   },
   {
    "id": "differenzial",
@@ -161,7 +173,8 @@
    "keys": [
     "differenzial",
     "differential"
-   ]
+   ],
+   "field": "auto"
   },
   {
    "id": "kupplung",
@@ -172,7 +185,8 @@
    "keys": [
     "kupplung",
     "schaltwagen"
-   ]
+   ],
+   "field": "auto"
   },
   {
    "id": "automatikgetriebe",
@@ -183,7 +197,8 @@
    "keys": [
     "automatik",
     "getriebe"
-   ]
+   ],
+   "field": "auto"
   },
   {
    "id": "doppelkupplung",
@@ -194,7 +209,8 @@
    "keys": [
     "dsg",
     "doppelkupplung"
-   ]
+   ],
+   "field": "auto"
   },
   {
    "id": "viertakt",
@@ -206,7 +222,8 @@
     "verbrenner",
     "motor",
     "verbrenner-aus"
-   ]
+   ],
+   "field": "auto"
   },
   {
    "id": "diesel",
@@ -216,7 +233,8 @@
    "season": [],
    "keys": [
     "diesel"
-   ]
+   ],
+   "field": "auto"
   },
   {
    "id": "zuendkerze",
@@ -227,7 +245,8 @@
    "keys": [
     "zündkerze",
     "benziner"
-   ]
+   ],
+   "field": "auto"
   },
   {
    "id": "common-rail",
@@ -238,7 +257,8 @@
    "keys": [
     "einspritzung",
     "common rail"
-   ]
+   ],
+   "field": "auto"
   },
   {
    "id": "katalysator",
@@ -249,7 +269,8 @@
    "keys": [
     "katalysator",
     "abgas"
-   ]
+   ],
+   "field": "auto"
   },
   {
    "id": "partikelfilter",
@@ -261,7 +282,8 @@
     "partikelfilter",
     "feinstaub",
     "fahrverbot"
-   ]
+   ],
+   "field": "auto"
   },
   {
    "id": "adblue",
@@ -272,7 +294,8 @@
    "keys": [
     "adblue",
     "harnstoff"
-   ]
+   ],
+   "field": "auto"
   },
   {
    "id": "wankelmotor",
@@ -283,7 +306,8 @@
    "keys": [
     "wankel",
     "mazda"
-   ]
+   ],
+   "field": "auto"
   },
   {
    "id": "zahnriemen",
@@ -293,7 +317,8 @@
    "season": [],
    "keys": [
     "zahnriemen"
-   ]
+   ],
+   "field": "auto"
   },
   {
    "id": "motoroel",
@@ -304,7 +329,8 @@
    "keys": [
     "motoröl",
     "ölwechsel"
-   ]
+   ],
+   "field": "auto"
   },
   {
    "id": "lichtmaschine",
@@ -314,7 +340,8 @@
    "season": [],
    "keys": [
     "lichtmaschine"
-   ]
+   ],
+   "field": "auto"
   },
   {
    "id": "anlasser",
@@ -330,7 +357,8 @@
    "keys": [
     "anlasser",
     "starthilfe"
-   ]
+   ],
+   "field": "auto"
   },
   {
    "id": "starterbatterie",
@@ -348,7 +376,8 @@
     "starthilfe",
     "kälte",
     "frost"
-   ]
+   ],
+   "field": "auto"
   },
   {
    "id": "eauto-akku",
@@ -363,7 +392,8 @@
     "batterie",
     "tesla",
     "byd"
-   ]
+   ],
+   "field": "auto"
   },
   {
    "id": "rekuperation",
@@ -375,7 +405,8 @@
     "rekuperation",
     "e-auto",
     "elektroauto"
-   ]
+   ],
+   "field": "auto"
   },
   {
    "id": "elektromotor",
@@ -387,7 +418,8 @@
     "elektromotor",
     "e-auto",
     "elektroauto"
-   ]
+   ],
+   "field": "auto"
   },
   {
    "id": "hybrid",
@@ -398,7 +430,8 @@
    "keys": [
     "hybrid",
     "plug-in"
-   ]
+   ],
+   "field": "auto"
   },
   {
    "id": "brennstoffzelle",
@@ -410,7 +443,8 @@
     "wasserstoff",
     "brennstoffzelle",
     "toyota mirai"
-   ]
+   ],
+   "field": "auto"
   },
   {
    "id": "schnellladen",
@@ -427,7 +461,8 @@
     "ladesäule",
     "schnellladen",
     "ladestation"
-   ]
+   ],
+   "field": "auto"
   },
   {
    "id": "luftreifen",
@@ -437,7 +472,8 @@
    "season": [],
    "keys": [
     "reifen"
-   ]
+   ],
+   "field": "auto"
   },
   {
    "id": "winterreifen",
@@ -457,7 +493,8 @@
     "schnee",
     "reifenwechsel",
     "o bis o"
-   ]
+   ],
+   "field": "auto"
   },
   {
    "id": "aquaplaning",
@@ -476,7 +513,8 @@
     "aquaplaning",
     "starkregen",
     "unwetter"
-   ]
+   ],
+   "field": "auto"
   },
   {
    "id": "allrad",
@@ -494,7 +532,8 @@
     "quattro",
     "4matic",
     "xdrive"
-   ]
+   ],
+   "field": "auto"
   },
   {
    "id": "servolenkung",
@@ -504,7 +543,8 @@
    "season": [],
    "keys": [
     "lenkung"
-   ]
+   ],
+   "field": "auto"
   },
   {
    "id": "stossdaempfer",
@@ -515,7 +555,8 @@
    "keys": [
     "stoßdämpfer",
     "fahrwerk"
-   ]
+   ],
+   "field": "auto"
   },
   {
    "id": "klimaanlage",
@@ -532,7 +573,8 @@
     "klimaanlage",
     "hitze",
     "hitzewelle"
-   ]
+   ],
+   "field": "auto"
   },
   {
    "id": "standheizung",
@@ -550,7 +592,8 @@
     "frost",
     "kälte",
     "eiskratzen"
-   ]
+   ],
+   "field": "auto"
   },
   {
    "id": "scheibenwischer",
@@ -566,7 +609,8 @@
    "keys": [
     "regen",
     "scheibenwischer"
-   ]
+   ],
+   "field": "auto"
   },
   {
    "id": "scheinwerfer",
@@ -583,7 +627,8 @@
     "scheinwerfer",
     "fernlicht",
     "led"
-   ]
+   ],
+   "field": "auto"
   },
   {
    "id": "head-up-display",
@@ -594,7 +639,8 @@
    "keys": [
     "head-up",
     "hud"
-   ]
+   ],
+   "field": "auto"
   },
   {
    "id": "keyless-go",
@@ -606,7 +652,8 @@
     "keyless",
     "autodiebstahl",
     "diebstahl"
-   ]
+   ],
+   "field": "auto"
   },
   {
    "id": "zapfpistole",
@@ -620,7 +667,8 @@
     "spritpreis",
     "benzinpreis",
     "dieselpreis"
-   ]
+   ],
+   "field": "auto"
   },
   {
    "id": "blitzer",
@@ -636,7 +684,8 @@
     "blitzermarathon",
     "speedmarathon",
     "radar"
-   ]
+   ],
+   "field": "auto"
   },
   {
    "id": "gps-navi",
@@ -652,7 +701,8 @@
     "navi",
     "gps",
     "navigation"
-   ]
+   ],
+   "field": "auto"
   },
   {
    "id": "drs",
@@ -678,7 +728,8 @@
     "hamilton",
     "leclerc",
     "norris"
-   ]
+   ],
+   "field": "auto"
   },
   {
    "id": "mikrowelle",
@@ -688,7 +739,8 @@
    "season": [],
    "keys": [
     "mikrowelle"
-   ]
+   ],
+   "field": "technik"
   },
   {
    "id": "kuehlschrank",
@@ -703,7 +755,8 @@
    "keys": [
     "kühlschrank",
     "hitze"
-   ]
+   ],
+   "field": "technik"
   },
   {
    "id": "waermepumpe",
@@ -721,7 +774,8 @@
     "wärmepumpe",
     "heizung",
     "heizungsgesetz"
-   ]
+   ],
+   "field": "technik"
   },
   {
    "id": "solarzelle",
@@ -739,7 +793,8 @@
     "solar",
     "photovoltaik",
     "balkonkraftwerk"
-   ]
+   ],
+   "field": "technik"
   },
   {
    "id": "induktionskochfeld",
@@ -750,7 +805,8 @@
    "keys": [
     "induktion",
     "herd"
-   ]
+   ],
+   "field": "technik"
   },
   {
    "id": "touchscreen",
@@ -765,7 +821,8 @@
     "smartphone",
     "samsung",
     "display"
-   ]
+   ],
+   "field": "technik"
   },
   {
    "id": "noise-cancelling",
@@ -777,7 +834,8 @@
     "kopfhörer",
     "airpods",
     "noise cancelling"
-   ]
+   ],
+   "field": "technik"
   },
   {
    "id": "flugzeug-auftrieb",
@@ -796,7 +854,8 @@
     "lufthansa",
     "airbus",
     "boeing"
-   ]
+   ],
+   "field": "technik"
   },
   {
    "id": "reifendruck",
@@ -814,6 +873,1031 @@
    "keys": [
     "reifendruck",
     "luftdruck"
+   ],
+   "field": "auto"
+  },
+  {
+   "id": "schlaf-gehirn",
+   "title": "Was macht dein Gehirn, während du schläfst?",
+   "wiki": "Schlaf",
+   "cat": "koerper",
+   "field": "koerper",
+   "season": [],
+   "keys": [
+    "schlaf"
+   ]
+  },
+  {
+   "id": "vergessen",
+   "title": "Warum vergisst dein Gehirn so viel?",
+   "wiki": "Vergessen",
+   "cat": "koerper",
+   "field": "koerper",
+   "season": [],
+   "keys": [
+    "gedächtnis",
+    "vergessen"
+   ]
+  },
+  {
+   "id": "gaensehaut",
+   "title": "Wozu hat der Mensch Gänsehaut?",
+   "wiki": "Gänsehaut",
+   "cat": "koerper",
+   "field": "koerper",
+   "season": [
+    11,
+    12,
+    1,
+    2
+   ],
+   "keys": [
+    "gänsehaut"
+   ]
+  },
+  {
+   "id": "schluckauf",
+   "title": "Warum bekommt man Schluckauf?",
+   "wiki": "Schluckauf",
+   "cat": "koerper",
+   "field": "koerper",
+   "season": [],
+   "keys": [
+    "schluckauf"
+   ]
+  },
+  {
+   "id": "kater",
+   "title": "Was passiert bei einem Kater im Körper?",
+   "wiki": "Alkoholkater",
+   "cat": "koerper",
+   "field": "koerper",
+   "season": [
+    12,
+    1,
+    2
+   ],
+   "keys": [
+    "kater",
+    "alkohol",
+    "silvester"
+   ]
+  },
+  {
+   "id": "blinder-fleck",
+   "title": "Der blinde Fleck: Was dein Auge dir verschweigt",
+   "wiki": "Blinder Fleck (Auge)",
+   "cat": "koerper",
+   "field": "koerper",
+   "season": [],
+   "keys": [
+    "auge",
+    "augen"
+   ]
+  },
+  {
+   "id": "immunsystem",
+   "title": "Was tut dein Körper bei Fieber?",
+   "wiki": "Fieber",
+   "cat": "koerper",
+   "field": "koerper",
+   "season": [
+    10,
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "keys": [
+    "fieber",
+    "grippe",
+    "corona"
+   ]
+  },
+  {
+   "id": "herz",
+   "title": "Wie viel pumpt dein Herz an einem Tag?",
+   "wiki": "Herz",
+   "cat": "koerper",
+   "field": "koerper",
+   "season": [],
+   "keys": [
+    "herz"
+   ]
+  },
+  {
+   "id": "knochen",
+   "title": "Wie heilt ein gebrochener Knochen?",
+   "wiki": "Knochenheilung",
+   "cat": "koerper",
+   "field": "koerper",
+   "season": [
+    1,
+    2
+   ],
+   "keys": [
+    "knochenbruch",
+    "fraktur"
+   ]
+  },
+  {
+   "id": "muskelkater",
+   "title": "Was ist Muskelkater wirklich?",
+   "wiki": "Muskelkater",
+   "cat": "koerper",
+   "field": "koerper",
+   "season": [
+    1
+   ],
+   "keys": [
+    "muskelkater"
+   ]
+  },
+  {
+   "id": "gaehnen",
+   "title": "Warum steckt Gähnen an?",
+   "wiki": "Gähnen",
+   "cat": "koerper",
+   "field": "koerper",
+   "season": [],
+   "keys": [
+    "gähnen"
+   ]
+  },
+  {
+   "id": "traeume",
+   "title": "Warum träumen wir?",
+   "wiki": "Traum",
+   "cat": "koerper",
+   "field": "koerper",
+   "season": [],
+   "keys": [
+    "traum",
+    "träume"
+   ]
+  },
+  {
+   "id": "ohrwurm",
+   "title": "Warum bleibt ein Lied im Kopf hängen?",
+   "wiki": "Ohrwurm",
+   "cat": "koerper",
+   "field": "koerper",
+   "season": [
+    12
+   ],
+   "keys": [
+    "ohrwurm",
+    "last christmas"
+   ]
+  },
+  {
+   "id": "dejavu",
+   "title": "Was ist ein Déjà-vu?",
+   "wiki": "Déjà-vu",
+   "cat": "koerper",
+   "field": "koerper",
+   "season": [],
+   "keys": [
+    "déjà-vu"
+   ]
+  },
+  {
+   "id": "schwarzes-loch",
+   "title": "Was passiert, wenn du in ein schwarzes Loch fällst?",
+   "wiki": "Schwarzes Loch",
+   "cat": "weltraum",
+   "field": "weltraum",
+   "season": [],
+   "keys": [
+    "schwarzes loch",
+    "weltraum"
+   ]
+  },
+  {
+   "id": "mond-entfernung",
+   "title": "Warum entfernt sich der Mond von uns?",
+   "wiki": "Mond",
+   "cat": "weltraum",
+   "field": "weltraum",
+   "season": [],
+   "keys": [
+    "mond",
+    "vollmond",
+    "mondfinsternis"
+   ]
+  },
+  {
+   "id": "iss",
+   "title": "Warum schwebt man auf der ISS?",
+   "wiki": "Internationale Raumstation",
+   "cat": "weltraum",
+   "field": "weltraum",
+   "season": [],
+   "keys": [
+    "iss",
+    "raumstation",
+    "astronaut"
+   ]
+  },
+  {
+   "id": "polarlicht",
+   "title": "Wie entsteht ein Polarlicht?",
+   "wiki": "Polarlicht",
+   "cat": "weltraum",
+   "field": "weltraum",
+   "season": [
+    10,
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "keys": [
+    "polarlicht",
+    "polarlichter",
+    "sonnensturm"
+   ]
+  },
+  {
+   "id": "sternschnuppe",
+   "title": "Was verglüht da eigentlich bei einer Sternschnuppe?",
+   "wiki": "Meteor",
+   "cat": "weltraum",
+   "field": "weltraum",
+   "season": [
+    8,
+    12
+   ],
+   "keys": [
+    "sternschnuppen",
+    "meteor"
+   ]
+  },
+  {
+   "id": "venus",
+   "title": "Warum dauert ein Tag auf der Venus länger als ihr Jahr?",
+   "wiki": "Venus (Planet)",
+   "cat": "weltraum",
+   "field": "weltraum",
+   "season": [],
+   "keys": [
+    "venus"
+   ]
+  },
+  {
+   "id": "voyager",
+   "title": "Wo ist Voyager 1 gerade?",
+   "wiki": "Voyager 1",
+   "cat": "weltraum",
+   "field": "weltraum",
+   "season": [],
+   "keys": [
+    "voyager",
+    "nasa"
+   ]
+  },
+  {
+   "id": "sonne-licht",
+   "title": "Wie alt ist das Sonnenlicht auf deiner Haut?",
+   "wiki": "Sonne",
+   "cat": "weltraum",
+   "field": "weltraum",
+   "season": [
+    5,
+    6,
+    7,
+    8
+   ],
+   "keys": [
+    "sonne"
+   ]
+  },
+  {
+   "id": "schneeflocke",
+   "title": "Warum hat jede Schneeflocke sechs Ecken?",
+   "wiki": "Schnee",
+   "cat": "natur",
+   "field": "natur",
+   "season": [
+    11,
+    12,
+    1,
+    2
+   ],
+   "keys": [
+    "schnee",
+    "schneefall",
+    "wintereinbruch"
+   ]
+  },
+  {
+   "id": "blitz",
+   "title": "Was passiert in einem Blitz?",
+   "wiki": "Blitz",
+   "cat": "natur",
+   "field": "natur",
+   "season": [
+    5,
+    6,
+    7,
+    8
+   ],
+   "keys": [
+    "blitz",
+    "gewitter",
+    "unwetter"
+   ]
+  },
+  {
+   "id": "donner",
+   "title": "Warum donnert es?",
+   "wiki": "Donner",
+   "cat": "natur",
+   "field": "natur",
+   "season": [
+    5,
+    6,
+    7,
+    8
+   ],
+   "keys": [
+    "gewitter",
+    "donner"
+   ]
+  },
+  {
+   "id": "eis-schwimmt",
+   "title": "Warum schwimmt Eis?",
+   "wiki": "Dichteanomalie",
+   "cat": "natur",
+   "field": "natur",
+   "season": [
+    12,
+    1,
+    2
+   ],
+   "keys": [
+    "eis",
+    "see zugefroren"
+   ]
+  },
+  {
+   "id": "mariana",
+   "title": "Wie sieht es am tiefsten Punkt des Meeres aus?",
+   "wiki": "Marianengraben",
+   "cat": "natur",
+   "field": "natur",
+   "season": [],
+   "keys": [
+    "tiefsee",
+    "marianengraben"
+   ]
+  },
+  {
+   "id": "vulkan",
+   "title": "Warum bricht ein Vulkan aus?",
+   "wiki": "Vulkan",
+   "cat": "natur",
+   "field": "natur",
+   "season": [],
+   "keys": [
+    "vulkan",
+    "vulkanausbruch",
+    "ätna"
+   ]
+  },
+  {
+   "id": "erdbeben",
+   "title": "Wie entsteht ein Erdbeben?",
+   "wiki": "Erdbeben",
+   "cat": "natur",
+   "field": "natur",
+   "season": [],
+   "keys": [
+    "erdbeben"
+   ]
+  },
+  {
+   "id": "regenbogen",
+   "title": "Warum ist ein Regenbogen rund?",
+   "wiki": "Regenbogen",
+   "cat": "natur",
+   "field": "natur",
+   "season": [
+    4,
+    5,
+    9
+   ],
+   "keys": [
+    "regenbogen"
+   ]
+  },
+  {
+   "id": "baum-winter",
+   "title": "Wie überlebt ein Baum den Frost?",
+   "wiki": "Frosthärte",
+   "cat": "natur",
+   "field": "natur",
+   "season": [
+    11,
+    12,
+    1,
+    2
+   ],
+   "keys": [
+    "frost"
+   ]
+  },
+  {
+   "id": "oktopus",
+   "title": "Warum hat ein Oktopus drei Herzen?",
+   "wiki": "Kraken",
+   "cat": "tiere",
+   "field": "tiere",
+   "season": [],
+   "keys": [
+    "oktopus",
+    "krake"
+   ]
+  },
+  {
+   "id": "baertierchen",
+   "title": "Bärtierchen: Wie überlebt man das Weltall?",
+   "wiki": "Bärtierchen",
+   "cat": "tiere",
+   "field": "tiere",
+   "season": [],
+   "keys": [
+    "bärtierchen"
+   ]
+  },
+  {
+   "id": "winterschlaf",
+   "title": "Was macht ein Igel im Winterschlaf?",
+   "wiki": "Winterschlaf",
+   "cat": "tiere",
+   "field": "tiere",
+   "season": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "keys": [
+    "igel",
+    "winterschlaf"
+   ]
+  },
+  {
+   "id": "rentier",
+   "title": "Warum wechseln Rentiere im Winter die Augenfarbe?",
+   "wiki": "Ren",
+   "cat": "tiere",
+   "field": "tiere",
+   "season": [
+    11,
+    12,
+    1
+   ],
+   "keys": [
+    "rentier",
+    "rentiere"
+   ]
+  },
+  {
+   "id": "zugvogel",
+   "title": "Woher weiß ein Zugvogel, wo Süden ist?",
+   "wiki": "Vogelzug",
+   "cat": "tiere",
+   "field": "tiere",
+   "season": [
+    9,
+    10,
+    11,
+    3,
+    4
+   ],
+   "keys": [
+    "zugvögel",
+    "kraniche"
+   ]
+  },
+  {
+   "id": "biene",
+   "title": "Wie macht eine Biene Honig?",
+   "wiki": "Honig",
+   "cat": "tiere",
+   "field": "tiere",
+   "season": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "keys": [
+    "biene",
+    "bienen",
+    "honig"
+   ]
+  },
+  {
+   "id": "specht",
+   "title": "Warum bekommt ein Specht keine Kopfschmerzen?",
+   "wiki": "Spechte",
+   "cat": "tiere",
+   "field": "tiere",
+   "season": [
+    3,
+    4
+   ],
+   "keys": [
+    "specht"
+   ]
+  },
+  {
+   "id": "pistolenkrebs",
+   "title": "Der Krebs, der mit Blasen schießt",
+   "wiki": "Pistolenkrebse",
+   "cat": "tiere",
+   "field": "tiere",
+   "season": [],
+   "keys": [
+    "krebs"
+   ]
+  },
+  {
+   "id": "katze-landung",
+   "title": "Warum landet eine Katze auf den Füßen?",
+   "wiki": "Stellreflex",
+   "cat": "tiere",
+   "field": "tiere",
+   "season": [],
+   "keys": [
+    "katze",
+    "katzen"
+   ]
+  },
+  {
+   "id": "gecko",
+   "title": "Wie läuft ein Gecko an der Decke?",
+   "wiki": "Geckos",
+   "cat": "tiere",
+   "field": "tiere",
+   "season": [],
+   "keys": [
+    "gecko"
+   ]
+  },
+  {
+   "id": "blauwal",
+   "title": "Wie groß ist das Herz eines Blauwals?",
+   "wiki": "Blauwal",
+   "cat": "tiere",
+   "field": "tiere",
+   "season": [],
+   "keys": [
+    "wal",
+    "blauwal"
+   ]
+  },
+  {
+   "id": "pyramide",
+   "title": "Wie wurden die Pyramiden gebaut?",
+   "wiki": "Cheops-Pyramide",
+   "cat": "geschichte",
+   "field": "geschichte",
+   "season": [],
+   "keys": [
+    "pyramide",
+    "pyramiden"
+   ]
+  },
+  {
+   "id": "roemischer-beton",
+   "title": "Warum hält römischer Beton 2.000 Jahre?",
+   "wiki": "Opus caementitium",
+   "cat": "geschichte",
+   "field": "geschichte",
+   "season": [],
+   "keys": [
+    "pantheon",
+    "beton"
+   ]
+  },
+  {
+   "id": "antikythera",
+   "title": "Der älteste Computer der Welt",
+   "wiki": "Mechanismus von Antikythera",
+   "cat": "geschichte",
+   "field": "geschichte",
+   "season": [],
+   "keys": [
+    "antikythera"
+   ]
+  },
+  {
+   "id": "schwarzpulver",
+   "title": "Wer hat das Feuerwerk erfunden?",
+   "wiki": "Schwarzpulver",
+   "cat": "geschichte",
+   "field": "geschichte",
+   "season": [
+    12,
+    1
+   ],
+   "keys": [
+    "feuerwerk",
+    "böller",
+    "silvester"
+   ]
+  },
+  {
+   "id": "weihnachtsbaum",
+   "title": "Seit wann steht ein Baum im Wohnzimmer?",
+   "wiki": "Weihnachtsbaum",
+   "cat": "geschichte",
+   "field": "geschichte",
+   "season": [
+    12
+   ],
+   "keys": [
+    "weihnachtsbaum",
+    "tannenbaum"
+   ]
+  },
+  {
+   "id": "weihnachtsfrieden",
+   "title": "Als der Krieg an Weihnachten Pause machte",
+   "wiki": "Weihnachtsfrieden (Erster Weltkrieg)",
+   "cat": "geschichte",
+   "field": "geschichte",
+   "season": [
+    12
+   ],
+   "keys": [
+    "weihnachtsfrieden"
+   ]
+  },
+  {
+   "id": "kalender",
+   "title": "Warum hat der Februar nur 28 Tage?",
+   "wiki": "Februar",
+   "cat": "geschichte",
+   "field": "geschichte",
+   "season": [
+    12,
+    1,
+    2
+   ],
+   "keys": [
+    "schaltjahr",
+    "februar",
+    "neujahr"
+   ]
+  },
+  {
+   "id": "null",
+   "title": "Wer hat die Null erfunden?",
+   "wiki": "Null",
+   "cat": "geschichte",
+   "field": "geschichte",
+   "season": [],
+   "keys": [
+    "mathematik"
+   ]
+  },
+  {
+   "id": "popcorn",
+   "title": "Warum poppt Popcorn?",
+   "wiki": "Popcorn",
+   "cat": "essen",
+   "field": "essen",
+   "season": [],
+   "keys": [
+    "popcorn",
+    "kino"
+   ]
+  },
+  {
+   "id": "zwiebel",
+   "title": "Warum weinst du beim Zwiebelschneiden?",
+   "wiki": "Zwiebel",
+   "cat": "essen",
+   "field": "essen",
+   "season": [],
+   "keys": [
+    "zwiebel"
+   ]
+  },
+  {
+   "id": "chili",
+   "title": "Warum brennt Chili?",
+   "wiki": "Capsaicin",
+   "cat": "essen",
+   "field": "essen",
+   "season": [],
+   "keys": [
+    "chili",
+    "scharf"
+   ]
+  },
+  {
+   "id": "kaffee",
+   "title": "Was macht Kaffee mit deinem Gehirn?",
+   "wiki": "Coffein",
+   "cat": "essen",
+   "field": "essen",
+   "season": [],
+   "keys": [
+    "kaffee",
+    "koffein"
+   ]
+  },
+  {
+   "id": "honig-haltbar",
+   "title": "Warum wird Honig nicht schlecht?",
+   "wiki": "Honig",
+   "cat": "essen",
+   "field": "essen",
+   "season": [],
+   "keys": [
+    "honig"
+   ]
+  },
+  {
+   "id": "brot",
+   "title": "Was passiert im Brotteig?",
+   "wiki": "Sauerteig",
+   "cat": "essen",
+   "field": "essen",
+   "season": [],
+   "keys": [
+    "brot",
+    "sauerteig"
+   ]
+  },
+  {
+   "id": "schokolade",
+   "title": "Warum schmilzt Schokolade im Mund?",
+   "wiki": "Schokolade",
+   "cat": "essen",
+   "field": "essen",
+   "season": [
+    12,
+    4
+   ],
+   "keys": [
+    "schokolade",
+    "kakao"
+   ]
+  },
+  {
+   "id": "sekt",
+   "title": "Woher kommen die Perlen im Sekt?",
+   "wiki": "Schaumwein",
+   "cat": "essen",
+   "field": "essen",
+   "season": [
+    12,
+    1
+   ],
+   "keys": [
+    "sekt",
+    "champagner",
+    "silvester"
+   ]
+  },
+  {
+   "id": "feuerwerk",
+   "title": "Woher hat Feuerwerk seine Farben?",
+   "wiki": "Feuerwerk",
+   "cat": "physik",
+   "field": "physik",
+   "season": [
+    12,
+    1
+   ],
+   "keys": [
+    "feuerwerk",
+    "silvester",
+    "böller",
+    "raketen"
+   ]
+  },
+  {
+   "id": "seifenblase",
+   "title": "Warum schillert eine Seifenblase?",
+   "wiki": "Seifenblase",
+   "cat": "physik",
+   "field": "physik",
+   "season": [],
+   "keys": [
+    "seifenblase"
+   ]
+  },
+  {
+   "id": "spiegel",
+   "title": "Warum vertauscht ein Spiegel links und rechts, aber nicht oben und unten?",
+   "wiki": "Spiegel",
+   "cat": "physik",
+   "field": "physik",
+   "season": [],
+   "keys": [
+    "spiegel"
+   ]
+  },
+  {
+   "id": "himmel-blau",
+   "title": "Warum ist der Himmel blau?",
+   "wiki": "Rayleigh-Streuung",
+   "cat": "physik",
+   "field": "physik",
+   "season": [],
+   "keys": [
+    "himmel",
+    "sonnenuntergang"
+   ]
+  },
+  {
+   "id": "zeit-hoehe",
+   "title": "Vergeht die Zeit auf einem Berg schneller?",
+   "wiki": "Zeitdilatation",
+   "cat": "physik",
+   "field": "physik",
+   "season": [],
+   "keys": [
+    "zeit",
+    "einstein"
+   ]
+  },
+  {
+   "id": "gold",
+   "title": "Woher kommt das Gold in deinem Ring?",
+   "wiki": "Gold",
+   "cat": "physik",
+   "field": "physik",
+   "season": [
+    12
+   ],
+   "keys": [
+    "gold",
+    "goldpreis"
+   ]
+  },
+  {
+   "id": "kerze",
+   "title": "Was brennt bei einer Kerze eigentlich?",
+   "wiki": "Kerze",
+   "cat": "physik",
+   "field": "physik",
+   "season": [
+    11,
+    12
+   ],
+   "keys": [
+    "kerze",
+    "adventskranz"
+   ]
+  },
+  {
+   "id": "inflation",
+   "title": "Warum wird dein Geld weniger wert?",
+   "wiki": "Inflation",
+   "cat": "geld",
+   "field": "geld",
+   "season": [],
+   "keys": [
+    "inflation",
+    "preise"
+   ]
+  },
+  {
+   "id": "zinseszins",
+   "title": "Was macht Zinseszins mit 100 Euro?",
+   "wiki": "Zinseszins",
+   "cat": "geld",
+   "field": "geld",
+   "season": [
+    1
+   ],
+   "keys": [
+    "zinsen",
+    "zins",
+    "etf"
+   ]
+  },
+  {
+   "id": "geldschein",
+   "title": "Was steckt in einem Euro-Schein?",
+   "wiki": "Eurobanknoten",
+   "cat": "geld",
+   "field": "geld",
+   "season": [],
+   "keys": [
+    "bargeld",
+    "geldschein",
+    "falschgeld"
+   ]
+  },
+  {
+   "id": "kassenband",
+   "title": "Warum stehen Süßigkeiten an der Kasse?",
+   "wiki": "Impulskauf",
+   "cat": "geld",
+   "field": "geld",
+   "season": [
+    12
+   ],
+   "keys": [
+    "supermarkt",
+    "rabatt"
+   ]
+  },
+  {
+   "id": "klospuelung",
+   "title": "Was passiert, wenn du die Spülung drückst?",
+   "wiki": "Wasserklosett",
+   "cat": "alltag",
+   "field": "alltag",
+   "season": [],
+   "keys": [
+    "toilette"
+   ]
+  },
+  {
+   "id": "reissverschluss",
+   "title": "Wie hält ein Reißverschluss?",
+   "wiki": "Reißverschluss",
+   "cat": "alltag",
+   "field": "alltag",
+   "season": [],
+   "keys": [
+    "reißverschluss"
+   ]
+  },
+  {
+   "id": "tuerschloss",
+   "title": "Wie funktioniert ein Türschloss?",
+   "wiki": "Zylinderschloss",
+   "cat": "alltag",
+   "field": "alltag",
+   "season": [],
+   "keys": [
+    "schloss",
+    "einbruch",
+    "einbrecher"
+   ]
+  },
+  {
+   "id": "wlan",
+   "title": "Warum ist dein WLAN im Bad so schlecht?",
+   "wiki": "Wireless Local Area Network",
+   "cat": "alltag",
+   "field": "alltag",
+   "season": [],
+   "keys": [
+    "wlan",
+    "router"
+   ]
+  },
+  {
+   "id": "aufzug",
+   "title": "Was passiert, wenn das Aufzugseil reißt?",
+   "wiki": "Aufzugsanlage",
+   "cat": "alltag",
+   "field": "alltag",
+   "season": [],
+   "keys": [
+    "aufzug"
+   ]
+  },
+  {
+   "id": "tastatur",
+   "title": "Warum ist die Tastatur nicht nach dem Alphabet sortiert?",
+   "wiki": "QWERTZ-Tastaturbelegung",
+   "cat": "alltag",
+   "field": "alltag",
+   "season": [],
+   "keys": [
+    "tastatur"
+   ]
+  },
+  {
+   "id": "bleistift",
+   "title": "Wie kommt die Mine in den Bleistift?",
+   "wiki": "Bleistift",
+   "cat": "alltag",
+   "field": "alltag",
+   "season": [
+    8,
+    9
+   ],
+   "keys": [
+    "bleistift",
+    "schulstart"
    ]
   }
  ]

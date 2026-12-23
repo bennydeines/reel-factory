@@ -8,7 +8,9 @@ Signals (all free, official, no scraping of TikTok/Instagram):
      interest = views/day over the last 7 days, momentum = that / the 53 days before.
   2. Google Trends daily trending searches for Germany (official RSS feed): a topic gets a bonus
      when one of its keys appears in a trending search or its news headlines.
-  3. Season: bonus in the months listed in the topic; car topics +0.5 (channel focus).
+  3. Season: bonus in the months listed in the topic.
+     Variety (owner's wish 2026-12-23: everything worth knowing, not only cars): +0.8 for a field that is not among
+     the last 4 reels, -1.0 for a field that already has 2 or more of them.
   4. Own results: content/instagram/insights.json (written by `instagram.py insights`) -> views per
      category of our earlier reels; categories that did well get a bonus, weak ones a small malus.
 Topics made in the last 120 days (content/log.json, slug ends with the topic id) are left out.
@@ -131,6 +133,9 @@ def main():
     car_trends = [g for g, txt in zip(gt, gt_text) if any(has_word(txt, w.strip()) for w in CAR_WORDS)]
 
     cat_perf, own_rows = own_performance(topics)
+    field_of = {t["id"]: t.get("field", t["cat"]) for t in topics}
+    last = [e.get("field") or field_of.get(e.get("slug", ""), "auto")
+            for e in sorted(log, key=lambda e: e.get("date", "")) if "zurückgezogen" not in e.get("status", "")][-4:]
     res = []
     for t in topics:
         recent = [s for s, d in done.items() if (s == t["id"] or s.endswith("-" + t["id"]) or s.startswith(t["id"]))
@@ -150,9 +155,13 @@ def main():
                 r["reasons"].append(f"Interesse steigt (x{w['momentum']})")
         except Exception as e:
             errors.append(f"Wikipedia '{t['wiki']}': {e}")
-        if t["cat"] != "technik":             # channel focus: cars (owner's wish), general tech second
-            r["score"] += 0.5
-            r["reasons"].append("Auto-Schwerpunkt")
+        f = r["field"] = field_of[t["id"]]
+        if f not in last:
+            r["score"] += 0.8
+            r["reasons"].append(f"Abwechslung ({f} zuletzt nicht dabei)")
+        elif last.count(f) >= 2:
+            r["score"] -= 1.0
+            r["reasons"].append(f"{f} zuletzt {last.count(f)} von 4")
         if today.month in t.get("season", []):
             r["score"] += 1.0
             r["reasons"].append("Saison")
@@ -167,15 +176,20 @@ def main():
         r["score"] = round(r["score"], 2)
         res.append(r)
     res.sort(key=lambda r: -r["score"])
+    top, n = [], {}
+    for x in res:                             # at most 4 suggestions per field
+        n[x["field"]] = n.get(x["field"], 0) + 1
+        if n[x["field"]] <= 4:
+            top.append(x)
     report = {
         "date": today.isoformat(),
         "how_to_read": "suggestions = Themen aus content/topics.json, nach Punkten sortiert (Wikipedia-Interesse "
-                       "0-3.5, steigendes Interesse bis +2, Auto-Thema +0.5, Saison +1, Google-Trend-Treffer +2, "
+                       "0-3.5, steigendes Interesse bis +2, Abwechslung +0.8/-1, Saison +1, Google-Trend-Treffer +2, "
                        "eigene Kategorie -0.5..+1). google_trends_car = heutige Suchtrends in DE mit Auto-/Technikbezug (Anlass für "
                        "ein aktuelles Thema außerhalb der Liste).",
-        "suggestions": res[:15],
+        "suggestions": top[:24],
         "google_trends_car": car_trends[:10],
-        "google_trends_top": [{"title": g["title"], "traffic": g["traffic"]} for g in gt[:10]],
+        "google_trends_top": [{"title": g["title"], "traffic": g["traffic"]} for g in gt[:20]],
         "own_reels": {"category_vs_median": cat_perf, "reels": own_rows[:20]},
         "errors": errors,
     }
@@ -183,7 +197,7 @@ def main():
     for name in ("latest.json", f"{today.isoformat()}.json"):
         json.dump(report, open(os.path.join(a.out, name), "w", encoding="utf-8"), ensure_ascii=False, indent=2)
     print(f"{len(res)} topics scored, {len(car_trends)} car/tech trends today, {len(errors)} errors")
-    for r in res[:8]:
+    for r in top[:12]:
         print(f"  {r['score']:5.2f}  {r['title']}  ({'; '.join(r['reasons'])})")
     for e in errors:
         print("  ERROR", e)
