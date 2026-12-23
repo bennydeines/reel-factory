@@ -229,6 +229,10 @@ def cmd_insights(a):
     media = call("GET", f"{uid}/media", {"fields": "id,caption,media_type,media_product_type,permalink,timestamp,"
                                                    "like_count,comments_count", "limit": str(a.limit)}).get("data", [])
     for m in media:
+        try:                                       # official AI label set? (separate call: old API versions may not know the field)
+            m["is_ai_generated"] = call("GET", m["id"], {"fields": "is_ai_generated"}).get("is_ai_generated")
+        except ApiError as e:
+            notes.setdefault("is_ai_generated", str(e)[:200])
         if m.get("media_type") == "VIDEO" or m.get("media_product_type") == "REELS":
             vals, errs = media_insights(m["id"])
             m["insights"] = vals
@@ -276,6 +280,11 @@ def cmd_reel(a):
             print("quota not readable:", e)
         params = {"media_type": "REELS", "video_url": post["video_url"], "caption": caption,
                   "share_to_feed": "true" if post.get("share_to_feed", True) else "false"}
+        # Official "AI info" label. Our narration is a realistic AI voice: since 2 Dec 2026 Instagram does not recommend such
+        # posts without the label, a line in the caption is not enough. It can only be set here, not after publishing via the API.
+        if post.get("is_ai_generated", True):
+            params["is_ai_generated"] = "true"
+        status["is_ai_generated_sent"] = params.get("is_ai_generated") == "true"
         if post.get("cover_url"):
             params["cover_url"] = post["cover_url"]
         elif post.get("thumb_offset_ms") is not None:
@@ -308,6 +317,10 @@ def cmd_reel(a):
             status["permalink"] = info.get("permalink")
         except ApiError as e:
             print("permalink not readable:", e)
+        try:
+            status["is_ai_generated"] = call("GET", mid, {"fields": "is_ai_generated"}).get("is_ai_generated")
+        except ApiError as e:
+            print("AI label not readable:", e)
         status["result"] = "published"
         print("published", status.get("permalink") or mid)
     except (ApiError, KeyError) as e:
