@@ -1,11 +1,32 @@
 {
-  "time": "2026-12-23T10:18:31Z",
+  "time": "2026-12-23T11:30:52Z",
   "account": {
     "username": "wissenmitben",
     "followers_count": 1,
-    "media_count": 8
+    "media_count": 9
   },
   "media": [
+    {
+      "id": "17998688106098720",
+      "caption": "🛑 Auto bauen, Teil 2: Es fährt. Aber hält es auch an?\n\nProblem 1: Dein Fuß allein ist zu schwach.\n→ Hydraulik verstärkt deine Kraft über die Kolbenflächen, der Bremskraftverstärker drückt zusätzlich mit.\n\nProblem 2: Die Hitze. Rechenbeispiel: 1.500 kg, 100 km/h, 10 m/s² Verzögerung. Das sind im ersten Moment rund 417 kW, also etwa 567 PS. Und alles davon wird Wärme.\n→ Kühlkanäle: Die Scheibe ist innen hohl und saugt beim Drehen Luft durch, wie ein Lüfter.\n(Rot glüht sie nicht nach einer einzigen Bremsung, sondern erst nach vielen harten hintereinander.)\n\nProblem 3: Auf nasser Straße blockieren die Räder. Dann rutschst du und kannst kaum noch lenken.\n→ ABS verhindert das Blockieren.\n\nJetzt hält es an. Nur: Lenken kann es immer noch nicht. 😅\nTeil 3: Lenkung. Folg uns, dann verpasst du ihn nicht.\n\nTeil 1 (Kupplung, Getriebe, Differenzial) findest du auf dem Profil.\n\nAnimation und Stimme KI-generiert.\n\n#autotechnik #bremsen #abs #führerschein #technikerklärt",
+      "comments_count": 0,
+      "like_count": 1,
+      "media_product_type": "REELS",
+      "media_type": "VIDEO",
+      "permalink": "https://www.instagram.com/reel/DhSeHdWhEJg/",
+      "timestamp": "2026-12-23T11:00:39+0000",
+      "insights": {
+        "views": 89,
+        "reach": 0,
+        "likes": 1,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 1,
+        "ig_reels_avg_watch_time": 0,
+        "ig_reels_video_view_total_time": 0
+      }
+    },
     {
       "id": "18035536703916297",
       "caption": "💥 In deinem Motor knallt es 100-mal. Pro Sekunde.\n\nBei 3.000 Umdrehungen pro Minute zündet ein Vierzylinder rund hundertmal in jeder einzelnen Sekunde. Und jedes Mal läuft dasselbe ab: ansaugen, verdichten, zünden, ausstoßen.\n\nDer Kolben presst das Gemisch auf etwa ein Zehntel zusammen, dann reicht ein Funke: Über 2.000 °C drücken ihn nach unten. Das ist die Kraft, die dein Auto bewegt.\n\nSchau mal auf den Zähler: So oft hat ein Motor gezündet, während du dieses Video geschaut hast. 👀\n\nBenziner, Diesel oder E-Auto: Was fährst du?\n\nAnimation und Stimme KI-generiert.\n\n#motor #autotechnik #technikerklärt #viertakt #autowissen",
@@ -16,15 +37,15 @@
       "permalink": "https://www.instagram.com/reel/DhQihKDhEi9/",
       "timestamp": "2026-12-22T17:01:01+0000",
       "insights": {
-        "views": 315,
-        "reach": 276,
+        "views": 319,
+        "reach": 280,
         "likes": 3,
         "comments": 0,
         "shares": 0,
         "saved": 0,
         "total_interactions": 3,
-        "ig_reels_avg_watch_time": 9627,
-        "ig_reels_video_view_total_time": 2666831
+        "ig_reels_avg_watch_time": 9741,
+        "ig_reels_video_view_total_time": 2737494
       }
     },
     {
@@ -37,7 +58,7 @@
       "permalink": "https://www.instagram.com/reel/DhP5UGyNJY-/",
       "timestamp": "2026-12-22T11:00:40+0000",
       "insights": {
-        "views": 364,
+        "views": 367,
         "reach": 328,
         "likes": 3,
         "comments": 0,

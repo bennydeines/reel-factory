@@ -1,329 +1,492 @@
 {
   "date": "2026-12-23",
-  "how_to_read": "suggestions = Themen aus content/topics.json, nach Punkten sortiert (Wikipedia-Interesse 0-3.5, steigendes Interesse bis +2, Auto-Thema +0.5, Saison +1, Google-Trend-Treffer +2, eigene Kategorie -0.5..+1). google_trends_car = heutige Suchtrends in DE mit Auto-/Technikbezug (Anlass für ein aktuelles Thema außerhalb der Liste).",
+  "how_to_read": "suggestions = Themen aus content/topics.json, nach Punkten sortiert (Wikipedia-Interesse 0-3.5, steigendes Interesse bis +2, Abwechslung +0.8/-1, Saison +1, Google-Trend-Treffer +2, eigene Kategorie -0.5..+1). google_trends_car = heutige Suchtrends in DE mit Auto-/Technikbezug (Anlass für ein aktuelles Thema außerhalb der Liste).",
   "suggestions": [
     {
-      "id": "allrad",
-      "title": "Allrad: Wann treiben alle vier Räder an?",
-      "cat": "fahrwerk",
-      "score": 3.76,
+      "id": "weihnachtsbaum",
+      "title": "Seit wann steht ein Baum im Wohnzimmer?",
+      "cat": "geschichte",
+      "score": 6.87,
       "reasons": [
-        "Wikipedia 50 Aufrufe/Tag",
-        "Auto-Schwerpunkt",
-        "Saison",
-        "eigene Reels in 'fahrwerk': x1.56 vom Median"
+        "Wikipedia 1185 Aufrufe/Tag",
+        "Interesse steigt (x3.02)",
+        "Abwechslung (geschichte zuletzt nicht dabei)",
+        "Saison"
       ],
       "wiki": {
-        "views_per_day_7d": 49.6,
-        "views_per_day_before": 53.6,
-        "momentum": 0.92
-      }
+        "views_per_day_7d": 1184.6,
+        "views_per_day_before": 392.6,
+        "momentum": 3.02
+      },
+      "field": "geschichte"
+    },
+    {
+      "id": "weihnachtsfrieden",
+      "title": "Als der Krieg an Weihnachten Pause machte",
+      "cat": "geschichte",
+      "score": 6.63,
+      "reasons": [
+        "Wikipedia 672 Aufrufe/Tag",
+        "Interesse steigt (x3.27)",
+        "Abwechslung (geschichte zuletzt nicht dabei)",
+        "Saison"
+      ],
+      "wiki": {
+        "views_per_day_7d": 672.4,
+        "views_per_day_before": 205.7,
+        "momentum": 3.27
+      },
+      "field": "geschichte"
+    },
+    {
+      "id": "geldschein",
+      "title": "Was steckt in einem Euro-Schein?",
+      "cat": "geld",
+      "score": 5.92,
+      "reasons": [
+        "Wikipedia 1328 Aufrufe/Tag",
+        "Interesse steigt (x2.74)",
+        "Abwechslung (geld zuletzt nicht dabei)"
+      ],
+      "wiki": {
+        "views_per_day_7d": 1327.6,
+        "views_per_day_before": 485.3,
+        "momentum": 2.74
+      },
+      "field": "geld"
+    },
+    {
+      "id": "rentier",
+      "title": "Warum wechseln Rentiere im Winter die Augenfarbe?",
+      "cat": "tiere",
+      "score": 5.79,
+      "reasons": [
+        "Wikipedia 516 Aufrufe/Tag",
+        "Interesse steigt (x1.64)",
+        "Abwechslung (tiere zuletzt nicht dabei)",
+        "Saison"
+      ],
+      "wiki": {
+        "views_per_day_7d": 515.7,
+        "views_per_day_before": 314.5,
+        "momentum": 1.64
+      },
+      "field": "tiere"
+    },
+    {
+      "id": "polarlicht",
+      "title": "Wie entsteht ein Polarlicht?",
+      "cat": "weltraum",
+      "score": 5.25,
+      "reasons": [
+        "Wikipedia 284 Aufrufe/Tag",
+        "Abwechslung (weltraum zuletzt nicht dabei)",
+        "Saison",
+        "eigene Reels in 'weltraum': x2.42 vom Median"
+      ],
+      "wiki": {
+        "views_per_day_7d": 283.7,
+        "views_per_day_before": 338.5,
+        "momentum": 0.84
+      },
+      "field": "weltraum"
+    },
+    {
+      "id": "feuerwerk",
+      "title": "Woher hat Feuerwerk seine Farben?",
+      "cat": "physik",
+      "score": 5.21,
+      "reasons": [
+        "Wikipedia 85 Aufrufe/Tag",
+        "Interesse steigt (x1.74)",
+        "Abwechslung (physik zuletzt nicht dabei)",
+        "Saison"
+      ],
+      "wiki": {
+        "views_per_day_7d": 84.7,
+        "views_per_day_before": 48.8,
+        "momentum": 1.74
+      },
+      "field": "physik"
+    },
+    {
+      "id": "mond-entfernung",
+      "title": "Warum entfernt sich der Mond von uns?",
+      "cat": "weltraum",
+      "score": 4.51,
+      "reasons": [
+        "Wikipedia 518 Aufrufe/Tag",
+        "Abwechslung (weltraum zuletzt nicht dabei)",
+        "eigene Reels in 'weltraum': x2.42 vom Median"
+      ],
+      "wiki": {
+        "views_per_day_7d": 517.6,
+        "views_per_day_before": 581.4,
+        "momentum": 0.89
+      },
+      "field": "weltraum"
+    },
+    {
+      "id": "sternschnuppe",
+      "title": "Was verglüht da eigentlich bei einer Sternschnuppe?",
+      "cat": "weltraum",
+      "score": 4.51,
+      "reasons": [
+        "Wikipedia 51 Aufrufe/Tag",
+        "Abwechslung (weltraum zuletzt nicht dabei)",
+        "Saison",
+        "eigene Reels in 'weltraum': x2.42 vom Median"
+      ],
+      "wiki": {
+        "views_per_day_7d": 50.7,
+        "views_per_day_before": 74.0,
+        "momentum": 0.69
+      },
+      "field": "weltraum"
+    },
+    {
+      "id": "schwarzes-loch",
+      "title": "Was passiert, wenn du in ein schwarzes Loch fällst?",
+      "cat": "weltraum",
+      "score": 4.5,
+      "reasons": [
+        "Wikipedia 505 Aufrufe/Tag",
+        "Abwechslung (weltraum zuletzt nicht dabei)",
+        "eigene Reels in 'weltraum': x2.42 vom Median"
+      ],
+      "wiki": {
+        "views_per_day_7d": 504.7,
+        "views_per_day_before": 552.1,
+        "momentum": 0.91
+      },
+      "field": "weltraum"
+    },
+    {
+      "id": "immunsystem",
+      "title": "Was tut dein Körper bei Fieber?",
+      "cat": "koerper",
+      "score": 4.47,
+      "reasons": [
+        "Wikipedia 117 Aufrufe/Tag",
+        "Interesse steigt (x1.3)",
+        "Abwechslung (koerper zuletzt nicht dabei)",
+        "Saison"
+      ],
+      "wiki": {
+        "views_per_day_7d": 116.9,
+        "views_per_day_before": 89.7,
+        "momentum": 1.3
+      },
+      "field": "koerper"
+    },
+    {
+      "id": "gold",
+      "title": "Woher kommt das Gold in deinem Ring?",
+      "cat": "physik",
+      "score": 4.35,
+      "reasons": [
+        "Wikipedia 353 Aufrufe/Tag",
+        "Abwechslung (physik zuletzt nicht dabei)",
+        "Saison"
+      ],
+      "wiki": {
+        "views_per_day_7d": 352.6,
+        "views_per_day_before": 396.2,
+        "momentum": 0.89
+      },
+      "field": "physik"
     },
     {
       "id": "waermepumpe",
       "title": "Wärmepumpe: Heizen mit kalter Luft",
       "cat": "technik",
-      "score": 3.5,
+      "score": 4.3,
       "reasons": [
         "Wikipedia 313 Aufrufe/Tag",
+        "Abwechslung (technik zuletzt nicht dabei)",
         "Saison"
       ],
       "wiki": {
         "views_per_day_7d": 312.9,
         "views_per_day_before": 487.7,
         "momentum": 0.64
-      }
+      },
+      "field": "technik"
     },
     {
-      "id": "schnellladen",
-      "title": "Warum lädt ein E-Auto nicht immer gleich schnell?",
-      "cat": "elektro",
-      "score": 3.05,
+      "id": "schwarzpulver",
+      "title": "Wer hat das Feuerwerk erfunden?",
+      "cat": "geschichte",
+      "score": 4.13,
       "reasons": [
-        "Wikipedia 34 Aufrufe/Tag",
-        "Auto-Schwerpunkt",
+        "Wikipedia 215 Aufrufe/Tag",
+        "Abwechslung (geschichte zuletzt nicht dabei)",
         "Saison"
       ],
       "wiki": {
-        "views_per_day_7d": 34.3,
-        "views_per_day_before": 37.5,
-        "momentum": 0.91
-      }
+        "views_per_day_7d": 214.7,
+        "views_per_day_before": 173.2,
+        "momentum": 1.24
+      },
+      "field": "geschichte"
     },
     {
-      "id": "scheinwerfer",
-      "title": "Matrix-LED: Fernlicht, das niemanden blendet",
-      "cat": "komfort",
-      "score": 2.96,
+      "id": "schokolade",
+      "title": "Warum schmilzt Schokolade im Mund?",
+      "cat": "essen",
+      "score": 4.02,
       "reasons": [
-        "Wikipedia 28 Aufrufe/Tag",
-        "Auto-Schwerpunkt",
+        "Wikipedia 165 Aufrufe/Tag",
+        "Abwechslung (essen zuletzt nicht dabei)",
         "Saison"
       ],
       "wiki": {
-        "views_per_day_7d": 27.7,
-        "views_per_day_before": 25.0,
+        "views_per_day_7d": 164.9,
+        "views_per_day_before": 157.1,
+        "momentum": 1.05
+      },
+      "field": "essen"
+    },
+    {
+      "id": "schneeflocke",
+      "title": "Warum hat jede Schneeflocke sechs Ecken?",
+      "cat": "natur",
+      "score": 4.01,
+      "reasons": [
+        "Wikipedia 162 Aufrufe/Tag",
+        "Abwechslung (natur zuletzt nicht dabei)",
+        "Saison"
+      ],
+      "wiki": {
+        "views_per_day_7d": 161.7,
+        "views_per_day_before": 146.0,
         "momentum": 1.11
-      }
+      },
+      "field": "natur"
     },
     {
-      "id": "abs",
-      "title": "Wie funktioniert ABS?",
-      "cat": "sicherheit",
-      "score": 2.82,
+      "id": "kerze",
+      "title": "Was brennt bei einer Kerze eigentlich?",
+      "cat": "physik",
+      "score": 3.83,
       "reasons": [
-        "Wikipedia 48 Aufrufe/Tag",
-        "Auto-Schwerpunkt",
-        "Saison",
-        "eigene Reels in 'sicherheit': x0.63 vom Median"
-      ],
-      "wiki": {
-        "views_per_day_7d": 48.4,
-        "views_per_day_before": 54.2,
-        "momentum": 0.89
-      }
-    },
-    {
-      "id": "diesel",
-      "title": "Warum braucht ein Diesel keine Zündkerze?",
-      "cat": "antrieb",
-      "score": 2.77,
-      "reasons": [
-        "Wikipedia 228 Aufrufe/Tag",
-        "Auto-Schwerpunkt",
-        "eigene Reels in 'antrieb': x0.91 vom Median"
-      ],
-      "wiki": {
-        "views_per_day_7d": 227.9,
-        "views_per_day_before": 259.3,
-        "momentum": 0.88
-      }
-    },
-    {
-      "id": "standheizung",
-      "title": "Standheizung: Warmes Auto ohne Motor",
-      "cat": "komfort",
-      "score": 2.76,
-      "reasons": [
-        "Wikipedia 17 Aufrufe/Tag",
-        "Auto-Schwerpunkt",
+        "Wikipedia 107 Aufrufe/Tag",
+        "Abwechslung (physik zuletzt nicht dabei)",
         "Saison"
       ],
       "wiki": {
-        "views_per_day_7d": 17.3,
-        "views_per_day_before": 23.9,
-        "momentum": 0.72
-      }
+        "views_per_day_7d": 106.6,
+        "views_per_day_before": 86.4,
+        "momentum": 1.23
+      },
+      "field": "physik"
     },
     {
-      "id": "eauto-akku",
-      "title": "Was steckt im Akku eines E-Autos?",
-      "cat": "elektro",
-      "score": 2.69,
+      "id": "kalender",
+      "title": "Warum hat der Februar nur 28 Tage?",
+      "cat": "geschichte",
+      "score": 3.66,
       "reasons": [
-        "Wikipedia 153 Aufrufe/Tag",
-        "Auto-Schwerpunkt"
+        "Wikipedia 72 Aufrufe/Tag",
+        "Abwechslung (geschichte zuletzt nicht dabei)",
+        "Saison"
       ],
       "wiki": {
-        "views_per_day_7d": 153.0,
-        "views_per_day_before": 185.1,
-        "momentum": 0.83
-      }
+        "views_per_day_7d": 71.7,
+        "views_per_day_before": 57.7,
+        "momentum": 1.24
+      },
+      "field": "geschichte"
     },
     {
-      "id": "winterreifen",
-      "title": "Warum Winterreifen auf Schnee greifen",
-      "cat": "fahrwerk",
-      "score": 2.65,
+      "id": "winterschlaf",
+      "title": "Was macht ein Igel im Winterschlaf?",
+      "cat": "tiere",
+      "score": 3.55,
       "reasons": [
-        "Wikipedia 3 Aufrufe/Tag",
-        "Auto-Schwerpunkt",
-        "Saison",
-        "eigene Reels in 'fahrwerk': x1.56 vom Median"
+        "Wikipedia 55 Aufrufe/Tag",
+        "Abwechslung (tiere zuletzt nicht dabei)",
+        "Saison"
       ],
       "wiki": {
-        "views_per_day_7d": 2.9,
-        "views_per_day_before": 3.5,
-        "momentum": 0.81
-      }
+        "views_per_day_7d": 54.9,
+        "views_per_day_before": 66.9,
+        "momentum": 0.82
+      },
+      "field": "tiere"
     },
     {
-      "id": "esp",
-      "title": "ESP: Warum schleudert dein Auto nicht?",
-      "cat": "sicherheit",
-      "score": 2.63,
+      "id": "sekt",
+      "title": "Woher kommen die Perlen im Sekt?",
+      "cat": "essen",
+      "score": 3.51,
       "reasons": [
-        "Wikipedia 30 Aufrufe/Tag",
-        "Auto-Schwerpunkt",
-        "Saison",
-        "eigene Reels in 'sicherheit': x0.63 vom Median"
+        "Wikipedia 50 Aufrufe/Tag",
+        "Abwechslung (essen zuletzt nicht dabei)",
+        "Saison"
       ],
       "wiki": {
-        "views_per_day_7d": 30.4,
-        "views_per_day_before": 34.4,
-        "momentum": 0.89
-      }
+        "views_per_day_7d": 50.3,
+        "views_per_day_before": 39.3,
+        "momentum": 1.28
+      },
+      "field": "essen"
     },
     {
-      "id": "elektromotor",
-      "title": "Wie funktioniert ein Elektromotor?",
-      "cat": "elektro",
-      "score": 2.61,
+      "id": "eis-schwimmt",
+      "title": "Warum schwimmt Eis?",
+      "cat": "natur",
+      "score": 3.43,
       "reasons": [
-        "Wikipedia 128 Aufrufe/Tag",
-        "Auto-Schwerpunkt"
+        "Wikipedia 42 Aufrufe/Tag",
+        "Abwechslung (natur zuletzt nicht dabei)",
+        "Saison"
       ],
       "wiki": {
-        "views_per_day_7d": 128.3,
-        "views_per_day_before": 164.2,
+        "views_per_day_7d": 41.7,
+        "views_per_day_before": 53.3,
         "momentum": 0.78
-      }
+      },
+      "field": "natur"
     },
     {
-      "id": "anlasser",
-      "title": "Was passiert, wenn du den Motor startest?",
-      "cat": "elektrik",
-      "score": 2.6,
+      "id": "mariana",
+      "title": "Wie sieht es am tiefsten Punkt des Meeres aus?",
+      "cat": "natur",
+      "score": 3.4,
       "reasons": [
-        "Wikipedia 12 Aufrufe/Tag",
-        "Auto-Schwerpunkt",
-        "Saison"
+        "Wikipedia 393 Aufrufe/Tag",
+        "Abwechslung (natur zuletzt nicht dabei)"
       ],
       "wiki": {
-        "views_per_day_7d": 11.7,
-        "views_per_day_before": 9.3,
-        "momentum": 1.26
-      }
+        "views_per_day_7d": 393.0,
+        "views_per_day_before": 513.3,
+        "momentum": 0.77
+      },
+      "field": "natur"
     },
     {
       "id": "flugzeug-auftrieb",
       "title": "Warum fliegt ein Flugzeug?",
       "cat": "technik",
-      "score": 2.56,
+      "score": 3.36,
       "reasons": [
         "Wikipedia 35 Aufrufe/Tag",
+        "Abwechslung (technik zuletzt nicht dabei)",
         "Saison"
       ],
       "wiki": {
         "views_per_day_7d": 35.3,
         "views_per_day_before": 42.0,
         "momentum": 0.84
-      }
+      },
+      "field": "technik"
     },
     {
-      "id": "gps-navi",
-      "title": "Woher weiß dein Navi, wo du bist?",
-      "cat": "alltag",
-      "score": 2.52,
+      "id": "baertierchen",
+      "title": "Bärtierchen: Wie überlebt man das Weltall?",
+      "cat": "tiere",
+      "score": 3.29,
       "reasons": [
-        "Wikipedia 104 Aufrufe/Tag",
-        "Auto-Schwerpunkt"
+        "Wikipedia 306 Aufrufe/Tag",
+        "Abwechslung (tiere zuletzt nicht dabei)"
       ],
       "wiki": {
-        "views_per_day_7d": 104.4,
-        "views_per_day_before": 134.0,
-        "momentum": 0.78
-      }
+        "views_per_day_7d": 306.4,
+        "views_per_day_before": 433.3,
+        "momentum": 0.71
+      },
+      "field": "tiere"
     },
     {
-      "id": "reifendruck",
-      "title": "Warum dein Auto bei Kälte Luftdruck-Alarm gibt",
-      "cat": "sicherheit",
-      "score": 2.51,
+      "id": "blauwal",
+      "title": "Wie groß ist das Herz eines Blauwals?",
+      "cat": "tiere",
+      "score": 3.25,
       "reasons": [
-        "Wikipedia 23 Aufrufe/Tag",
-        "Auto-Schwerpunkt",
-        "Saison",
-        "eigene Reels in 'sicherheit': x0.63 vom Median"
+        "Wikipedia 279 Aufrufe/Tag",
+        "Abwechslung (tiere zuletzt nicht dabei)"
       ],
       "wiki": {
-        "views_per_day_7d": 23.1,
-        "views_per_day_before": 49.5,
-        "momentum": 0.47
-      }
+        "views_per_day_7d": 279.1,
+        "views_per_day_before": 367.2,
+        "momentum": 0.76
+      },
+      "field": "tiere"
     }
   ],
   "google_trends_car": [
     {
-      "title": "neustadt (dosse)",
+      "title": "horoskop fische",
       "traffic": "100+",
       "news": [
-        "Großbrand in Neustadt (Dosse) ist gelöscht - Zugstrecke Berlin-Hamburg wieder frei",
-        "Nach dem Brand am Bahnhof",
-        "Großbrand in Neustadt: Gasflaschen und Autos erschweren Löscharbeiten"
-      ]
-    },
-    {
-      "title": "vw news",
-      "traffic": "2000+",
-      "news": [
-        "Volkswagen-Aktie: Leicht positiver Handelsstart",
-        "Volkswagen (VW) vz-Aktie in der technischen Analyse: long-Signal",
-        "Volkswagen St-Aktie über 20-Tage-Linie"
-      ]
-    },
-    {
-      "title": "avrupa birliği",
-      "traffic": "100+",
-      "news": [
-        "Binlerce şirketin temsilcisi kararını verdi: İş dünyası ‘mütekabiliyet’ istiyor | Yasemin SALİH Köşe Yazısı",
-        "AB kazdığı kuyuya düştü",
-        "AB'de Made in EU'da uzlaşma sağlanamadı: Renault formülü Türkiye'ye kapı açabilir"
+        "Horoskop Fische vom 21.12. bis 27.12.2026: Gemeinsam zum Erfolg",
+        "Fische: Eigenschaften, Liebe & Karriere",
+        "Sternzeichen Fische: Charakter, Stärken und Fahrstil"
       ]
     }
   ],
   "google_trends_top": [
     {
-      "title": "lola weippert",
-      "traffic": "200+"
+      "title": "fc bayern münchen",
+      "traffic": "5000+"
     },
     {
-      "title": "t-aktie",
-      "traffic": "200+"
-    },
-    {
-      "title": "neustadt (dosse)",
-      "traffic": "100+"
-    },
-    {
-      "title": "vw news",
-      "traffic": "2000+"
-    },
-    {
-      "title": "t-online de",
+      "title": "wirtschaft russlands",
       "traffic": "500+"
     },
     {
-      "title": "vincent wagner",
-      "traffic": "200+"
+      "title": "amir shapourzadeh",
+      "traffic": "1000+"
     },
     {
-      "title": "rmf24",
-      "traffic": "200+"
-    },
-    {
-      "title": "lara markthaler",
-      "traffic": "200+"
-    },
-    {
-      "title": "avrupa birliği",
+      "title": "horoskop fische",
       "traffic": "100+"
     },
     {
-      "title": "hannover indians",
+      "title": "cliff booth",
       "traffic": "100+"
+    },
+    {
+      "title": "gaildorf",
+      "traffic": "100+"
+    },
+    {
+      "title": "verfolgungsjagd",
+      "traffic": "1000+"
+    },
+    {
+      "title": "fechten",
+      "traffic": "500+"
+    },
+    {
+      "title": "leopard 2",
+      "traffic": "200+"
+    },
+    {
+      "title": "finn porath",
+      "traffic": "2000+"
     }
   ],
   "own_reels": {
     "category_vs_median": {
-      "antrieb": 0.91,
-      "fahrwerk": 1.56,
-      "sicherheit": 0.63
+      "fahrwerk": 1.49,
+      "antrieb": 1.4,
+      "sicherheit": 0.96,
+      "weltraum": 2.42
     },
     "reels": [
       {
+        "id": "17998688106098720",
+        "views": 89,
+        "topic": "bremsen",
+        "cat": "fahrwerk",
+        "first_line": "🛑 Auto bauen, Teil 2: Es fährt. Aber hält es auch an?",
+        "timestamp": "2026-12-23T11:00:39+0000"
+      },
+      {
         "id": "18035536703916297",
-        "views": 315,
+        "views": 319,
         "topic": "viertakt",
         "cat": "antrieb",
         "first_line": "💥 In deinem Motor knallt es 100-mal. Pro Sekunde.",
@@ -331,7 +494,7 @@
       },
       {
         "id": "17923707141551852",
-        "views": 364,
+        "views": 367,
         "topic": "bremsen",
         "cat": "fahrwerk",
         "first_line": "🔧 Du willst ein Auto bauen? Motor rein, Räder dran, fertig? Leider nein.",
@@ -356,20 +519,22 @@
       {
         "id": "18125466757985049",
         "views": 153,
-        "topic": null,
-        "cat": null,
+        "topic": "iss",
+        "cat": "weltraum",
         "first_line": "So funktioniert ein AirBag!",
         "timestamp": "2026-12-20T18:13:06+0000"
       },
       {
         "id": "18041722145663588",
         "views": 587,
-        "topic": null,
-        "cat": null,
+        "topic": "iss",
+        "cat": "weltraum",
         "first_line": "Wie funktioniert ein Turbo im Auto?",
         "timestamp": "2026-12-19T10:23:03+0000"
       }
     ]
   },
-  "errors": []
+  "errors": [
+    "Wikipedia 'Alkoholkater': HTTP Error 404: Not Found"
+  ]
 }
