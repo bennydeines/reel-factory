@@ -25,6 +25,8 @@ einer Kreidetafel, im Fensterlicht, mit 24 Bildern pro Sekunde** (`--fps 12` gib
 in jeder Einstellung **passiert** etwas (fällt, klappt auf, kippt, wird gegessen), nicht nur ein Standbild mit Schwenk; Einschläge lassen die Kamera
 kurz wackeln und haben ein Geräusch; das erste Bild ist mitten in der Bewegung. Helfer in `anim/scenes.js`: `at(lt, [[zeit, bild], …])` schneidet,
 `look(…, {hits})` wackelt, `spring`, `out`, `inn`, `io` geben Gewicht.
+**Pflichtprüfung vor dem vollen Render:** `python3 pipeline/motion.py prev/video_noaudio.mp4 --sheet prev/blatt.jpg` auf die Bewegungsvorschau. Es darf keine
+„quiet“-Stelle melden, im Schnitt höchstens 1,6 s pro Einstellung. Vergleich: Fassung 1 hatte 11 Einstellungen und 4 Stillstände, Fassung 2 hat 17 und keinen.
 
 **Regeln für diesen Look:** ein Hauptgegenstand pro Bild; nichts schwebt ohne Grund; harte Schnitte; ein kleiner Witz pro
 Reel, der etwas erklärt (Gehirn auf dem Sofa = Ruheverbrauch); Untertitel nie über den Schnitt; Schrift nie über der Sache, um die es geht.

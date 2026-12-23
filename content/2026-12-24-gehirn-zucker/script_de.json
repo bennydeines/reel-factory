@@ -1,0 +1,104 @@
+{
+ "topic": "Wie viel Zucker verbraucht dein Gehirn am Tag?",
+ "template": "lehrmittel",
+ "hold_after_speech": 0.6,
+ "scenes": [
+  {
+   "id": "S1",
+   "vo": "Dein Gehirn frisst jeden Tag einen Berg Zucker."
+  },
+  {
+   "id": "S2",
+   "vo": "Rund hundert Gramm! Gut dreißig Würfel."
+  },
+  {
+   "id": "S3",
+   "vo": "Dabei macht es nur zwei Prozent von dir aus. Aber es braucht ein Fünftel deiner Energie."
+  },
+  {
+   "id": "S4",
+   "vo": "Sogar auf dem Sofa."
+  },
+  {
+   "id": "S5",
+   "vo": "Macht Grübeln also schlank? Leider nein. Selbst hartes Nachdenken kostet nur etwa fünf Prozent extra."
+  },
+  {
+   "id": "S6",
+   "vo": "Dein Gehirn macht nämlich nie Pause. Im Traum verbraucht es so viel wie am Tag."
+  },
+  {
+   "id": "S7",
+   "vo": "Gegen Plätzchen hilft Grübeln also nicht."
+  }
+ ],
+ "keywords": [
+  "Berg",
+  "Gramm",
+  "dreißig",
+  "zwei",
+  "Fünftel",
+  "Sofa",
+  "schlank",
+  "nein",
+  "fünf",
+  "nie",
+  "Traum",
+  "Plätzchen"
+ ],
+ "caption": "🧠 Rund 100 Gramm Zucker am Tag. So viel verbraucht dein Gehirn, auch wenn du nur auf dem Sofa liegst.\n\nGemeint ist Traubenzucker (Glukose). Den musst du nicht als Süßes essen: Dein Körper gewinnt ihn auch aus Brot, Nudeln oder Kartoffeln. Die 33 Würfel sind also ein Vergleich, keine Empfehlung 😄\n\n⚖️ Das Gehirn macht etwa 2 % deines Gewichts aus, braucht in Ruhe aber rund 20 % der Energie.\n🤔 Angestrengtes Nachdenken kostet nur etwa 5 % mehr.\n😴 Im Tiefschlaf sinkt der Verbrauch deutlich. In der Traumphase ist er etwa so hoch wie im Wachsein.\n\nWie viele Plätzchen waren es heute bei dir? 🍪👇\n\nQuellen: Mergenthaler 2013, Dienel 2019, Raichle & Gusnard 2002, Jamadar 2025, Maquet 1990.\n3D-Gehirn: HuBMAP CCF 3D Reference Object Library / Allen Institute, CC BY 4.0, bearbeitet.\nAnimation und Stimme KI-generiert.",
+ "hashtags": [
+  "#gehirn",
+  "#wissen",
+  "#faktencheck",
+  "#biologie",
+  "#plätzchen"
+ ],
+ "facts": [
+  {
+   "claim": "Das Gehirn verbraucht rund 100 g Glukose am Tag (Literatur etwa 90–130 g; 5,6 mg je 100 g Hirn und Minute ergeben bei 1,4 kg etwa 113 g)",
+   "sources": [
+    "https://doi.org/10.1016/j.tins.2013.07.001",
+    "https://doi.org/10.1152/physrev.00062.2017"
+   ]
+  },
+  {
+   "claim": "Ein Zuckerwürfel wiegt etwa 3 g, 33 Würfel sind also rund 100 g",
+   "sources": [
+    "https://www.bzfe.de/fileadmin/resources/Ernaehrung_allgemein/Vorlage_Zuckergehalte_schaetzen.pdf",
+    "https://www.dpma.de/entdecken/meilensteine/erfindungen-die-geschichten-schrieben/wuerfelzucker"
+   ],
+   "note": "Seiten aus der Sitzung nicht erreichbar, Wert aus dem Suchauszug beider Stellen"
+  },
+  {
+   "claim": "Gehirn etwa 1,4 kg, rund 2 % des Körpergewichts, etwa 20 % des Energieverbrauchs in Ruhe",
+   "sources": [
+    "https://doi.org/10.1073/pnas.172399499",
+    "https://www.ncbi.nlm.nih.gov/books/NBK551718/"
+   ]
+  },
+  {
+   "claim": "Zielgerichtetes, anstrengendes Denken kostet nur etwa 5 % mehr Energie als Ruhe",
+   "sources": [
+    "https://doi.org/10.1016/j.tics.2024.11.010"
+   ]
+  },
+  {
+   "claim": "Glukoseverbrauch im REM-Schlaf etwa wie im Wachzustand, im Tiefschlaf rund 44 % niedriger",
+   "sources": [
+    "https://doi.org/10.1016/0006-8993(90)91099-3"
+   ]
+  }
+ ],
+ "trend": {
+  "why_this_topic": "Weihnachten = Plätzchenzeit; Alltagsbezug, überraschende Zahl, für alle verständlich (kein Autothema)",
+  "signals": [
+   "work/swarm/themen.md"
+  ]
+ },
+ "voice": {
+  "provider": "gemini",
+  "voice_id": "Achird",
+  "model": "gemini-3.8-flash-tts"
+ }
+}
