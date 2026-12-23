@@ -102,8 +102,10 @@
     "topic": "Woher weiß die Zapfpistole, dass dein Tank voll ist? (3D, kurz)",
     "lang": "de",
     "voice": "gemini/Sadaltager (Audio-Tags, Normaltempo)",
-    "status": "geplant 2026-12-23 18:00 (Dauerfreigabe des Besitzers, Instagram-Prüfung FINISHED)",
-    "posted": null,
+    "status": "auf Instagram veröffentlicht (API, nach Freigabe)",
+    "posted": {
+      "instagram": "https://www.instagram.com/reel/DhTHTwhxYgp/"
+    },
     "length_s": 21.9,
     "trend": "Alltagsfrage zum Reisetag 23.12.; A/B-Test Länge (22 s statt 31 s); Weiterleiten-Aufruf statt Folgen-Aufruf"
   },
