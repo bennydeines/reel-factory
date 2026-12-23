@@ -173,6 +173,8 @@ def cmd_voice(a):
     words = len(vo.split())
     print(f"{words} words, expected about {words / 2.4:.1f} s of speech")
     v = CONFIG["voice"]
+    if a.local:                              # free local voice instead of the owner's choice (only when Gemini is down for hours)
+        v = next(x for x in (v, v.get("fallback") or {}) if x.get("provider") == "qwen3-local")
     out = W(a.work, "el", a.take)
     cmd = ["python3", os.path.join(PIPE, "gem_tts.py"), "--text-file", p, "--out", out,
            "--voice", a.voice or v["voice_id"], "--model", a.model or v["model"]]
@@ -189,6 +191,8 @@ def cmd_voice(a):
         cmd += ["--pin", pin]
     if a.align_only:
         cmd.append("--align-only")
+    elif v.get("provider") == "gemini" and v.get("max_pause"):
+        cmd += ["--max-pause", str(v["max_pause"])]
     if v.get("provider") == "qwen3-local" and not a.voice and not a.model:      # free local voice: record first, then only align
         if not a.align_only:
             run(["python3", os.path.join(PIPE, "qwen_tts.py"), "--text-file", p, "--out", out] + (["--seed", str(a.seed)] if a.seed is not None else []))
@@ -394,6 +398,7 @@ def main():
     p = sub.add_parser("voice"); p.add_argument("work"); p.add_argument("--voice"); p.add_argument("--model")
     p.add_argument("--take", default="take"); p.add_argument("--align-only", action="store_true")
     p.add_argument("--seed", type=int, help="qwen3-local: another seed = another reading of the same voice")
+    p.add_argument("--local", action="store_true", help="use the free local fallback voice (Qwen3-TTS) from config.json")
     p.add_argument("--pin", action="append", help='"Textstück.=Sekunde" (nur mit --align-only sinnvoll)'); p.set_defaults(f=cmd_voice)
     p = sub.add_parser("scenecheck"); p.add_argument("work"); p.add_argument("--take", default="take")
     p.set_defaults(f=cmd_scenecheck)

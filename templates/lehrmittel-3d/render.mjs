@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Stop-motion renderer: every picture (12 per second) is rendered once to frames/<k>.jpg, then ffmpeg repeats them to 30 fps.
+// Stop-motion renderer: every picture (24 per second, --fps 12 = calm stop motion) is rendered once to frames/<k>.jpg, then ffmpeg repeats them to 30 fps.
 // A stopped run continues where it was (existing pictures are kept). After a change: --from S3 --to S3 --force renders only that scene again.
 // node render.mjs --timeline timeline.json --out ../out/video_noaudio.mp4 [--n 16] [--workers 2] [--from S3 --to S3] [--force]
 //      --still 2.5 --out still.png [--n 64]  |  --stills DIR --times 1,2.5 [--preview] [--n 8]
@@ -15,7 +15,7 @@ const mesa = ['/usr/lib/x86_64-linux-gnu/libEGL_mesa.so.0', '/usr/lib/aarch64-li
 const launch = () => playwright.chromium.launch({ args: mesa ? ['--use-gl=angle', '--use-angle=gl-egl', '--ignore-gpu-blocklist'] : ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] });
 const here = path.dirname(fileURLToPath(import.meta.url)), args = process.argv.slice(2);
 const opt = (n, d) => { const i = args.indexOf('--' + n); return i >= 0 ? (args[i + 1] && !args[i + 1].startsWith('--') ? args[i + 1] : true) : d; };
-const FPS = 12, OUT_FPS = 30, preview = !!opt('preview', false), scale = preview ? .5 : 1, W = 1080 * scale, H = 1920 * scale;
+const FPS = +opt('fps', process.env.FPS || 24), OUT_FPS = FPS === 24 ? 24 : 30, preview = !!opt('preview', false), scale = preview ? .5 : 1, W = 1080 * scale, H = 1920 * scale;
 const tl = JSON.parse(fs.readFileSync(path.resolve(opt('timeline', path.join(here, 'timeline.json'))), 'utf8')), total = tl.scenes[tl.scenes.length - 1].end;
 const out = path.resolve(opt('out', path.join(here, '..', 'out', 'video_noaudio.mp4')));
 const single = opt('still') !== undefined || opt('stills') !== undefined, N = opt('n', process.env.N || (single && opt('stills') === undefined ? 48 : 16));
@@ -23,7 +23,7 @@ const single = opt('still') !== undefined || opt('stills') !== undefined, N = op
 async function openPage() {
   const browser = await launch(), page = await (await browser.newContext({ viewport: { width: W, height: H }, deviceScaleFactor: 1 })).newPage();
   page.on('pageerror', e => console.error('[page error]', e.message)); page.on('console', m => { if (m.type() === 'error') console.error('[console]', m.text()); });
-  await page.goto(pathToFileURL(path.join(here, 'index.html')).href + '?render=1&n=' + N, { timeout: 180000 }); await page.evaluate(() => window.__ready);
+  await page.goto(pathToFileURL(path.join(here, 'index.html')).href + '?render=1&fps=' + FPS + '&n=' + N, { timeout: 180000 }); await page.evaluate(() => window.__ready);
   await page.evaluate(([tl, s]) => { window.K.resize(s); window.setScale(s); window.setTimeline(tl); }, [tl, scale]);
   return { browser, page };
 }

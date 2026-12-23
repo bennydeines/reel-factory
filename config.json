@@ -9,17 +9,20 @@
         "instagram"
     ],
     "voice": {
-        "provider": "qwen3-local",
-        "voice_id": "erzaehler-lebendig",
-        "model": "Qwen3-TTS-12Hz-1.7B-VoiceDesign",
-        "seed": 7,
+        "provider": "gemini",
+        "voice_id": "Achird",
+        "model": "gemini-3.8-flash-tts",
+        "model_fallback": "gemini-3.1-flash-tts-preview",
         "tempo": 1.0,
-        "max_pause": 0.36,
-        "instruct": "Deutscher Erzähler, Mitte dreißig, warme, lebendige, natürliche Männerstimme in mittlerer Lage. Erzählt einem Freund mit echter Neugier und einem Schmunzeln etwas Verblüffendes. Lockeres, flüssiges Sprechtempo, kurze Pausen, natürliche Betonung, wie in einem guten Podcast. Kein Ansager, keine Werbung.",
+        "max_pause": 0.26,
+        "note": "Vom Besitzer am 23.12.2026 ausgesucht. Nicht ohne Rueckfrage wechseln.",
         "fallback": {
-            "provider": "gemini",
-            "voice_id": "Achird",
-            "model": "gemini-3.8-flash-tts"
+            "provider": "qwen3-local",
+            "voice_id": "erzaehler-lebendig",
+            "model": "Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+            "seed": 7,
+            "max_pause": 0.36,
+            "instruct": "Deutscher Erzähler, Mitte dreißig, warme, lebendige, natürliche Männerstimme in mittlerer Lage. Erzählt einem Freund mit echter Neugier und einem Schmunzeln etwas Verblüffendes. Lockeres, flüssiges Sprechtempo, kurze Pausen, natürliche Betonung, wie in einem guten Podcast. Kein Ansager, keine Werbung."
         }
     },
     "instagram": {

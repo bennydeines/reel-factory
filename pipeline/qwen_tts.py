@@ -42,7 +42,7 @@ def setup():
 
 
 def main():
-    v = json.load(open(os.path.join(REPO, "config.json"), encoding="utf-8"))["voice"]; q = v if v.get("provider") == "qwen3-local" else {}
+    v = json.load(open(os.path.join(REPO, "config.json"), encoding="utf-8"))["voice"]; q = next((x for x in (v, v.get("fallback") or {}) if x.get("provider") == "qwen3-local"), {})
     ap = argparse.ArgumentParser(); ap.add_argument("--text-file"); ap.add_argument("--out"); ap.add_argument("--setup", action="store_true")
     ap.add_argument("--seed", type=int, default=q.get("seed", 7)); ap.add_argument("--instruct", default=q.get("instruct", "")); ap.add_argument("--max-pause", type=float, default=q.get("max_pause", .36))
     ap.add_argument("--threads", type=int, default=max(1, (os.cpu_count() or 4) - 1)); a = ap.parse_args(); setup()

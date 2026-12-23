@@ -7,21 +7,30 @@ Diese Datei gilt für **jedes** Reel ab dem 22.12.2026.
 ## 1. Standard seit 24.12.2026: „Lehrmittelsammlung“
 Grund: Rückmeldung am 23.12., die Videos sähen „ein bisschen zu KI-mäßig“ aus. Typisch KI wirken: Neonleuchten auf Schwarz, Glas und Hochglanz,
 Partikel überall, perfekte Glätte, Dauerschweben der Kamera. Deshalb das Gegenteil: **bemalte Schulmodelle auf einem echten Holztisch vor
-einer Kreidetafel, im Fensterlicht, als Stop-Motion mit 12 Bildern pro Sekunde.** Vorlage `templates/lehrmittel-3d` (`reel.py new` nimmt sie automatisch).
+einer Kreidetafel, im Fensterlicht, mit 24 Bildern pro Sekunde** (`--fps 12` gibt ruhigen Stop-Motion-Takt). Vorlage `templates/lehrmittel-3d` (`reel.py new` nimmt sie automatisch).
 
 - `photo.js` (`P`) „fotografiert“: jedes Bild ist der Mittelwert aus 16 Belichtungen mit versetzter Sonne, Linse und Himmel. Das gibt weiche
   Schatten, echte Tiefenschärfe und Filmkorn, kein Bloom. Texte sind Papierstreifen (`P.label`), Fähnchen (`LM.flag`) oder Kreide (`B.chalk`).
 - `parts/lehrmittel.js` (`LM`): Raum mit Tisch, Tafel, Kreideablage (`LM.room`), Gehirnmodell (echte Anatomie, HuBMAP CC BY 4.0, **in der Caption
   nennen**), Küchenwaage, Zucker, Fähnchen; `LM.rest` legt Modelle ohne Schweben ab. `parts/alltag.js` (`B`): Würfel mit Körnern, Sofa, Messgerät mit
   Zeiger, Kabel, Schlafmütze, Plätzchen mit Bissen (`B.biscuit('star', {bites})`), Teller, Krümel, Kreidezeichnungen, die sich selbst schreiben.
+- `parts/figur.js` (`LM`): Holzgliederpuppe mit offenem Kopf und kleinem Gehirn (`LM.puppet()`, Posen `stand/star/lounge/think`, `LM.mixPose`), Laufrad, Schweißband,
+  Lineal-Wippe, Gehirn in Einzelteilen (`LM.explode(gehirn, 0…1)`).
 - Dinge, die fallen, rechnet Rapier vorher aus (`tools/sim_fall.mjs` → `anim/sim.js`), nicht schätzen.
 - `window.SCENE_EVENTS()` listet alle Momente, die ein Geräusch machen; `sfx/make_sfx.py` liest sie (Beispiel: `content/2026-12-24-gehirn-zucker/`).
 - `when(sc, 'Wort', ersatz)` löst Bewegungen genau beim gesprochenen Wort aus.
 
-**Regeln für diesen Look:** ein Hauptgegenstand pro Bild; nichts schwebt ohne Grund; Kamera steht oder fährt langsam; harte Schnitte; ein kleiner Witz pro
+**Tempo-Regel (Rückmeldung des Besitzers am 23.12.: „da passiert zu wenig visuell, dann bleibt man nicht dran“):** alle 1–1,5 s eine neue Einstellung
+(26 s = rund 18), nie zweimal derselbe Bildausschnitt hintereinander (weit → Makro → von oben → Schwenk); die Kamera bewegt sich in jeder Einstellung;
+in jeder Einstellung **passiert** etwas (fällt, klappt auf, kippt, wird gegessen), nicht nur ein Standbild mit Schwenk; Einschläge lassen die Kamera
+kurz wackeln und haben ein Geräusch; das erste Bild ist mitten in der Bewegung. Helfer in `anim/scenes.js`: `at(lt, [[zeit, bild], …])` schneidet,
+`look(…, {hits})` wackelt, `spring`, `out`, `inn`, `io` geben Gewicht.
+
+**Regeln für diesen Look:** ein Hauptgegenstand pro Bild; nichts schwebt ohne Grund; harte Schnitte; ein kleiner Witz pro
 Reel, der etwas erklärt (Gehirn auf dem Sofa = Ruheverbrauch); Untertitel nie über den Schnitt; Schrift nie über der Sache, um die es geht.
 Zeichnungen auf der Tafel sind unscharf im Hintergrund: höchstens zwei kurze Zeilen, groß.
-Zeit: Vorschau 4–9 s pro Bild (halbe Größe, `--n 6`), Vollbild ~20 s, 30 s Reel = 366 Bilder = 60–90 min. Während des Renders keine Stimme erzeugen.
+Zeit: Standbilder 4–9 s pro Bild (halbe Größe, `--n 6`), Bewegungsvorschau `--preview --n 2` ~10 min, 26 s Reel in voller Größe = 634 Bilder
+mit `--n 10` = rund 70 min. Während des Renders keine Stimme erzeugen.
 
 ## 1b. Zweiter Look: dunkles 3D-Studio (`--style studio`)
 Nur noch für aufgeschnittene Maschinen (Motor, Getriebe). Vorlage `templates/explainer-3d` (three.js 0.188 im Headless-Chromium, Mesa-Softwaretreiber, alles kostenlos, MIT).

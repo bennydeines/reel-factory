@@ -13,8 +13,9 @@ pipeline/assemble_single.py works unchanged.
 Audio tags such as [excited] or [short pause] in the text file are sent to the model but removed
 for alignment and word counts. --prefix puts one short instruction before the text ("Say warmly:").
 --align-only re-aligns an existing OUT.raw.wav without a new request.
+--max-pause 0.26 shortens long pauses with tighten.py (speech untouched); the original stays in OUT.full.wav.
 """
-import argparse, base64, json, re, subprocess, sys, time, urllib.error, urllib.request
+import argparse, base64, json, os, re, subprocess, sys, time, urllib.error, urllib.request
 
 API = "https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent"
 DEFAULT_STYLE = ("# AUDIO PROFILE: Erzähler\n"
@@ -193,6 +194,7 @@ if __name__ == "__main__":
     ap.add_argument("--prefix", default="", help='kurze Regieanweisung direkt vor dem Text, z. B. "Say warmly:"')
     ap.add_argument("--align-only", action="store_true", help="keine Anfrage: vorhandenes OUT.raw.wav neu ausrichten")
     ap.add_argument("--pin", action="append", default=[], help='"Textstück.=Sekunde": Satzzeichen auf die Pause dort festlegen')
+    ap.add_argument("--max-pause", type=float, default=0, help="längste erlaubte Pause in Sekunden (0 = nichts kürzen)")
     a = ap.parse_args()
     tagged = open(a.text_file, encoding="utf-8").read().strip()
     text = spoken(tagged)          # audio tags are sent, but not aligned or counted
@@ -200,8 +202,12 @@ if __name__ == "__main__":
     usage = None
     if not a.align_only:
         pcm, rate, usage = tts(tagged, a.voice, a.model, DEFAULT_STYLE if a.style == "default" else a.style, a.prefix)
-        subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "s16le", "-ar", str(rate), "-ac", "1", "-i", "-", raw],
+        full = a.out + ".full.wav" if a.max_pause else raw
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "s16le", "-ar", str(rate), "-ac", "1", "-i", "-", full],
                        input=pcm, check=True)
+        if a.max_pause:
+            subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), "tighten.py"), full, raw,
+                            "--max", str(a.max_pause)], check=True)
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", raw, "-ac", "1", "-ar", "48000",
                         "-af", "highpass=f=70,loudnorm=I=-16:TP=-1.5:LRA=11", a.out + ".wav"], check=True)
     al, spans = align(text, raw, a.pin)

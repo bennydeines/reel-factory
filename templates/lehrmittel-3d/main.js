@@ -1,7 +1,7 @@
 /* main.js (template "Lehrmittelsammlung") - one hard-cut scene per moment, everything on a 12 images/s stop-motion clock,
    captions as cut paper strips with a pencil line under the spoken word. window.renderAt(t) draws one picture. */
 (function () {
-  const W = 1080, H = 1920, FPS = 12;
+  const W = 1080, H = 1920, FPS = +(new URLSearchParams(location.search).get("fps") || 24);   // pictures per second: 24 = lively (default), 12 = calm stop motion
   let TL = { scenes: [{ id: 'S1', start: 0, end: 3 }], captions: [], onscreen: {}, labels: {} }, SCALE = 1;
   const canvas = document.getElementById('c'), ctx = canvas.getContext('2d');
   const snap = (t) => Math.round(t * FPS) / FPS;                       // cuts and captions fall on the picture grid

@@ -23,7 +23,7 @@ dpkg -s libgl1-mesa-dri libegl-mesa0 libegl1 >/dev/null 2>&1 || (apt-get update 
 python3 pipeline/ig_queue.py list
 ```
 (Mesa halbiert die Renderzeit; numba macht den Ton schnell. Ohne beides läuft alles, nur langsamer.)
-Neuer Container: `python3 pipeline/qwen_tts.py --setup` im Hintergrund starten (baut die lokale Stimme, lädt 2,6 GB).
+Die lokale Ausweichstimme (`python3 pipeline/qwen_tts.py --setup`, 2,6 GB) nur einrichten, wenn Gemini stundenlang ausfällt.
 Fehlt das Repo: `bennydeines/reel-factory` mit add_repo (push) holen und nach `/home/user/reel-factory` klonen.
 **Stau-Bremse:** Sind schon 4 oder mehr Reels in der Warteschlange eingeplant, heute nur verbessern statt neu produzieren.
 
@@ -55,9 +55,11 @@ Ablauf in `docs/QUALITAET.md`, Abschnitt 2: Zahlen ansehen, eine Schwachstelle b
    keine Bettel-Sätze (seit 24.12.); die Frage an die Zuschauer steht in der Caption.
    `keywords` (ein Wort pro Untertitel wird rot unterstrichen), `hold_after_speech` 1.0. Vor der Aufnahme laut lesen: kurze Hauptsätze, wie man
    spricht, keine Werbesprache, keine Schachtelsätze, kein „Wusstest du“. Zahlen ausschreiben („rund hundert Gramm“).
-4. `reel.py voice` (lokale Stimme, ~4–5 min, kostenlos, keine Grenze pro Tag; nicht während eines Renders) → Whisper-Abweichungen ansehen.
-   Erlaubt: Zahl als Ziffer („30“/„dreißig“), Endungen. Sonst zweite Lesung: `--take take2 --seed 21`. Gut ist: WER 0, DNSMOS OVRL über 3,3,
-   2,4–2,8 Wörter pro Sekunde. Klappt es gar nicht: `--voice Achird --model gemini-3.8-flash-tts`.
+4. `reel.py voice` = **Gemini, Stimme Achird** (vom Besitzer am 23.12. ausgesucht, nicht wechseln), 2–4 sparsame Tags in `script/narration_tags.txt`
+   (`[casually]`, `[curious]`, `[amused]`, nur am Satzanfang) → Whisper-Abweichungen ansehen. Erlaubt: Zahl als Ziffer, Endungen, zusammengeschriebene
+   Wörter. Sonst zweite Lesung: `--take take2`. Gut ist: DNSMOS OVRL über 3,3, 2,4–2,8 Wörter pro Sekunde. Kostenlos sind rund 10 Aufnahmen pro Tag und
+   Modell (neu ab 9 Uhr), also höchstens 4 pro Reel. Meldung 503 = überlastet: nach ein paar Minuten noch einmal. Fällt Gemini ganz aus: `--local`.
+   Nie während eines Renders prüfen oder aufnehmen (Whisper braucht alle Kerne).
 5. `reel.py timeline`, dann `reel.py scenecheck` (Whisper hört jede Szene einzeln: steckt in jeder Szene genau ihr Text?
    Wenn nicht: die passende Pause aus der Ausgabe nehmen, `reel.py voice WORK --align-only --pin "…Satzende.=Sekunde"`,
    Timeline neu, wieder scenecheck). Danach **eigene Animation** in `anim/scenes.js` (keine Platzhalter!) im Look „Lehrmittelsammlung“

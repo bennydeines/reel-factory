@@ -8,12 +8,15 @@ Quelle: `content/instagram/insights.json` (täglich). Neue Einträge oben. Erst 
 | Stimme | mittlere Tonhöhe | Tonhöhenspanne | Klangwert DNSMOS | Wortfehler |
 |---|---|---|---|---|
 | Sadaltager (bisher) | 188 Hz | 22,7 Halbtöne | 2,66–2,76 | – |
-| **Qwen3 Erzähler lebendig (neu)** | 107 Hz | 10,8 Halbtöne | 3,55 | 0 |
+| Qwen3 Erzähler lebendig (jetzt Ausweichstimme) | 107 Hz | 10,8 Halbtöne | 3,55 | 0 |
 | Qwen3 Erzähler ruhig | 97 Hz | 8,1 Halbtöne | 3,61 | 0 |
-| Gemini Achird | 163 Hz | 17,9 Halbtöne | 3,30 | – |
+| **Gemini Achird (neuer Standard, Wahl des Besitzers)** | 163 Hz | 17,9 Halbtöne | 3,30 | – |
 | VoxCPM2 | 184 Hz | 25,9 Halbtöne | 3,31 | 0 |
 
-- Deutung (Vermutung, kein Beweis): hohe Stimme + ständiges Auf und Ab klingt nach Werbung. Messwerte ersetzen kein Ohr: Der Besitzer entscheidet.
+- Deutung (Vermutung, kein Beweis): hohe Stimme + ständiges Auf und Ab klingt nach Werbung. Messwerte ersetzen kein Ohr: Der Besitzer hat
+  sich am Abend nach Hörproben für **Gemini Achird** entschieden.
+- **Bild:** Rückmeldung zur ersten Fassung des Gehirn-Reels (30 s, 9 ruhige Einstellungen): „da passiert zu wenig visuell, dann bleibt man nicht dran“.
+  Fassung 2: 26 s, 18 Einstellungen, 24 Bilder pro Sekunde. Neue Tempo-Regel in `docs/QUALITAET.md`, Abschnitt 1.
 - **KI-Label:** Instagram empfiehlt seit 2.12.2026 realistische KI-Inhalte ohne Label nicht mehr weiter. Unsere ersten Reels hatten nur den Satz in der
   Caption. Seit 23.12. 18:00 setzt `pipeline/instagram.py` das offizielle Label. Mögliche Mitursache der ~200 Aufrufe, nicht bewiesen.
 - **Test ab 24.12.:** neuer Look + neue Stimme + Alltagsthema (`2026-12-24-gehirn-zucker`). Messwerte nach 2 Tagen: Ø Wiedergabe in % der Länge
