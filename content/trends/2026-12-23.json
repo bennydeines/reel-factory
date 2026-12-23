@@ -3,53 +3,20 @@
   "how_to_read": "suggestions = Themen aus content/topics.json, nach Punkten sortiert (Wikipedia-Interesse 0-3.5, steigendes Interesse bis +2, Auto-Thema +0.5, Saison +1, Google-Trend-Treffer +2, eigene Kategorie -0.5..+1). google_trends_car = heutige Suchtrends in DE mit Auto-/Technikbezug (Anlass für ein aktuelles Thema außerhalb der Liste).",
   "suggestions": [
     {
-      "id": "eauto-akku",
-      "title": "Was steckt im Akku eines E-Autos?",
-      "cat": "elektro",
-      "score": 4.69,
-      "reasons": [
-        "Wikipedia 153 Aufrufe/Tag",
-        "Auto-Schwerpunkt",
-        "Google-Trend: tesla assisted driving"
-      ],
-      "wiki": {
-        "views_per_day_7d": 153.0,
-        "views_per_day_before": 185.1,
-        "momentum": 0.83
-      }
-    },
-    {
       "id": "allrad",
       "title": "Allrad: Wann treiben alle vier Räder an?",
       "cat": "fahrwerk",
-      "score": 3.63,
+      "score": 3.76,
       "reasons": [
         "Wikipedia 50 Aufrufe/Tag",
         "Auto-Schwerpunkt",
         "Saison",
-        "eigene Reels in 'fahrwerk': x1.43 vom Median"
+        "eigene Reels in 'fahrwerk': x1.56 vom Median"
       ],
       "wiki": {
         "views_per_day_7d": 49.6,
         "views_per_day_before": 53.6,
         "momentum": 0.92
-      }
-    },
-    {
-      "id": "wankelmotor",
-      "title": "Der Motor ohne Kolben: Wankelmotor",
-      "cat": "antrieb",
-      "score": 3.51,
-      "reasons": [
-        "Wikipedia 256 Aufrufe/Tag",
-        "Interesse steigt (x1.35)",
-        "Auto-Schwerpunkt",
-        "eigene Reels in 'antrieb': x0.9 vom Median"
-      ],
-      "wiki": {
-        "views_per_day_7d": 255.6,
-        "views_per_day_before": 189.7,
-        "momentum": 1.35
       }
     },
     {
@@ -103,12 +70,12 @@
       "id": "abs",
       "title": "Wie funktioniert ABS?",
       "cat": "sicherheit",
-      "score": 2.86,
+      "score": 2.82,
       "reasons": [
         "Wikipedia 48 Aufrufe/Tag",
         "Auto-Schwerpunkt",
         "Saison",
-        "eigene Reels in 'sicherheit': x0.67 vom Median"
+        "eigene Reels in 'sicherheit': x0.63 vom Median"
       ],
       "wiki": {
         "views_per_day_7d": 48.4,
@@ -120,11 +87,11 @@
       "id": "diesel",
       "title": "Warum braucht ein Diesel keine Zündkerze?",
       "cat": "antrieb",
-      "score": 2.76,
+      "score": 2.77,
       "reasons": [
         "Wikipedia 228 Aufrufe/Tag",
         "Auto-Schwerpunkt",
-        "eigene Reels in 'antrieb': x0.9 vom Median"
+        "eigene Reels in 'antrieb': x0.91 vom Median"
       ],
       "wiki": {
         "views_per_day_7d": 227.9,
@@ -149,15 +116,47 @@
       }
     },
     {
+      "id": "eauto-akku",
+      "title": "Was steckt im Akku eines E-Autos?",
+      "cat": "elektro",
+      "score": 2.69,
+      "reasons": [
+        "Wikipedia 153 Aufrufe/Tag",
+        "Auto-Schwerpunkt"
+      ],
+      "wiki": {
+        "views_per_day_7d": 153.0,
+        "views_per_day_before": 185.1,
+        "momentum": 0.83
+      }
+    },
+    {
+      "id": "winterreifen",
+      "title": "Warum Winterreifen auf Schnee greifen",
+      "cat": "fahrwerk",
+      "score": 2.65,
+      "reasons": [
+        "Wikipedia 3 Aufrufe/Tag",
+        "Auto-Schwerpunkt",
+        "Saison",
+        "eigene Reels in 'fahrwerk': x1.56 vom Median"
+      ],
+      "wiki": {
+        "views_per_day_7d": 2.9,
+        "views_per_day_before": 3.5,
+        "momentum": 0.81
+      }
+    },
+    {
       "id": "esp",
       "title": "ESP: Warum schleudert dein Auto nicht?",
       "cat": "sicherheit",
-      "score": 2.67,
+      "score": 2.63,
       "reasons": [
         "Wikipedia 30 Aufrufe/Tag",
         "Auto-Schwerpunkt",
         "Saison",
-        "eigene Reels in 'sicherheit': x0.67 vom Median"
+        "eigene Reels in 'sicherheit': x0.63 vom Median"
       ],
       "wiki": {
         "views_per_day_7d": 30.4,
@@ -212,103 +211,119 @@
       }
     },
     {
+      "id": "gps-navi",
+      "title": "Woher weiß dein Navi, wo du bist?",
+      "cat": "alltag",
+      "score": 2.52,
+      "reasons": [
+        "Wikipedia 104 Aufrufe/Tag",
+        "Auto-Schwerpunkt"
+      ],
+      "wiki": {
+        "views_per_day_7d": 104.4,
+        "views_per_day_before": 134.0,
+        "momentum": 0.78
+      }
+    },
+    {
       "id": "reifendruck",
       "title": "Warum dein Auto bei Kälte Luftdruck-Alarm gibt",
       "cat": "sicherheit",
-      "score": 2.55,
+      "score": 2.51,
       "reasons": [
         "Wikipedia 23 Aufrufe/Tag",
         "Auto-Schwerpunkt",
         "Saison",
-        "eigene Reels in 'sicherheit': x0.67 vom Median"
+        "eigene Reels in 'sicherheit': x0.63 vom Median"
       ],
       "wiki": {
         "views_per_day_7d": 23.1,
         "views_per_day_before": 49.5,
         "momentum": 0.47
       }
-    },
-    {
-      "id": "winterreifen",
-      "title": "Warum Winterreifen auf Schnee greifen",
-      "cat": "fahrwerk",
-      "score": 2.52,
-      "reasons": [
-        "Wikipedia 3 Aufrufe/Tag",
-        "Auto-Schwerpunkt",
-        "Saison",
-        "eigene Reels in 'fahrwerk': x1.43 vom Median"
-      ],
-      "wiki": {
-        "views_per_day_7d": 2.9,
-        "views_per_day_before": 3.5,
-        "momentum": 0.81
-      }
     }
   ],
   "google_trends_car": [
     {
-      "title": "tesla assisted driving",
+      "title": "neustadt (dosse)",
       "traffic": "100+",
       "news": [
-        "Tesla fährt jetzt (fast) allein: Assisted Driving erhält die Zulassung für Deutschland",
-        "Teslas dürfen in Deutschland Fahrassistenzsystem nutzen",
-        "Die Rechte der Tesla-Kunden bei Hardware-Fehlern und FSD-Versprechen"
+        "Großbrand in Neustadt (Dosse) ist gelöscht - Zugstrecke Berlin-Hamburg wieder frei",
+        "Nach dem Brand am Bahnhof",
+        "Großbrand in Neustadt: Gasflaschen und Autos erschweren Löscharbeiten"
+      ]
+    },
+    {
+      "title": "vw news",
+      "traffic": "2000+",
+      "news": [
+        "Volkswagen-Aktie: Leicht positiver Handelsstart",
+        "Volkswagen (VW) vz-Aktie in der technischen Analyse: long-Signal",
+        "Volkswagen St-Aktie über 20-Tage-Linie"
+      ]
+    },
+    {
+      "title": "avrupa birliği",
+      "traffic": "100+",
+      "news": [
+        "Binlerce şirketin temsilcisi kararını verdi: İş dünyası ‘mütekabiliyet’ istiyor | Yasemin SALİH Köşe Yazısı",
+        "AB kazdığı kuyuya düştü",
+        "AB'de Made in EU'da uzlaşma sağlanamadı: Renault formülü Türkiye'ye kapı açabilir"
       ]
     }
   ],
   "google_trends_top": [
     {
-      "title": "weihnachtsgeld",
-      "traffic": "100+"
-    },
-    {
-      "title": "clint eastwood gestorben",
+      "title": "lola weippert",
       "traffic": "200+"
     },
     {
-      "title": "warriors – mavericks",
+      "title": "t-aktie",
       "traffic": "200+"
     },
     {
-      "title": "fc schalke 04",
-      "traffic": "1000+"
-    },
-    {
-      "title": "schalke news",
+      "title": "neustadt (dosse)",
       "traffic": "100+"
     },
     {
-      "title": "inter milan vs lazio",
+      "title": "vw news",
       "traffic": "2000+"
     },
     {
-      "title": "tierkreiszeichen",
+      "title": "t-online de",
+      "traffic": "500+"
+    },
+    {
+      "title": "vincent wagner",
       "traffic": "200+"
     },
     {
-      "title": "tesla assisted driving",
+      "title": "rmf24",
+      "traffic": "200+"
+    },
+    {
+      "title": "lara markthaler",
+      "traffic": "200+"
+    },
+    {
+      "title": "avrupa birliği",
       "traffic": "100+"
     },
     {
-      "title": "clint eastwood",
-      "traffic": "20000+"
-    },
-    {
-      "title": "sarah kuttner",
-      "traffic": "200+"
+      "title": "hannover indians",
+      "traffic": "100+"
     }
   ],
   "own_reels": {
     "category_vs_median": {
-      "antrieb": 0.9,
-      "fahrwerk": 1.43,
-      "sicherheit": 0.67
+      "antrieb": 0.91,
+      "fahrwerk": 1.56,
+      "sicherheit": 0.63
     },
     "reels": [
       {
         "id": "18035536703916297",
-        "views": 284,
+        "views": 315,
         "topic": "viertakt",
         "cat": "antrieb",
         "first_line": "💥 In deinem Motor knallt es 100-mal. Pro Sekunde.",
@@ -316,7 +331,7 @@
       },
       {
         "id": "17923707141551852",
-        "views": 313,
+        "views": 364,
         "topic": "bremsen",
         "cat": "fahrwerk",
         "first_line": "🔧 Du willst ein Auto bauen? Motor rein, Räder dran, fertig? Leider nein.",
