@@ -3,7 +3,7 @@
 Quelle: `content/instagram/insights.json` (täglich). Neue Einträge oben. Erst ab mehreren Reels belastbar.
 
 ## 2026-12-23 abends: Zapfpistole über 1000, was war anders?
-| Reel (Stand 22:23 Uhr) | Länge | Aufrufe | Reichweite | Ø Wiedergabe | Likes | Teilen |
+| Reel (Stand 21:23 Uhr) | Länge | Aufrufe | Reichweite | Ø Wiedergabe | Likes | Teilen |
 |---|---|---|---|---|---|---|
 | **Zapfpistole (23.12. 18 Uhr, nach 3,5 h)** | 21,9 s | **1275** | 1054 | **10,8 s (49 %)** | 7 | 2 |
 | Bremsen, Teil 2 (23.12. 12 Uhr) | 32,5 s | 909 | 810 | 14,4 s (44 %) | 10 | 0 |
