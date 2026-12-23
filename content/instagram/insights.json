@@ -1,51 +1,75 @@
 {
-  "time": "2026-12-23T11:30:52Z",
+  "time": "2026-12-23T18:07:44Z",
   "account": {
     "username": "wissenmitben",
-    "followers_count": 1,
-    "media_count": 9
+    "followers_count": 3,
+    "media_count": 10
   },
   "media": [
+    {
+      "id": "18096658796222903",
+      "caption": "⛽ Klack. Und der Tank ist voll. Aber woher weiß die Zapfpistole das?\n\nGanz vorne im Rohr sitzt ein kleines Loch. Solange du tankst, saugt die Pistole dort Luft an. Den Sog macht der fließende Sprit selbst (Venturi-Prinzip).\n\nSteigt der Sprit bis zum Loch, kommt keine Luft mehr nach. Der Sog zieht eine Membran hoch, die löst die Sperre, und eine Feder drückt das Ventil zu. Klack. Ganz ohne Elektronik.\n\nUnd danach? Aufhören. Wer weiterdrückt, kann flüssigen Sprit in den Aktivkohlefilter der Tankentlüftung drücken und ihn beschädigen.\n\nMal ehrlich: Drückst du nach dem Klack noch weiter? 👇\n\nAnimation und Stimme KI-generiert.\n\n#tanken #zapfpistole #autotechnik #technikerklärt #wusstestdu",
+      "comments_count": 0,
+      "like_count": 5,
+      "media_product_type": "REELS",
+      "media_type": "VIDEO",
+      "permalink": "https://www.instagram.com/reel/DhTHTwhxYgp/",
+      "timestamp": "2026-12-23T17:00:40+0000",
+      "is_ai_generated": true,
+      "insights": {
+        "views": 892,
+        "reach": 676,
+        "likes": 5,
+        "comments": 0,
+        "shares": 2,
+        "saved": 0,
+        "total_interactions": 7,
+        "ig_reels_avg_watch_time": 11198,
+        "ig_reels_video_view_total_time": 8119260
+      }
+    },
     {
       "id": "17998688106098720",
       "caption": "🛑 Auto bauen, Teil 2: Es fährt. Aber hält es auch an?\n\nProblem 1: Dein Fuß allein ist zu schwach.\n→ Hydraulik verstärkt deine Kraft über die Kolbenflächen, der Bremskraftverstärker drückt zusätzlich mit.\n\nProblem 2: Die Hitze. Rechenbeispiel: 1.500 kg, 100 km/h, 10 m/s² Verzögerung. Das sind im ersten Moment rund 417 kW, also etwa 567 PS. Und alles davon wird Wärme.\n→ Kühlkanäle: Die Scheibe ist innen hohl und saugt beim Drehen Luft durch, wie ein Lüfter.\n(Rot glüht sie nicht nach einer einzigen Bremsung, sondern erst nach vielen harten hintereinander.)\n\nProblem 3: Auf nasser Straße blockieren die Räder. Dann rutschst du und kannst kaum noch lenken.\n→ ABS verhindert das Blockieren.\n\nJetzt hält es an. Nur: Lenken kann es immer noch nicht. 😅\nTeil 3: Lenkung. Folg uns, dann verpasst du ihn nicht.\n\nTeil 1 (Kupplung, Getriebe, Differenzial) findest du auf dem Profil.\n\nAnimation und Stimme KI-generiert.\n\n#autotechnik #bremsen #abs #führerschein #technikerklärt",
       "comments_count": 0,
-      "like_count": 1,
+      "like_count": 10,
       "media_product_type": "REELS",
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/DhSeHdWhEJg/",
       "timestamp": "2026-12-23T11:00:39+0000",
+      "is_ai_generated": false,
       "insights": {
-        "views": 89,
-        "reach": 0,
-        "likes": 1,
+        "views": 897,
+        "reach": 799,
+        "likes": 10,
         "comments": 0,
         "shares": 0,
         "saved": 0,
-        "total_interactions": 1,
-        "ig_reels_avg_watch_time": 0,
-        "ig_reels_video_view_total_time": 0
+        "total_interactions": 10,
+        "ig_reels_avg_watch_time": 14442,
+        "ig_reels_video_view_total_time": 11554304
       }
     },
     {
       "id": "18035536703916297",
       "caption": "💥 In deinem Motor knallt es 100-mal. Pro Sekunde.\n\nBei 3.000 Umdrehungen pro Minute zündet ein Vierzylinder rund hundertmal in jeder einzelnen Sekunde. Und jedes Mal läuft dasselbe ab: ansaugen, verdichten, zünden, ausstoßen.\n\nDer Kolben presst das Gemisch auf etwa ein Zehntel zusammen, dann reicht ein Funke: Über 2.000 °C drücken ihn nach unten. Das ist die Kraft, die dein Auto bewegt.\n\nSchau mal auf den Zähler: So oft hat ein Motor gezündet, während du dieses Video geschaut hast. 👀\n\nBenziner, Diesel oder E-Auto: Was fährst du?\n\nAnimation und Stimme KI-generiert.\n\n#motor #autotechnik #technikerklärt #viertakt #autowissen",
       "comments_count": 0,
-      "like_count": 3,
+      "like_count": 4,
       "media_product_type": "REELS",
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/DhQihKDhEi9/",
       "timestamp": "2026-12-22T17:01:01+0000",
+      "is_ai_generated": false,
       "insights": {
-        "views": 319,
-        "reach": 280,
-        "likes": 3,
+        "views": 355,
+        "reach": 307,
+        "likes": 4,
         "comments": 0,
         "shares": 0,
         "saved": 0,
-        "total_interactions": 3,
-        "ig_reels_avg_watch_time": 9741,
-        "ig_reels_video_view_total_time": 2737494
+        "total_interactions": 4,
+        "ig_reels_avg_watch_time": 9856,
+        "ig_reels_video_view_total_time": 3085157
       }
     },
     {
@@ -57,16 +81,17 @@
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/DhP5UGyNJY-/",
       "timestamp": "2026-12-22T11:00:40+0000",
+      "is_ai_generated": false,
       "insights": {
-        "views": 367,
-        "reach": 328,
+        "views": 372,
+        "reach": 333,
         "likes": 3,
         "comments": 0,
         "shares": 0,
         "saved": 1,
         "total_interactions": 4,
-        "ig_reels_avg_watch_time": 10785,
-        "ig_reels_video_view_total_time": 3548386
+        "ig_reels_avg_watch_time": 10929,
+        "ig_reels_video_view_total_time": 3661545
       }
     },
     {
@@ -78,16 +103,17 @@
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/DhN9t4lg2FP/",
       "timestamp": "2026-12-21T17:00:39+0000",
+      "is_ai_generated": false,
       "insights": {
-        "views": 110,
-        "reach": 103,
+        "views": 112,
+        "reach": 106,
         "likes": 2,
         "comments": 0,
         "shares": 0,
         "saved": 1,
         "total_interactions": 3,
-        "ig_reels_avg_watch_time": 4264,
-        "ig_reels_video_view_total_time": 443509
+        "ig_reels_avg_watch_time": 4262,
+        "ig_reels_video_view_total_time": 451829
       }
     },
     {
@@ -99,16 +125,17 @@
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/DhNUhaZoyOm/",
       "timestamp": "2026-12-21T11:00:40+0000",
+      "is_ai_generated": false,
       "insights": {
-        "views": 147,
-        "reach": 143,
+        "views": 148,
+        "reach": 144,
         "likes": 2,
         "comments": 0,
         "shares": 0,
         "saved": 0,
         "total_interactions": 2,
-        "ig_reels_avg_watch_time": 6098,
-        "ig_reels_video_view_total_time": 896426
+        "ig_reels_avg_watch_time": 6092,
+        "ig_reels_video_view_total_time": 901667
       }
     },
     {
@@ -120,16 +147,17 @@
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/DhLhOxCh7Oz/",
       "timestamp": "2026-12-20T18:13:06+0000",
+      "is_ai_generated": true,
       "insights": {
-        "views": 153,
-        "reach": 141,
+        "views": 154,
+        "reach": 142,
         "likes": 4,
         "comments": 0,
         "shares": 0,
         "saved": 0,
         "total_interactions": 4,
-        "ig_reels_avg_watch_time": 11257,
-        "ig_reels_video_view_total_time": 1621150
+        "ig_reels_avg_watch_time": 11195,
+        "ig_reels_video_view_total_time": 1623291
       }
     },
     {
@@ -141,16 +169,17 @@
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/DhIGpLlBNLU/",
       "timestamp": "2026-12-19T10:23:03+0000",
+      "is_ai_generated": true,
       "insights": {
-        "views": 587,
-        "reach": 518,
+        "views": 588,
+        "reach": 520,
         "likes": 14,
         "comments": 0,
         "shares": 1,
         "saved": 2,
         "total_interactions": 17,
-        "ig_reels_avg_watch_time": 9483,
-        "ig_reels_video_view_total_time": 4978936
+        "ig_reels_avg_watch_time": 9467,
+        "ig_reels_video_view_total_time": 4989272
       }
     },
     {
@@ -162,6 +191,7 @@
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/DhH-1yphF9a/",
       "timestamp": "2026-12-19T09:14:53+0000",
+      "is_ai_generated": true,
       "insights": {},
       "insights_error": "Die Medien wurden gepostet, bevor das Konto des Nutzers zuletzt von einem persönlichen Konto in ein Unternehmenskonto umgewandelt wurde."
     },
@@ -174,6 +204,7 @@
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/DhH-lw7hV4a/",
       "timestamp": "2026-12-19T09:12:41+0000",
+      "is_ai_generated": true,
       "insights": {},
       "insights_error": "Die Medien wurden gepostet, bevor das Konto des Nutzers zuletzt von einem persönlichen Konto in ein Unternehmenskonto umgewandelt wurde."
     }

@@ -74,24 +74,6 @@
       "field": "tiere"
     },
     {
-      "id": "polarlicht",
-      "title": "Wie entsteht ein Polarlicht?",
-      "cat": "weltraum",
-      "score": 5.25,
-      "reasons": [
-        "Wikipedia 284 Aufrufe/Tag",
-        "Abwechslung (weltraum zuletzt nicht dabei)",
-        "Saison",
-        "eigene Reels in 'weltraum': x2.42 vom Median"
-      ],
-      "wiki": {
-        "views_per_day_7d": 283.7,
-        "views_per_day_before": 338.5,
-        "momentum": 0.84
-      },
-      "field": "weltraum"
-    },
-    {
       "id": "feuerwerk",
       "title": "Woher hat Feuerwerk seine Farben?",
       "cat": "physik",
@@ -110,56 +92,21 @@
       "field": "physik"
     },
     {
-      "id": "mond-entfernung",
-      "title": "Warum entfernt sich der Mond von uns?",
-      "cat": "weltraum",
-      "score": 4.51,
+      "id": "popcorn",
+      "title": "Warum poppt Popcorn?",
+      "cat": "essen",
+      "score": 4.54,
       "reasons": [
-        "Wikipedia 518 Aufrufe/Tag",
-        "Abwechslung (weltraum zuletzt nicht dabei)",
-        "eigene Reels in 'weltraum': x2.42 vom Median"
+        "Wikipedia 54 Aufrufe/Tag",
+        "Abwechslung (essen zuletzt nicht dabei)",
+        "Google-Trend: das neinhorn"
       ],
       "wiki": {
-        "views_per_day_7d": 517.6,
-        "views_per_day_before": 581.4,
-        "momentum": 0.89
+        "views_per_day_7d": 54.3,
+        "views_per_day_before": 56.1,
+        "momentum": 0.97
       },
-      "field": "weltraum"
-    },
-    {
-      "id": "sternschnuppe",
-      "title": "Was verglüht da eigentlich bei einer Sternschnuppe?",
-      "cat": "weltraum",
-      "score": 4.51,
-      "reasons": [
-        "Wikipedia 51 Aufrufe/Tag",
-        "Abwechslung (weltraum zuletzt nicht dabei)",
-        "Saison",
-        "eigene Reels in 'weltraum': x2.42 vom Median"
-      ],
-      "wiki": {
-        "views_per_day_7d": 50.7,
-        "views_per_day_before": 74.0,
-        "momentum": 0.69
-      },
-      "field": "weltraum"
-    },
-    {
-      "id": "schwarzes-loch",
-      "title": "Was passiert, wenn du in ein schwarzes Loch fällst?",
-      "cat": "weltraum",
-      "score": 4.5,
-      "reasons": [
-        "Wikipedia 505 Aufrufe/Tag",
-        "Abwechslung (weltraum zuletzt nicht dabei)",
-        "eigene Reels in 'weltraum': x2.42 vom Median"
-      ],
-      "wiki": {
-        "views_per_day_7d": 504.7,
-        "views_per_day_before": 552.1,
-        "momentum": 0.91
-      },
-      "field": "weltraum"
+      "field": "essen"
     },
     {
       "id": "immunsystem",
@@ -212,6 +159,24 @@
         "momentum": 0.64
       },
       "field": "technik"
+    },
+    {
+      "id": "polarlicht",
+      "title": "Wie entsteht ein Polarlicht?",
+      "cat": "weltraum",
+      "score": 4.27,
+      "reasons": [
+        "Wikipedia 284 Aufrufe/Tag",
+        "Abwechslung (weltraum zuletzt nicht dabei)",
+        "Saison",
+        "eigene Reels in 'weltraum': x1.02 vom Median"
+      ],
+      "wiki": {
+        "views_per_day_7d": 283.7,
+        "views_per_day_before": 338.5,
+        "momentum": 0.84
+      },
+      "field": "weltraum"
     },
     {
       "id": "schwarzpulver",
@@ -282,6 +247,57 @@
       "field": "physik"
     },
     {
+      "id": "wlan",
+      "title": "Warum ist dein WLAN im Bad so schlecht?",
+      "cat": "alltag",
+      "score": 3.74,
+      "reasons": [
+        "Wikipedia 86 Aufrufe/Tag",
+        "Abwechslung (alltag zuletzt nicht dabei)",
+        "eigene Reels in 'alltag': x2.45 vom Median"
+      ],
+      "wiki": {
+        "views_per_day_7d": 85.6,
+        "views_per_day_before": 113.9,
+        "momentum": 0.75
+      },
+      "field": "alltag"
+    },
+    {
+      "id": "reissverschluss",
+      "title": "Wie hält ein Reißverschluss?",
+      "cat": "alltag",
+      "score": 3.72,
+      "reasons": [
+        "Wikipedia 83 Aufrufe/Tag",
+        "Abwechslung (alltag zuletzt nicht dabei)",
+        "eigene Reels in 'alltag': x2.45 vom Median"
+      ],
+      "wiki": {
+        "views_per_day_7d": 83.1,
+        "views_per_day_before": 99.7,
+        "momentum": 0.83
+      },
+      "field": "alltag"
+    },
+    {
+      "id": "bleistift",
+      "title": "Wie kommt die Mine in den Bleistift?",
+      "cat": "alltag",
+      "score": 3.71,
+      "reasons": [
+        "Wikipedia 80 Aufrufe/Tag",
+        "Abwechslung (alltag zuletzt nicht dabei)",
+        "eigene Reels in 'alltag': x2.45 vom Median"
+      ],
+      "wiki": {
+        "views_per_day_7d": 79.9,
+        "views_per_day_before": 89.8,
+        "momentum": 0.89
+      },
+      "field": "alltag"
+    },
+    {
       "id": "kalender",
       "title": "Warum hat der Februar nur 28 Tage?",
       "cat": "geschichte",
@@ -297,6 +313,23 @@
         "momentum": 1.24
       },
       "field": "geschichte"
+    },
+    {
+      "id": "aufzug",
+      "title": "Was passiert, wenn das Aufzugseil reißt?",
+      "cat": "alltag",
+      "score": 3.56,
+      "reasons": [
+        "Wikipedia 56 Aufrufe/Tag",
+        "Abwechslung (alltag zuletzt nicht dabei)",
+        "eigene Reels in 'alltag': x2.45 vom Median"
+      ],
+      "wiki": {
+        "views_per_day_7d": 56.1,
+        "views_per_day_before": 86.0,
+        "momentum": 0.65
+      },
+      "field": "alltag"
     },
     {
       "id": "winterschlaf",
@@ -316,6 +349,58 @@
       "field": "tiere"
     },
     {
+      "id": "mond-entfernung",
+      "title": "Warum entfernt sich der Mond von uns?",
+      "cat": "weltraum",
+      "score": 3.53,
+      "reasons": [
+        "Wikipedia 518 Aufrufe/Tag",
+        "Abwechslung (weltraum zuletzt nicht dabei)",
+        "eigene Reels in 'weltraum': x1.02 vom Median"
+      ],
+      "wiki": {
+        "views_per_day_7d": 517.6,
+        "views_per_day_before": 581.4,
+        "momentum": 0.89
+      },
+      "field": "weltraum"
+    },
+    {
+      "id": "sternschnuppe",
+      "title": "Was verglüht da eigentlich bei einer Sternschnuppe?",
+      "cat": "weltraum",
+      "score": 3.53,
+      "reasons": [
+        "Wikipedia 51 Aufrufe/Tag",
+        "Abwechslung (weltraum zuletzt nicht dabei)",
+        "Saison",
+        "eigene Reels in 'weltraum': x1.02 vom Median"
+      ],
+      "wiki": {
+        "views_per_day_7d": 50.7,
+        "views_per_day_before": 74.0,
+        "momentum": 0.69
+      },
+      "field": "weltraum"
+    },
+    {
+      "id": "schwarzes-loch",
+      "title": "Was passiert, wenn du in ein schwarzes Loch fällst?",
+      "cat": "weltraum",
+      "score": 3.52,
+      "reasons": [
+        "Wikipedia 505 Aufrufe/Tag",
+        "Abwechslung (weltraum zuletzt nicht dabei)",
+        "eigene Reels in 'weltraum': x1.02 vom Median"
+      ],
+      "wiki": {
+        "views_per_day_7d": 504.7,
+        "views_per_day_before": 552.1,
+        "momentum": 0.91
+      },
+      "field": "weltraum"
+    },
+    {
       "id": "sekt",
       "title": "Woher kommen die Perlen im Sekt?",
       "cat": "essen",
@@ -331,154 +416,81 @@
         "momentum": 1.28
       },
       "field": "essen"
-    },
-    {
-      "id": "eis-schwimmt",
-      "title": "Warum schwimmt Eis?",
-      "cat": "natur",
-      "score": 3.43,
-      "reasons": [
-        "Wikipedia 42 Aufrufe/Tag",
-        "Abwechslung (natur zuletzt nicht dabei)",
-        "Saison"
-      ],
-      "wiki": {
-        "views_per_day_7d": 41.7,
-        "views_per_day_before": 53.3,
-        "momentum": 0.78
-      },
-      "field": "natur"
-    },
-    {
-      "id": "mariana",
-      "title": "Wie sieht es am tiefsten Punkt des Meeres aus?",
-      "cat": "natur",
-      "score": 3.4,
-      "reasons": [
-        "Wikipedia 393 Aufrufe/Tag",
-        "Abwechslung (natur zuletzt nicht dabei)"
-      ],
-      "wiki": {
-        "views_per_day_7d": 393.0,
-        "views_per_day_before": 513.3,
-        "momentum": 0.77
-      },
-      "field": "natur"
-    },
-    {
-      "id": "flugzeug-auftrieb",
-      "title": "Warum fliegt ein Flugzeug?",
-      "cat": "technik",
-      "score": 3.36,
-      "reasons": [
-        "Wikipedia 35 Aufrufe/Tag",
-        "Abwechslung (technik zuletzt nicht dabei)",
-        "Saison"
-      ],
-      "wiki": {
-        "views_per_day_7d": 35.3,
-        "views_per_day_before": 42.0,
-        "momentum": 0.84
-      },
-      "field": "technik"
-    },
-    {
-      "id": "baertierchen",
-      "title": "Bärtierchen: Wie überlebt man das Weltall?",
-      "cat": "tiere",
-      "score": 3.29,
-      "reasons": [
-        "Wikipedia 306 Aufrufe/Tag",
-        "Abwechslung (tiere zuletzt nicht dabei)"
-      ],
-      "wiki": {
-        "views_per_day_7d": 306.4,
-        "views_per_day_before": 433.3,
-        "momentum": 0.71
-      },
-      "field": "tiere"
-    },
-    {
-      "id": "blauwal",
-      "title": "Wie groß ist das Herz eines Blauwals?",
-      "cat": "tiere",
-      "score": 3.25,
-      "reasons": [
-        "Wikipedia 279 Aufrufe/Tag",
-        "Abwechslung (tiere zuletzt nicht dabei)"
-      ],
-      "wiki": {
-        "views_per_day_7d": 279.1,
-        "views_per_day_before": 367.2,
-        "momentum": 0.76
-      },
-      "field": "tiere"
     }
   ],
   "google_trends_car": [
     {
-      "title": "horoskop fische",
-      "traffic": "100+",
+      "title": "kadewe",
+      "traffic": "200+",
       "news": [
-        "Horoskop Fische vom 21.12. bis 27.12.2026: Gemeinsam zum Erfolg",
-        "Fische: Eigenschaften, Liebe & Karriere",
-        "Sternzeichen Fische: Charakter, Stärken und Fahrstil"
+        "Mitten im Einkaufstrubel: Autos brennen am Berliner Luxus-Kaufhaus KaDeWe",
+        "Feuer am Berliner Wittenbergplatz: Vier Autos brennen unweit des U-Bahnhofs",
+        "Mitten im Weihnachtsgeschäft: Vier Autos brennen am Berliner KaDeWe"
       ]
     }
   ],
   "google_trends_top": [
     {
-      "title": "fc bayern münchen",
-      "traffic": "5000+"
-    },
-    {
-      "title": "wirtschaft russlands",
-      "traffic": "500+"
-    },
-    {
-      "title": "amir shapourzadeh",
-      "traffic": "1000+"
-    },
-    {
-      "title": "horoskop fische",
-      "traffic": "100+"
-    },
-    {
-      "title": "cliff booth",
-      "traffic": "100+"
-    },
-    {
-      "title": "gaildorf",
-      "traffic": "100+"
-    },
-    {
-      "title": "verfolgungsjagd",
-      "traffic": "1000+"
-    },
-    {
-      "title": "fechten",
-      "traffic": "500+"
-    },
-    {
-      "title": "leopard 2",
+      "title": "musspor",
       "traffic": "200+"
     },
     {
-      "title": "finn porath",
+      "title": "das neinhorn",
+      "traffic": "100+"
+    },
+    {
+      "title": "harry potter serie start",
+      "traffic": "1000+"
+    },
+    {
+      "title": "max eberl",
       "traffic": "2000+"
+    },
+    {
+      "title": "cornelia poletto",
+      "traffic": "500+"
+    },
+    {
+      "title": "reiten",
+      "traffic": "200+"
+    },
+    {
+      "title": "gwyneth paltrow",
+      "traffic": "200+"
+    },
+    {
+      "title": "kadewe",
+      "traffic": "200+"
+    },
+    {
+      "title": "finn wolfhard",
+      "traffic": "100+"
+    },
+    {
+      "title": "al nasser",
+      "traffic": "100+"
     }
   ],
   "own_reels": {
     "category_vs_median": {
-      "fahrwerk": 1.49,
-      "antrieb": 1.4,
-      "sicherheit": 0.96,
-      "weltraum": 2.42
+      "alltag": 2.45,
+      "fahrwerk": 1.75,
+      "antrieb": 0.64,
+      "sicherheit": 0.41,
+      "weltraum": 1.02
     },
     "reels": [
       {
+        "id": "18096658796222903",
+        "views": 892,
+        "topic": "zapfpistole",
+        "cat": "alltag",
+        "first_line": "⛽ Klack. Und der Tank ist voll. Aber woher weiß die Zapfpistole das?",
+        "timestamp": "2026-12-23T17:00:40+0000"
+      },
+      {
         "id": "17998688106098720",
-        "views": 89,
+        "views": 897,
         "topic": "bremsen",
         "cat": "fahrwerk",
         "first_line": "🛑 Auto bauen, Teil 2: Es fährt. Aber hält es auch an?",
@@ -486,7 +498,7 @@
       },
       {
         "id": "18035536703916297",
-        "views": 319,
+        "views": 355,
         "topic": "viertakt",
         "cat": "antrieb",
         "first_line": "💥 In deinem Motor knallt es 100-mal. Pro Sekunde.",
@@ -494,7 +506,7 @@
       },
       {
         "id": "17923707141551852",
-        "views": 367,
+        "views": 372,
         "topic": "bremsen",
         "cat": "fahrwerk",
         "first_line": "🔧 Du willst ein Auto bauen? Motor rein, Räder dran, fertig? Leider nein.",
@@ -502,7 +514,7 @@
       },
       {
         "id": "18355597648284218",
-        "views": 110,
+        "views": 112,
         "topic": "motoroel",
         "cat": "antrieb",
         "first_line": "🔋 Fast jede zweite Panne: die Batterie. Und warum ausgerechnet im Winter?",
@@ -510,7 +522,7 @@
       },
       {
         "id": "18144124591648692",
-        "views": 147,
+        "views": 148,
         "topic": "abs",
         "cat": "sicherheit",
         "first_line": "🚗 Dein Auto bremst schneller als du. So funktioniert der Notbremsassistent.",
@@ -518,7 +530,7 @@
       },
       {
         "id": "18125466757985049",
-        "views": 153,
+        "views": 154,
         "topic": "iss",
         "cat": "weltraum",
         "first_line": "So funktioniert ein AirBag!",
@@ -526,7 +538,7 @@
       },
       {
         "id": "18041722145663588",
-        "views": 587,
+        "views": 588,
         "topic": "iss",
         "cat": "weltraum",
         "first_line": "Wie funktioniert ein Turbo im Auto?",
@@ -534,7 +546,5 @@
       }
     ]
   },
-  "errors": [
-    "Wikipedia 'Alkoholkater': HTTP Error 404: Not Found"
-  ]
+  "errors": []
 }
