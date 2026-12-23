@@ -1,0 +1,15 @@
+{
+  "slug": "2026-12-24-lenkung",
+  "status": "approved",
+  "publish_at": "2026-12-24T11:00:00Z",
+  "publish_at_local": "2026-12-24 12:00",
+  "video_url": "https://raw.githubusercontent.com/bennydeines/reel-factory-site/media-2026-12-24-lenkung/reel.mp4",
+  "share_to_feed": true,
+  "caption": "🛞 Auto bauen, Teil 3: Es fährt, es bremst. Und in der Kurve? Geradeaus.\n\nProblem 1: Ein Lenkrad allein dreht nur sich selbst.\n→ Unten an der Lenksäule sitzt ein kleines Zahnrad, das Ritzel. Es schiebt die Zahnstange nach links oder rechts, und die Spurstangen schwenken die Räder.\n\nProblem 2: Das innere Rad fährt den engeren Kreis. Stehen beide Räder gleich schräg, schrubben die Reifen über die Straße.\n→ Lenktrapez: Durch die schrägen Hebel schlägt das innere Rad stärker ein. In der Animation sind das 34° innen und 29° außen, gerechnet für dieses 3D-Modell. Bei deinem Auto sind es andere Werte.\n\nProblem 3: Im Stand ist Lenken brutal schwer.\n→ Ein Sensor misst, wie stark du drehst, und ein Elektromotor hilft mit.\n\nWas bauen wir als Nächstes ein? Schreib's in die Kommentare 👇\n\nTeil 1 (Antrieb) und Teil 2 (Bremsen) findest du auf dem Profil.\n\nAnimation und Stimme KI-generiert.\n\n#autotechnik #lenkung #führerschein #technikerklärt #autobauen",
+  "approved": {
+    "at": "2026-12-23T06:15:25Z",
+    "by": "owner (standing approval)",
+    "note": "Dauerfreigabe des Besitzers vom 21.12.2026"
+  },
+  "cover_url": "https://raw.githubusercontent.com/bennydeines/reel-factory-site/media-2026-12-24-lenkung/cover.jpg"
+}
