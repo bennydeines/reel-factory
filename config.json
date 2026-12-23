@@ -9,15 +9,17 @@
         "instagram"
     ],
     "voice": {
-        "provider": "gemini",
-        "voice_id": "Sadaltager",
-        "model": "gemini-3.1-flash-tts-preview",
+        "provider": "qwen3-local",
+        "voice_id": "erzaehler-lebendig",
+        "model": "Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+        "seed": 7,
         "tempo": 1.0,
-        "model_fallback": "gemini-2.5-flash-preview-tts",
+        "max_pause": 0.36,
+        "instruct": "Deutscher Erzähler, Mitte dreißig, warme, lebendige, natürliche Männerstimme in mittlerer Lage. Erzählt einem Freund mit echter Neugier und einem Schmunzeln etwas Verblüffendes. Lockeres, flüssiges Sprechtempo, kurze Pausen, natürliche Betonung, wie in einem guten Podcast. Kein Ansager, keine Werbung.",
         "fallback": {
-            "provider": "elevenlabs",
-            "voice_id": "nPczCjzI2devNBz1zQrb",
-            "name": "Brian"
+            "provider": "gemini",
+            "voice_id": "Achird",
+            "model": "gemini-3.8-flash-tts"
         }
     },
     "instagram": {

@@ -2,6 +2,23 @@
 
 Quelle: `content/instagram/insights.json` (täglich). Neue Einträge oben. Erst ab mehreren Reels belastbar.
 
+## 2026-12-23: Stimme, Look, Themen neu (Rückmeldung von Zuschauern über den Besitzer)
+**Rückmeldung:** Stimme „zu nervig“, Bilder „ein bisschen zu KI-mäßig“, ~200 Aufrufe sind zu wenig, nicht mehr nur Autos.
+
+| Stimme | mittlere Tonhöhe | Tonhöhenspanne | Klangwert DNSMOS | Wortfehler |
+|---|---|---|---|---|
+| Sadaltager (bisher) | 188 Hz | 22,7 Halbtöne | 2,66–2,76 | – |
+| **Qwen3 Erzähler lebendig (neu)** | 107 Hz | 10,8 Halbtöne | 3,55 | 0 |
+| Qwen3 Erzähler ruhig | 97 Hz | 8,1 Halbtöne | 3,61 | 0 |
+| Gemini Achird | 163 Hz | 17,9 Halbtöne | 3,30 | – |
+| VoxCPM2 | 184 Hz | 25,9 Halbtöne | 3,31 | 0 |
+
+- Deutung (Vermutung, kein Beweis): hohe Stimme + ständiges Auf und Ab klingt nach Werbung. Messwerte ersetzen kein Ohr: Der Besitzer entscheidet.
+- **KI-Label:** Instagram empfiehlt seit 2.12.2026 realistische KI-Inhalte ohne Label nicht mehr weiter. Unsere ersten Reels hatten nur den Satz in der
+  Caption. Seit 23.12. 18:00 setzt `pipeline/instagram.py` das offizielle Label. Mögliche Mitursache der ~200 Aufrufe, nicht bewiesen.
+- **Test ab 24.12.:** neuer Look + neue Stimme + Alltagsthema (`2026-12-24-gehirn-zucker`). Messwerte nach 2 Tagen: Ø Wiedergabe in % der Länge
+  (bisher 26–36 %), Weiterleitungen, Aufrufe. Es ändern sich drei Dinge auf einmal, also zeigt der Test nur, ob das Paket besser ist.
+
 ## 2026-12-23: Erste Zahlen der 3D-Reels (rund 12–18 Stunden online)
 | Reel | Art | Länge | Aufrufe | Reichweite | Ø Wiedergabe | Likes | Teilen | Speichern |
 |---|---|---|---|---|---|---|---|---|

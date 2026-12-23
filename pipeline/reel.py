@@ -2,7 +2,7 @@
 """One command per production step. WORK = work/<date>-<slug> (not in git).
 
   python3 pipeline/reel.py new 2026-12-21-esp            # work folder from the template + skeletons
-  python3 pipeline/reel.py voice WORK [--voice Sadaltager] [--model ...]   # Gemini take + Whisper check
+  python3 pipeline/reel.py voice WORK [--take take2 --seed 21]   # voice from config.json (local Qwen3) + Whisper check
   python3 pipeline/reel.py timeline WORK                 # scenes/captions from the take
   python3 pipeline/reel.py stills WORK [--times 1.2,5.5] [--fast]  # PNGs + stills/sheet.png (look at it!)
   python3 pipeline/reel.py render WORK                   # out/video_noaudio.mp4
@@ -21,7 +21,8 @@ import argparse, json, os, re, shutil, subprocess, sys
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PIPE = os.path.join(REPO, "pipeline")
 TEMPLATE = os.path.join(REPO, "templates", "explainer-canvas")      # 2D (canvas)
-TEMPLATE_3D = os.path.join(REPO, "templates", "explainer-3d")        # real 3D (three.js), the default since 2026-12-22
+TEMPLATE_3D = os.path.join(REPO, "templates", "explainer-3d")        # real 3D (three.js), dark studio look (22.-24.12.2026)
+TEMPLATE_LM = os.path.join(REPO, "templates", "lehrmittel-3d")       # "photographed" models on a school desk, stop motion: the default since 2026-12-24
 CONFIG = json.load(open(os.path.join(REPO, "config.json"), encoding="utf-8"))
 
 
@@ -103,8 +104,16 @@ m.save(bed=True, bpm=100)
 '''
 
 
-def install_template(work, flat):
+def install_template(work, flat, style="lehrmittel"):
     """copies the renderer into WORK/anim (scenes.js is never touched)"""
+    if not flat and style == "lehrmittel":
+        for f in os.listdir(TEMPLATE_LM):
+            src, dst = os.path.join(TEMPLATE_LM, f), os.path.join(work, "anim", f)
+            if f in ("scenes.js", "tools"):
+                continue
+            shutil.copytree(src, dst, dirs_exist_ok=True) if os.path.isdir(src) else shutil.copy(src, dst)
+        shutil.copy(os.path.join(TEMPLATE, "lib.js"), os.path.join(work, "anim", "lib.js"))
+        return
     for f in ("index.html", "main.js", "render.mjs"):
         shutil.copy(os.path.join(TEMPLATE if flat else TEMPLATE_3D, f), os.path.join(work, "anim", f))
     shutil.copy(os.path.join(TEMPLATE, "lib.js"), os.path.join(work, "anim", "lib.js"))
@@ -120,20 +129,21 @@ def cmd_new(a):
         sys.exit(f"{work} exists (use --force)")
     for d in ("anim", "script", "el", "sfx", "out", "stills", "voice"):
         os.makedirs(os.path.join(work, d), exist_ok=True)
-    flat = a.flat
+    flat, style = a.flat, a.style
     if a.from_slug:                          # reuse the engine the source reel was made with
-        flat = not os.path.exists(os.path.join(REPO, "content", a.from_slug, "script_de.json")) or json.load(
-            open(os.path.join(REPO, "content", a.from_slug, "script_de.json"), encoding="utf-8")).get("template") != "3d"
-    install_template(work, flat)
+        sj = os.path.join(REPO, "content", a.from_slug, "script_de.json")
+        tpl = json.load(open(sj, encoding="utf-8")).get("template") if os.path.exists(sj) else None
+        flat, style = tpl not in ("3d", "lehrmittel"), "lehrmittel" if tpl == "lehrmittel" else "studio"
+    install_template(work, flat, style)
     w = lambda p, s: open(os.path.join(work, p), "w", encoding="utf-8").write(s)
     if a.from_slug:
         src = os.path.join(REPO, "content", a.from_slug, "scenes.js")
         shutil.copy(src, os.path.join(work, "anim/scenes.js"))
     else:
-        w("anim/scenes.js", SCENES_SKELETON if flat else open(os.path.join(TEMPLATE_3D, "scenes.js"), encoding="utf-8").read())
+        w("anim/scenes.js", SCENES_SKELETON if flat else open(os.path.join(TEMPLATE_LM if style == "lehrmittel" else TEMPLATE_3D, "scenes.js"), encoding="utf-8").read())
     w("anim/timeline.json", json.dumps({"fps": 30, "scenes": [{"id": f"S{i}", "start": (i - 1) * 5, "end": i * 5}
                                                              for i in range(1, 7)], "total": 30, "captions": []}, indent=2))
-    sk = dict(SCRIPT_SKELETON, template="2d" if flat else "3d", voice={k: CONFIG["voice"][k] for k in ("provider", "voice_id", "model")})
+    sk = dict(SCRIPT_SKELETON, template="2d" if flat else "lehrmittel" if style == "lehrmittel" else "3d", voice={k: CONFIG["voice"][k] for k in ("provider", "voice_id", "model")})
     w("script/script.json", json.dumps(sk, ensure_ascii=False, indent=2) + "\n")
     w("script/narration_tags.txt", "")
     w("sfx/make_sfx.py", SFX_SKELETON)
@@ -179,6 +189,13 @@ def cmd_voice(a):
         cmd += ["--pin", pin]
     if a.align_only:
         cmd.append("--align-only")
+    if v.get("provider") == "qwen3-local" and not a.voice and not a.model:      # free local voice: record first, then only align
+        if not a.align_only:
+            run(["python3", os.path.join(PIPE, "qwen_tts.py"), "--text-file", p, "--out", out] + (["--seed", str(a.seed)] if a.seed is not None else []))
+            cmd.append("--align-only")
+        cmd[cmd.index("--model") + 1] = v["model"]; run(cmd)
+        run(["python3", os.path.join(PIPE, "check_voice.py"), out + ".wav", "--ref-file", p, "--dnsmos"], check=False)
+        return
     r = run(cmd, check=False)
     if r.returncode != 0 and not a.model and v.get("model_fallback") and not a.align_only:
         print("main model failed, trying", v["model_fallback"])
@@ -372,9 +389,11 @@ def main():
     p = sub.add_parser("new"); p.add_argument("slug"); p.add_argument("--from", dest="from_slug",
                                                                    help="start from content/<slug>/scenes.js")
     p.add_argument("--flat", action="store_true", help="old 2D canvas template instead of 3D")
+    p.add_argument("--style", choices=["lehrmittel", "studio"], default="lehrmittel", help="lehrmittel = painted models on a school desk, stop motion (default); studio = dark 3D studio (car parts)")
     p.add_argument("--force", action="store_true"); p.set_defaults(f=cmd_new)
     p = sub.add_parser("voice"); p.add_argument("work"); p.add_argument("--voice"); p.add_argument("--model")
     p.add_argument("--take", default="take"); p.add_argument("--align-only", action="store_true")
+    p.add_argument("--seed", type=int, help="qwen3-local: another seed = another reading of the same voice")
     p.add_argument("--pin", action="append", help='"Textstück.=Sekunde" (nur mit --align-only sinnvoll)'); p.set_defaults(f=cmd_voice)
     p = sub.add_parser("scenecheck"); p.add_argument("work"); p.add_argument("--take", default="take")
     p.set_defaults(f=cmd_scenecheck)

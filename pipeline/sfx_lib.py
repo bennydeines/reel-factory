@@ -19,7 +19,8 @@ SR = 48000
 rng = np.random.default_rng(7)
 
 __all__ = ["SR", "Mix", "db", "noise", "t_", "svf", "norm", "env", "expdec", "sweep", "whoosh",
-           "ping", "click", "boom", "riser", "tick", "beep", "sample", "np"]
+           "ping", "click", "boom", "riser", "tick", "beep", "sample", "np",
+           "clack", "chalk", "crunch", "string", "pin", "puff"]
 
 
 def db(x):
@@ -148,7 +149,80 @@ def beep(freq=880, d=0.18):
     return norm(np.sin(2 * np.pi * freq * t_(d)) * env(d, 0.004, 0.06))
 
 
+# ---- hand-made sounds for the desk look (template lehrmittel-3d): short, dry, no sustained tones
+def clack(k=0, hard=1.0):
+    """sugar cube on wood or on another cube: tiny dull knock with a grainy crackle"""
+    f = 620 + 90 * (k % 7) + 40 * (k % 3)
+    x = 0.8 * ping(0.09, [f, f * 1.83, f * 2.71], 0.013, [1, .55, .3]) + 0.75 * hard * svf(noise(0.09), 3400 + 260 * (k % 5), 0.8) * expdec(0.09, 0.011)
+    g = np.zeros(int(0.09 * SR)); i = rng.integers(0, len(g), 26); g[i] = rng.standard_normal(26)
+    return norm(x + 0.5 * svf(g, 5200, 0.7) * expdec(0.09, 0.05))
+
+
+def chalk(d=0.25, k=0):
+    """one chalk stroke: tap, then scratching noise with a stick-slip flutter"""
+    n = int(d * SR); t = np.arange(n) / SR
+    fl = 0.55 + 0.45 * np.sin(2 * np.pi * (31 + 5 * (k % 4)) * t + 2 * np.sin(2 * np.pi * 3 * t))
+    x = svf(noise(d)[:n], 2700 + 350 * (k % 4), 1.1) * fl * np.interp(t, [0, .012, d * .8, d], [0, 1, .8, 0])
+    tap = ping(0.05, [1450 + 120 * (k % 3), 2900], 0.007)
+    x[:len(tap)] += 0.9 * tap[:n]
+    return norm(x)
+
+
+def crunch(k=0, d=0.30):
+    """bite into a crisp biscuit: a burst of 40 little breaks"""
+    x = np.zeros(int(d * SR))
+    for j in range(46):
+        a = d * 0.75 * rng.random() ** 1.7; q = 0.012 + 0.02 * rng.random(); i = int(a * SR)
+        b = svf(noise(q), 900 + 3600 * rng.random(), 1.0) * expdec(q, q * 0.25) * (0.35 + rng.random()) * np.exp(-a / d * 1.6)
+        x[i:i + len(b)] += b[:len(x) - i]
+    return norm(x + 0.4 * sweep(d, 420 - 30 * (k % 3), 260) * expdec(d, 0.02))
+
+
+def pin(k=0):
+    """needle stuck into wood or cork, short twang of the shaft"""
+    return norm(0.9 * ping(0.22, [520, 1240], 0.008) + 0.35 * ping(0.22, [2100 + 80 * k, 3270], 0.035) + 0.5 * svf(noise(0.22), 3000, 0.8) * expdec(0.22, 0.006))
+
+
+def puff(d=0.35):
+    """something soft drops into a cushion"""
+    return norm(svf(noise(d), 420, 0.6) * expdec(d, 0.07, 0.006) + 0.5 * sweep(d, 190, 120) * expdec(d, 0.05))
+
+
+def string(f, d=0.9, bright=0.5, seed=0):
+    """plucked string (Karplus-Strong), sounds like a real pizzicato instead of a synth"""
+    n = int(d * SR); P = int(SR / f); r = np.random.default_rng(seed + int(f)); b = r.uniform(-1, 1, P)
+    for _ in range(int(6 * (1 - bright)) + 1):
+        b = 0.5 * (b + np.roll(b, 1))
+    out = np.zeros(n + P); out[:P] = b - b.mean(); i = P; damp = 0.996 ** (220 / f) if f > 220 else 0.996
+    while i < n:                       # one period at a time (vectorised)
+        a = out[i - P:i]; prev = np.concatenate(([out[i - P - 1] if i > P else 0.0], a[:-1])); q = damp * 0.5 * (a + prev); m_ = min(P, len(out) - i); out[i:i + m_] = q[:m_]; i += P
+    x = out[:n]; x *= np.interp(np.arange(n), [0, 60, n * .6, n], [0, 1, .8, 0])
+    return norm(x)
+
+
 class Mix:
+    def pizz_bed(self, bpm=104, chords=None, start=0.0, seed=3):
+        """quiet plucked-string bed (bass note + broken chord), ducked under the voice; every note decays, nothing hums"""
+        length = int(self.total * SR); bed = np.zeros(length); beat = 60 / bpm; r = np.random.default_rng(seed)
+        chords = chords or [[130.8, 329.6, 392.0, 523.3], [110.0, 329.6, 440.0, 523.3], [174.6, 349.2, 440.0, 523.3], [196.0, 293.7, 392.0, 493.9]]
+        cache = {}
+        def put(f, t, g):
+            if t >= self.total - 0.3:
+                return
+            x = cache.setdefault(f, string(f, 0.9, 0.45, seed)); i = int((t + r.normal(0, 0.006)) * SR); i = max(0, i); q = x[:length - i]; bed[i:i + len(q)] += q * g * (0.85 + 0.3 * r.random())
+        t, k = start, 0
+        while t < self.total - 0.4:
+            c = chords[(k // 4) % len(chords)]; q = k % 4
+            put(c[0] * (2 if c[0] < 120 else 1), t, 0.55 if q in (0,) else 0.0 if q != 2 else 0.32)
+            put(c[1 + (k % 3)], t + beat / 2, 0.42)
+            if q in (1, 3):
+                put(c[3 - (k // 2) % 2], t, 0.30)
+            t += beat; k += 1
+        bed = svf(bed, 130, 0.7, "hp"); tt = np.arange(length) / SR
+        bed *= np.clip(tt / 0.4 + 0.3, 0, 1) * np.clip((self.total - tt) / 0.8, 0, 1)
+        e = self._voice_envelope(length); duck = 1 - 0.5 * np.clip(e / (np.percentile(e[e > 0], 70) + 1e-9), 0, 1)
+        return norm(bed * duck)
+
     def __init__(self, work):
         self.work = os.path.abspath(work)
         tl = json.load(open(os.path.join(self.work, "anim/timeline.json"), encoding="utf-8"))
@@ -227,8 +301,8 @@ class Mix:
             w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes(pcm.tobytes())
         print(path, f"{len(x) / SR:.2f}s")
 
-    def save(self, bed=True, bpm=100):
+    def save(self, bed=True, bpm=100, pizz=False):
         os.makedirs(os.path.join(self.work, "sfx"), exist_ok=True)
         self.write(os.path.join(self.work, "sfx/sfx.wav"), self.fx[:int(self.total * SR)], -3.0)
         if bed:
-            self.write(os.path.join(self.work, "sfx/bed.wav"), self.beat_bed(bpm), -22.0)
+            self.write(os.path.join(self.work, "sfx/bed.wav"), self.pizz_bed(bpm) if pizz else self.beat_bed(bpm), -22.0)
