@@ -89,8 +89,10 @@
     "topic": "Auto bauen, Teil 2: Bremsen (3D; Hydraulik und Verstärker, Kühlkanäle, ABS)",
     "lang": "de",
     "voice": "gemini/Sadaltager (Audio-Tags, Normaltempo)",
-    "status": "geplant 2026-12-23 12:00 (Dauerfreigabe des Besitzers, Instagram-Prüfung FINISHED)",
-    "posted": null,
+    "status": "auf Instagram veröffentlicht (API, nach Freigabe)",
+    "posted": {
+      "instagram": "https://www.instagram.com/reel/DhSeHdWhEJg/"
+    },
     "length_s": 32.5,
     "trend": "Fortsetzung von Teil 1 (versprochen); ABS auf Platz 4 im Trend-Radar vom 22.12.; Schluss verspricht Teil 3: Lenkung"
   },
