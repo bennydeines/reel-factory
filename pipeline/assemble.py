@@ -85,6 +85,11 @@ def cmd_mux():
     n = len(placements)
     extra = [(os.environ.get("SFX", "sfx/sfx.wav"), float(os.environ.get("SFX_GAIN", "0.6"))),
              (os.environ.get("BED", ""), float(os.environ.get("BED_GAIN", "1.0")))]
+    if not os.environ.get("RAW_LEVELS"):             # sounds and music stay clearly below the voice (pipeline/levels.py)
+        import levels
+        g1, g2, st = levels.fit(ROOT, extra[0][1], extra[1][1], extra[0][0], extra[1][0])
+        extra = [(extra[0][0], g1), (extra[1][0], g2)]
+        print("levels relative to the voice:", st, "gains", g1, g2)
     have_sfx = False
     for k, (path, gain) in enumerate(extra):
         if path and os.path.exists(os.path.join(ROOT, path)):

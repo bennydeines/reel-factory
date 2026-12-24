@@ -91,6 +91,9 @@ gern gemischt: Alles aus `lib.js` lässt sich über das 3D-Bild zeichnen.
 - [ ] **Ton passt zum Bild:** Treffer aus denselben Formeln wie die Animation, 1 Geräusch pro Ereignis, kurze Stille vor dem größten
       Moment, kein Dauerton. **Echte Aufnahmen** aus `assets/sfx` (`sample("hit-deep-1")`, `sample("bite-2")` …), geschichtet, links/rechts verteilt
       (`pan`, `pan_to`), Reihen steigen in der Tonhöhe (Würfelwand, Schlucken). `m.glue()` höchstens 3 dB: mehr klingt billig (gemessen 23.12.).
+- [ ] **Nicht laut, nicht überladen** (Besitzer am 24.12.: „Sounds nicht so laut, sonst ist eine Reizüberflutung“): `mux` senkt Geräusche und Musik automatisch, bis
+      das lauteste Geräusch 12 dB, der Großteil 16 dB und die Musik 10 dB unter der Stimme liegt (`pipeline/levels.py`, Werte stehen in der Ausgabe). Dazu weniger Ereignisse:
+      höchstens ein Luftgeräusch (Wischen, Zischen) pro 2,5 s, höchstens ein Treffer pro Einstellung, jedes Reel hat **ein** Leitgeräusch, der Rest ist leise oder fehlt.
 - [ ] **Musik:** echtes Stück aus `assets/music`, nie berechnet. Schnitte und Takteins fallen zusammen, und die Musik **macht an der Wendung etwas**
       (Plattenstopp vor der Pointe, dumpf in der Nacht, voller Einsatz beim Finale). Muster: `content/2026-12-24-gehirn-zucker/make_sfx.py`.
 - [ ] **Loop:** letztes Bild = erstes Bild.
