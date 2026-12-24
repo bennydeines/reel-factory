@@ -1,5 +1,5 @@
 {
-  "time": "2026-12-23T06:43:00Z",
+  "time": "2026-12-24T10:11:50Z",
   "mode": "check",
   "video_url": "https://raw.githubusercontent.com/bennydeines/reel-factory-site/media-2026-12-24-wankelmotor/reel.mp4",
   "username": "wissenmitben",
@@ -10,7 +10,9 @@
       "quota_duration": 86400
     }
   },
-  "container_id": "17979551441981924",
+  "is_ai_generated_sent": true,
+  "container_id": "17979819140981924",
+  "attempts": 1,
   "status_code": "FINISHED",
   "status": "Finished: Media has been uploaded and it is ready to be published.",
   "result": "checked: video accepted by Instagram, NOT published"
