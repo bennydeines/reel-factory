@@ -1,0 +1,105 @@
+{
+  "fps": 30,
+  "scenes": [
+    {
+      "id": "S1",
+      "start": 0.0,
+      "end": 3.381
+    },
+    {
+      "id": "S2",
+      "start": 3.381,
+      "end": 8.913
+    },
+    {
+      "id": "S3",
+      "start": 8.913,
+      "end": 14.096
+    },
+    {
+      "id": "S4",
+      "start": 14.096,
+      "end": 18.455
+    },
+    {
+      "id": "S5",
+      "start": 18.455,
+      "end": 20.807
+    },
+    {
+      "id": "S6",
+      "start": 20.807,
+      "end": 25.78
+    }
+  ],
+  "total": 25.78,
+  "captions": [
+    {
+      "start": 0.05,
+      "end": 3.609,
+      "text": "Im Winter werden Rentieraugen innen *blau*."
+    },
+    {
+      "start": 3.609,
+      "end": 6.114,
+      "text": "Hinter der Netzhaut sitzt eine Art *Spiegel*,"
+    },
+    {
+      "start": 6.114,
+      "end": 7.144,
+      "text": "wie bei *Katzen*."
+    },
+    {
+      "start": 7.144,
+      "end": 9.116,
+      "text": "Im Sommer schimmert er *golden*."
+    },
+    {
+      "start": 9.116,
+      "end": 11.508,
+      "text": "Wenn die Sonne *wochenlang* nicht aufgeht,"
+    },
+    {
+      "start": 11.508,
+      "end": 14.279,
+      "text": "rücken darin feinste Fasern *enger* zusammen."
+    },
+    {
+      "start": 14.279,
+      "end": 16.184,
+      "text": "Dann leuchtet er *tiefblau*,"
+    },
+    {
+      "start": 16.184,
+      "end": 18.617,
+      "text": "und das Auge wird viel *empfindlicher* für Licht."
+    },
+    {
+      "start": 18.617,
+      "end": 21.003,
+      "text": "Von *keinem* anderen Säugetier kennt man das."
+    },
+    {
+      "start": 21.003,
+      "end": 23.621,
+      "text": "Die rote Nase ist ein *Märchen*."
+    },
+    {
+      "start": 23.621,
+      "end": 25.78,
+      "text": "Das *blaue* Leuchten nicht."
+    }
+  ],
+  "labels": {
+    "S1": [],
+    "S2": [],
+    "S3": [],
+    "S4": [],
+    "S5": [],
+    "S6": []
+  },
+  "ui": {
+    "follow": "+  FOLGEN",
+    "cta": "Folge für mehr *Technik*"
+  }
+}

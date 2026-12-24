@@ -1,0 +1,94 @@
+{
+  "topic": "Warum werden Rentieraugen im Winter blau?",
+  "hold_after_speech": 0.6,
+  "scenes": [
+    {
+      "id": "S1",
+      "vo": "Im Winter werden Rentieraugen innen blau."
+    },
+    {
+      "id": "S2",
+      "vo": "Hinter der Netzhaut sitzt eine Art Spiegel, wie bei Katzen. Im Sommer schimmert er golden."
+    },
+    {
+      "id": "S3",
+      "vo": "Wenn die Sonne wochenlang nicht aufgeht, rücken darin feinste Fasern enger zusammen."
+    },
+    {
+      "id": "S4",
+      "vo": "Dann leuchtet er tiefblau, und das Auge wird viel empfindlicher für Licht."
+    },
+    {
+      "id": "S5",
+      "vo": "Von keinem anderen Säugetier kennt man das."
+    },
+    {
+      "id": "S6",
+      "vo": "Die rote Nase ist ein Märchen. Das blaue Leuchten nicht."
+    }
+  ],
+  "labels": {
+    "S1": [],
+    "S2": [],
+    "S3": [],
+    "S4": [],
+    "S5": [],
+    "S6": []
+  },
+  "ui": {
+    "follow": "+  FOLGEN",
+    "cta": "Folge für mehr *Technik*"
+  },
+  "keywords": [
+    "blau",
+    "Spiegel",
+    "Katzen",
+    "golden",
+    "wochenlang",
+    "enger",
+    "tiefblau",
+    "empfindlicher",
+    "keinem",
+    "Märchen",
+    "Leuchten"
+  ],
+  "caption": "🦌 Rentiere haben im Winter blaue Augen. Aber nur innen.\n\nHinter der Netzhaut sitzt ein Spiegel, das Tapetum. Er wirft Licht zurück, damit das Auge im Dunkeln mehr sieht. Bei Katzen leuchtet er im Scheinwerfer.\n\n☀️ Im Sommer schimmert er beim Rentier golden.\n❄️ In der Polarnacht rücken die feinen Fasern darin enger zusammen. Dann wirft er vor allem blaues Licht zurück. Die Iris, also das, was man von außen als Augenfarbe sieht, bleibt braun.\n\nDie Netzhaut wird im Winter viel lichtempfindlicher. Wie viel davon genau am blauen Spiegel liegt, wird noch erforscht.\n\nWem erzählst du das heute am Weihnachtstisch? 🎄👇\n\nQuellen: Stokkan u. a. 2013 und Fosbury & Jeffery 2022 (Proceedings of the Royal Society B).\n3D-Modell Rentier: „Advent 2 : reindeer“ von redkaratz, Sketchfab, CC BY 4.0, bearbeitet (Fell ergänzt).\nGehirnmodell im Puppenkopf: HuBMAP CCF 3D Reference Object Library / Allen Institute, CC BY 4.0, bearbeitet.\nAnimation und Stimme KI-generiert.",
+  "hashtags": [
+    "#rentier",
+    "#wissen",
+    "#tiere",
+    "#weihnachten",
+    "#natur"
+  ],
+  "facts": [
+    {
+      "claim": "Tapetum lucidum im Sommer golden, im Winter tiefblau; Kollagenfasern rücken enger zusammen",
+      "sources": [
+        "https://doi.org/10.1098/rspb.2013.2451",
+        "https://doi.org/10.1098/rspb.2022.1002"
+      ]
+    },
+    {
+      "claim": "Netzhaut im Winter deutlich lichtempfindlicher; wochenlang keine Sonne",
+      "sources": [
+        "https://doi.org/10.1098/rspb.2013.2451"
+      ]
+    },
+    {
+      "claim": "Einziges bekanntes Säugetier mit jahreszeitlichem Farbwechsel des Tapetums",
+      "sources": [
+        "https://doi.org/10.1098/rspb.2022.1002"
+      ]
+    }
+  ],
+  "trend": {
+    "why_this_topic": "",
+    "signals": []
+  },
+  "template": "lehrmittel",
+  "voice": {
+    "provider": "gemini",
+    "voice_id": "Achird",
+    "model": "gemini-3.8-flash-tts"
+  }
+}
