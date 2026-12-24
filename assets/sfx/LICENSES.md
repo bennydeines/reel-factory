@@ -92,3 +92,35 @@ Musik daraus wird bewusst nicht benutzt (Content-ID nicht geprüft).
 | bell-1 | 0.51 s | CC0 1.0 | https://opengameart.org/content/100-cc0-sfx ("100 CC0 SFX" by rubberduck on OpenGameArt.org, file bell_02.ogg) |
 | glass-1 | 0.29 s | CC0 1.0 | https://opengameart.org/content/75-cc0-breaking-falling-hit-sfx ("75 CC0 breaking / falling / hit sfx" by rubberduck on OpenGameArt.org, file bfh1_glass_hit_01.ogg) |
 | heartbeat | 1.80 s | CC0 1.0 | https://opengameart.org/content/heartbeat-sounds ("Heartbeat sounds" by bart on OpenGameArt.org, file heartbeat_slow_0.wav) |
+
+## Echte Aufnahmen von Freesound (24.12.2026)
+Über den Datensatz FSD50K (https://huggingface.co/datasets/Fhrozen/FSD50k) geladen; nur Clips, deren Einzel-Lizenz dort als CC0 eingetragen ist. Hochpass 90–250 Hz (nichts brummt), Mono, 48 kHz. Weitere Klänge finden: `pipeline/find_sfx.py`.
+
+| Datei | Länge | Lizenz | Herkunft |
+|---|---|---|---|
+| boil-1 | 4.00 s | CC0 1.0 | https://freesound.org/s/203538/ ("Kettle Boiling.mp3" by _dc_ on Freesound) |
+| bubbles-1 | 5.00 s | CC0 1.0 | https://freesound.org/s/332658/ ("Bubbles.wav" by vjoe1985 on Freesound) |
+| steam-1 | 1.47 s | CC0 1.0 | https://freesound.org/s/234782/ ("Steam/hiss" by wubitog on Freesound) |
+| steam-2 | 1.33 s | CC0 1.0 | https://freesound.org/s/90143/ ("steam_burst.wav" by pengo_au on Freesound) |
+| steam-jet | 2.20 s | CC0 1.0 | https://freesound.org/s/153290/ ("Coffee machine steam" by gerardcatala on Freesound) |
+| splash-1 | 1.10 s | CC0 1.0 | https://freesound.org/s/174794/ ("120114_06 stones drop bath.WAV" by toiletrolltube on Freesound) |
+| match-1 | 1.50 s | CC0 1.0 | https://freesound.org/s/378633/ ("fire_match.wav" by 13FPanska_Kolar_Jan on Freesound) |
+| sleigh-hit | 0.88 s | CC0 1.0 | https://freesound.org/s/369506/ ("Sleigh bells hit" by Selector on Freesound) |
+| sleigh-1 | 4.00 s | CC0 1.0 | https://freesound.org/s/235465/ ("Sleigh_Bells_fast.wav" by jcdecha on Freesound) |
+| jingle-1 | 1.60 s | CC0 1.0 | https://freesound.org/s/127552/ ("Jingle-Bell2.wav" by romulofs on Freesound) |
+| snow-step-1 | 0.44 s | CC0 1.0 | https://freesound.org/s/231852/ ("Walk Snow" by alegemaate on Freesound) |
+| snow-step-2 | 0.44 s | CC0 1.0 | https://freesound.org/s/231852/ ("Walk Snow" by alegemaate on Freesound) |
+| snow-step-3 | 0.44 s | CC0 1.0 | https://freesound.org/s/231852/ ("Walk Snow" by alegemaate on Freesound) |
+| snow-step-4 | 0.44 s | CC0 1.0 | https://freesound.org/s/231852/ ("Walk Snow" by alegemaate on Freesound) |
+| snow-walk | 3.00 s | CC0 1.0 | https://freesound.org/s/379212/ ("walking in the deep snow" by 13F_Panska_Petruzelova_Anna on Freesound) |
+| kettle-klack | 0.32 s | CC0 1.0 | https://freesound.org/s/171248/ ("KettleBoiling" by Oddworld on Freesound) |
+| kettle-boil | 4.00 s | CC0 1.0 | https://freesound.org/s/171248/ ("KettleBoiling" by Oddworld on Freesound) |
+| wind-1 | 7.00 s | CC0 1.0 | https://freesound.org/s/256862/ ("Howling Wind" by Kodack on Freesound) |
+| meow-1 | 0.62 s | CC0 1.0 | https://freesound.org/s/110010/ ("cat meow II" by tuberatanka on Freesound) |
+| squeak-1 | 0.95 s | CC0 1.0 | https://freesound.org/s/240015/ ("Squeeze Toy.mp3" by survivalzombie on Freesound) |
+| squeak-2 | 0.42 s | CC0 1.0 | https://freesound.org/s/379234/ ("skiffy1.wav" by westington on Freesound) |
+| creak-1 | 1.60 s | CC0 1.0 | https://freesound.org/s/390124/ ("Door Creak 01" by XPLOman on Freesound) |
+| chalk-1 | 0.26 s | CC0 1.0 | https://freesound.org/s/398491/ ("writing - chalk - center 01.wav" by Anthousai on Freesound) |
+| chalk-2 | 0.27 s | CC0 1.0 | https://freesound.org/s/398491/ ("writing - chalk - center 01.wav" by Anthousai on Freesound) |
+| chalk-3 | 0.27 s | CC0 1.0 | https://freesound.org/s/398491/ ("writing - chalk - center 01.wav" by Anthousai on Freesound) |
+| chalk-4 | 0.27 s | CC0 1.0 | https://freesound.org/s/398491/ ("writing - chalk - center 01.wav" by Anthousai on Freesound) |

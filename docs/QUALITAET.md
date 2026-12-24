@@ -16,6 +16,17 @@ einer Kreidetafel, im Fensterlicht, mit 24 Bildern pro Sekunde** (`--fps 12` gib
   Zeiger, Kabel, Schlafmütze, Plätzchen mit Bissen (`B.biscuit('star', {bites})`), Teller, Krümel, Kreidezeichnungen, die sich selbst schreiben.
 - `parts/figur.js` (`LM`): Holzgliederpuppe mit offenem Kopf und kleinem Gehirn (`LM.puppet()`, Posen `stand/star/lounge/think`, `LM.mixPose`), Laufrad, Schweißband,
   Lineal-Wippe, Gehirn in Einzelteilen (`LM.explode(gehirn, 0…1)`).
+- `parts/kocher.js` (`LM`): Wasserkocher als aufgeschnittenes Werkstattmodell (Schnittflächen rot), kochendes Wasser mit Blasen, **Dampf aus Watte** (`LM.cotton`),
+  Bimetall-Scheibe, Metallstäbe, die sich biegen (`LM.bar`), Spiritusbrenner, Thermometer, Becher, Bergrelief aus echten Höhendaten (`LM.relief`, `assets/relief.js`).
+- `parts/tier.js` (`LM`): **Fell aus einzelnen Haaren auf jedem Modell** (`LM.fur(geo, {n, len, col, comb})`), Rentier mit drehbarem Kopf und leuchtenden Augen
+  (`assets/tier.js`, Modell von redkaratz, CC BY 4.0, **in der Caption nennen**), Katze, Flaschenbürsten-Tannen, Schnee- und Wiesenhügel, Schneefall mit echter
+  Bewegungsunschärfe (`shutter` + `pose` in `shot`), aufgeschnittenes Auge, Faserbündel, Lichthof (`LM.halo`), Taschenlampe (`LM.spot`). Nacht = `NIGHT` in
+  `content/2026-12-26-rentier/scenes.js`.
+- `parts/regie.js` (`RG`): Schnitt, Kamera, Gewicht, Tafelkoordinaten für alle Reels: `const { mk, at, look, orb, mix, shot, room, when, drift, … } = RG;` (nicht mehr je Reel neu schreiben).
+- **Fertige 3D-Modelle:** Objaverse auf Hugging Face (`allenai/objaverse`, Lizenz je Modell in den Metadaten; nur CC0 oder CC BY). `tools/prep_mesh.py` zerlegt,
+  verkleinert und schattiert sie. Organisches (Tiere, Körperteile) immer so, nie aus Kugeln zusammenbauen.
+- **Echte Geräusche suchen:** `python3 pipeline/find_sfx.py kettle boil` (Freesound-Clips mit einzeln geprüfter CC0-Lizenz), schneiden, Hochpass, `assets/sfx` + `LICENSES.md`.
+  Den Leitton des Reels zuerst suchen (Wasserkocher: das echte Klacken eines echten Schalters).
 - Dinge, die fallen, rechnet Rapier vorher aus (`tools/sim_fall.mjs` → `anim/sim.js`), nicht schätzen.
 - `window.SCENE_EVENTS()` listet alle Momente, die ein Geräusch machen; `sfx/make_sfx.py` liest sie (Beispiel: `content/2026-12-24-gehirn-zucker/`).
 - `when(sc, 'Wort', ersatz)` löst Bewegungen genau beim gesprochenen Wort aus.
@@ -117,6 +128,8 @@ gern gemischt: Alles aus `lib.js` lässt sich über das 3D-Bild zeichnen.
 - [x] Bremse mit Hydraulik, Kühlkanälen, ABS (22.12., `brake.js`); Zapfpistole (22.12., `nozzle.js`).
 - [x] Ganzes Auto als Glaskörper („Röntgenblick“) mit Baugruppen an der richtigen Stelle (22.12., `drivetrain.js`).
 - [x] Explosionszeichnung als Einstieg und nahtlose Schleife (22.12., `auto-bauen`). Ergebnis nach 2–3 Tagen eintragen.
+- [x] Echte 3D-Modelle aus freiem Katalog, Fell, Watte-Dampf, Schneesturm, Nachtlicht, Höhendaten (24.12., `kocher.js`, `tier.js`).
+- [ ] Tier läuft wirklich (Beine mit Gelenken); Wasseroberfläche, in die etwas eintaucht (Spritzer als Körper).
 - [ ] Vergleich nebeneinander (mit/ohne Bauteil), z. B. mit und ohne ABS.
 - [x] Flüssigkeit im Schnitt: Strahl, Oberfläche mit Wellen, Blasen, Überlaufen (22.12., `nozzle.js`).
 - [ ] Verformung (Reifen auf nasser Straße, Öl zwischen Lagerflächen).

@@ -2,6 +2,16 @@
 
 Quelle: `content/instagram/insights.json` (täglich). Neue Einträge oben. Erst ab mehreren Reels belastbar.
 
+## 2026-12-24: Zwei Wetten auf das Zapfpistolen-Muster
+Schwachstelle laut Zahlen: fast keine Weiterleitungen und Kommentare; laut Besitzer sah vieles noch zu gebaut aus. Heute geändert:
+- **Wasserkocher „Klack“ (25.12. 18 Uhr, 25 s):** Kopie des Musters, das am 23.12. über 1.200 Aufrufe brachte: Gegenstand aus jeder Küche, ein Geräusch, das jeder kennt,
+  verstecktes Teil, Schnitt durchs Innere. Neu: Werkstattmodell mit roten Schnittflächen, Dampf aus Watte, echtes Schalterklacken als Leitton.
+  Erwartung: Ø Wiedergabe wie Zapfpistole (≥ 45 %). Liegt sie darunter, lag der Erfolg eher am Auto-Thema als am Muster.
+- **Rentieraugen (26.12. 12 Uhr, 26 s):** Tier + Weihnachten + „das wusste ich nicht“. Neu: echtes Modell mit Fell aus rund 150.000 Haaren, Schneesturm, Nachtlicht.
+  Erwartung: mehr Weiterleitungen als die Technik-Reels (Caption fragt „Wem erzählst du das heute?“).
+- **Stimmen im Vergleich:** Wasserkocher = Sadaltager, Rentier = Achird. Am 28.12. Ø Wiedergabe in % vergleichen, vorher nichts daraus schließen.
+- Technik: Fell kostet kaum Rechenzeit (150.000 Haare = 450.000 Dreiecke, rund 10 s je Bild in Vorschaugröße mit 4 Belichtungen, während ein zweiter Render lief).
+
 ## 2026-12-23 abends: Zapfpistole über 1000, was war anders?
 | Reel (Stand 21:23 Uhr) | Länge | Aufrufe | Reichweite | Ø Wiedergabe | Likes | Teilen |
 |---|---|---|---|---|---|---|
