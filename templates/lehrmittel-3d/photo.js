@@ -83,12 +83,13 @@
     const sx = new T.Vector3().crossVectors(S0, V(0, 1, 0)).normalize(), sy = new T.Vector3().crossVectors(sx, S0), wd = { win: V(...(o.win || [-.86, .34, .36])).normalize() }, sp = R.shadowMap.type; R.shadowMap.type = T.PCFShadowMap;
     for (const l of [L0.sun, L0.sky]) { Object.assign(l.shadow.camera, { left: -q, right: q, top: q, bottom: -q, near: .5, far: 40 }); l.shadow.camera.updateProjectionMatrix(); l.target.position.copy(c); }
     L0.sun.shadow.radius = 2.2; L0.sky.shadow.radius = 1; L0.sun.color.set(s.color); L0.sun.intensity = s.I; const am = o.fill == null ? 1 : o.fill; L0.hemi.color.setRGB(.55, .55, .52); L0.hemi.groundColor.setRGB(.42, .27, .16); L0.hemi.intensity = .34 * am; o.scene.environmentIntensity = o.gloss == null ? .5 : o.gloss;
+    const LI = o.lights; if (LI) { L0.hemi.intensity = 0; L0.sun.shadow.radius = L0.sky.shadow.radius = 2.4; }      // real light capture (parts/echt.js): 2 of its 2n lights per exposure
     R.setRenderTarget(acc); R.setClearColor(0, 0); R.clear(); cam.aspect = W / H; const base = new T.Vector3(), rx = new T.Vector3(), ry = new T.Vector3(), rz = new T.Vector3();
     for (let i = 0; i < n; i++) {
       if (P.win) P.win.visible = true; if (o.pose) o.pose(o.t + (o.shutter ? ((i + .5) / n - .5) * o.shutter : 0));
       const a = i * GA, ds = Math.sqrt((i + .5) / n), u = 1 - 1.18 * pr(i, 0), az = TAU * pr(i, 1), sr = Math.sqrt(1 - u * u), d = V(sr * Math.cos(az), u, sr * Math.sin(az));
       L0.sun.position.copy(c).addScaledVector(S0, 18).addScaledVector(sx, Math.cos(a) * ds * s.size * 18).addScaledVector(sy, Math.sin(a) * ds * s.size * 18);
-      const rad = sky(d, wd); L0.sky.color.setRGB(...rad); L0.sky.intensity = TAU * 1.18 * am * .5; L0.sky.position.copy(c).addScaledVector(d, 18);
+      if (LI) { [L0.sun, L0.sky].forEach((l, j) => { const q = LI[(i * 2 + j) % LI.length]; l.position.copy(c).addScaledVector(q.d, 18); l.color.setRGB(...q.c); l.intensity = n; }); if (o.each) o.each(i, n); } else { const rad = sky(d, wd); L0.sky.color.setRGB(...rad); L0.sky.intensity = TAU * 1.18 * am * .5; L0.sky.position.copy(c).addScaledVector(d, 18); }
       cam.updateProjectionMatrix(); cam.updateMatrixWorld(); base.copy(cam.position); cam.matrixWorld.extractBasis(rx, ry, rz);
       const la = TAU * pr(i, 2), lr = Math.sqrt(pr(i, 3)) * (o.ap || 0), ox = Math.cos(la) * lr, oy = Math.sin(la) * lr, e = cam.projectionMatrix.elements, f = o.focus || 5;
       const g1 = Math.sqrt(-2 * Math.log(1 - .98 * pr(i, 4))) * .46, g2 = TAU * pr(i, 5);

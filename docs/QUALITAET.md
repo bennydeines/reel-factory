@@ -4,26 +4,26 @@ Vorgabe des Besitzers (21.12.2026): *„Die Animation muss krass und detailreich
 verbesserst und nach Verbesserungen suchst. … Ab morgen machst du alles dementsprechend besser (viel besser).“*
 Diese Datei gilt für **jedes** Reel ab dem 22.12.2026.
 
-## 0. Stil-Wechsel seit 24.12.2026 (gilt vor Abschnitt 1)
-Besitzer am 24.12.: „Bitte achte in Zukunft bei den Animationen, dass du einen anderen Stil benutzt. Den, den du jetzt hast, gefällt mir nicht sooo sehr.
-Wenn die Videos aber dadurch explodieren, behalte ihn, ansonsten … schauen, ob du andere ausprobieren kannst.“
-- **Neue Reels nicht mehr in der „Lehrmittelsammlung“** (Abschnitt 1). Sie bleibt nur, wenn die drei fertigen Reels (Gehirn 25.12., Wasserkocher 25.12., Rentier 26.12.)
-  deutlich über der Zapfpistole (1.613 Aufrufe) landen. Entscheidung am 28.12. nach den Zahlen.
-- **Vier neue Stile, fertig als Baukasten** `templates/lehrmittel-3d/parts/stile.js` (`ST`), Beispielszenen `content/stilproben/scenes.js`:
-
-| Stil | Aufruf | Wie er wirkt | Bilder/s der Figuren | Rechenzeit |
-|---|---|---|---|---|
-| **Knete** | `ST.knete` | Trickfilm-Plastilin, Dellen, feine Fingerabdrücke, die Oberfläche „lebt“ | 12 | mittel |
-| **Papier** | `ST.papier` | Scherenschnitt in Ebenen mit echten Schatten, Messingklammern als Gelenke | 24 | mittel |
-| **Comic** | `ST.comic` | Tuschelinien, Druckpunkte im Schatten, Lautschrift „KLACK!“ | 12 | sehr kurz |
-| **Crashlabor** | `ST.labor` | helles Studio, Chrom, Lack, Gewebe | 24 | mittel |
-
-- Ein Stil-Objekt kann `flat` (Umriss mit Dicke), `blob`, `limb`, `disc`, `belt`. Einen Gegenstand **einmal** damit beschreiben, dann sieht er in jedem Stil anders aus.
-  `pz` = Ebene im Papierstil, `z`/`d` = Lage und Dicke in den anderen. Fertig: Testpuppe mit Mimik (`ST.dummy`), Cabrio (`ST.car`), Gurtrolle (`ST.reel`), Helm (`ST.hat`).
-- Papier filmt man **frontal** (sonst sieht man die Lücken zwischen den Ebenen), die anderen gern schräg von vorn.
-- **Farben kräftig halten:** Belichtung um 0,8–1,0 und `sat` um 1,4. Zu hell belichtet wird Rot zu Lachs und Metall zu Gips. Metall braucht eine Umgebung mit hellen
-  Streifen und dunklem Horizont (`ST.env()`), sonst sieht Stahl aus wie Glas.
-- Nie zwei Reels hintereinander mit demselben Hintergrund. Ein Stil läuft mindestens drei Reels lang, sonst sagen die Zahlen nichts über ihn.
+## 0. Look seit 25.12.2026: „Echt“ (gilt vor Abschnitt 1)
+Besitzer am 25.12. zu den vier Stilproben: „Ne, lieber einen **realistischeren** Animationsstil, also nicht so krass fake Dinger … Bisher war es nicht so schlecht,
+nur **leicht verbessern** bitte und **an den Markt anpassen**, was gefragt ist.“ → Entschieden, nicht wieder fragen.
+- **Nicht mehr:** Knete, Papier, Comic, Crashlabor, Testpuppen, Pappe, Holzsockel, Bühnenlicht. `parts/stile.js` bleibt nur als Werkzeugkiste (`round`, `ribbon`, `rect` …).
+- **Was gefragt ist** (Recherche 25.12.): Die größten „So funktioniert's“-Kurzvideos zeigen **einen echten Gegenstand**, öffnen ihn (Schnitt, Glasgehäuse, Explosion) und lassen den
+  Mechanismus laufen. Aufbau: Alltagsgegenstand, den jeder kennt → hinein → das eine Teil → Auslöser → Wirkung, 18–30 s.
+- **Baustein `templates/lehrmittel-3d/parts/echt.js` (`E`)**, Vorbildszene `content/stilproben/gurt_echt.js` mit Teilen aus `parts/gurt.js`:
+  - `E.studio(szene, 'yaris'|'werkstatt'|'autoshop', {turn, blur})`: Licht, Spiegelungen und Hintergrund kommen aus **einem echten 360°-Foto** (Poly Haven, CC0). `blur: 0` = Raum
+    erkennbar (nur mit scharfem Ausschnitt `assets/hdri/yaris_scharf.js`), `2.2`/`5` = Makro-Unschärfe. `turn` (0–1) dreht den Raum: **immer 4–8 Richtungen als Standbild vergleichen**,
+    Licht von der Seite gewinnt fast immer, Licht von vorn wirkt flach.
+  - `E.shot(ctx, w, sc, {...})` statt `P.shot`: weiche, farbige Schatten aus 2n echten Lichtrichtungen. `pose` + `shutter: 1/60` = Bewegungsunschärfe, `probe` = Kugel und Chrom spiegeln
+    ihre Nachbarn, `bg` = Helligkeit nur des Hintergrunds, `defocus` = Unschärfe nur des Hintergrunds.
+  - `E.mat({color, metal, rough, scr, smu, gr, dust})`: jedes Material hat Kratzer, Fingerabdrücke, ungleichen Glanz. Fertig in `E.M`: Zink, Stahl, Chrom, Sinter, POM (Zahnrad-Weiß),
+    Gelb, Schwarz, genarbter Kunststoff, Rot. Gewebe: `E.webbing()`. Neue Räume: `python3 -I tools/hdri.py IN.hdr OUT.js NAME --wb 0.9` (Quelle: `api.polyhaven.com`, Dateien von `dl.polyhaven.org`).
+  - Untertitel groß und klar: `window.CAP_STYLE = 'klar'` (weiß, Schlüsselwort gelb).
+- **Regeln, damit es echt bleibt:** (1) Erstes Bild = der echte Gegenstand in seiner echten Umgebung, sofort erkennbar. (2) Berührungen **rechnen**, nicht schätzen (Kugel liegt auf, Zahn greift).
+  (3) Schnittflächen in der Farbe des Materials, matt, kein Signalrot. (4) Eine Farbe führt das Auge (das Teil, um das es geht), der Rest bleibt materialfarben. (5) Keine fremden Marken oder Logos
+  scharf im Bild. (6) Keine Fotos echter Menschen verändern. (7) Echte Unordnung: kleine Kratzer, Staub, Etikett, Schrauben, aber nie so stark, dass es nach Muster aussieht.
+- Drei Einstellungen Nähe, eine Totale: Der Gegenstand füllt mindestens zwei Drittel der Breite.
+- Themen, zu denen kein passender Raum da ist (Körper, Tiere, Weltall): gleiches Verfahren mit neutralem Raum, **reale Vorbilder** ansehen, keine Modelle aus Pappe oder Holz.
 
 ## 1. Bisheriger Look (24.12.2026): „Lehrmittelsammlung“
 Grund: Rückmeldung am 23.12., die Videos sähen „ein bisschen zu KI-mäßig“ aus. Typisch KI wirken: Neonleuchten auf Schwarz, Glas und Hochglanz,

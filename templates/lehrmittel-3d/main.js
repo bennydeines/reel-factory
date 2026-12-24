@@ -29,8 +29,13 @@
     const words = c.text.split(' '), n = words.map(w => w.replace(/\*/g, '').length + 1), tot = n.reduce((a, b) => a + b, 0), span = Math.min(c.end - c.start, tot * .085 + .1), pos = (t - c.start + .05) / span * tot;
     let act = -1, acc = 0; const key = words.findIndex(w => w.includes('*')); n.forEach((q, k) => { if (pos >= acc && k === key) act = k; acc += q; });   // the line is drawn under the key word once it is spoken
     const y = (window.SCENE_CAP_Y || {})[sceneAt(t).id] || 1384, r = (L.hash(i, 3) - .5) * .022, k = Math.round((t - c.start) * FPS);
+    if (window.CAP_STYLE === 'klar') return clear(words, y, (t - c.start), key);
     P.label(ctx, words.map(w => w.replace(/\*/g, '')).join(' '), { act, y: y + (k === 0 ? -9 : 0), rot: r + (k === 0 ? .012 : 0) });     // first picture: strip is just being laid down
   }
+  // window.CAP_STYLE = 'klar': large white letters, key word in yellow (for the realistic look, parts/echt.js)
+  function clear(words, y, a, key) { const f = 82; ctx.save(); ctx.font = `800 ${f}px "Libre Franklin"`; ctx.letterSpacing = '-1.5px'; const p = words.map(w => w.replace(/\*/g, '')), sp = ctx.measureText(' ').width, wd = (l) => l.reduce((q, w) => q + ctx.measureText(w).width, 0) + sp * (l.length - 1), all = p.map((w, i) => ({ w, k: i === key })); let ls = [all];
+    if (wd(p) > 880) { let b = 1, d = 1e9; for (let i = 1; i < p.length; i++) { const q = Math.max(wd(p.slice(0, i)), wd(p.slice(i))); if (q < d) { d = q; b = i; } } ls = [all.slice(0, b), all.slice(b)]; }
+    const s = 1 + .07 * Math.exp(-18 * a) * Math.cos(26 * a); ctx.translate(500, y); ctx.scale(s, s); ctx.lineJoin = 'round'; ls.forEach((l, i) => { let x = -wd(l.map(q => q.w)) / 2; for (const q of l) { ctx.shadowColor = 'rgba(0,0,0,.55)'; ctx.shadowBlur = 26; ctx.shadowOffsetY = 5; ctx.strokeStyle = 'rgba(8,9,11,.85)'; ctx.lineWidth = 9; ctx.strokeText(q.w, x, i * 92); ctx.shadowColor = 'transparent'; ctx.fillStyle = q.k ? '#ffc61a' : '#fff'; ctx.fillText(q.w, x, i * 92); x += ctx.measureText(q.w).width + sp; } }); ctx.restore(); }
   const sceneAt = (t) => TL.scenes.find(s => t < s.end - 1e-4) || TL.scenes[TL.scenes.length - 1];
 
   function renderAt(t0) {

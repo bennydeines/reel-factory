@@ -65,8 +65,8 @@ Ablauf in `docs/QUALITAET.md`, Abschnitt 2: Zahlen ansehen, eine Schwachstelle b
    Nie während eines Renders prüfen oder aufnehmen (Whisper braucht alle Kerne).
 5. `reel.py timeline`, dann `reel.py scenecheck` (Whisper hört jede Szene einzeln: steckt in jeder Szene genau ihr Text?
    Wenn nicht: die passende Pause aus der Ausgabe nehmen, `reel.py voice WORK --align-only --pin "…Satzende.=Sekunde"`,
-   Timeline neu, wieder scenecheck). Danach **eigene Animation** in `anim/scenes.js` (keine Platzhalter!) im **neuen Stil**
-   (`docs/QUALITAET.md`, Abschnitt 0; welcher gerade dran ist, steht in `config.json` → `style`): jede Szene zeigt, was gesagt wird, als Gegenstand. Bausteine aus
+   Timeline neu, wieder scenecheck). Danach **eigene Animation** in `anim/scenes.js` (keine Platzhalter!) im Look **„Echt“**
+   (`docs/QUALITAET.md`, Abschnitt 0, vom Besitzer entschieden; `parts/echt.js`, Vorbild `content/stilproben/gurt_echt.js`): jede Szene zeigt, was gesagt wird, als Gegenstand. Bausteine aus
    `templates/lehrmittel-3d/parts/` wiederverwenden, neue dort ablegen. `reel.py stills` → `stills/sheet.png` **ansehen**, Checkliste aus
    `docs/QUALITAET.md` abhaken, korrigieren, mindestens drei Runden, die wichtigsten Bilder in voller Größe.
    Dann **Bewegungsvorschau** (`node anim/render.mjs --timeline anim/timeline.json --out prev/video_noaudio.mp4 --preview --n 2 --workers 3`, ~10 min) und

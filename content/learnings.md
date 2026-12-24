@@ -2,6 +2,15 @@
 
 Quelle: `content/instagram/insights.json` (täglich). Neue Einträge oben. Erst ab mehreren Reels belastbar.
 
+## 2026-12-25: Der Besitzer will es realistisch
+**Besitzer:** Knete, Papier, Comic und Crashlabor sind „krass fake“. Lieber realistischer, den bisherigen Look nur leicht verbessern, an die Nachfrage anpassen.
+- **Neu:** Look „Echt“ (`docs/QUALITAET.md`, Abschnitt 0): Licht und Umgebung aus echten 360°-Fotos, Materialien mit Gebrauchsspuren, Schnitt durch echte Alltagsgegenstände, klare große Untertitel.
+- **Markt:** Die Kanäle mit den meisten Aufrufen im Erklär-Kurzvideo zeigen realistische 3D-Gegenstände, die geöffnet werden (Aufrufzahlen dort stammen von Dritten, nicht selbst geprüft). Laut Sprout Social
+  ist Lerninhalt die gefragteste Art, und gut die Hälfte der Befragten sieht oft „AI slop“: ein Look, der nach Fotografie aussieht, und die ehrliche Kennzeichnung sind also beides Vorteile.
+- **Nächstes Auto-Reel: Sicherheitsgurt „Klack“** für den 26.12. 18 Uhr, im neuen Look. Mechanik, Schloss, Gurtband und Schnitte sind fertig: `content/stilproben/gurt_echt.js` + `parts/gurt.js` (dazu
+  `assets/hdri/yaris.js`, `yaris_scharf.js`, `werkstatt.js` in `index.html` einschalten). Darauf aufbauen, auf 18–24 s erweitern, alle Fakten mit Patent-Belegen von oben.
+- **Wette für das Gurt-Reel:** nur der Look ist neu (Aufbau wie Zapfpistole). Prüfen nach 48 h: Ø Wiedergabe ≥ 50 % und mehr Weiterleitungen als Zapfpistole (2).
+
 ## 2026-12-24 mittags: Leiser, neuer Stil, Plan Richtung 100.000
 **Besitzer:** Musik A bleibt. Geräusche leiser („sonst ist eine Reizüberflutung“). Alle 2–3 Tage ein Auto-Reel. Anderer Animationsstil. Langfristig stetig 100.000 Aufrufe.
 - **Ton gemessen** (lauteste Stelle der Geräusche / Musik, in dB unter der Stimme): Zapfpistole 14 / 21, Bremsen-Nachfolger Lenkung 14 / 21, aber Wasserkocher 4 / 2, Rentier 4 / 2, Gehirn 7 / 3.

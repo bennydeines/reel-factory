@@ -1,56 +1,50 @@
 {
-    "approval": "auto",
-    "per_day": 2,
-    "languages": [
-        "de"
-    ],
-    "platforms": [
-        "tiktok",
-        "instagram"
-    ],
-    "voice": {
-        "provider": "gemini",
-        "voice_id": "Achird",
-        "rotation": [
-            "Achird",
-            "Sadaltager"
-        ],
-        "model": "gemini-3.8-flash-tts",
-        "model_fallback": "gemini-3.1-flash-tts-preview",
-        "tempo": 1.0,
-        "max_pause": 0.26,
-        "note": "Beide Stimmen wechseln sich ab (Wunsch des Besitzers am 23.12.2026 abends). reel.py new traegt die naechste ins Skript ein; voice_id gilt nur, wenn dort keine steht.",
-        "fallback": {
-            "provider": "qwen3-local",
-            "voice_id": "erzaehler-lebendig",
-            "model": "Qwen3-TTS-12Hz-1.7B-VoiceDesign",
-            "seed": 7,
-            "max_pause": 0.36,
-            "instruct": "Deutscher Erzähler, Mitte dreißig, warme, lebendige, natürliche Männerstimme in mittlerer Lage. Erzählt einem Freund mit echter Neugier und einem Schmunzeln etwas Verblüffendes. Lockeres, flüssiges Sprechtempo, kurze Pausen, natürliche Betonung, wie in einem guten Podcast. Kein Ansager, keine Werbung."
-        }
-    },
-    "instagram": {
-        "user_id": "17841459457716302",
-        "note": "Instagram-Konto-ID aus dem Meta-Dashboard (API-Einrichtung, Zugriffstokens). Nur noetig fuer EAA-Business-Tokens.",
-        "timezone": "Europe/Berlin",
-        "slots": [
-            "12:00",
-            "18:00"
-        ]
-    },
-    "style": {
-        "current": "knete",
-        "candidates": [
-            "knete",
-            "papier",
-            "comic",
-            "labor"
-        ],
-        "decided_by_owner": false,
-        "note": "Stilproben am 24.12.2026 an den Besitzer geschickt. Solange er keinen waehlt: Knete. Bausteine in templates/lehrmittel-3d/parts/stile.js, Regeln in docs/QUALITAET.md Abschnitt 0."
-    },
-    "car_reel_every_days": [
-        2,
-        3
-    ]
+ "approval": "auto",
+ "per_day": 2,
+ "languages": [
+  "de"
+ ],
+ "platforms": [
+  "tiktok",
+  "instagram"
+ ],
+ "voice": {
+  "provider": "gemini",
+  "voice_id": "Achird",
+  "rotation": [
+   "Achird",
+   "Sadaltager"
+  ],
+  "model": "gemini-3.8-flash-tts",
+  "model_fallback": "gemini-3.1-flash-tts-preview",
+  "tempo": 1.0,
+  "max_pause": 0.26,
+  "note": "Beide Stimmen wechseln sich ab (Wunsch des Besitzers am 23.12.2026 abends). reel.py new traegt die naechste ins Skript ein; voice_id gilt nur, wenn dort keine steht.",
+  "fallback": {
+   "provider": "qwen3-local",
+   "voice_id": "erzaehler-lebendig",
+   "model": "Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+   "seed": 7,
+   "max_pause": 0.36,
+   "instruct": "Deutscher Erzähler, Mitte dreißig, warme, lebendige, natürliche Männerstimme in mittlerer Lage. Erzählt einem Freund mit echter Neugier und einem Schmunzeln etwas Verblüffendes. Lockeres, flüssiges Sprechtempo, kurze Pausen, natürliche Betonung, wie in einem guten Podcast. Kein Ansager, keine Werbung."
+  }
+ },
+ "instagram": {
+  "user_id": "17841459457716302",
+  "note": "Instagram-Konto-ID aus dem Meta-Dashboard (API-Einrichtung, Zugriffstokens). Nur noetig fuer EAA-Business-Tokens.",
+  "timezone": "Europe/Berlin",
+  "slots": [
+   "12:00",
+   "18:00"
+  ]
+ },
+ "style": {
+  "current": "echt",
+  "decided_by_owner": true,
+  "note": "Besitzer am 25.12.2026: realistischer, keine Spielzeug-Looks (Knete, Papier, Comic, Crashlabor), bisherigen Look nur leicht verbessern, an die Nachfrage anpassen. Baustein: templates/lehrmittel-3d/parts/echt.js (E), Regeln: docs/QUALITAET.md Abschnitt 0."
+ },
+ "car_reel_every_days": [
+  2,
+  3
+ ]
 }
