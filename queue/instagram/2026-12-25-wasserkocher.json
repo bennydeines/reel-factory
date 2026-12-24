@@ -1,0 +1,15 @@
+{
+  "slug": "2026-12-25-wasserkocher",
+  "status": "approved",
+  "publish_at": "2026-12-25T17:00:00Z",
+  "publish_at_local": "2026-12-25 18:00",
+  "video_url": "https://raw.githubusercontent.com/bennydeines/reel-factory-site/media-2026-12-25-wasserkocher/reel.mp4",
+  "share_to_feed": true,
+  "caption": "☕ Klack. Und das Wasser kocht. Aber woher weiß er das?\n\nEin normaler Wasserkocher misst gar nicht das Wasser. Er wartet auf den Dampf: Der zieht durch einen kleinen Kanal, oft im Griff, zu einem runden Blech aus zwei Metallen. Wird es heiß, springt es um wie der Deckel eines Marmeladenglases und drückt den Schalter weg. Das ist das Klack.\n\n🏔️ Deshalb klappt es auch auf der Zugspitze, wo Wasser schon bei rund 90 °C kocht.\n🫖 Bei offenem Deckel zieht der Dampf nach oben weg und der Kocher kocht weiter. Bitte nicht ausprobieren: Dampf ist heiß, und Deckel zu spart Strom.\n\nModelle mit Temperaturwahl messen zusätzlich mit einem Fühler.\n\nWas in deiner Küche macht noch Klack und du weißt nicht, warum? 👇\n\nQuellen: Ingenia (Royal Academy of Engineering), US-Patent 6914514, Wikipedia „Wasserkocher“.\nGehirnmodell im Puppenkopf: HuBMAP CCF 3D Reference Object Library / Allen Institute, CC BY 4.0, bearbeitet.\nHöhendaten Zugspitze: Mapzen Terrain Tiles; EU-DEM mit Copernicus-Daten, finanziert von der EU; © offene Daten Österreichs, DGM; SRTM/USGS.\nAnimation und Stimme KI-generiert.\n\n#wasserkocher #wissen #alltagswissen #physik #technik",
+  "approved": {
+    "at": "2026-12-24T06:20:54Z",
+    "by": "owner (standing approval)",
+    "note": "Dauerfreigabe des Besitzers vom 21.12.2026"
+  },
+  "cover_url": "https://raw.githubusercontent.com/bennydeines/reel-factory-site/media-2026-12-25-wasserkocher/cover.jpg"
+}
