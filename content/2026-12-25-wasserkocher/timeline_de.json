@@ -1,0 +1,115 @@
+{
+  "fps": 30,
+  "scenes": [
+    {
+      "id": "S1",
+      "start": 0.0,
+      "end": 4.0
+    },
+    {
+      "id": "S2",
+      "start": 4.0,
+      "end": 7.877
+    },
+    {
+      "id": "S3",
+      "start": 7.877,
+      "end": 11.367
+    },
+    {
+      "id": "S4",
+      "start": 11.367,
+      "end": 16.253
+    },
+    {
+      "id": "S5",
+      "start": 16.253,
+      "end": 21.287
+    },
+    {
+      "id": "S6",
+      "start": 21.287,
+      "end": 25.21
+    }
+  ],
+  "total": 25.21,
+  "captions": [
+    {
+      "start": 0.05,
+      "end": 0.845,
+      "text": "*Klack*."
+    },
+    {
+      "start": 0.845,
+      "end": 2.875,
+      "text": "Woher weiß der Wasserkocher,"
+    },
+    {
+      "start": 2.875,
+      "end": 4.186,
+      "text": "dass es *kocht*?"
+    },
+    {
+      "start": 4.186,
+      "end": 6.137,
+      "text": "Das Wasser misst er *gar* nicht."
+    },
+    {
+      "start": 6.137,
+      "end": 8.179,
+      "text": "Er wartet auf *Dampf*."
+    },
+    {
+      "start": 8.179,
+      "end": 9.902,
+      "text": "Der strömt durch einen *Kanal*"
+    },
+    {
+      "start": 9.902,
+      "end": 11.537,
+      "text": "auf ein kleines *Blech*."
+    },
+    {
+      "start": 11.537,
+      "end": 14.438,
+      "text": "Zwei Metalle, eins dehnt sich *stärker* aus."
+    },
+    {
+      "start": 14.438,
+      "end": 16.424,
+      "text": "Und *klack*, springt es um."
+    },
+    {
+      "start": 16.424,
+      "end": 18.359,
+      "text": "Das klappt sogar auf der *Zugspitze*."
+    },
+    {
+      "start": 18.359,
+      "end": 21.464,
+      "text": "Da *kocht* Wasser schon bei rund neunzig Grad."
+    },
+    {
+      "start": 21.464,
+      "end": 23.475,
+      "text": "Nur wenn der *Deckel* offen ist,"
+    },
+    {
+      "start": 23.475,
+      "end": 25.21,
+      "text": "wartet er *vergeblich*."
+    }
+  ],
+  "labels": {
+    "S1": [],
+    "S2": [],
+    "S3": [],
+    "S4": [],
+    "S5": [],
+    "S6": []
+  },
+  "ui": {
+    "follow": "+  FOLGEN",
+    "cta": "Folge für mehr *Technik*"
+  }
+}

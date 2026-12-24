@@ -39,6 +39,11 @@ kurz wackeln und haben ein Geräusch; das erste Bild ist mitten in der Bewegung.
 **Pflichtprüfung vor dem vollen Render:** `python3 pipeline/motion.py prev/video_noaudio.mp4 --sheet prev/blatt.jpg` auf die Bewegungsvorschau. Es darf keine
 „quiet“-Stelle melden, im Schnitt höchstens 1,6 s pro Einstellung. Vergleich: Fassung 1 hatte 11 Einstellungen und 4 Stillstände, Fassung 2 hat 17 und keinen.
 
+**Quellenangaben, die in die Caption müssen (vor dem Hochladen abgleichen, was im Bild ist):** Gehirn, auch im offenen Puppenkopf → „HuBMAP CCF 3D Reference Object
+Library / Allen Institute, CC BY 4.0, bearbeitet“; Rentier → „Advent 2 : reindeer“ von redkaratz, Sketchfab, CC BY 4.0, bearbeitet; Zugspitze → „Mapzen Terrain Tiles; EU-DEM mit
+Copernicus-Daten, finanziert von der EU; © offene Daten Österreichs, DGM; SRTM/USGS“.
+**Gebürstetes Metall** kann die Linienprüfung auslösen (feine waagerechte Maserung). Erst ansehen; ist es nur Maserung, die betroffenen Einzelbilder glätten, nicht das ganze Video.
+
 **Regeln für diesen Look:** ein Hauptgegenstand pro Bild; nichts schwebt ohne Grund; harte Schnitte; ein kleiner Witz pro
 Reel, der etwas erklärt (Gehirn auf dem Sofa = Ruheverbrauch); Untertitel nie über den Schnitt; Schrift nie über der Sache, um die es geht.
 Zeichnungen auf der Tafel sind unscharf im Hintergrund: höchstens zwei kurze Zeilen, groß.

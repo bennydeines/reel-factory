@@ -1,0 +1,111 @@
+{
+  "topic": "Woher weiß der Wasserkocher, dass es kocht?",
+  "hold_after_speech": 0.6,
+  "scenes": [
+    {
+      "id": "S1",
+      "vo": "Klack. Woher weiß der Wasserkocher, dass es kocht?"
+    },
+    {
+      "id": "S2",
+      "vo": "Das Wasser misst er gar nicht. Er wartet auf Dampf."
+    },
+    {
+      "id": "S3",
+      "vo": "Der strömt durch einen Kanal auf ein kleines Blech."
+    },
+    {
+      "id": "S4",
+      "vo": "Zwei Metalle, eins dehnt sich stärker aus. Und klack, springt es um."
+    },
+    {
+      "id": "S5",
+      "vo": "Das klappt sogar auf der Zugspitze. Da kocht Wasser schon bei rund neunzig Grad."
+    },
+    {
+      "id": "S6",
+      "vo": "Nur wenn der Deckel offen ist, wartet er vergeblich."
+    }
+  ],
+  "labels": {
+    "S1": [],
+    "S2": [],
+    "S3": [],
+    "S4": [],
+    "S5": [],
+    "S6": []
+  },
+  "ui": {
+    "follow": "+  FOLGEN",
+    "cta": "Folge für mehr *Technik*"
+  },
+  "keywords": [
+    "Klack",
+    "kocht",
+    "gar",
+    "Dampf",
+    "Kanal",
+    "Blech",
+    "stärker",
+    "klack",
+    "Zugspitze",
+    "neunzig",
+    "Deckel",
+    "vergeblich"
+  ],
+  "caption": "☕ Klack. Und das Wasser kocht. Aber woher weiß er das?\n\nEin normaler Wasserkocher misst gar nicht das Wasser. Er wartet auf den Dampf: Der zieht durch einen kleinen Kanal, oft im Griff, zu einem runden Blech aus zwei Metallen. Wird es heiß, springt es um wie der Deckel eines Marmeladenglases und drückt den Schalter weg. Das ist das Klack.\n\n🏔️ Deshalb klappt es auch auf der Zugspitze, wo Wasser schon bei rund 90 °C kocht.\n🫖 Bei offenem Deckel zieht der Dampf nach oben weg und der Kocher kocht weiter. Bitte nicht ausprobieren: Dampf ist heiß, und Deckel zu spart Strom.\n\nModelle mit Temperaturwahl messen zusätzlich mit einem Fühler.\n\nWas in deiner Küche macht noch Klack und du weißt nicht, warum? 👇\n\nQuellen: Ingenia (Royal Academy of Engineering), US-Patent 6914514, Wikipedia „Wasserkocher“.\nGehirnmodell im Puppenkopf: HuBMAP CCF 3D Reference Object Library / Allen Institute, CC BY 4.0, bearbeitet.\nHöhendaten Zugspitze: Mapzen Terrain Tiles; EU-DEM mit Copernicus-Daten, finanziert von der EU; © offene Daten Österreichs, DGM; SRTM/USGS.\nAnimation und Stimme KI-generiert.",
+  "hashtags": [
+    "#wasserkocher",
+    "#wissen",
+    "#alltagswissen",
+    "#physik",
+    "#technik"
+  ],
+  "facts": [
+    {
+      "claim": "Dampf strömt durch einen Kanal (meist im Griff) zum Schalter; die Scheibe springt um und trennt den Strom",
+      "sources": [
+        "https://www.ingenia.org.uk/articles/how-do-kettles-know-when-to-switch-off/",
+        "https://de.wikipedia.org/wiki/Wasserkocher"
+      ]
+    },
+    {
+      "claim": "Die Scheibe ist ein gewölbtes Bimetall, das bei einer bestimmten Temperatur umspringt",
+      "sources": [
+        "https://patents.google.com/patent/US6914514",
+        "https://de.wikipedia.org/wiki/Wasserkocher"
+      ]
+    },
+    {
+      "claim": "Der Schalter löst deutlich unter 100 °C aus und arbeitet deshalb auch in der Höhe",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kettle"
+      ],
+      "note": "dort belegt mit Museum of Science and Industry und Daily Mirror"
+    },
+    {
+      "claim": "Auf der Zugspitze (2962 m) siedet Wasser bei rund 90 °C",
+      "sources": [
+        "https://www.wandernundmehr.at/faq/kann-man-auf-der-zugspitze-eier-kochen"
+      ],
+      "note": "nachgerechnet: Standardatmosphäre 2962 m = 704 hPa, Siedetemperatur 90,2 °C"
+    },
+    {
+      "claim": "Bei offenem Deckel erreicht der Dampf den Schalter nicht, der Kocher schaltet nicht ab",
+      "sources": [
+        "https://de.wikipedia.org/wiki/Wasserkocher",
+        "https://www.tchibo.de/newmedia/document/5fe825cb1abf1076/anleitung.pdf"
+      ]
+    }
+  ],
+  "trend": {
+    "why_this_topic": "",
+    "signals": []
+  },
+  "template": "lehrmittel",
+  "voice": {
+    "provider": "gemini",
+    "voice_id": "Sadaltager",
+    "model": "gemini-3.8-flash-tts"
+  }
+}

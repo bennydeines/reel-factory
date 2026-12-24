@@ -1,0 +1,17 @@
+☕ Klack. Und das Wasser kocht. Aber woher weiß er das?
+
+Ein normaler Wasserkocher misst gar nicht das Wasser. Er wartet auf den Dampf: Der zieht durch einen kleinen Kanal, oft im Griff, zu einem runden Blech aus zwei Metallen. Wird es heiß, springt es um wie der Deckel eines Marmeladenglases und drückt den Schalter weg. Das ist das Klack.
+
+🏔️ Deshalb klappt es auch auf der Zugspitze, wo Wasser schon bei rund 90 °C kocht.
+🫖 Bei offenem Deckel zieht der Dampf nach oben weg und der Kocher kocht weiter. Bitte nicht ausprobieren: Dampf ist heiß, und Deckel zu spart Strom.
+
+Modelle mit Temperaturwahl messen zusätzlich mit einem Fühler.
+
+Was in deiner Küche macht noch Klack und du weißt nicht, warum? 👇
+
+Quellen: Ingenia (Royal Academy of Engineering), US-Patent 6914514, Wikipedia „Wasserkocher“.
+Gehirnmodell im Puppenkopf: HuBMAP CCF 3D Reference Object Library / Allen Institute, CC BY 4.0, bearbeitet.
+Höhendaten Zugspitze: Mapzen Terrain Tiles; EU-DEM mit Copernicus-Daten, finanziert von der EU; © offene Daten Österreichs, DGM; SRTM/USGS.
+Animation und Stimme KI-generiert.
+
+#wasserkocher #wissen #alltagswissen #physik #technik
