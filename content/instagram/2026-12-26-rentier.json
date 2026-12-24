@@ -1,0 +1,19 @@
+{
+  "time": "2026-12-24T07:30:11Z",
+  "mode": "check",
+  "video_url": "https://raw.githubusercontent.com/bennydeines/reel-factory-site/media-2026-12-26-rentier/reel.mp4",
+  "username": "wissenmitben",
+  "quota": {
+    "quota_usage": 2,
+    "config": {
+      "quota_total": 100,
+      "quota_duration": 86400
+    }
+  },
+  "is_ai_generated_sent": true,
+  "container_id": "17979793748981924",
+  "attempts": 1,
+  "status_code": "FINISHED",
+  "status": "Finished: Media has been uploaded and it is ready to be published.",
+  "result": "checked: video accepted by Instagram, NOT published"
+}
