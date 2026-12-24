@@ -1,6 +1,6 @@
 {
   "slug": "2026-12-24-wankelmotor",
-  "status": "approved",
+  "status": "published",
   "publish_at": "2026-12-24T17:00:00Z",
   "publish_at_local": "2026-12-24 18:00",
   "video_url": "https://raw.githubusercontent.com/bennydeines/reel-factory-site/media-2026-12-24-wankelmotor/reel.mp4",
@@ -11,5 +11,8 @@
     "by": "owner (standing approval)",
     "note": "Dauerfreigabe des Besitzers vom 21.12.2026"
   },
-  "cover_url": "https://raw.githubusercontent.com/bennydeines/reel-factory-site/media-2026-12-24-wankelmotor/cover.jpg"
+  "cover_url": "https://raw.githubusercontent.com/bennydeines/reel-factory-site/media-2026-12-24-wankelmotor/cover.jpg",
+  "published_at": "2026-12-24T17:00:44Z",
+  "permalink": "https://www.instagram.com/reel/DhVsGVbBjcN/",
+  "media_id": "18105096527118665"
 }
