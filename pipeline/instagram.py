@@ -289,20 +289,27 @@ def cmd_reel(a):
             params["cover_url"] = post["cover_url"]
         elif post.get("thumb_offset_ms") is not None:
             params["thumb_offset"] = str(int(post["thumb_offset_ms"]))
-        c = call("POST", f"{uid}/media", params)
-        cid = c["id"]
-        status["container_id"] = cid
-        print("container", cid)
-        t0 = time.time()
-        code = "IN_PROGRESS"
-        while time.time() - t0 < a.timeout:
-            s = call("GET", cid, {"fields": "status_code,status"})
-            code = s.get("status_code", "?")
-            status["status_code"], status["status"] = code, s.get("status")
-            print(f"{int(time.time() - t0):4d}s  {code}  {s.get('status', '')}")
-            if code in ("FINISHED", "ERROR", "EXPIRED", "PUBLISHED"):
+        # Instagram sometimes fails to process a good file (container ERROR, e.g. 2207085 on 2026-12-24). Nothing is published at this
+        # point, so a new container is safe and can never post twice. media_publish below runs exactly once.
+        for attempt in range(1, a.tries + 1):
+            cid = call("POST", f"{uid}/media", params)["id"]
+            status["container_id"], status["attempts"] = cid, attempt
+            print("container", cid, f"(attempt {attempt} of {a.tries})")
+            t0 = time.time()
+            code = "IN_PROGRESS"
+            while time.time() - t0 < a.timeout:
+                s = call("GET", cid, {"fields": "status_code,status"})
+                code = s.get("status_code", "?")
+                status["status_code"], status["status"] = code, s.get("status")
+                print(f"{int(time.time() - t0):4d}s  {code}  {s.get('status', '')}")
+                if code in ("FINISHED", "ERROR", "EXPIRED", "PUBLISHED"):
+                    break
+                time.sleep(10)
+            if code != "ERROR":
                 break
-            time.sleep(10)
+            status.setdefault("failed_attempts", []).append(status.get("status"))
+            if attempt < a.tries:
+                time.sleep(a.pause)
         if code != "FINISHED":
             raise ApiError(f"container not ready: {code} {status.get('status')}")
         if not a.publish:
@@ -353,6 +360,8 @@ def main():
     r.add_argument("--publish", action="store_true")
     r.add_argument("--status-out")
     r.add_argument("--timeout", type=int, default=900)
+    r.add_argument("--tries", type=int, default=3, help="new container if Instagram fails to process the file")
+    r.add_argument("--pause", type=int, default=60, help="seconds between two tries")
     r.set_defaults(f=cmd_reel)
     a = ap.parse_args()
     try:

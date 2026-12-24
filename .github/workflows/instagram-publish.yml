@@ -23,7 +23,7 @@ jobs:
   instagram:
     if: github.event.deleted != true
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 55
     env:
       IG_KEY: ${{ secrets.IG_ACCESS_TOKEN }}
       IG_API_VERSION: ${{ vars.IG_API_VERSION }}
