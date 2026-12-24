@@ -1,5 +1,5 @@
 {
-  "time": "2026-12-24T06:17:29Z",
+  "time": "2026-12-24T10:35:09Z",
   "account": {
     "username": "wissenmitben",
     "followers_count": 3,
@@ -17,15 +17,15 @@
       "timestamp": "2026-12-23T17:00:40+0000",
       "is_ai_generated": true,
       "insights": {
-        "views": 1613,
+        "views": 1615,
         "reach": 1357,
         "likes": 12,
         "comments": 0,
         "shares": 2,
         "saved": 1,
         "total_interactions": 15,
-        "ig_reels_avg_watch_time": 10802,
-        "ig_reels_video_view_total_time": 14616312
+        "ig_reels_avg_watch_time": 10809,
+        "ig_reels_video_view_total_time": 14646903
       }
     },
     {
@@ -39,15 +39,15 @@
       "timestamp": "2026-12-23T11:00:39+0000",
       "is_ai_generated": false,
       "insights": {
-        "views": 921,
-        "reach": 821,
+        "views": 936,
+        "reach": 836,
         "likes": 10,
         "comments": 0,
         "shares": 0,
         "saved": 0,
         "total_interactions": 10,
-        "ig_reels_avg_watch_time": 14302,
-        "ig_reels_video_view_total_time": 11756649
+        "ig_reels_avg_watch_time": 14300,
+        "ig_reels_video_view_total_time": 11969728
       }
     },
     {

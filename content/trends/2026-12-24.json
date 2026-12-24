@@ -39,6 +39,24 @@
       "field": "geschichte"
     },
     {
+      "id": "gold",
+      "title": "Woher kommt das Gold in deinem Ring?",
+      "cat": "physik",
+      "score": 6.33,
+      "reasons": [
+        "Wikipedia 335 Aufrufe/Tag",
+        "Abwechslung (physik zuletzt nicht dabei)",
+        "Saison",
+        "Google-Trend: tesla, inc."
+      ],
+      "wiki": {
+        "views_per_day_7d": 335.1,
+        "views_per_day_before": 396.8,
+        "momentum": 0.84
+      },
+      "field": "physik"
+    },
+    {
       "id": "geldschein",
       "title": "Was steckt in einem Euro-Schein?",
       "cat": "geld",
@@ -74,6 +92,23 @@
       "field": "physik"
     },
     {
+      "id": "zeit-hoehe",
+      "title": "Vergeht die Zeit auf einem Berg schneller?",
+      "cat": "physik",
+      "score": 4.86,
+      "reasons": [
+        "Wikipedia 113 Aufrufe/Tag",
+        "Abwechslung (physik zuletzt nicht dabei)",
+        "Google-Trend: gespräch, avengers"
+      ],
+      "wiki": {
+        "views_per_day_7d": 113.0,
+        "views_per_day_before": 127.6,
+        "momentum": 0.89
+      },
+      "field": "physik"
+    },
+    {
       "id": "kerze",
       "title": "Was brennt bei einer Kerze eigentlich?",
       "cat": "physik",
@@ -92,21 +127,21 @@
       "field": "physik"
     },
     {
-      "id": "gold",
-      "title": "Woher kommt das Gold in deinem Ring?",
-      "cat": "physik",
-      "score": 4.33,
+      "id": "popcorn",
+      "title": "Warum poppt Popcorn?",
+      "cat": "essen",
+      "score": 4.52,
       "reasons": [
-        "Wikipedia 335 Aufrufe/Tag",
-        "Abwechslung (physik zuletzt nicht dabei)",
-        "Saison"
+        "Wikipedia 52 Aufrufe/Tag",
+        "Abwechslung (essen zuletzt nicht dabei)",
+        "Google-Trend: avengers"
       ],
       "wiki": {
-        "views_per_day_7d": 335.1,
-        "views_per_day_before": 396.8,
-        "momentum": 0.84
+        "views_per_day_7d": 52.0,
+        "views_per_day_before": 55.4,
+        "momentum": 0.94
       },
-      "field": "physik"
+      "field": "essen"
     },
     {
       "id": "waermepumpe",
@@ -210,6 +245,23 @@
         "momentum": 1.22
       },
       "field": "koerper"
+    },
+    {
+      "id": "tuerschloss",
+      "title": "Wie funktioniert ein Türschloss?",
+      "cat": "alltag",
+      "score": 3.84,
+      "reasons": [
+        "Wikipedia 6 Aufrufe/Tag",
+        "Google-Trend: dänische königsfamilie",
+        "eigene Reels in 'alltag': x4.35 vom Median"
+      ],
+      "wiki": {
+        "views_per_day_7d": 5.9,
+        "views_per_day_before": 8.2,
+        "momentum": 0.71
+      },
+      "field": "alltag"
     },
     {
       "id": "kalender",
@@ -363,123 +415,74 @@
         "momentum": 0.79
       },
       "field": "technik"
-    },
-    {
-      "id": "kaffee",
-      "title": "Was macht Kaffee mit deinem Gehirn?",
-      "cat": "essen",
-      "score": 3.1,
-      "reasons": [
-        "Wikipedia 201 Aufrufe/Tag",
-        "Abwechslung (essen zuletzt nicht dabei)"
-      ],
-      "wiki": {
-        "views_per_day_7d": 200.7,
-        "views_per_day_before": 249.4,
-        "momentum": 0.8
-      },
-      "field": "essen"
-    },
-    {
-      "id": "gaensehaut",
-      "title": "Wozu hat der Mensch Gänsehaut?",
-      "cat": "koerper",
-      "score": 3.09,
-      "reasons": [
-        "Wikipedia 18 Aufrufe/Tag",
-        "Abwechslung (koerper zuletzt nicht dabei)",
-        "Saison"
-      ],
-      "wiki": {
-        "views_per_day_7d": 18.3,
-        "views_per_day_before": 21.1,
-        "momentum": 0.87
-      },
-      "field": "koerper"
-    },
-    {
-      "id": "vulkan",
-      "title": "Warum bricht ein Vulkan aus?",
-      "cat": "natur",
-      "score": 3.05,
-      "reasons": [
-        "Wikipedia 175 Aufrufe/Tag",
-        "Abwechslung (natur zuletzt nicht dabei)"
-      ],
-      "wiki": {
-        "views_per_day_7d": 175.1,
-        "views_per_day_before": 166.6,
-        "momentum": 1.05
-      },
-      "field": "natur"
     }
   ],
   "google_trends_car": [
     {
-      "title": "sömmerda",
-      "traffic": "100+",
+      "title": "radfahrer",
+      "traffic": "500+",
       "news": [
-        "LPI-EF: Verkehrsunfall mit zwei Verletzten und erheblichen Sachschaden",
-        "News, Regional, Thüringen: Unfall bei Sömmerda mit zwei Verletzten und 85.000 Euro Schaden",
-        "Unfall an Anschlussstelle Sömmerda-Süd: Zwei Leichtverletzte und 85.000 Euro Schaden"
+        "Tödlicher Unfall am Theodor-Heuss-Ring in Bocholt: Radfahrer (59) stürzt und verstirbt",
+        "Verkehrsunfall am Theodor-Heuss-Ring: Einsatz in Höhe der Industriestraße",
+        "Polizei-News Bocholt, 22.12.26: Verkehrsunfall auf dem Theodor-Heuss-Ring"
       ]
     },
     {
-      "title": "tankstelle",
-      "traffic": "500+",
+      "title": "tesla, inc.",
+      "traffic": "200+",
       "news": [
-        "Neue Details im Fall Rebecca Reusch! Geheime Spur zur Tankstelle",
-        "Fall Rebecca Reusch: Frau will verdächtigen Schwager an Tankstelle gesehen haben",
-        "Vermisste Schülerin: Neue Spur im Fall Rebecca Reusch?"
+        "Tesla delivers first Cybercab to private individual",
+        "Head-shaving time? MKBHD posts photo of gold razor after first Cybercab delivered to customer",
+        "A $29,990 Car You Don’t Even Drive? Meet Tesla’s First Cybercab Buyers"
       ]
     }
   ],
   "google_trends_top": [
     {
-      "title": "sömmerda",
-      "traffic": "100+"
-    },
-    {
-      "title": "3 body problem staffel 2 trailer",
-      "traffic": "100+"
-    },
-    {
-      "title": "energie",
-      "traffic": "200+"
-    },
-    {
-      "title": "bank",
-      "traffic": "200+"
-    },
-    {
-      "title": "jan böhmermann",
-      "traffic": "100+"
-    },
-    {
-      "title": "weer",
-      "traffic": "100+"
-    },
-    {
-      "title": "tankstelle",
+      "title": "radfahrer",
       "traffic": "500+"
     },
     {
-      "title": "kings – mavericks",
+      "title": "tesla, inc.",
       "traffic": "200+"
     },
     {
-      "title": "clippers – warriors",
+      "title": "dänische königsfamilie",
+      "traffic": "200+"
+    },
+    {
+      "title": "merzen",
+      "traffic": "200+"
+    },
+    {
+      "title": "xanten",
       "traffic": "100+"
     },
     {
-      "title": "krankenhaus",
-      "traffic": "100+"
+      "title": "gaziantep – balıkesirspor",
+      "traffic": "2000+"
+    },
+    {
+      "title": "fußball-bundesliga",
+      "traffic": "1000+"
+    },
+    {
+      "title": "gespräch",
+      "traffic": "500+"
+    },
+    {
+      "title": "avengers",
+      "traffic": "200+"
+    },
+    {
+      "title": "barnim",
+      "traffic": "200+"
     }
   ],
   "own_reels": {
     "category_vs_median": {
-      "alltag": 4.34,
-      "fahrwerk": 1.74,
+      "alltag": 4.35,
+      "fahrwerk": 1.76,
       "antrieb": 0.65,
       "sicherheit": 0.4,
       "weltraum": 1.0
@@ -487,7 +490,7 @@
     "reels": [
       {
         "id": "18096658796222903",
-        "views": 1613,
+        "views": 1615,
         "topic": "zapfpistole",
         "cat": "alltag",
         "first_line": "⛽ Klack. Und der Tank ist voll. Aber woher weiß die Zapfpistole das?",
@@ -495,7 +498,7 @@
       },
       {
         "id": "17998688106098720",
-        "views": 921,
+        "views": 936,
         "topic": "bremsen",
         "cat": "fahrwerk",
         "first_line": "🛑 Auto bauen, Teil 2: Es fährt. Aber hält es auch an?",
