@@ -1,0 +1,555 @@
+{
+  "date": "2026-12-24",
+  "how_to_read": "suggestions = Themen aus content/topics.json, nach Punkten sortiert (Wikipedia-Interesse 0-3.5, steigendes Interesse bis +2, Abwechslung +0.8/-1, Saison +1, Google-Trend-Treffer +2, eigene Kategorie -0.5..+1). google_trends_car = heutige Suchtrends in DE mit Auto-/Technikbezug (Anlass für ein aktuelles Thema außerhalb der Liste).",
+  "suggestions": [
+    {
+      "id": "weihnachtsbaum",
+      "title": "Seit wann steht ein Baum im Wohnzimmer?",
+      "cat": "geschichte",
+      "score": 6.93,
+      "reasons": [
+        "Wikipedia 1346 Aufrufe/Tag",
+        "Interesse steigt (x3.3)",
+        "Abwechslung (geschichte zuletzt nicht dabei)",
+        "Saison"
+      ],
+      "wiki": {
+        "views_per_day_7d": 1346.0,
+        "views_per_day_before": 408.2,
+        "momentum": 3.3
+      },
+      "field": "geschichte"
+    },
+    {
+      "id": "weihnachtsfrieden",
+      "title": "Als der Krieg an Weihnachten Pause machte",
+      "cat": "geschichte",
+      "score": 6.65,
+      "reasons": [
+        "Wikipedia 704 Aufrufe/Tag",
+        "Interesse steigt (x3.23)",
+        "Abwechslung (geschichte zuletzt nicht dabei)",
+        "Saison"
+      ],
+      "wiki": {
+        "views_per_day_7d": 703.7,
+        "views_per_day_before": 217.8,
+        "momentum": 3.23
+      },
+      "field": "geschichte"
+    },
+    {
+      "id": "geldschein",
+      "title": "Was steckt in einem Euro-Schein?",
+      "cat": "geld",
+      "score": 5.48,
+      "reasons": [
+        "Wikipedia 991 Aufrufe/Tag",
+        "Interesse steigt (x1.84)",
+        "Abwechslung (geld zuletzt nicht dabei)"
+      ],
+      "wiki": {
+        "views_per_day_7d": 990.9,
+        "views_per_day_before": 538.1,
+        "momentum": 1.84
+      },
+      "field": "geld"
+    },
+    {
+      "id": "feuerwerk",
+      "title": "Wie kommt ein Herz aus Feuerwerk an den Himmel?",
+      "cat": "physik",
+      "score": 5.31,
+      "reasons": [
+        "Wikipedia 89 Aufrufe/Tag",
+        "Interesse steigt (x1.78)",
+        "Abwechslung (physik zuletzt nicht dabei)",
+        "Saison"
+      ],
+      "wiki": {
+        "views_per_day_7d": 88.6,
+        "views_per_day_before": 49.8,
+        "momentum": 1.78
+      },
+      "field": "physik"
+    },
+    {
+      "id": "kerze",
+      "title": "Was brennt bei einer Kerze eigentlich?",
+      "cat": "physik",
+      "score": 4.55,
+      "reasons": [
+        "Wikipedia 117 Aufrufe/Tag",
+        "Interesse steigt (x1.34)",
+        "Abwechslung (physik zuletzt nicht dabei)",
+        "Saison"
+      ],
+      "wiki": {
+        "views_per_day_7d": 116.7,
+        "views_per_day_before": 87.0,
+        "momentum": 1.34
+      },
+      "field": "physik"
+    },
+    {
+      "id": "gold",
+      "title": "Woher kommt das Gold in deinem Ring?",
+      "cat": "physik",
+      "score": 4.33,
+      "reasons": [
+        "Wikipedia 335 Aufrufe/Tag",
+        "Abwechslung (physik zuletzt nicht dabei)",
+        "Saison"
+      ],
+      "wiki": {
+        "views_per_day_7d": 335.1,
+        "views_per_day_before": 396.8,
+        "momentum": 0.84
+      },
+      "field": "physik"
+    },
+    {
+      "id": "waermepumpe",
+      "title": "Wärmepumpe: Heizen mit kalter Luft",
+      "cat": "technik",
+      "score": 4.3,
+      "reasons": [
+        "Wikipedia 312 Aufrufe/Tag",
+        "Abwechslung (technik zuletzt nicht dabei)",
+        "Saison"
+      ],
+      "wiki": {
+        "views_per_day_7d": 312.4,
+        "views_per_day_before": 485.5,
+        "momentum": 0.64
+      },
+      "field": "technik"
+    },
+    {
+      "id": "polarlicht",
+      "title": "Wie entsteht ein Polarlicht?",
+      "cat": "weltraum",
+      "score": 4.27,
+      "reasons": [
+        "Wikipedia 294 Aufrufe/Tag",
+        "Abwechslung (weltraum zuletzt nicht dabei)",
+        "Saison",
+        "eigene Reels in 'weltraum': x1.0 vom Median"
+      ],
+      "wiki": {
+        "views_per_day_7d": 294.3,
+        "views_per_day_before": 333.5,
+        "momentum": 0.88
+      },
+      "field": "weltraum"
+    },
+    {
+      "id": "schwarzpulver",
+      "title": "Wer hat das Feuerwerk erfunden?",
+      "cat": "geschichte",
+      "score": 4.14,
+      "reasons": [
+        "Wikipedia 218 Aufrufe/Tag",
+        "Abwechslung (geschichte zuletzt nicht dabei)",
+        "Saison"
+      ],
+      "wiki": {
+        "views_per_day_7d": 218.1,
+        "views_per_day_before": 174.0,
+        "momentum": 1.25
+      },
+      "field": "geschichte"
+    },
+    {
+      "id": "schneeflocke",
+      "title": "Warum hat jede Schneeflocke sechs Ecken?",
+      "cat": "natur",
+      "score": 4.0,
+      "reasons": [
+        "Wikipedia 156 Aufrufe/Tag",
+        "Abwechslung (natur zuletzt nicht dabei)",
+        "Saison"
+      ],
+      "wiki": {
+        "views_per_day_7d": 156.1,
+        "views_per_day_before": 148.3,
+        "momentum": 1.05
+      },
+      "field": "natur"
+    },
+    {
+      "id": "schokolade",
+      "title": "Warum schmilzt Schokolade im Mund?",
+      "cat": "essen",
+      "score": 4.0,
+      "reasons": [
+        "Wikipedia 159 Aufrufe/Tag",
+        "Abwechslung (essen zuletzt nicht dabei)",
+        "Saison"
+      ],
+      "wiki": {
+        "views_per_day_7d": 158.6,
+        "views_per_day_before": 157.4,
+        "momentum": 1.01
+      },
+      "field": "essen"
+    },
+    {
+      "id": "immunsystem",
+      "title": "Was tut dein Körper bei Fieber?",
+      "cat": "koerper",
+      "score": 3.85,
+      "reasons": [
+        "Wikipedia 112 Aufrufe/Tag",
+        "Abwechslung (koerper zuletzt nicht dabei)",
+        "Saison"
+      ],
+      "wiki": {
+        "views_per_day_7d": 112.0,
+        "views_per_day_before": 91.5,
+        "momentum": 1.22
+      },
+      "field": "koerper"
+    },
+    {
+      "id": "kalender",
+      "title": "Warum hat der Februar nur 28 Tage?",
+      "cat": "geschichte",
+      "score": 3.66,
+      "reasons": [
+        "Wikipedia 72 Aufrufe/Tag",
+        "Abwechslung (geschichte zuletzt nicht dabei)",
+        "Saison"
+      ],
+      "wiki": {
+        "views_per_day_7d": 72.0,
+        "views_per_day_before": 58.4,
+        "momentum": 1.23
+      },
+      "field": "geschichte"
+    },
+    {
+      "id": "mond-entfernung",
+      "title": "Warum entfernt sich der Mond von uns?",
+      "cat": "weltraum",
+      "score": 3.56,
+      "reasons": [
+        "Wikipedia 577 Aufrufe/Tag",
+        "Abwechslung (weltraum zuletzt nicht dabei)",
+        "eigene Reels in 'weltraum': x1.0 vom Median"
+      ],
+      "wiki": {
+        "views_per_day_7d": 576.9,
+        "views_per_day_before": 579.5,
+        "momentum": 1.0
+      },
+      "field": "weltraum"
+    },
+    {
+      "id": "sternschnuppe",
+      "title": "Was verglüht da eigentlich bei einer Sternschnuppe?",
+      "cat": "weltraum",
+      "score": 3.51,
+      "reasons": [
+        "Wikipedia 50 Aufrufe/Tag",
+        "Abwechslung (weltraum zuletzt nicht dabei)",
+        "Saison",
+        "eigene Reels in 'weltraum': x1.0 vom Median"
+      ],
+      "wiki": {
+        "views_per_day_7d": 49.7,
+        "views_per_day_before": 74.3,
+        "momentum": 0.67
+      },
+      "field": "weltraum"
+    },
+    {
+      "id": "sekt",
+      "title": "Woher kommen die Perlen im Sekt?",
+      "cat": "essen",
+      "score": 3.51,
+      "reasons": [
+        "Wikipedia 50 Aufrufe/Tag",
+        "Abwechslung (essen zuletzt nicht dabei)",
+        "Saison"
+      ],
+      "wiki": {
+        "views_per_day_7d": 50.1,
+        "views_per_day_before": 39.3,
+        "momentum": 1.27
+      },
+      "field": "essen"
+    },
+    {
+      "id": "schwarzes-loch",
+      "title": "Was passiert, wenn du in ein schwarzes Loch fällst?",
+      "cat": "weltraum",
+      "score": 3.48,
+      "reasons": [
+        "Wikipedia 477 Aufrufe/Tag",
+        "Abwechslung (weltraum zuletzt nicht dabei)",
+        "eigene Reels in 'weltraum': x1.0 vom Median"
+      ],
+      "wiki": {
+        "views_per_day_7d": 476.6,
+        "views_per_day_before": 552.5,
+        "momentum": 0.86
+      },
+      "field": "weltraum"
+    },
+    {
+      "id": "kater",
+      "title": "Was passiert bei einem Kater im Körper?",
+      "cat": "koerper",
+      "score": 3.46,
+      "reasons": [
+        "Wikipedia 44 Aufrufe/Tag",
+        "Abwechslung (koerper zuletzt nicht dabei)",
+        "Saison"
+      ],
+      "wiki": {
+        "views_per_day_7d": 44.4,
+        "views_per_day_before": 41.7,
+        "momentum": 1.06
+      },
+      "field": "koerper"
+    },
+    {
+      "id": "eis-schwimmt",
+      "title": "Warum schwimmt Eis?",
+      "cat": "natur",
+      "score": 3.43,
+      "reasons": [
+        "Wikipedia 41 Aufrufe/Tag",
+        "Abwechslung (natur zuletzt nicht dabei)",
+        "Saison"
+      ],
+      "wiki": {
+        "views_per_day_7d": 41.4,
+        "views_per_day_before": 53.6,
+        "momentum": 0.77
+      },
+      "field": "natur"
+    },
+    {
+      "id": "mariana",
+      "title": "Wie sieht es am tiefsten Punkt des Meeres aus?",
+      "cat": "natur",
+      "score": 3.37,
+      "reasons": [
+        "Wikipedia 373 Aufrufe/Tag",
+        "Abwechslung (natur zuletzt nicht dabei)"
+      ],
+      "wiki": {
+        "views_per_day_7d": 373.0,
+        "views_per_day_before": 511.4,
+        "momentum": 0.73
+      },
+      "field": "natur"
+    },
+    {
+      "id": "flugzeug-auftrieb",
+      "title": "Warum fliegt ein Flugzeug?",
+      "cat": "technik",
+      "score": 3.34,
+      "reasons": [
+        "Wikipedia 33 Aufrufe/Tag",
+        "Abwechslung (technik zuletzt nicht dabei)",
+        "Saison"
+      ],
+      "wiki": {
+        "views_per_day_7d": 33.3,
+        "views_per_day_before": 42.1,
+        "momentum": 0.79
+      },
+      "field": "technik"
+    },
+    {
+      "id": "kaffee",
+      "title": "Was macht Kaffee mit deinem Gehirn?",
+      "cat": "essen",
+      "score": 3.1,
+      "reasons": [
+        "Wikipedia 201 Aufrufe/Tag",
+        "Abwechslung (essen zuletzt nicht dabei)"
+      ],
+      "wiki": {
+        "views_per_day_7d": 200.7,
+        "views_per_day_before": 249.4,
+        "momentum": 0.8
+      },
+      "field": "essen"
+    },
+    {
+      "id": "gaensehaut",
+      "title": "Wozu hat der Mensch Gänsehaut?",
+      "cat": "koerper",
+      "score": 3.09,
+      "reasons": [
+        "Wikipedia 18 Aufrufe/Tag",
+        "Abwechslung (koerper zuletzt nicht dabei)",
+        "Saison"
+      ],
+      "wiki": {
+        "views_per_day_7d": 18.3,
+        "views_per_day_before": 21.1,
+        "momentum": 0.87
+      },
+      "field": "koerper"
+    },
+    {
+      "id": "vulkan",
+      "title": "Warum bricht ein Vulkan aus?",
+      "cat": "natur",
+      "score": 3.05,
+      "reasons": [
+        "Wikipedia 175 Aufrufe/Tag",
+        "Abwechslung (natur zuletzt nicht dabei)"
+      ],
+      "wiki": {
+        "views_per_day_7d": 175.1,
+        "views_per_day_before": 166.6,
+        "momentum": 1.05
+      },
+      "field": "natur"
+    }
+  ],
+  "google_trends_car": [
+    {
+      "title": "sömmerda",
+      "traffic": "100+",
+      "news": [
+        "LPI-EF: Verkehrsunfall mit zwei Verletzten und erheblichen Sachschaden",
+        "News, Regional, Thüringen: Unfall bei Sömmerda mit zwei Verletzten und 85.000 Euro Schaden",
+        "Unfall an Anschlussstelle Sömmerda-Süd: Zwei Leichtverletzte und 85.000 Euro Schaden"
+      ]
+    },
+    {
+      "title": "tankstelle",
+      "traffic": "500+",
+      "news": [
+        "Neue Details im Fall Rebecca Reusch! Geheime Spur zur Tankstelle",
+        "Fall Rebecca Reusch: Frau will verdächtigen Schwager an Tankstelle gesehen haben",
+        "Vermisste Schülerin: Neue Spur im Fall Rebecca Reusch?"
+      ]
+    }
+  ],
+  "google_trends_top": [
+    {
+      "title": "sömmerda",
+      "traffic": "100+"
+    },
+    {
+      "title": "3 body problem staffel 2 trailer",
+      "traffic": "100+"
+    },
+    {
+      "title": "energie",
+      "traffic": "200+"
+    },
+    {
+      "title": "bank",
+      "traffic": "200+"
+    },
+    {
+      "title": "jan böhmermann",
+      "traffic": "100+"
+    },
+    {
+      "title": "weer",
+      "traffic": "100+"
+    },
+    {
+      "title": "tankstelle",
+      "traffic": "500+"
+    },
+    {
+      "title": "kings – mavericks",
+      "traffic": "200+"
+    },
+    {
+      "title": "clippers – warriors",
+      "traffic": "100+"
+    },
+    {
+      "title": "krankenhaus",
+      "traffic": "100+"
+    }
+  ],
+  "own_reels": {
+    "category_vs_median": {
+      "alltag": 4.34,
+      "fahrwerk": 1.74,
+      "antrieb": 0.65,
+      "sicherheit": 0.4,
+      "weltraum": 1.0
+    },
+    "reels": [
+      {
+        "id": "18096658796222903",
+        "views": 1613,
+        "topic": "zapfpistole",
+        "cat": "alltag",
+        "first_line": "⛽ Klack. Und der Tank ist voll. Aber woher weiß die Zapfpistole das?",
+        "timestamp": "2026-12-23T17:00:40+0000"
+      },
+      {
+        "id": "17998688106098720",
+        "views": 921,
+        "topic": "bremsen",
+        "cat": "fahrwerk",
+        "first_line": "🛑 Auto bauen, Teil 2: Es fährt. Aber hält es auch an?",
+        "timestamp": "2026-12-23T11:00:39+0000"
+      },
+      {
+        "id": "18035536703916297",
+        "views": 371,
+        "topic": "viertakt",
+        "cat": "antrieb",
+        "first_line": "💥 In deinem Motor knallt es 100-mal. Pro Sekunde.",
+        "timestamp": "2026-12-22T17:01:01+0000"
+      },
+      {
+        "id": "17923707141551852",
+        "views": 372,
+        "topic": "bremsen",
+        "cat": "fahrwerk",
+        "first_line": "🔧 Du willst ein Auto bauen? Motor rein, Räder dran, fertig? Leider nein.",
+        "timestamp": "2026-12-22T11:00:40+0000"
+      },
+      {
+        "id": "18355597648284218",
+        "views": 112,
+        "topic": "motoroel",
+        "cat": "antrieb",
+        "first_line": "🔋 Fast jede zweite Panne: die Batterie. Und warum ausgerechnet im Winter?",
+        "timestamp": "2026-12-21T17:00:39+0000"
+      },
+      {
+        "id": "18144124591648692",
+        "views": 148,
+        "topic": "abs",
+        "cat": "sicherheit",
+        "first_line": "🚗 Dein Auto bremst schneller als du. So funktioniert der Notbremsassistent.",
+        "timestamp": "2026-12-21T11:00:40+0000"
+      },
+      {
+        "id": "18125466757985049",
+        "views": 154,
+        "topic": "iss",
+        "cat": "weltraum",
+        "first_line": "So funktioniert ein AirBag!",
+        "timestamp": "2026-12-20T18:13:06+0000"
+      },
+      {
+        "id": "18041722145663588",
+        "views": 588,
+        "topic": "iss",
+        "cat": "weltraum",
+        "first_line": "Wie funktioniert ein Turbo im Auto?",
+        "timestamp": "2026-12-19T10:23:03+0000"
+      }
+    ]
+  },
+  "errors": []
+}
