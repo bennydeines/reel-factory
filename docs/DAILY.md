@@ -36,6 +36,7 @@ Ablauf in `docs/QUALITAET.md`, Abschnitt 2: Zahlen ansehen, eine Schwachstelle b
   lief). Der Themenpool `content/topics.json` umfasst 11 Gebiete (Körper, Tiere, Natur, Weltall, Geschichte, Alltag, Essen, Technik …).
 - Kurze Websuche: Was beschäftigt die Leute diese Woche (Jahreszeit, Feiertag, Wetter, Himmel, Forschung)? Ein aktueller Anlass schlägt die
   Liste, wenn er sich in 30 s sachlich erklären lässt. Keine Unglücke oder Opfer als Aufhänger.
+- **Alle 2–3 Tage ein Auto-Reel** (Besitzer, 24.12.). Letztes Auto-Reel in `content/log.json` nachsehen; liegt es zwei Tage zurück, ist heute wieder eins dran.
 - 2 Themen aus **verschiedenen Gebieten**, höchstens **eins pro Tag aus Auto/Technik**, keins aus den letzten 30 Tagen
   (`content/log.json`). Neue Themen in `content/topics.json` ergänzen (id = slug, Wikipedia-Titel prüfen).
 - **Test für ein gutes Thema** (mindestens drei Mal ja): Betrifft es jeden Zuschauer selbst (Körper, Alltag, Essen, Haustier)? Gibt es *eine*
@@ -50,6 +51,8 @@ Ablauf in `docs/QUALITAET.md`, Abschnitt 2: Zahlen ansehen, eine Schwachstelle b
    Behörde, Museum, Universität, NASA/ESA, Hersteller, ADAC; Wikipedia nur als Wegweiser zum Beleg. Zwei unabhängige Quellen für die
    Hauptzahl. Spannen ehrlich sagen („rund“, „etwa“). Unsicher oder umstritten → weglassen. In der Caption die Quellen kurz nennen und
    erklären, was missverstanden werden könnte. Bei Gesundheitsthemen keine Ratschläge.
+   **Einstieg planen, bevor das Skript entsteht** (vier Zeilen notieren): SAGEN (erster Satz), LESEN (Titel, 2–5 Wörter), SEHEN (Bild 0, mitten in der Bewegung), PASST
+   (alle drei meinen dasselbe). Fünf Fassungen schreiben, die beste nehmen.
 3. **Skript** (`script/script.json`; Regeln für Reichweite: `content/learnings.md`, z. B. Format „Du willst X bauen?“, offene Schleife, Send-CTA): 6 Szenen, 60–75 Wörter (Ziel 28–32 s; seit 22.12. A/B-Test: ein Reel pro Tag 15–20 s / 35–45 Wörter, 3–4 Szenen; siehe `content/learnings.md`). Das erste Bild zeigt schon den stärksten Moment, nichts baut sich erst auf, Hook in den ersten 2 s (Frage, Überraschung, „Dein
    Gehirn …“), eine Idee, Alltagssprache, Du-Form. **Ende = Pointe**, die zum ersten Bild zurückführt (optischer Loop), kein „Folg uns“ und
    keine Bettel-Sätze (seit 24.12.); die Frage an die Zuschauer steht in der Caption.
@@ -62,8 +65,8 @@ Ablauf in `docs/QUALITAET.md`, Abschnitt 2: Zahlen ansehen, eine Schwachstelle b
    Nie während eines Renders prüfen oder aufnehmen (Whisper braucht alle Kerne).
 5. `reel.py timeline`, dann `reel.py scenecheck` (Whisper hört jede Szene einzeln: steckt in jeder Szene genau ihr Text?
    Wenn nicht: die passende Pause aus der Ausgabe nehmen, `reel.py voice WORK --align-only --pin "…Satzende.=Sekunde"`,
-   Timeline neu, wieder scenecheck). Danach **eigene Animation** in `anim/scenes.js` (keine Platzhalter!) im Look „Lehrmittelsammlung“
-   (`docs/QUALITAET.md`, Abschnitt 1): jede Szene zeigt, was gesagt wird, als Gegenstand auf dem Schultisch. Bausteine aus
+   Timeline neu, wieder scenecheck). Danach **eigene Animation** in `anim/scenes.js` (keine Platzhalter!) im **neuen Stil**
+   (`docs/QUALITAET.md`, Abschnitt 0; welcher gerade dran ist, steht in `config.json` → `style`): jede Szene zeigt, was gesagt wird, als Gegenstand. Bausteine aus
    `templates/lehrmittel-3d/parts/` wiederverwenden, neue dort ablegen. `reel.py stills` → `stills/sheet.png` **ansehen**, Checkliste aus
    `docs/QUALITAET.md` abhaken, korrigieren, mindestens drei Runden, die wichtigsten Bilder in voller Größe.
    Dann **Bewegungsvorschau** (`node anim/render.mjs --timeline anim/timeline.json --out prev/video_noaudio.mp4 --preview --n 2 --workers 3`, ~10 min) und

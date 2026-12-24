@@ -35,7 +35,7 @@ if (single) {
   for (const t of times) { const t0 = Date.now(); await page.evaluate(t => window.renderAt(t), t); await page.screenshot({ path: one ? out : path.join(dir, `t_${t.toFixed(2)}.png`), clip, timeout: 240000 }); console.log(`t ${t}: ${((Date.now() - t0) / 1000).toFixed(1)} s`); }
   await browser.close();
 } else {
-  const dir = path.join(path.dirname(out), 'frames'), nf = Math.round(total * FPS), grid = t => Math.round(t * FPS), S = id => tl.scenes.find(s => s.id === id), name = k => path.join(dir, String(k).padStart(5, '0') + '.jpg');
+  const dir = path.join(path.dirname(out), opt('preview') ? 'frames_preview' : 'frames'), nf = Math.round(total * FPS), grid = t => Math.round(t * FPS), S = id => tl.scenes.find(s => s.id === id), name = k => path.join(dir, String(k).padStart(5, '0') + '.jpg');
   const a = opt('from') ? grid(S(opt('from')).start) : 0, b = opt('to') ? Math.min(nf, grid(S(opt('to')).end)) : nf; fs.mkdirSync(dir, { recursive: true });
   for (const f of fs.readdirSync(dir)) if (parseInt(f) >= nf) fs.rmSync(path.join(dir, f));                         // left over from a longer version
   const jobs = []; for (let k = a; k < b; k++) if (opt('force') || !fs.existsSync(name(k))) jobs.push(k);

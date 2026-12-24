@@ -4,7 +4,28 @@ Vorgabe des Besitzers (21.12.2026): *„Die Animation muss krass und detailreich
 verbesserst und nach Verbesserungen suchst. … Ab morgen machst du alles dementsprechend besser (viel besser).“*
 Diese Datei gilt für **jedes** Reel ab dem 22.12.2026.
 
-## 1. Standard seit 24.12.2026: „Lehrmittelsammlung“
+## 0. Stil-Wechsel seit 24.12.2026 (gilt vor Abschnitt 1)
+Besitzer am 24.12.: „Bitte achte in Zukunft bei den Animationen, dass du einen anderen Stil benutzt. Den, den du jetzt hast, gefällt mir nicht sooo sehr.
+Wenn die Videos aber dadurch explodieren, behalte ihn, ansonsten … schauen, ob du andere ausprobieren kannst.“
+- **Neue Reels nicht mehr in der „Lehrmittelsammlung“** (Abschnitt 1). Sie bleibt nur, wenn die drei fertigen Reels (Gehirn 25.12., Wasserkocher 25.12., Rentier 26.12.)
+  deutlich über der Zapfpistole (1.613 Aufrufe) landen. Entscheidung am 28.12. nach den Zahlen.
+- **Vier neue Stile, fertig als Baukasten** `templates/lehrmittel-3d/parts/stile.js` (`ST`), Beispielszenen `content/stilproben/scenes.js`:
+
+| Stil | Aufruf | Wie er wirkt | Bilder/s der Figuren | Rechenzeit |
+|---|---|---|---|---|
+| **Knete** | `ST.knete` | Trickfilm-Plastilin, Dellen, feine Fingerabdrücke, die Oberfläche „lebt“ | 12 | mittel |
+| **Papier** | `ST.papier` | Scherenschnitt in Ebenen mit echten Schatten, Messingklammern als Gelenke | 24 | mittel |
+| **Comic** | `ST.comic` | Tuschelinien, Druckpunkte im Schatten, Lautschrift „KLACK!“ | 12 | sehr kurz |
+| **Crashlabor** | `ST.labor` | helles Studio, Chrom, Lack, Gewebe | 24 | mittel |
+
+- Ein Stil-Objekt kann `flat` (Umriss mit Dicke), `blob`, `limb`, `disc`, `belt`. Einen Gegenstand **einmal** damit beschreiben, dann sieht er in jedem Stil anders aus.
+  `pz` = Ebene im Papierstil, `z`/`d` = Lage und Dicke in den anderen. Fertig: Testpuppe mit Mimik (`ST.dummy`), Cabrio (`ST.car`), Gurtrolle (`ST.reel`), Helm (`ST.hat`).
+- Papier filmt man **frontal** (sonst sieht man die Lücken zwischen den Ebenen), die anderen gern schräg von vorn.
+- **Farben kräftig halten:** Belichtung um 0,8–1,0 und `sat` um 1,4. Zu hell belichtet wird Rot zu Lachs und Metall zu Gips. Metall braucht eine Umgebung mit hellen
+  Streifen und dunklem Horizont (`ST.env()`), sonst sieht Stahl aus wie Glas.
+- Nie zwei Reels hintereinander mit demselben Hintergrund. Ein Stil läuft mindestens drei Reels lang, sonst sagen die Zahlen nichts über ihn.
+
+## 1. Bisheriger Look (24.12.2026): „Lehrmittelsammlung“
 Grund: Rückmeldung am 23.12., die Videos sähen „ein bisschen zu KI-mäßig“ aus. Typisch KI wirken: Neonleuchten auf Schwarz, Glas und Hochglanz,
 Partikel überall, perfekte Glätte, Dauerschweben der Kamera. Deshalb das Gegenteil: **bemalte Schulmodelle auf einem echten Holztisch vor
 einer Kreidetafel, im Fensterlicht, mit 24 Bildern pro Sekunde** (`--fps 12` gibt ruhigen Stop-Motion-Takt). Vorlage `templates/lehrmittel-3d` (`reel.py new` nimmt sie automatisch).
@@ -156,6 +177,7 @@ gern gemischt: Alles aus `lib.js` lässt sich über das 3D-Bild zeichnen.
 | [wish-motion/skills](https://github.com/wish-motion/skills) `real-music` | MIT, Klänge CC0 | Musik mit echten Instrumenten | vorgemerkt |
 | [viral-video-decomposer](https://github.com/sharon-laicc/viral-video-decomposer) | MIT | Analyseraster für Referenzvideos | Raster gelesen |
 | [awesome-claude-video-skills](https://github.com/zhuyansen/awesome-claude-video-skills) | CC0 | Liste mit über 700 geprüften Video-Skills | Suchquelle |
+| [papercut-explainer](https://github.com/0xs4n4tg/papercut-explainer) | MIT | Papier-Look für Hochkant-Reels, Einstiegs-Raster SAGEN/LESEN/SEHEN/PASST, höchstens ein Luftgeräusch pro 2,5 s | 24.12.: gelesen, Regeln übernommen, Code nicht benutzt |
 | Blender 5.3 (`bpy`) | GPL | Einzelbilder in Studioqualität | getestet: 7–46 s pro Bild, zu langsam für Videos |
 
 KI-Videogeneratoren (Kling, Runway, Veo …) kosten Guthaben und erfinden Technikdetails. Für Erklärvideos deshalb nicht im Einsatz.

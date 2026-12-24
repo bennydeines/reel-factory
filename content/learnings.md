@@ -2,6 +2,24 @@
 
 Quelle: `content/instagram/insights.json` (täglich). Neue Einträge oben. Erst ab mehreren Reels belastbar.
 
+## 2026-12-24 mittags: Leiser, neuer Stil, Plan Richtung 100.000
+**Besitzer:** Musik A bleibt. Geräusche leiser („sonst ist eine Reizüberflutung“). Alle 2–3 Tage ein Auto-Reel. Anderer Animationsstil. Langfristig stetig 100.000 Aufrufe.
+- **Ton gemessen** (lauteste Stelle der Geräusche / Musik, in dB unter der Stimme): Zapfpistole 14 / 21, Bremsen-Nachfolger Lenkung 14 / 21, aber Wasserkocher 4 / 2, Rentier 4 / 2, Gehirn 7 / 3.
+  Die Reels wurden also von Tag zu Tag lauter. Jetzt überall mindestens 12 / 10, automatisch (`pipeline/levels.py`).
+- **Plan in Stufen.** Bisher: 8 Reels, 112 bis 1.613 Aufrufe. 100.000 sind rund das 60-Fache des besten. Das ist ein Ziel, kein Versprechen; einzelne Ausreißer
+  sind viel wahrscheinlicher als ein stetiger Schnitt.
+  | Stufe | Ziel | Hebel |
+  |---|---|---|
+  | 1 | Median der letzten 10 Reels über 1.000 | Ø Wiedergabe über 50 % der Länge: kurz (18–24 s), Alltagsrätsel, Tempo |
+  | 2 | ein Reel über 10.000 | Weiterleitungen über 1 % der Reichweite (Zapfpistole: 0,15 %): Themen, die man jemandem schickt |
+  | 3 | Median über 10.000 | Serien mit Wiedererkennung (Figur, Stil, Klang), das Beste alle 2 Wochen neu erzählt |
+  | 4 | 100.000 | erst planen, wenn Stufe 3 steht |
+- **Lernregel:** pro Reel **eine** Wette aufschreiben (was ist neu, welche Zahl soll sich ändern), nach 48 h prüfen, behalten oder verwerfen. Nicht drei Dinge zugleich ändern.
+- **Auto-Reels:** 24.12. (Lenkung, Wankel) → nächstes 26.12. 18 Uhr oder 27.12.: **Sicherheitsgurt „Klack“** (Kugel im Gurtroller; Muster Zapfpistole). Belege bisher: Patente
+  US 5251843, US 5622383, US 11597346, US 4278216. EP0221542 („kugelartige Trägheitsmasse“ verlässt die
+  Ruhelage und hebt den Sensorhebel an). Achtung: nicht jeder Gurt hat eine Kugel (es gibt auch Pendel und Trägheitsscheiben), also „in vielen Gurten“. Keine Zahl zur
+  Auslöseschwelle ohne den gültigen Text der UN-Regelung 16 (EUR-Lex 2018/629).
+
 ## 2026-12-24: Zwei Wetten auf das Zapfpistolen-Muster
 Schwachstelle laut Zahlen: fast keine Weiterleitungen und Kommentare; laut Besitzer sah vieles noch zu gebaut aus. Heute geändert:
 - **Wasserkocher „Klack“ (25.12. 18 Uhr, 25 s):** Kopie des Musters, das am 23.12. über 1.200 Aufrufe brachte: Gegenstand aus jeder Küche, ein Geräusch, das jeder kennt,

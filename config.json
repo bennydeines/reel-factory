@@ -37,5 +37,20 @@
             "12:00",
             "18:00"
         ]
-    }
+    },
+    "style": {
+        "current": "knete",
+        "candidates": [
+            "knete",
+            "papier",
+            "comic",
+            "labor"
+        ],
+        "decided_by_owner": false,
+        "note": "Stilproben am 24.12.2026 an den Besitzer geschickt. Solange er keinen waehlt: Knete. Bausteine in templates/lehrmittel-3d/parts/stile.js, Regeln in docs/QUALITAET.md Abschnitt 0."
+    },
+    "car_reel_every_days": [
+        2,
+        3
+    ]
 }

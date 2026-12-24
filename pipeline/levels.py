@@ -2,7 +2,7 @@
 """levels.py WORK [--sfx-gain G] [--bed-gain G]: how loud are the sounds and the music compared with the voice?
 Momentary loudness (EBU R128, 400 ms) of each stem exactly as it enters the mix. Rule of the owner (24.12.2026): sounds must not be loud,
 too many stimuli tire the viewer. Limits relative to the voice: see LIM (loudest sound, 95 % of the time, music). `assemble.py mux` lowers the
-stems until they fit (it never raises them); `reel.py verify` prints the result."""
+stems until they fit (it never raises them) and prints the result."""
 import json, os, re, subprocess, sys
 
 LIM = {"max": -12.0, "p95": -16.0, "bed": -10.0}      # Zapfpistole, the first reel over 1000 views: -13.8 / -16.2 / -21.3

@@ -77,6 +77,18 @@
    "field": "auto"
   },
   {
+   "id": "gurt-kugel",
+   "title": "Klack: Die kleine Kugel in vielen Sicherheitsgurten",
+   "wiki": "Sicherheitsgurt",
+   "cat": "sicherheit",
+   "season": [],
+   "keys": [
+    "gurt",
+    "anschnallen"
+   ],
+   "field": "auto"
+  },
+  {
    "id": "gurt",
    "title": "Was der Gurtstraffer in Millisekunden macht",
    "wiki": "Sicherheitsgurt",
