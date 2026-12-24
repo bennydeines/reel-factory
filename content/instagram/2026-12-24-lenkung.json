@@ -1,6 +1,6 @@
 {
-  "time": "2026-12-23T06:14:40Z",
-  "mode": "check",
+  "time": "2026-12-24T11:00:01Z",
+  "mode": "publish",
   "video_url": "https://raw.githubusercontent.com/bennydeines/reel-factory-site/media-2026-12-24-lenkung/reel.mp4",
   "username": "wissenmitben",
   "quota": {
@@ -10,8 +10,13 @@
       "quota_duration": 86400
     }
   },
-  "container_id": "17979547811981924",
+  "is_ai_generated_sent": true,
+  "container_id": "17979827360981924",
+  "attempts": 1,
   "status_code": "FINISHED",
   "status": "Finished: Media has been uploaded and it is ready to be published.",
-  "result": "checked: video accepted by Instagram, NOT published"
+  "media_id": "18105046643453828",
+  "permalink": "https://www.instagram.com/reel/DhVC54iT-aY/",
+  "is_ai_generated": true,
+  "result": "published"
 }
