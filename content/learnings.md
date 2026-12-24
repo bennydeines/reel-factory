@@ -9,6 +9,7 @@ Schwachstelle laut Zahlen: fast keine Weiterleitungen und Kommentare; laut Besit
   Erwartung: Ø Wiedergabe wie Zapfpistole (≥ 45 %). Liegt sie darunter, lag der Erfolg eher am Auto-Thema als am Muster.
 - **Rentieraugen (26.12. 12 Uhr, 26 s):** Tier + Weihnachten + „das wusste ich nicht“. Neu: echtes Modell mit Fell aus rund 150.000 Haaren, Schneesturm, Nachtlicht.
   Erwartung: mehr Weiterleitungen als die Technik-Reels (Caption fragt „Wem erzählst du das heute?“).
+- **Stand 24.12. 7:17 Uhr:** Zapfpistole 1.613 Aufrufe (Reichweite 1.357, Ø 10,8 s, 12 Likes, 2 Weiterleitungen, 1 gespeichert) und wächst weiter; Bremsen 921. Kommentare weiter 0.
 - **Stimmen im Vergleich:** Wasserkocher = Sadaltager, Rentier = Achird. Am 28.12. Ø Wiedergabe in % vergleichen, vorher nichts daraus schließen.
 - Technik: Fell kostet kaum Rechenzeit (150.000 Haare = 450.000 Dreiecke, rund 10 s je Bild in Vorschaugröße mit 4 Belichtungen, während ein zweiter Render lief).
 

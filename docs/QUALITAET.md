@@ -47,6 +47,8 @@ Copernicus-Daten, finanziert von der EU; © offene Daten Österreichs, DGM; SRTM
 **Regeln für diesen Look:** ein Hauptgegenstand pro Bild; nichts schwebt ohne Grund; harte Schnitte; ein kleiner Witz pro
 Reel, der etwas erklärt (Gehirn auf dem Sofa = Ruheverbrauch); Untertitel nie über den Schnitt; Schrift nie über der Sache, um die es geht.
 Zeichnungen auf der Tafel sind unscharf im Hintergrund: höchstens zwei kurze Zeilen, groß.
+
+**Dunkles Rechteck auf der Tafel:** Der Schatten wird nur im beleuchteten Bereich (`box`) berechnet. Ist mehr Tafel im Bild als dieser Bereich, erscheint sein Rand als kantiger dunkler Fleck. Dann `room({ by: 1.0, flat: 1 }, …)` nehmen: Tafel und Wand bekommen keinen Schatten. In der Vorschau mit wenigen Belichtungen fällt der Fleck kaum auf; nach dem Render ein Einzelbild je Einstellung in voller Größe ansehen.
 Zeit: Standbilder 4–9 s pro Bild (halbe Größe, `--n 6`), Bewegungsvorschau `--preview --n 2` ~10 min, 26 s Reel in voller Größe = 634 Bilder
 mit `--n 10` = rund 70 min. Während des Renders keine Stimme erzeugen.
 
