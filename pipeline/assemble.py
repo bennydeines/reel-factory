@@ -117,7 +117,7 @@ def cmd_mux():
           f"measured_thresh={m['input_thresh']}:offset={m['target_offset']}:linear=true")
     cmd = (["ffmpeg", "-v", "error", "-y", "-i", video] + inputs +
            ["-filter_complex", ";".join(filters + [mix + "," + ln + LIMIT + "[aout]"]),
-            "-map", "0:v", "-map", "[aout]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", "48000",
+            "-map", "0:v", "-map", "[aout]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-aac_pns", "0", "-ar", "48000",   # PNS turned hard consonants into clicks (+2 dBFS)
             "-t", str(TOTAL), "-movflags", "+faststart", out])
     subprocess.run(cmd, check=True)
     print(out, duration(out), "measured input", m["input_i"], "LUFS")
