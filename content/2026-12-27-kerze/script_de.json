@@ -1,0 +1,98 @@
+{
+  "topic": "Kerze anzünden, ohne den Docht zu berühren (Rauch als Zündschnur)",
+  "hold_after_speech": 0.7,
+  "scenes": [
+    {
+      "id": "S1",
+      "vo": "Du kannst eine Kerze anzünden, ohne den Docht zu berühren."
+    },
+    {
+      "id": "S2",
+      "vo": "Puste sie aus und halte eine Flamme in den weißen Rauch."
+    },
+    {
+      "id": "S3",
+      "vo": "Zack, springt das Feuer zurück zum Docht."
+    },
+    {
+      "id": "S4",
+      "vo": "Denn der Docht saugt nur flüssiges Wachs nach oben. Das verdampft, und der Dampf brennt."
+    },
+    {
+      "id": "S5",
+      "vo": "Nach dem Auspusten steigt er noch ein paar Sekunden weiter auf."
+    },
+    {
+      "id": "S6",
+      "vo": "Der Rauch ist also deine Zündschnur."
+    }
+  ],
+  "onscreen": {},
+  "labels": {
+    "S1": [],
+    "S2": [],
+    "S3": [],
+    "S4": [],
+    "S5": [],
+    "S6": []
+  },
+  "ui": {
+    "follow": "+  FOLGEN",
+    "cta": "Folge für mehr *Technik*"
+  },
+  "keywords": [
+    "berühren",
+    "Rauch",
+    "Zack",
+    "Docht",
+    "Wachs",
+    "Dampf",
+    "Sekunden",
+    "Zündschnur"
+  ],
+  "caption": "",
+  "hashtags": [],
+  "facts": [
+    {
+      "claim": "Bei einer Kerze brennt der Wachsdampf: Wachs wird erst flüssig, dann gasförmig, und erst das gasförmige Wachs brennt; der Docht leitet flüssiges Wachs in die Flamme",
+      "sources": [
+        "https://chemiedidaktik.univie.ac.at/fileadmin/user_upload/i_chemiedidaktik/Kinderuni-Fotos/Kinderuni_Experimente/Was_brennt_bei_einer_Kerze.pdf",
+        "https://davidson.weizmann.ac.il/en/node/14665"
+      ]
+    },
+    {
+      "claim": "Der weiße Rauch besteht vor allem aus wieder fest oder flüssig gewordenen winzigen Wachströpfchen (dazu etwas Ruß) und lässt sich anzünden, solange die Rauchsäule den Docht berührt",
+      "sources": [
+        "https://okidoki.orf.at/dateien/39594_Knall_Genial_34_Experiment_Kerze_mit_Rauch_anzuenden.pdf",
+        "https://www.scientificamerican.com/article/make-a-candle-flame-jump/",
+        "https://sites.lib.jmu.edu/chemdemos/?p=548"
+      ]
+    },
+    {
+      "claim": "Schulversuch: Flamme etwa 3 cm vom Docht entfernt in den weißen Rauch halten, die Kerze zündet („hüpfende Flamme“)",
+      "sources": [
+        "https://www.uni-giessen.de/de/fbz/fb08/Inst/chemiedidaktik/datei-con/support/kerze-1.pdf",
+        "https://www.didaktik.chemie.uni-rostock.de/storages/uni-rostock/Alle_MNF/Chemie_Didaktik/Forschung/Sekundarstufe_I/6._Feuer_und_Flamme.pdf"
+      ]
+    },
+    {
+      "claim": "In den ersten Sekunden nach dem Auspusten sind Docht und Wachs noch warm genug, sodass weiter heißer Wachsdampf vom Docht aufsteigt",
+      "sources": [
+        "https://davidson.weizmann.ac.il/en/node/14665"
+      ]
+    }
+  ],
+  "trend": {
+    "why_this_topic": "Radar 24.12.: Wikipedia-Interesse an Kerzen steigt (x1,34), Weihnachtszeit; zum Nachmachen und Weiterzeigen (Ziel: Weiterleitungen)",
+    "signals": [
+      "radar kerze 4.55",
+      "bet: shares"
+    ]
+  },
+  "template": "lehrmittel",
+  "voice": {
+    "provider": "gemini",
+    "voice_id": "Achird",
+    "model": "gemini-3.8-flash-tts"
+  }
+}
