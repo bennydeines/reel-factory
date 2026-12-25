@@ -92,7 +92,8 @@ Ablauf in `docs/QUALITAET.md`, Abschnitt 2: Zahlen ansehen, eine Schwachstelle b
 Nur wenn **alles** stimmt: `reel.py verify` = OK, Instagram-Prüfung FINISHED, jede Zahl mit Quelle, KI-Hinweis in der Caption,
 Checkliste aus `docs/QUALITAET.md` erfüllt. Fehlt etwas: reparieren. Geht das nicht, nicht einplanen und dem Besitzer sagen, warum.
 1. Video (`out/reel.mp4`) und Titelbild dem Besitzer schicken (SendUserFile, status proactive).
-2. `python3 pipeline/ig_queue.py approve <s>` (nächster freier Termin, 12:00 / 18:00 Uhr), commit + push. Der Workflow
+2. `python3 pipeline/ig_queue.py approve <s>` (nächster freier Termin, 12:00 / 18:00 Uhr), commit + push. **Mit `git add -A queue content`**, sonst bleibt der Termin nur hier
+   liegen und nichts erscheint; danach mit `git show origin/main:queue/instagram/<s>.json` nachsehen. Der Workflow
    „Instagram-Warteschlange“ veröffentlicht zum Termin und trägt den Link ein. Status in log.json: „eingeplant <Termin>“.
 3. Kurz dazuschreiben: Thema + warum, Caption im Wortlaut, Termin, wichtigste Quellen, Auffälligkeiten ehrlich. **Keine
    Freigabefrage stellen**, nur der Hinweis: „Stopp“ nimmt es wieder raus.

@@ -73,3 +73,6 @@ Weitere Bestandteile der Vorlage lehrmittel-3d:
 - assets/tex.js: eigene Oberflächen, berechnet mit tools/make_textures.py (kein fremdes Material).
 - fonts/: Libre Franklin, Newsreader, Reenie Beanie (SIL Open Font License 1.1).
 - tools/sim_fall.mjs nutzt Rapier (Apache-2.0), wird nicht mit ausgeliefert.
+
+assets/hdri/*.js (yaris, werkstatt, autoshop) and models/surfaces fetched with tools/ph_model.py (covered_car, asphalt_02, leafy_grass, wood_table_worn; light: autumn_road,
+christmas_photo_studio_01/05): Poly Haven, https://polyhaven.com/license, CC0 1.0. No credit required; we name Poly Haven in the caption anyway.
