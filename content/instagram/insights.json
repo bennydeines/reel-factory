@@ -1,11 +1,55 @@
 {
-  "time": "2026-12-24T10:35:09Z",
+  "time": "2026-12-25T10:44:19Z",
   "account": {
     "username": "wissenmitben",
-    "followers_count": 3,
-    "media_count": 10
+    "followers_count": 4,
+    "media_count": 12
   },
   "media": [
+    {
+      "id": "18105096527118665",
+      "caption": "🔺 Ein Motor ohne Zylinder und ohne Ventile. Und er läuft trotzdem.\n\nBeim Wankelmotor dreht sich ein dreieckiger Läufer in einem ovalen Gehäuse. Dabei entstehen drei Kammern, und jede macht gerade etwas anderes: Eine saugt an, eine zündet, eine stößt aus. Verdichtet wird dazwischen. Die Ein- und Auslässe öffnet und schließt der Läufer selbst, deshalb braucht er keine Ventile.\n\nEine Läuferrunde = drei Zündungen. Die Welle in der Mitte dreht sich dabei dreimal.\n\nWarum hat ihn dann kaum ein Auto?\n⛽ Er verbraucht mehr Sprit als vergleichbare Kolbenmotoren.\n🛢️ Die Dichtleisten an den Ecken müssen geschmiert werden. Dieses Öl verbrennt mit.\n\nGenial oder Quatsch? Schreib's in die Kommentare 👇\n\nAnimation und Stimme KI-generiert.\n\n#wankelmotor #motor #autotechnik #technikerklärt #rx7",
+      "comments_count": 0,
+      "like_count": 1,
+      "media_product_type": "REELS",
+      "media_type": "VIDEO",
+      "permalink": "https://www.instagram.com/reel/DhVsGVbBjcN/",
+      "timestamp": "2026-12-24T17:00:36+0000",
+      "is_ai_generated": true,
+      "insights": {
+        "views": 134,
+        "reach": 111,
+        "likes": 1,
+        "comments": 0,
+        "shares": 0,
+        "saved": 1,
+        "total_interactions": 2,
+        "ig_reels_avg_watch_time": 7819,
+        "ig_reels_video_view_total_time": 867998
+      }
+    },
+    {
+      "id": "18105046643453828",
+      "caption": "🛞 Auto bauen, Teil 3: Es fährt, es bremst. Und in der Kurve? Geradeaus.\n\nProblem 1: Ein Lenkrad allein dreht nur sich selbst.\n→ Unten an der Lenksäule sitzt ein kleines Zahnrad, das Ritzel. Es schiebt die Zahnstange nach links oder rechts, und die Spurstangen schwenken die Räder.\n\nProblem 2: Das innere Rad fährt den engeren Kreis. Stehen beide Räder gleich schräg, schrubben die Reifen über die Straße.\n→ Lenktrapez: Durch die schrägen Hebel schlägt das innere Rad stärker ein. In der Animation sind das 34° innen und 29° außen, gerechnet für dieses 3D-Modell. Bei deinem Auto sind es andere Werte.\n\nProblem 3: Im Stand ist Lenken brutal schwer.\n→ Ein Sensor misst, wie stark du drehst, und ein Elektromotor hilft mit.\n\nWas bauen wir als Nächstes ein? Schreib's in die Kommentare 👇\n\nTeil 1 (Antrieb) und Teil 2 (Bremsen) findest du auf dem Profil.\n\nAnimation und Stimme KI-generiert.\n\n#autotechnik #lenkung #führerschein #technikerklärt #autobauen",
+      "comments_count": 0,
+      "like_count": 10,
+      "media_product_type": "REELS",
+      "media_type": "VIDEO",
+      "permalink": "https://www.instagram.com/reel/DhVC54iT-aY/",
+      "timestamp": "2026-12-24T11:00:37+0000",
+      "is_ai_generated": true,
+      "insights": {
+        "views": 1643,
+        "reach": 1483,
+        "likes": 10,
+        "comments": 0,
+        "shares": 1,
+        "saved": 2,
+        "total_interactions": 13,
+        "ig_reels_avg_watch_time": 13335,
+        "ig_reels_video_view_total_time": 19589680
+      }
+    },
     {
       "id": "18096658796222903",
       "caption": "⛽ Klack. Und der Tank ist voll. Aber woher weiß die Zapfpistole das?\n\nGanz vorne im Rohr sitzt ein kleines Loch. Solange du tankst, saugt die Pistole dort Luft an. Den Sog macht der fließende Sprit selbst (Venturi-Prinzip).\n\nSteigt der Sprit bis zum Loch, kommt keine Luft mehr nach. Der Sog zieht eine Membran hoch, die löst die Sperre, und eine Feder drückt das Ventil zu. Klack. Ganz ohne Elektronik.\n\nUnd danach? Aufhören. Wer weiterdrückt, kann flüssigen Sprit in den Aktivkohlefilter der Tankentlüftung drücken und ihn beschädigen.\n\nMal ehrlich: Drückst du nach dem Klack noch weiter? 👇\n\nAnimation und Stimme KI-generiert.\n\n#tanken #zapfpistole #autotechnik #technikerklärt #wusstestdu",
@@ -17,15 +61,15 @@
       "timestamp": "2026-12-23T17:00:40+0000",
       "is_ai_generated": true,
       "insights": {
-        "views": 1615,
-        "reach": 1357,
+        "views": 1618,
+        "reach": 1358,
         "likes": 12,
         "comments": 0,
         "shares": 2,
         "saved": 1,
         "total_interactions": 15,
-        "ig_reels_avg_watch_time": 10809,
-        "ig_reels_video_view_total_time": 14646903
+        "ig_reels_avg_watch_time": 10801,
+        "ig_reels_video_view_total_time": 14667924
       }
     },
     {
@@ -39,15 +83,15 @@
       "timestamp": "2026-12-23T11:00:39+0000",
       "is_ai_generated": false,
       "insights": {
-        "views": 936,
-        "reach": 836,
+        "views": 974,
+        "reach": 864,
         "likes": 10,
         "comments": 0,
         "shares": 0,
         "saved": 0,
         "total_interactions": 10,
-        "ig_reels_avg_watch_time": 14300,
-        "ig_reels_video_view_total_time": 11969728
+        "ig_reels_avg_watch_time": 14275,
+        "ig_reels_video_view_total_time": 12419769
       }
     },
     {
@@ -61,15 +105,15 @@
       "timestamp": "2026-12-22T17:01:01+0000",
       "is_ai_generated": false,
       "insights": {
-        "views": 371,
-        "reach": 324,
+        "views": 375,
+        "reach": 328,
         "likes": 4,
         "comments": 0,
         "shares": 0,
         "saved": 0,
         "total_interactions": 4,
-        "ig_reels_avg_watch_time": 9899,
-        "ig_reels_video_view_total_time": 3247005
+        "ig_reels_avg_watch_time": 10038,
+        "ig_reels_video_view_total_time": 3322818
       }
     },
     {
@@ -83,15 +127,15 @@
       "timestamp": "2026-12-22T11:00:40+0000",
       "is_ai_generated": false,
       "insights": {
-        "views": 372,
-        "reach": 333,
+        "views": 374,
+        "reach": 335,
         "likes": 3,
         "comments": 0,
         "shares": 0,
         "saved": 1,
         "total_interactions": 4,
-        "ig_reels_avg_watch_time": 10929,
-        "ig_reels_video_view_total_time": 3661545
+        "ig_reels_avg_watch_time": 10970,
+        "ig_reels_video_view_total_time": 3697019
       }
     },
     {
@@ -105,15 +149,15 @@
       "timestamp": "2026-12-21T17:00:39+0000",
       "is_ai_generated": false,
       "insights": {
-        "views": 112,
-        "reach": 106,
+        "views": 114,
+        "reach": 108,
         "likes": 2,
         "comments": 0,
         "shares": 0,
         "saved": 1,
         "total_interactions": 3,
-        "ig_reels_avg_watch_time": 4262,
-        "ig_reels_video_view_total_time": 451829
+        "ig_reels_avg_watch_time": 4213,
+        "ig_reels_video_view_total_time": 455106
       }
     },
     {
@@ -127,15 +171,15 @@
       "timestamp": "2026-12-21T11:00:40+0000",
       "is_ai_generated": false,
       "insights": {
-        "views": 148,
-        "reach": 144,
+        "views": 151,
+        "reach": 146,
         "likes": 2,
         "comments": 0,
         "shares": 0,
         "saved": 0,
         "total_interactions": 2,
-        "ig_reels_avg_watch_time": 6092,
-        "ig_reels_video_view_total_time": 901667
+        "ig_reels_avg_watch_time": 6245,
+        "ig_reels_video_view_total_time": 936796
       }
     },
     {
@@ -149,15 +193,15 @@
       "timestamp": "2026-12-20T18:13:06+0000",
       "is_ai_generated": true,
       "insights": {
-        "views": 154,
-        "reach": 142,
+        "views": 156,
+        "reach": 144,
         "likes": 4,
         "comments": 0,
         "shares": 0,
         "saved": 0,
         "total_interactions": 4,
-        "ig_reels_avg_watch_time": 11195,
-        "ig_reels_video_view_total_time": 1623291
+        "ig_reels_avg_watch_time": 11326,
+        "ig_reels_video_view_total_time": 1665063
       }
     },
     {
@@ -171,15 +215,15 @@
       "timestamp": "2026-12-19T10:23:03+0000",
       "is_ai_generated": true,
       "insights": {
-        "views": 588,
-        "reach": 520,
+        "views": 591,
+        "reach": 522,
         "likes": 14,
         "comments": 0,
         "shares": 1,
         "saved": 2,
         "total_interactions": 17,
-        "ig_reels_avg_watch_time": 9467,
-        "ig_reels_video_view_total_time": 4989272
+        "ig_reels_avg_watch_time": 9539,
+        "ig_reels_video_view_total_time": 5046567
       }
     },
     {
