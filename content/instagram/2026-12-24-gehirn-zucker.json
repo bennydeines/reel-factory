@@ -1,6 +1,6 @@
 {
-  "time": "2026-12-24T10:13:02Z",
-  "mode": "check",
+  "time": "2026-12-25T11:00:01Z",
+  "mode": "publish",
   "video_url": "https://raw.githubusercontent.com/bennydeines/reel-factory-site/media-2026-12-24-gehirn-zucker/reel.mp4",
   "username": "wissenmitben",
   "quota": {
@@ -11,9 +11,12 @@
     }
   },
   "is_ai_generated_sent": true,
-  "container_id": "17979819491981924",
+  "container_id": "17980087598981924",
   "attempts": 1,
   "status_code": "FINISHED",
   "status": "Finished: Media has been uploaded and it is ready to be published.",
-  "result": "checked: video accepted by Instagram, NOT published"
+  "media_id": "18664149997058742",
+  "permalink": "https://www.instagram.com/reel/DhXnuczBYES/",
+  "is_ai_generated": true,
+  "result": "published"
 }

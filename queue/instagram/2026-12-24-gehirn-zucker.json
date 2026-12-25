@@ -1,6 +1,6 @@
 {
   "slug": "2026-12-24-gehirn-zucker",
-  "status": "approved",
+  "status": "published",
   "publish_at": "2026-12-25T11:00:00Z",
   "publish_at_local": "2026-12-25 12:00",
   "video_url": "https://raw.githubusercontent.com/bennydeines/reel-factory-site/media-2026-12-24-gehirn-zucker/reel.mp4",
@@ -11,5 +11,8 @@
     "by": "owner (standing approval)",
     "note": "Dauerfreigabe des Besitzers vom 21.12.2026"
   },
-  "cover_url": "https://raw.githubusercontent.com/bennydeines/reel-factory-site/media-2026-12-24-gehirn-zucker/cover.jpg"
+  "cover_url": "https://raw.githubusercontent.com/bennydeines/reel-factory-site/media-2026-12-24-gehirn-zucker/cover.jpg",
+  "published_at": "2026-12-25T11:00:59Z",
+  "permalink": "https://www.instagram.com/reel/DhXnuczBYES/",
+  "media_id": "18664149997058742"
 }
