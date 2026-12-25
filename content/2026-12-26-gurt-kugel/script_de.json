@@ -1,0 +1,109 @@
+{
+  "topic": "Klack: Woher weiß dein Gurt, dass du bremst? (echter Look, Gurtroller im Schnitt)",
+  "hold_after_speech": 0.7,
+  "scenes": [
+    {
+      "id": "S1",
+      "vo": "Woher weiß dein Gurt, dass du gerade bremst?"
+    },
+    {
+      "id": "S2",
+      "vo": "In vielen Gurten sitzt eine kleine Stahlkugel."
+    },
+    {
+      "id": "S3",
+      "vo": "Bremst du hart, rollt sie los und drückt einen Hebel hoch."
+    },
+    {
+      "id": "S4",
+      "vo": "Der greift in ein Zahnrad, und klack: Die Rolle sitzt fest."
+    },
+    {
+      "id": "S5",
+      "vo": "Darum klemmt der Gurt auch manchmal, wenn du steil am Hang parkst."
+    },
+    {
+      "id": "S6",
+      "vo": "Nichts kaputt. Die Kugel ist nur losgerollt."
+    }
+  ],
+  "onscreen": {},
+  "labels": {
+    "S1": [],
+    "S2": [],
+    "S3": [],
+    "S4": [],
+    "S5": [],
+    "S6": []
+  },
+  "ui": {
+    "follow": "+  FOLGEN",
+    "cta": "Folge für mehr *Technik*"
+  },
+  "keywords": [
+    "bremst",
+    "Stahlkugel",
+    "hart",
+    "Hebel",
+    "Zahnrad",
+    "klack",
+    "fest",
+    "Hang",
+    "kaputt",
+    "losgerollt"
+  ],
+  "caption": "",
+  "hashtags": [],
+  "facts": [
+    {
+      "claim": "In einem verbreiteten Sensortyp liegt eine Kugel in einer Mulde, ein Hebel liegt auf ihr. Bei Verzögerung rollt sie die Mulde hoch, hebt den Hebel, und der blockiert über ein Rad mit Zähnen die Gurtspule",
+      "sources": [
+        "https://patents.google.com/patent/US3921931A/en",
+        "https://patents.google.com/patent/US12214745",
+        "https://data.epo.org/publication-server/rest/v1.2/patents/EP0221542",
+        "https://patents.google.com/patent/US5882084"
+      ]
+    },
+    {
+      "claim": "Nicht jeder Gurt hat eine Kugel, es gibt auch andere Trägheitskörper („standing man“, Pendel). Deshalb „in vielen Gurten“",
+      "sources": [
+        "https://patents.google.com/patent/US12214745",
+        "https://patents.google.com/patent/DE10025889C2/de"
+      ]
+    },
+    {
+      "claim": "Am Hang geparkt kann der Gurt blockieren, das ist keine Störung",
+      "sources": [
+        "https://topix.landrover.jlrext.com/topix/service/procedure/502603/PDF/b7b2d182-068e-4816-a677-6b4547c0989e/de_DE",
+        "https://www.volvocars.com/at/support/car/v60/article/47d2c97fd33effd3c0a8cc3718c999b7-caab279fd327f76bc0a8cc3775852d33-8664b2fa77a7e089c0a8296870d1a409/"
+      ]
+    },
+    {
+      "claim": "UN-Regelung Nr. 16, 6.2.5.3.1: Der Sensor darf bis 12° Neigung nicht sperren und muss (Typ 4) bei mehr als 27° sperren",
+      "sources": [
+        "https://unece.org/fileadmin/DAM/trans/main/wp29/wp29regs/2020/R016r10e.pdf",
+        "https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=OJ:L:2011:233:0001:0094:EN:PDF"
+      ]
+    },
+    {
+      "claim": "Caption: Ein Gurt, der schon beim langsamen Herausziehen (auf ebener Strecke) blockiert, gilt als nicht mehr tauglich und gehört geprüft",
+      "sources": [
+        "https://www.tagesspiegel.de/berlin/schule/auch-die-gurte-verschleissen-1151428.html"
+      ]
+    }
+  ],
+  "trend": {
+    "why_this_topic": "Auto-Reel alle 2-3 Tage; Muster der Zapfpistole (bestes Reel): bekanntes Geräusch, verstecktes Teil, Alltagsrätsel am Hang",
+    "signals": [
+      "owner: car reel every 2-3 days",
+      "pattern zapfpistole 1615 views",
+      "new look Echt"
+    ]
+  },
+  "template": "lehrmittel",
+  "voice": {
+    "provider": "gemini",
+    "voice_id": "Sadaltager",
+    "model": "gemini-3.8-flash-tts"
+  }
+}
