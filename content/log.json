@@ -174,5 +174,29 @@
     "trend": "Weihnachten, Tier, unbekannte Tatsache mit zwei Fachartikeln; Test: Weiterleitungen",
     "music": "coins",
     "remix": "2026-12-24: Geräusche und Musik leiser (levels.py), neu geprüft, Instagram FINISHED"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "gurt-kugel",
+    "topic": "Klack: Woher weiß dein Gurt, dass du bremst? (Kugelsensor, klemmt am Hang; erster Look „Echt“)",
+    "lang": "de",
+    "voice": "gemini/Sadaltager",
+    "status": "in Arbeit",
+    "posted": null,
+    "length_s": 19.9,
+    "trend": "Muster der Zapfpistole; Auto-Reel alle 2–3 Tage; Wette: Ø Wiedergabe ≥ 50 %",
+    "music": "make-funk"
+  },
+  {
+    "date": "2026-12-27",
+    "slug": "kerze",
+    "topic": "Kerze anzünden, ohne den Docht zu berühren: der Rauch als Zündschnur",
+    "lang": "de",
+    "voice": "gemini/Achird",
+    "status": "in Arbeit",
+    "posted": null,
+    "length_s": 20.4,
+    "trend": "Trend-Radar 24.12. (kerze 4,55, Wikipedia-Interesse x1,34), Weihnachtszeit; Wette: Weiterleitungen ≥ 1 % der Reichweite",
+    "music": "sleep-funk"
   }
 ]

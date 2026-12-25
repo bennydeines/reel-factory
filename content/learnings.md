@@ -2,6 +2,16 @@
 
 Quelle: `content/instagram/insights.json` (täglich). Neue Einträge oben. Erst ab mehreren Reels belastbar.
 
+## 2026-12-25 Produktion: die ersten zwei Reels im Look „Echt“
+- **Stand (24.12., 10:35 UTC, neuere Zahlen gab es heute früh noch nicht):** Zapfpistole 1.615 Aufrufe (Reichweite 1.357, Ø 10,8 s, 2 Weiterleitungen), Bremsen 936 (Ø 14,3 s), Turbo 588, 3 Follower, 0 Kommentare.
+  Lenkung und Wankel sind seit 24.12. online, noch ohne Zahlen.
+- **Schwachstelle: Weiterleitungen** (2 bei 1.357 erreichten Leuten, 0,15 %). Deshalb zwei Themen, die man jemandem zeigt:
+  - **Gurt (26.12. 18 Uhr, 19,9 s):** gleiches Muster wie Zapfpistole (Alltagsding, „Klack“, verstecktes Teil), dazu ein Aha für den Alltag (klemmt am Hang, nichts kaputt). Neu ist nur der Look.
+    Wette: Ø Wiedergabe ≥ 50 %, mehr als 2 Weiterleitungen.
+  - **Kerze (27.12. 12 Uhr, 20,4 s):** Trick zum Nachmachen, Ergebnis in der ersten halben Sekunde, 19 Einstellungen, Ende geht in den Anfang über. Wette: Weiterleitungen ≥ 1 % der Reichweite, das wäre unser Bestwert.
+- **Technik des Tages:** Feuer, Rauch und Wachs (`parts/kerze.js`), echte Modelle von Poly Haven (`tools/ph_model.py`).
+- **Gelernt:** Rauch und Flamme brauchen einen dunklen, ruhigen Hintergrund. Die Zündung muss genau am Streichholz passieren, also Rauchsäule bis dorthin gerade halten. Regie-Tags vor dem ersten Wort werden mitgesprochen.
+
 ## 2026-12-25: Der Besitzer will es realistisch
 **Besitzer:** Knete, Papier, Comic und Crashlabor sind „krass fake“. Lieber realistischer, den bisherigen Look nur leicht verbessern, an die Nachfrage anpassen.
 - **Neu:** Look „Echt“ (`docs/QUALITAET.md`, Abschnitt 0): Licht und Umgebung aus echten 360°-Fotos, Materialien mit Gebrauchsspuren, Schnitt durch echte Alltagsgegenstände, klare große Untertitel.

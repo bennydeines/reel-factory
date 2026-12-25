@@ -96,7 +96,7 @@
       e[8] = -e[0] * ox / f - g1 * Math.cos(g2) * 2 / w; e[9] = -e[5] * oy / f - g1 * Math.sin(g2) * 2 / h;
       cam.position.addScaledVector(rx, ox).addScaledVector(ry, oy); cam.updateMatrixWorld(); cam.projectionMatrixInverse.copy(cam.projectionMatrix).invert();
       R.setRenderTarget(rt); R.setClearColor(0x05070a, 1); R.clear(); R.render(o.scene, cam); cam.position.copy(base);
-      R.autoClear = false; { const U = addM.uniforms; U.t.value = rt.texture; U.d.value = rt.depthTexture; U.a.value = 1 / n; U.near.value = cam.near; U.far.value = cam.far; U.foc.value = f; U.k.value = (o.ap || 0) * e[5] * h * .5 / f * 1.25 / Math.sqrt(n) * Math.sqrt(2); U.px.value.set(1 / w, 1 / h); U.rot.value = i * GA; run(addM, acc); } R.autoClear = true;
+      R.autoClear = false; { const U = addM.uniforms; U.t.value = rt.texture; U.d.value = rt.depthTexture; U.a.value = 1 / n; U.near.value = cam.near; U.far.value = cam.far; U.foc.value = f; U.k.value = (o.ap || 0) * e[5] * h * .5 / f * 1.25 / Math.sqrt(n) * Math.sqrt(2) * (o.gap == null ? 1 : o.gap); U.px.value.set(1 / w, 1 / h); U.rot.value = i * GA; run(addM, acc); } R.autoClear = true;
     }
     cam.updateProjectionMatrix(); cam.updateMatrixWorld(); R.shadowMap.type = sp;
     const B = blurM.uniforms; B.t.value = acc.texture; B.th.value = 1.6; B.d.value.set(1.6 / (w >> 2), 0); run(blurM, small); B.t.value = small.texture; B.th.value = 0; B.d.value.set(0, 1.6 / (h >> 2)); run(blurM, small2);

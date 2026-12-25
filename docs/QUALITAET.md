@@ -23,6 +23,15 @@ nur **leicht verbessern** bitte und **an den Markt anpassen**, was gefragt ist.�
   (3) Schnittflächen in der Farbe des Materials, matt, kein Signalrot. (4) Eine Farbe führt das Auge (das Teil, um das es geht), der Rest bleibt materialfarben. (5) Keine fremden Marken oder Logos
   scharf im Bild. (6) Keine Fotos echter Menschen verändern. (7) Echte Unordnung: kleine Kratzer, Staub, Etikett, Schrauben, aber nie so stark, dass es nach Muster aussieht.
 - Drei Einstellungen Nähe, eine Totale: Der Gegenstand füllt mindestens zwei Drittel der Breite.
+- **Echte Gegenstände statt selbst gebauter** (seit 25.12.): `python3 -I tools/ph_model.py covered_car OUT.js` holt ein Poly-Haven-Modell (CC0, ohne Marken) → `E.model('covered_car')`;
+  `… asphalt_02 OUT.js --texture` holt eine Oberfläche → `E.surface('asphalt_02', [20, 5])`. Liste: `api.polyhaven.com/assets?t=models` (Möbel, Werkzeug, Lampen, Kerzenhalter, Obst …). Erst dort suchen, dann bauen.
+  Räume der ersten Reels neu holen (nicht im Repo, je 8 MB): Hang = `autumn_road`, Weihnachtszimmer = `christmas_photo_studio_01` (Lichterketten-Kreise bei `turn` .58–.66, `defocus: .010`).
+- **Feuer, Rauch, Wachs: `parts/kerze.js` (`KZ`)**, Vorbild `content/2026-12-27-kerze/scenes.js`. Rauch = berechnete Strömung (`KZ.smoke`), keine Sprites; Flamme = Streifen an einer Kurve (`KZ.flame`, flackert,
+  wird ausgepustet, läuft am Rauch hinunter); Wachs leuchtet von innen (`KZ.fire`); Docht geflochten mit Glut; Streichholz; `KZ.half()` = aufgeschnittene Kerze. `KZ.play(w, {lit0, blow, front, match, smoke}, t)` spielt
+  den ganzen Ablauf. Auch brauchbar für Streichholz, Feuerwerk-Zündschnur, Räucherstäbchen, Dampf.
+- **Licht für dunkle Szenen:** `dim: .36` dreht das Raumlicht herunter (Flamme wird zur Hauptlampe), `bg` regelt nur den Hintergrund, `gap: .35` hält feinen Rauch vor fernem Hintergrund scharf,
+  `lightTurn: .42` holt Licht von der Kameraseite, wenn Dinge ohne Flamme zu dunkel sind. Heller Bokeh-Hintergrund frisst Rauch und Flamme: dort `bg` ≤ .4.
+- **Großer Titel:** `E.title(ctx, ['Kerze anzünden,', '*ohne* den Docht', 'zu berühren'], {y: 300})`, oben, solange der Hook läuft; Motiv in die untere Hälfte. Danach Untertitel bei y 1470; Hauptteil nie dahinter.
 - Themen, zu denen kein passender Raum da ist (Körper, Tiere, Weltall): gleiches Verfahren mit neutralem Raum, **reale Vorbilder** ansehen, keine Modelle aus Pappe oder Holz.
 
 ## 1. Bisheriger Look (24.12.2026): „Lehrmittelsammlung“

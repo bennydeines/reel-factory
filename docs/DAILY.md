@@ -59,7 +59,7 @@ Ablauf in `docs/QUALITAET.md`, Abschnitt 2: Zahlen ansehen, eine Schwachstelle b
    `keywords` (ein Wort pro Untertitel wird rot unterstrichen), `hold_after_speech` 1.0. Vor der Aufnahme laut lesen: kurze Hauptsätze, wie man
    spricht, keine Werbesprache, keine Schachtelsätze, kein „Wusstest du“. Zahlen ausschreiben („rund hundert Gramm“).
 4. `reel.py voice` = **Gemini, abwechselnd Achird und Sadaltager** (Wunsch des Besitzers vom 23.12.; `reel.py new` trägt die nächste Stimme ins Skript ein), 2–4 sparsame Tags in `script/narration_tags.txt`
-   (`[casually]`, `[curious]`, `[amused]`, nur am Satzanfang) → Whisper-Abweichungen ansehen. Erlaubt: Zahl als Ziffer, Endungen, zusammengeschriebene
+   (`[casually]`, `[curious]`, `[amused]`, **nie vor dem ersten Wort**: am 25.12. wurde „kurios“ mitgesprochen; ganz ohne Tags, jeder Satz in eigener Zeile, war die Lesung sauberer) → Whisper-Abweichungen ansehen. Erlaubt: Zahl als Ziffer, Endungen, zusammengeschriebene
    Wörter. Sonst zweite Lesung: `--take take2`. Gut ist: DNSMOS OVRL über 3,3, 2,4–2,8 Wörter pro Sekunde. Kostenlos sind rund 10 Aufnahmen pro Tag und
    Modell (neu ab 9 Uhr), also höchstens 4 pro Reel. Meldung 503 = überlastet: nach ein paar Minuten noch einmal. Fällt Gemini ganz aus: `--local`.
    Nie während eines Renders prüfen oder aufnehmen (Whisper braucht alle Kerne).
