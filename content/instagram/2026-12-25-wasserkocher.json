@@ -1,6 +1,6 @@
 {
-  "time": "2026-12-24T10:14:37Z",
-  "mode": "check",
+  "time": "2026-12-25T17:00:01Z",
+  "mode": "publish",
   "video_url": "https://raw.githubusercontent.com/bennydeines/reel-factory-site/media-2026-12-25-wasserkocher/reel.mp4",
   "username": "wissenmitben",
   "quota": {
@@ -11,9 +11,12 @@
     }
   },
   "is_ai_generated_sent": true,
-  "container_id": "17979820052981924",
+  "container_id": "17980170344981924",
   "attempts": 1,
   "status_code": "FINISHED",
   "status": "Finished: Media has been uploaded and it is ready to be published.",
-  "result": "checked: video accepted by Instagram, NOT published"
+  "media_id": "18294744889295141",
+  "permalink": "https://www.instagram.com/reel/DhYQ5ryI9av/",
+  "is_ai_generated": true,
+  "result": "published"
 }
