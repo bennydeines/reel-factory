@@ -1,0 +1,22 @@
+{
+  "time": "2026-12-25T05:41:32Z",
+  "mode": "check",
+  "video_url": "https://raw.githubusercontent.com/bennydeines/reel-factory-site/media-2026-12-26-gurt-kugel/reel.mp4",
+  "username": "wissenmitben",
+  "quota": {
+    "quota_usage": 2,
+    "config": {
+      "quota_total": 100,
+      "quota_duration": 86400
+    }
+  },
+  "is_ai_generated_sent": true,
+  "container_id": "17980026386981924",
+  "attempts": 2,
+  "status_code": "FINISHED",
+  "status": "Finished: Media has been uploaded and it is ready to be published.",
+  "failed_attempts": [
+    "Error: Media upload has failed with error code 2207077"
+  ],
+  "result": "checked: video accepted by Instagram, NOT published"
+}
