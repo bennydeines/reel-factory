@@ -2,6 +2,12 @@
 
 Quelle: `content/instagram/insights.json` (täglich). Neue Einträge oben. Erst ab mehreren Reels belastbar.
 
+## 2026-12-26 nachmittags: Neues Ziel, 10.000 im Schnitt bis 15. Januar
+**Besitzer:** „Manche Videos laufen gut, bitte bis Mitte Januar 10k im Durchschnitt.“ → `content/plan_10k.md`, Messlatte `pipeline/ziel.py`.
+- **Der erste Satz entscheidet mehr als das Thema:** Rätsel am Alltagsding 1.618 und 3.392, Problemkette 374 → 976 → 1.649, Zahl, Behauptung und Erklärung 114 bis 591. Ab jetzt nur noch die ersten zwei.
+- **Aufrufe fallen am ersten Tag:** Nach 24 h kommt fast nichts mehr dazu (Zapfpistole 1.613 nach 13 h, 1.618 nach 3 Tagen). Nachlegen muss deshalb schnell gehen (Zweitschuss innerhalb von 3 Tagen).
+- **Viele sehen, keiner folgt:** 4 Follower bei zusammen rund 9.900 Aufrufen. Deshalb kündigt die Caption die nächste Folge an.
+
 ## 2026-12-26: Wasserkocher schlägt alles, die Serie „Klack“ ist bestätigt
 | Reel (Stand 26.12., 4:47 UTC) | Länge | Aufrufe | Reichweite | Ø Wiedergabe | Likes | Teilen | Gespeichert |
 |---|---|---|---|---|---|---|---|

@@ -190,6 +190,11 @@ REEL_METRICS = ["views", "reach", "likes", "comments", "shares", "saved", "total
                 "ig_reels_avg_watch_time", "ig_reels_video_view_total_time"]
 
 
+# newer numbers, not offered for every token or API version: each is asked once and dropped after the first refusal
+EXTRA_METRICS = ["reels_skip_rate", "reposts", "facebook_views", "crossposted_views"]
+ACCOUNT_METRICS = ["profile_views", "follows_and_unfollows", "accounts_engaged", "views"]
+
+
 def _metric_value(d):
     return (d.get("values") or [{}])[0].get("value", d.get("total_value", {}).get("value"))
 
@@ -218,6 +223,34 @@ def media_insights(mid):
     return out, errs
 
 
+def extra_insights(mid, refused):
+    """newer metrics one by one; `refused` collects what this account does not get"""
+    out = {}
+    for m in EXTRA_METRICS:
+        if m in refused:
+            continue
+        try:
+            d = call("GET", f"{mid}/insights", {"metric": m}).get("data", [])
+            if d and _metric_value(d[0]) is not None:
+                out[m] = _metric_value(d[0])
+        except ApiError as e:
+            refused[m] = _short(str(e))
+    return out
+
+
+def account_insights(uid, notes):
+    """yesterday's and today's account numbers (profile visits, new followers), as far as Meta gives them"""
+    out = {}
+    for m in ACCOUNT_METRICS:
+        try:
+            d = call("GET", f"{uid}/insights", {"metric": m, "period": "day", "metric_type": "total_value"}).get("data", [])
+            if d:
+                out[m] = (d[0].get("total_value") or {}).get("value", _metric_value(d[0]))
+        except ApiError as e:
+            notes["account_" + m] = _short(str(e))
+    return out
+
+
 def cmd_insights(a):
     """account numbers + per-post numbers of the latest posts -> JSON (no token in it)"""
     uid, me = whoami()
@@ -228,6 +261,7 @@ def cmd_insights(a):
         acc, notes["account"] = {"username": me.get("username")}, str(e)[:200]
     media = call("GET", f"{uid}/media", {"fields": "id,caption,media_type,media_product_type,permalink,timestamp,"
                                                    "like_count,comments_count", "limit": str(a.limit)}).get("data", [])
+    refused = {}
     for m in media:
         try:                                       # official AI label set? (separate call: old API versions may not know the field)
             m["is_ai_generated"] = call("GET", m["id"], {"fields": "is_ai_generated"}).get("is_ai_generated")
@@ -235,14 +269,19 @@ def cmd_insights(a):
             notes.setdefault("is_ai_generated", str(e)[:200])
         if m.get("media_type") == "VIDEO" or m.get("media_product_type") == "REELS":
             vals, errs = media_insights(m["id"])
+            if vals:
+                vals.update(extra_insights(m["id"], refused))
             m["insights"] = vals
             if not vals and errs:                  # e.g. posted before the account became professional
                 m["insights_error"] = next(iter(errs.values()))
             for k, v in errs.items():
                 if vals:                           # metric missing although others work: worth a note
                     notes.setdefault(k, v)
+    notes.update(refused)
+    acc_day = account_insights(uid, notes)
     out = {"time": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
            "account": {k: acc.get(k) for k in ("username", "followers_count", "media_count")},
+           "account_day": acc_day,
            "media": media, "notes": notes}
     os.makedirs(os.path.dirname(a.out) or ".", exist_ok=True)
     json.dump(out, open(a.out, "w", encoding="utf-8"), ensure_ascii=False, indent=2)

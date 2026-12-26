@@ -13,6 +13,9 @@ Chat, selbst einplanen → Veröffentlichung zum nächsten freien Termin (12:00 
 erfunden**; ehrlich, aber so, dass man dranbleibt; menschliche Stimme; Bilder, die nicht nach KI aussehen; krasse Animation. Ziel: über
 1000 Aufrufe pro Reel. Das ist ein Ziel, kein Versprechen: im Bericht immer die echten Zahlen nennen.
 
+**Ziel seit 26.12.2026: 10.000 Aufrufe im Schnitt bis 15.1.2027.** Es gilt `content/plan_10k.md`: Regeln, Einstiegs-Tor, Zwischenziele, Themenliste. Bei Widerspruch gewinnt
+der Plan. Jeden Morgen zuerst `python3 pipeline/ziel.py` ausführen und das Ergebnis in den Bericht schreiben (Schnitt, Abstand, welcher Einstieg zieht).
+
 **Qualität:** `docs/QUALITAET.md` ist Pflicht für jedes Reel (krasse, detailreiche Animation, jeden Tag ein Stück besser). Erst lesen, dann anfangen.
 
 ## 0. Vorbereiten (3 min)
@@ -31,15 +34,15 @@ Fehlt das Repo: `bennydeines/reel-factory` mit add_repo (push) holen und nach `/
 Ablauf in `docs/QUALITAET.md`, Abschnitt 2: Zahlen ansehen, eine Schwachstelle benennen, eine Technik neu einbauen, notieren.
 
 ## 1. Themen wählen (5 min)
-- `content/learnings.md` lesen (was bei uns funktioniert).
+- `python3 pipeline/ziel.py` und `content/plan_10k.md`: nächstes Thema aus der Liste, dazu Zweitschuss- und Notbremsen-Regel prüfen. `content/learnings.md` lesen (was bei uns funktioniert).
 - `content/trends/latest.json` lesen (Datum = heute? sonst Hinweis im Bericht): `suggestions` nach Punkten, `own_reels` (was bei uns gut
   lief). Der Themenpool `content/topics.json` umfasst 11 Gebiete (Körper, Tiere, Natur, Weltall, Geschichte, Alltag, Essen, Technik …).
 - Kurze Websuche: Was beschäftigt die Leute diese Woche (Jahreszeit, Feiertag, Wetter, Himmel, Forschung)? Ein aktueller Anlass schlägt die
   Liste, wenn er sich in 30 s sachlich erklären lässt. Keine Unglücke oder Opfer als Aufhänger.
 - **Alle 2–3 Tage ein Auto-Reel** (Besitzer, 24.12.). Letztes Auto-Reel in `content/log.json` nachsehen; liegt es zwei Tage zurück, ist heute wieder eins dran.
 - 2 Themen aus **verschiedenen Gebieten**, höchstens **eins pro Tag aus Auto/Technik**, keins aus den letzten 30 Tagen
-  (`content/log.json`). Neue Themen in `content/topics.json` ergänzen (id = slug, Wikipedia-Titel prüfen).
-- **Ein Reel pro Tag nach dem Muster „Klack / Woher weiß …?“** (seit 26.12.: Wasserkocher 3.007, Zapfpistole 1.618 Aufrufe): Alltagsding, bekanntes Geräusch, offene Frage, verstecktes Teil, 20–28 s.
+  (`content/log.json`; Zweitschüsse sind neue Gegenstände, also erlaubt). Neue Themen in `content/topics.json` ergänzen (id = slug, Wikipedia-Titel prüfen).
+- **Jedes Reel ist ein Rätsel am Alltagsding („Klack / Woher weiß …?“) oder eine Folge der Problemkette „Auto bauen“** (Wasserkocher 3.392, Zapfpistole 1.618 Aufrufe; Zahl oder Behauptung als Einstieg: 114–375): Alltagsding, bekanntes Geräusch, offene Frage, verstecktes Teil, 20–28 s.
 - **Test für ein gutes Thema** (mindestens drei Mal ja): Betrifft es jeden Zuschauer selbst (Körper, Alltag, Essen, Haustier)? Gibt es *eine*
   überraschende, belegbare Zahl oder einen Irrtum? Kann man das Ergebnis im ersten Bild zeigen? Würde man es heute noch jemandem erzählen?
 - **Versprochene Fortsetzungen zuerst:** Teil 3 (Lenkung, 24.12.) fragt die Zuschauer, was als Nächstes ins Auto kommt (im Bild: Turbo,
@@ -54,7 +57,7 @@ Ablauf in `docs/QUALITAET.md`, Abschnitt 2: Zahlen ansehen, eine Schwachstelle b
    erklären, was missverstanden werden könnte. Bei Gesundheitsthemen keine Ratschläge.
    **Einstieg planen, bevor das Skript entsteht** (vier Zeilen notieren): SAGEN (erster Satz), LESEN (Titel, 2–5 Wörter), SEHEN (Bild 0, mitten in der Bewegung), PASST
    (alle drei meinen dasselbe). Fünf Fassungen schreiben, die beste nehmen.
-3. **Skript** (`script/script.json`; Regeln für Reichweite: `content/learnings.md`, z. B. Format „Du willst X bauen?“, offene Schleife, Send-CTA): 6 Szenen, 60–75 Wörter (Ziel 28–32 s; seit 22.12. A/B-Test: ein Reel pro Tag 15–20 s / 35–45 Wörter, 3–4 Szenen; siehe `content/learnings.md`). Das erste Bild zeigt schon den stärksten Moment, nichts baut sich erst auf, Hook in den ersten 2 s (Frage, Überraschung, „Dein
+3. **Skript** (`script/script.json`; Regeln für Reichweite: `content/learnings.md`, z. B. Format „Du willst X bauen?“, offene Schleife, Send-CTA): 6 Szenen, 60–75 Wörter (Länge laut `content/plan_10k.md`: 20–26 s, 45–62 Wörter, 4–6 Szenen; „Auto bauen“ bis 30 s). Das erste Bild zeigt schon den stärksten Moment, nichts baut sich erst auf, Hook in den ersten 2 s (Frage, Überraschung, „Dein
    Gehirn …“), eine Idee, Alltagssprache, Du-Form. **Ende = Pointe**, die zum ersten Bild zurückführt (optischer Loop), kein „Folg uns“ und
    keine Bettel-Sätze (seit 24.12.); die Frage an die Zuschauer steht in der Caption.
    `keywords` (ein Wort pro Untertitel wird rot unterstrichen), `hold_after_speech` 1.0. Vor der Aufnahme laut lesen: kurze Hauptsätze, wie man
@@ -89,7 +92,7 @@ Ablauf in `docs/QUALITAET.md`, Abschnitt 2: Zahlen ansehen, eine Schwachstelle b
 7. **Caption** `out/caption.txt`: Hook-Zeile mit Emoji, 2–3 kurze Absätze, eine Frage für Kommentare,
    Quellen in einer Zeile, Bildnachweise (Lizenz!), „Animation und Stimme KI-generiert.“, 4–5 passende Hashtags. Unter 2200 Zeichen.
    Das offizielle KI-Label setzt `pipeline/instagram.py` automatisch beim Veröffentlichen.
-8. `reel.py save`, Eintrag in `content/log.json` (date, slug = Themen-id, topic, voice, status „fertig“, posted null, trend = Gründe aus dem Radar), commit + push auf main.
+8. `reel.py save`, Eintrag in `content/log.json` (date, slug = Themen-id, topic, voice, length_s, music, **hook** = raetsel/problemkette/trick/zahl/behauptung/erklaerung für `ziel.py`, status „fertig“, posted null, trend = Gründe aus dem Radar), commit + push auf main.
 9. Instagram-Vorprüfung: `python3 pipeline/ig_outbox.py work/<s>/out/reel.mp4 <s> work/<s>/out/caption.txt
    --cover work/<s>/out/cover.jpg` (Modus check). Ergebnis nach ~2 min in `content/instagram/<s>.json`
    (git pull): `status_code` FINISHED.

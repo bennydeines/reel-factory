@@ -1829,7 +1829,7 @@
   },
   {
    "id": "geldschein",
-   "title": "Was steckt in einem Euro-Schein?",
+   "title": "Woher weiß der Kopierer, dass das ein Geldschein ist?",
    "wiki": "Eurobanknoten",
    "cat": "geld",
    "field": "geld",
@@ -1979,7 +1979,7 @@
   },
   {
    "id": "thermostat",
-   "title": "Woher weiß die Heizung, dass es warm genug ist?",
+   "title": "Heizung auf 5: Warum wird es nicht schneller warm?",
    "wiki": "Thermostatventil",
    "cat": "alltag",
    "field": "alltag",
@@ -2059,6 +2059,118 @@
     "abnehmen",
     "waage",
     "vorsätze"
+   ]
+  },
+  {
+   "id": "drucker-punkte",
+   "title": "Dein Farbdrucker druckt geheime Punkte. Was verraten sie?",
+   "wiki": "Machine Identification Code",
+   "cat": "alltag",
+   "field": "alltag",
+   "season": [],
+   "keys": [
+    "drucker",
+    "datenschutz"
+   ]
+  },
+  {
+   "id": "flugzeugfenster",
+   "title": "Warum ist im Flugzeugfenster ein Loch?",
+   "wiki": "Druckkabine",
+   "cat": "technik",
+   "field": "technik",
+   "season": [],
+   "keys": [
+    "flugzeug",
+    "fliegen",
+    "urlaub"
+   ]
+  },
+  {
+   "id": "tank-pfeil",
+   "title": "Auf welcher Seite ist dein Tank? Dein Auto verrät es dir",
+   "wiki": "Kraftstoffanzeige",
+   "cat": "komfort",
+   "field": "auto",
+   "season": [],
+   "keys": [
+    "tanken",
+    "benzinpreis",
+    "tankdeckel"
+   ]
+  },
+  {
+   "id": "jeans-tasche",
+   "title": "Wozu ist die winzige Tasche in deiner Jeans?",
+   "wiki": "Jeans",
+   "cat": "geschichte",
+   "field": "geschichte",
+   "season": [],
+   "keys": [
+    "jeans",
+    "levis"
+   ]
+  },
+  {
+   "id": "schloss-loch",
+   "title": "Wozu ist das kleine Loch unten im Vorhängeschloss?",
+   "wiki": "Vorhängeschloss",
+   "cat": "alltag",
+   "field": "alltag",
+   "season": [],
+   "keys": [
+    "vorhängeschloss"
+   ]
+  },
+  {
+   "id": "stiftkappe-loch",
+   "title": "Warum hat die Stiftkappe oben ein Loch?",
+   "wiki": "Kugelschreiber",
+   "cat": "alltag",
+   "field": "alltag",
+   "season": [],
+   "keys": [
+    "kugelschreiber",
+    "stift"
+   ]
+  },
+  {
+   "id": "streusalz",
+   "title": "Warum schmilzt Salz das Eis, obwohl es friert?",
+   "wiki": "Auftausalz",
+   "cat": "natur",
+   "field": "natur",
+   "season": [
+    12,
+    1,
+    2
+   ],
+   "keys": [
+    "streusalz",
+    "glatteis",
+    "schnee"
+   ]
+  },
+  {
+   "id": "schiebetuer",
+   "title": "Woher weiß die Tür im Supermarkt, dass du kommst?",
+   "wiki": "Schiebetür",
+   "cat": "alltag",
+   "field": "alltag",
+   "season": [],
+   "keys": [
+    "supermarkt"
+   ]
+  },
+  {
+   "id": "wasserhahn-sensor",
+   "title": "Woher weiß der Wasserhahn, dass deine Hände da sind?",
+   "wiki": "Wasserhahn",
+   "cat": "alltag",
+   "field": "alltag",
+   "season": [],
+   "keys": [
+    "wasserhahn"
    ]
   }
  ]

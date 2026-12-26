@@ -46,5 +46,11 @@
     "car_reel_every_days": [
         2,
         3
-    ]
+    ],
+    "goal": {
+        "views_avg": 10000,
+        "until": "2027-01-15",
+        "count": "Schnitt der letzten 10 Reels, je mindestens 24 h alt",
+        "note": "Wunsch des Besitzers vom 26.12.2026. Ziel, kein Versprechen. Stand abfragen: python3 pipeline/ziel.py"
+    }
 }
