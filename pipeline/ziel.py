@@ -61,6 +61,10 @@ def main():
     for r in R:
         print(f"{r['slug'][:18]:18} {r['hook']:13} {r['age_h']:5.0f} {r['views']:8} {str(r['watched'] or '-') + ' %':>8} {(str(round(r['skip'])) + ' %') if r['skip'] is not None else '-':>6} {r['likes_pct']:6.2f}% {r['sends_pct']:6.2f}% {r['comments']:5}")
     print("\nJe Einstieg:"); [print(f"  {k:13} {v['n']} Reels, Schnitt {v['schnitt']}, Median {v['median']}") for k, v in res["hooks"].items()]
+    print("\nDiagnose (ab 24 h; Gewinner: weg <= 36 %, gesehen >= 43 %):")
+    for r in old[:4]:
+        bad = [t for t, c in (("Einstieg hält nicht (Bild 0, erster Satz)", r["skip"] is not None and r["skip"] > 36), ("Mitte trägt nicht (Antwort zu früh, zu lang)", r["watched"] and r["watched"] < 43)) if c]
+        print(f"  {r['slug']}: " + ("; ".join(bad) or "beides gut"))
     top = [r for r in old if r["views"] >= 2 * st.median(ten)]
     print("\nNachlegen (mind. doppelter Median, neue Folge innerhalb von 3 Tagen):", ", ".join(f"{r['slug']} ({r['views']})" for r in top[:4]) or "nichts")
 

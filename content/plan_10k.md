@@ -14,13 +14,24 @@ Fast alle Aufrufe kommen am ersten Tag, danach steht die Zahl. Entscheidend ist,
 | Zahl oder Statistik | Gehirn, Viertakt, Batterie | 349 / 375 / 114 | 12–32 % |
 | Behauptung | Notbremse, Wankel | 151 / 134 | 19–36 % |
 
+**Neue Messgröße seit 26.12., 14:42 UTC: Skip-Rate** (Anteil, der gleich weiterwischt, Spalte „weg“ in `ziel.py`):
+
+| | sofort weg | gesehen |
+|---|---|---|
+| alle Reels über 900 Aufrufe (Wasserkocher 4.382, Lenkung, Zapfpistole, Bremsen) | **31–36 %** | **43–50 %** |
+| alle Reels unter 600 (außer Rentier) | 41–73 % | 12–36 % |
+| Rentier (erst 4 h alt, 216) | 34 % | 33 % |
+
+Es braucht also **beides**: ein erstes Bild, das hält (weg ≤ 36 %), und eine Mitte, die trägt (gesehen ≥ 43 %). Beim Rentier stimmt der Einstieg, aber die Leute gehen danach.
+Diagnose nach 24 h: weg zu hoch → Bild 0 und erster Satz falsch. Gesehen zu niedrig → Antwort kam zu früh oder Mittelteil zu lang.
+
 Zwölf Reels sind wenig, der Abstand ist aber groß (Faktor 5 bis 10) und passt zum Anteil, den die Leute ansehen.
 
 ## Regeln ab 28.12. 18 Uhr
 1. **Nur noch Rätsel und Problemkette.** Keine Zahl, keine Statistik, keine Behauptung, kein „Wie funktioniert“ als erster Satz. Ein gutes Thema mit falschem Einstieg wird umgebaut.
 2. **Einstiegs-Tor vor dem Rendern** (alles ja, sonst nicht rendern): (a) Hat fast jeder den Gegenstand zu Hause oder täglich vor sich? (b) Ist er in Bild 0 groß und sofort erkennbar, mitten in der Bewegung?
    (c) Höchstens 8 Wörter bis zur offenen Frage? (d) Kommt die Antwort erst nach der Hälfte, mit einer falschen Fährte davor? (e) Fällt jedem sofort eine Person ein, der man es schickt?
-3. **20–26 s.** Länger nur bei „Auto bauen“ (bis 30 s). Ziel: mindestens 50 % gesehen, das wäre besser als alles bisher.
+3. **20–26 s.** Länger nur bei „Auto bauen“ (bis 30 s). Ziel: mindestens 50 % gesehen (bisher nur der Wasserkocher) und höchstens 30 % sofort weg (das hat noch keins geschafft).
 4. **Zweitschuss:** Jedes Reel über dem doppelten Median bekommt innerhalb von 3 Tagen einen Nachfolger mit gleichem Aufbau und neuem Gegenstand (`ziel.py` nennt die Kandidaten).
    Der Nachfolger ändert nur **eine** Sache.
 5. **Notbremse:** Zwei Reels hintereinander unter 500 → nächstes Reel exakt nach dem Muster des Wasserkochers, keine Experimente.
