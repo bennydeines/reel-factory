@@ -39,6 +39,44 @@
       "field": "geschichte"
     },
     {
+      "id": "thermostat",
+      "title": "Woher weiß die Heizung, dass es warm genug ist?",
+      "cat": "alltag",
+      "score": 6.47,
+      "reasons": [
+        "Wikipedia 45 Aufrufe/Tag",
+        "Abwechslung (alltag zuletzt nicht dabei)",
+        "Saison",
+        "Google-Trend: energiekosten",
+        "eigene Reels in 'alltag': x6.69 vom Median"
+      ],
+      "wiki": {
+        "views_per_day_7d": 45.4,
+        "views_per_day_before": 73.9,
+        "momentum": 0.61
+      },
+      "field": "alltag"
+    },
+    {
+      "id": "rauchmelder",
+      "title": "Woher weiß der Rauchmelder, dass es brennt?",
+      "cat": "alltag",
+      "score": 6.15,
+      "reasons": [
+        "Wikipedia 21 Aufrufe/Tag",
+        "Abwechslung (alltag zuletzt nicht dabei)",
+        "Saison",
+        "Google-Trend: hofgeismar",
+        "eigene Reels in 'alltag': x6.69 vom Median"
+      ],
+      "wiki": {
+        "views_per_day_7d": 21.3,
+        "views_per_day_before": 25.8,
+        "momentum": 0.83
+      },
+      "field": "alltag"
+    },
+    {
       "id": "antikythera",
       "title": "Der älteste Computer der Welt",
       "cat": "geschichte",
@@ -56,40 +94,40 @@
       "field": "geschichte"
     },
     {
-      "id": "flugzeug-auftrieb",
-      "title": "Warum fliegt ein Flugzeug?",
-      "cat": "technik",
-      "score": 5.29,
+      "id": "feuerzeug",
+      "title": "Klick: Woher kommt der Funke im Feuerzeug?",
+      "cat": "alltag",
+      "score": 5.39,
       "reasons": [
-        "Wikipedia 30 Aufrufe/Tag",
-        "Abwechslung (technik zuletzt nicht dabei)",
+        "Wikipedia 63 Aufrufe/Tag",
+        "Interesse steigt (x1.39)",
+        "Abwechslung (alltag zuletzt nicht dabei)",
         "Saison",
-        "Google-Trend: flughafen düsseldorf"
+        "eigene Reels in 'alltag': x6.69 vom Median"
       ],
       "wiki": {
-        "views_per_day_7d": 30.0,
-        "views_per_day_before": 42.3,
-        "momentum": 0.71
+        "views_per_day_7d": 63.3,
+        "views_per_day_before": 45.6,
+        "momentum": 1.39
       },
-      "field": "technik"
+      "field": "alltag"
     },
     {
-      "id": "sekt",
-      "title": "Woher kommen die Perlen im Sekt?",
-      "cat": "essen",
-      "score": 5.08,
+      "id": "inflation",
+      "title": "Warum wird dein Geld weniger wert?",
+      "cat": "geld",
+      "score": 4.74,
       "reasons": [
-        "Wikipedia 68 Aufrufe/Tag",
-        "Interesse steigt (x1.72)",
-        "Abwechslung (essen zuletzt nicht dabei)",
-        "Saison"
+        "Wikipedia 86 Aufrufe/Tag",
+        "Abwechslung (geld zuletzt nicht dabei)",
+        "Google-Trend: kalte progression"
       ],
       "wiki": {
-        "views_per_day_7d": 68.1,
-        "views_per_day_before": 39.5,
-        "momentum": 1.72
+        "views_per_day_7d": 86.4,
+        "views_per_day_before": 135.2,
+        "momentum": 0.64
       },
-      "field": "essen"
+      "field": "geld"
     },
     {
       "id": "geldschein",
@@ -109,22 +147,21 @@
       "field": "geld"
     },
     {
-      "id": "feuerzeug",
-      "title": "Klick: Woher kommt der Funke im Feuerzeug?",
-      "cat": "alltag",
-      "score": 4.59,
+      "id": "solarzelle",
+      "title": "Wie macht eine Solarzelle Strom?",
+      "cat": "technik",
+      "score": 4.56,
       "reasons": [
-        "Wikipedia 63 Aufrufe/Tag",
-        "Interesse steigt (x1.39)",
-        "Saison",
-        "eigene Reels in 'alltag': x6.19 vom Median"
+        "Wikipedia 56 Aufrufe/Tag",
+        "Abwechslung (technik zuletzt nicht dabei)",
+        "Google-Trend: prosumer aufschlag pv"
       ],
       "wiki": {
-        "views_per_day_7d": 63.3,
-        "views_per_day_before": 45.6,
-        "momentum": 1.39
+        "views_per_day_7d": 55.9,
+        "views_per_day_before": 80.2,
+        "momentum": 0.7
       },
-      "field": "alltag"
+      "field": "technik"
     },
     {
       "id": "feuerwerk",
@@ -196,37 +233,39 @@
       "field": "geschichte"
     },
     {
-      "id": "zeit-hoehe",
-      "title": "Vergeht die Zeit auf einem Berg schneller?",
-      "cat": "physik",
-      "score": 4.05,
+      "id": "waermekissen",
+      "title": "Klick: Warum wird das Wärmekissen plötzlich heiß?",
+      "cat": "alltag",
+      "score": 4.16,
       "reasons": [
-        "Wikipedia 111 Aufrufe/Tag",
-        "Google-Trend: rbb24"
+        "Wikipedia 22 Aufrufe/Tag",
+        "Abwechslung (alltag zuletzt nicht dabei)",
+        "Saison",
+        "eigene Reels in 'alltag': x6.69 vom Median"
       ],
       "wiki": {
-        "views_per_day_7d": 111.4,
-        "views_per_day_before": 125.9,
-        "momentum": 0.88
+        "views_per_day_7d": 22.0,
+        "views_per_day_before": 29.2,
+        "momentum": 0.75
       },
-      "field": "physik"
+      "field": "alltag"
     },
     {
-      "id": "schokolade",
-      "title": "Warum schmilzt Schokolade im Mund?",
-      "cat": "essen",
-      "score": 4.01,
+      "id": "oktopus",
+      "title": "Warum hat ein Oktopus drei Herzen?",
+      "cat": "tiere",
+      "score": 4.0,
       "reasons": [
-        "Wikipedia 163 Aufrufe/Tag",
-        "Abwechslung (essen zuletzt nicht dabei)",
-        "Saison"
+        "Wikipedia 303 Aufrufe/Tag",
+        "Interesse steigt (x1.36)",
+        "Abwechslung (tiere zuletzt nicht dabei)"
       ],
       "wiki": {
-        "views_per_day_7d": 163.0,
-        "views_per_day_before": 156.2,
-        "momentum": 1.04
+        "views_per_day_7d": 303.3,
+        "views_per_day_before": 222.6,
+        "momentum": 1.36
       },
-      "field": "essen"
+      "field": "tiere"
     },
     {
       "id": "schneeflocke",
@@ -246,32 +285,15 @@
       "field": "natur"
     },
     {
-      "id": "allrad",
-      "title": "Allrad: Wann treiben alle vier Räder an?",
-      "cat": "fahrwerk",
-      "score": 3.7,
-      "reasons": [
-        "Wikipedia 49 Aufrufe/Tag",
-        "Saison",
-        "eigene Reels in 'fahrwerk': x2.61 vom Median"
-      ],
-      "wiki": {
-        "views_per_day_7d": 49.4,
-        "views_per_day_before": 53.0,
-        "momentum": 0.93
-      },
-      "field": "auto"
-    },
-    {
       "id": "immunsystem",
       "title": "Was tut dein Körper bei Fieber?",
       "cat": "koerper",
-      "score": 3.68,
+      "score": 3.77,
       "reasons": [
         "Wikipedia 109 Aufrufe/Tag",
         "Abwechslung (koerper zuletzt nicht dabei)",
         "Saison",
-        "eigene Reels in 'koerper': x0.84 vom Median"
+        "eigene Reels in 'koerper': x0.93 vom Median"
       ],
       "wiki": {
         "views_per_day_7d": 109.1,
@@ -279,23 +301,6 @@
         "momentum": 1.19
       },
       "field": "koerper"
-    },
-    {
-      "id": "thermostat",
-      "title": "Woher weiß die Heizung, dass es warm genug ist?",
-      "cat": "alltag",
-      "score": 3.67,
-      "reasons": [
-        "Wikipedia 45 Aufrufe/Tag",
-        "Saison",
-        "eigene Reels in 'alltag': x6.19 vom Median"
-      ],
-      "wiki": {
-        "views_per_day_7d": 45.4,
-        "views_per_day_before": 73.9,
-        "momentum": 0.61
-      },
-      "field": "alltag"
     },
     {
       "id": "mond-entfernung",
@@ -313,6 +318,23 @@
         "momentum": 1.23
       },
       "field": "weltraum"
+    },
+    {
+      "id": "winterschlaf",
+      "title": "Was macht ein Igel im Winterschlaf?",
+      "cat": "tiere",
+      "score": 3.55,
+      "reasons": [
+        "Wikipedia 56 Aufrufe/Tag",
+        "Abwechslung (tiere zuletzt nicht dabei)",
+        "Saison"
+      ],
+      "wiki": {
+        "views_per_day_7d": 55.7,
+        "views_per_day_before": 67.5,
+        "momentum": 0.83
+      },
+      "field": "tiere"
     },
     {
       "id": "gold",
@@ -397,100 +419,65 @@
         "momentum": 0.77
       },
       "field": "natur"
-    },
-    {
-      "id": "waermekissen",
-      "title": "Klick: Warum wird das Wärmekissen plötzlich heiß?",
-      "cat": "alltag",
-      "score": 3.36,
-      "reasons": [
-        "Wikipedia 22 Aufrufe/Tag",
-        "Saison",
-        "eigene Reels in 'alltag': x6.19 vom Median"
-      ],
-      "wiki": {
-        "views_per_day_7d": 22.0,
-        "views_per_day_before": 29.2,
-        "momentum": 0.75
-      },
-      "field": "alltag"
     }
   ],
   "google_trends_car": [
     {
-      "title": "grand theft auto",
-      "traffic": "100+",
+      "title": "energiekosten",
+      "traffic": "500+",
       "news": [
-        "GTA 6 on PC: More ray tracing, but Radeon is left out",
-        "Port of GTA 6 to PC, Vodka 0.9.0, Gets a Stable Version With Smoother Gameplay and Improved Graphics",
-        "Take-Two's GTA VI Keeps Selling on PlayStation as GitHub Shuts Down Unofficial PC Port"
-      ]
-    },
-    {
-      "title": "jamal musiala",
-      "traffic": "200+",
-      "news": [
-        "FC Bayern bestätigt Mitglieder-Austritte wegen Musiala-Debatte",
-        "\"Nicht korrekt\": Tah kritisiert Bayern-Bosse für Umgang mit Musiala",
-        "Tahs Forderung an den FC Bayern München | FCB"
-      ]
-    },
-    {
-      "title": "flughafen düsseldorf",
-      "traffic": "200+",
-      "news": [
-        "Flugzeuge kehren um, selbst Parkhausschranken sind betroffen - IT-Ausfall am Flughafen Düsseldorf",
-        "Probleme am Montagabend: IT-Störung am Flughafen Düsseldorf – Flugzeuge mussten abdrehen",
-        "IT-Ausfall legt Flughafen Düsseldorf rund eine Stunde lang lahm"
+        "„Blaues Wunder“: Pop warnt vor Heizkosten-Sprung in 2027",
+        "Top News im Newsticker +++ Verbraucherzentralen: Auch 2027 ein teures Jahr +++",
+        "Steigende Heizkosten: Verbraucherschützer fordern neue Informationspflicht für Vermieter"
       ]
     }
   ],
   "google_trends_top": [
     {
-      "title": "vergiftung",
+      "title": "hofgeismar",
       "traffic": "200+"
     },
     {
-      "title": "grand theft auto",
-      "traffic": "100+"
+      "title": "the lowdown",
+      "traffic": "10000+"
     },
     {
-      "title": "bvb news",
+      "title": "weihnachtsvideo schröder",
+      "traffic": "200+"
+    },
+    {
+      "title": "adam back",
+      "traffic": "1000+"
+    },
+    {
+      "title": "prosumer aufschlag pv",
+      "traffic": "1000+"
+    },
+    {
+      "title": "romelu lukaku",
       "traffic": "500+"
     },
     {
-      "title": "harper's bazaar",
-      "traffic": "1000+"
-    },
-    {
-      "title": "rbb24",
+      "title": "top agrar",
       "traffic": "100+"
     },
     {
-      "title": "br24",
+      "title": "cristiano ronaldo",
+      "traffic": "2000+"
+    },
+    {
+      "title": "energiekosten",
+      "traffic": "500+"
+    },
+    {
+      "title": "kalte progression",
       "traffic": "5000+"
-    },
-    {
-      "title": "jamal musiala",
-      "traffic": "200+"
-    },
-    {
-      "title": "warriors – nuggets",
-      "traffic": "100+"
-    },
-    {
-      "title": "flughafen düsseldorf",
-      "traffic": "200+"
-    },
-    {
-      "title": "2. weihnachtsfeiertag",
-      "traffic": "1000+"
     }
   ],
   "own_reels": {
     "category_vs_median": {
-      "alltag": 6.19,
-      "koerper": 0.84,
+      "alltag": 6.69,
+      "koerper": 0.93,
       "antrieb": 0.36,
       "fahrwerk": 2.61,
       "sicherheit": 0.4,
@@ -499,7 +486,7 @@
     "reels": [
       {
         "id": "18294744889295141",
-        "views": 3022,
+        "views": 3392,
         "topic": "wasserkocher",
         "cat": "alltag",
         "first_line": "☕ Klack. Und das Wasser kocht. Aber woher weiß er das?",
@@ -507,7 +494,7 @@
       },
       {
         "id": "18664149997058742",
-        "views": 316,
+        "views": 349,
         "topic": "schlaf-gehirn",
         "cat": "koerper",
         "first_line": "🧠 Rund 100 Gramm Zucker am Tag. So viel verbraucht dein Gehirn, auch wenn du nur",
