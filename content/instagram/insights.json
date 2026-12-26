@@ -1,11 +1,55 @@
 {
-  "time": "2026-12-25T10:44:19Z",
+  "time": "2026-12-26T04:47:13Z",
   "account": {
     "username": "wissenmitben",
     "followers_count": 4,
-    "media_count": 12
+    "media_count": 14
   },
   "media": [
+    {
+      "id": "18294744889295141",
+      "caption": "☕ Klack. Und das Wasser kocht. Aber woher weiß er das?\n\nEin normaler Wasserkocher misst gar nicht das Wasser. Er wartet auf den Dampf: Der zieht durch einen kleinen Kanal, oft im Griff, zu einem runden Blech aus zwei Metallen. Wird es heiß, springt es um wie der Deckel eines Marmeladenglases und drückt den Schalter weg. Das ist das Klack.\n\n🏔️ Deshalb klappt es auch auf der Zugspitze, wo Wasser schon bei rund 90 °C kocht.\n🫖 Bei offenem Deckel zieht der Dampf nach oben weg und der Kocher kocht weiter. Bitte nicht ausprobieren: Dampf ist heiß, und Deckel zu spart Strom.\n\nModelle mit Temperaturwahl messen zusätzlich mit einem Fühler.\n\nWas in deiner Küche macht noch Klack und du weißt nicht, warum? 👇\n\nQuellen: Ingenia (Royal Academy of Engineering), US-Patent 6914514, Wikipedia „Wasserkocher“.\nGehirnmodell im Puppenkopf: HuBMAP CCF 3D Reference Object Library / Allen Institute, CC BY 4.0, bearbeitet.\nHöhendaten Zugspitze: Mapzen Terrain Tiles; EU-DEM mit Copernicus-Daten, finanziert von der EU; © offene Daten Österreichs, DGM; SRTM/USGS.\nAnimation und Stimme KI-generiert.\n\n#wasserkocher #wissen #alltagswissen #physik #technik",
+      "comments_count": 0,
+      "like_count": 14,
+      "media_product_type": "REELS",
+      "media_type": "VIDEO",
+      "permalink": "https://www.instagram.com/reel/DhYQ5ryI9av/",
+      "timestamp": "2026-12-25T17:00:38+0000",
+      "is_ai_generated": true,
+      "insights": {
+        "views": 3007,
+        "reach": 2362,
+        "likes": 14,
+        "comments": 0,
+        "shares": 0,
+        "saved": 1,
+        "total_interactions": 15,
+        "ig_reels_avg_watch_time": 11766,
+        "ig_reels_video_view_total_time": 27769750
+      }
+    },
+    {
+      "id": "18664149997058742",
+      "caption": "🧠 Rund 100 Gramm Zucker am Tag. So viel verbraucht dein Gehirn, auch wenn du nur auf dem Sofa liegst.\n\nGemeint ist Traubenzucker (Glukose). Den musst du nicht als Süßes essen: Dein Körper gewinnt ihn auch aus Brot, Nudeln oder Kartoffeln. Die 33 Würfel sind also ein Vergleich, keine Empfehlung 😄\n\n⚖️ Das Gehirn macht etwa 2 % deines Gewichts aus, braucht in Ruhe aber rund 20 % der Energie.\n🤔 Angestrengtes Nachdenken kostet nur etwa 5 % mehr.\n😴 Im Tiefschlaf sinkt der Verbrauch deutlich. In der Traumphase ist er etwa so hoch wie im Wachsein.\n\nWie viele Plätzchen waren es heute bei dir? 🍪👇\n\nQuellen: Mergenthaler 2013, Dienel 2019, Raichle & Gusnard 2002, Jamadar 2025, Maquet 1990.\n3D-Gehirn: HuBMAP CCF 3D Reference Object Library / Allen Institute, CC BY 4.0, bearbeitet.\nAnimation und Stimme KI-generiert.\n\n#gehirn #wissen #faktencheck #biologie #plätzchen",
+      "comments_count": 0,
+      "like_count": 0,
+      "media_product_type": "REELS",
+      "media_type": "VIDEO",
+      "permalink": "https://www.instagram.com/reel/DhXnuczBYES/",
+      "timestamp": "2026-12-25T11:00:50+0000",
+      "is_ai_generated": true,
+      "insights": {
+        "views": 316,
+        "reach": 272,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 0,
+        "ig_reels_avg_watch_time": 8300,
+        "ig_reels_video_view_total_time": 2249439
+      }
+    },
     {
       "id": "18105096527118665",
       "caption": "🔺 Ein Motor ohne Zylinder und ohne Ventile. Und er läuft trotzdem.\n\nBeim Wankelmotor dreht sich ein dreieckiger Läufer in einem ovalen Gehäuse. Dabei entstehen drei Kammern, und jede macht gerade etwas anderes: Eine saugt an, eine zündet, eine stößt aus. Verdichtet wird dazwischen. Die Ein- und Auslässe öffnet und schließt der Läufer selbst, deshalb braucht er keine Ventile.\n\nEine Läuferrunde = drei Zündungen. Die Welle in der Mitte dreht sich dabei dreimal.\n\nWarum hat ihn dann kaum ein Auto?\n⛽ Er verbraucht mehr Sprit als vergleichbare Kolbenmotoren.\n🛢️ Die Dichtleisten an den Ecken müssen geschmiert werden. Dieses Öl verbrennt mit.\n\nGenial oder Quatsch? Schreib's in die Kommentare 👇\n\nAnimation und Stimme KI-generiert.\n\n#wankelmotor #motor #autotechnik #technikerklärt #rx7",
@@ -39,15 +83,15 @@
       "timestamp": "2026-12-24T11:00:37+0000",
       "is_ai_generated": true,
       "insights": {
-        "views": 1643,
-        "reach": 1483,
+        "views": 1649,
+        "reach": 1488,
         "likes": 10,
         "comments": 0,
         "shares": 1,
         "saved": 2,
         "total_interactions": 13,
-        "ig_reels_avg_watch_time": 13335,
-        "ig_reels_video_view_total_time": 19589680
+        "ig_reels_avg_watch_time": 13333,
+        "ig_reels_video_view_total_time": 19652865
       }
     },
     {
@@ -83,15 +127,15 @@
       "timestamp": "2026-12-23T11:00:39+0000",
       "is_ai_generated": false,
       "insights": {
-        "views": 974,
-        "reach": 864,
+        "views": 976,
+        "reach": 869,
         "likes": 10,
         "comments": 0,
         "shares": 0,
         "saved": 0,
         "total_interactions": 10,
-        "ig_reels_avg_watch_time": 14275,
-        "ig_reels_video_view_total_time": 12419769
+        "ig_reels_avg_watch_time": 14266,
+        "ig_reels_video_view_total_time": 12454558
       }
     },
     {
