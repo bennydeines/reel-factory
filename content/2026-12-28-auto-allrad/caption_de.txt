@@ -1,0 +1,22 @@
+❄️ Auto bauen, Teil 4: Es fährt, bremst und lenkt. Und im Schnee? Steht es.
+
+Problem 1: Nur zwei Räder ziehen, und die drehen durch.
+→ Allrad: Eine Welle bringt die Kraft auch nach hinten.
+
+Problem 2: In der Kurve rollen die Vorderräder auf größeren Kreisen als die Hinterräder. Fest verbunden würde sich alles verspannen.
+→ Eine Kupplung aus vielen Lamellen gibt nach oder packt zu. So machen es viele Autos, andere haben in der Mitte ein Differenzial.
+
+Problem 3: Ein Rad steht auf Eis und dreht als Einziges durch.
+→ Der Computer bremst genau dieses Rad. Dadurch bekommt das Rad mit Halt wieder Kraft.
+
+Und jetzt der Haken: Beim Bremsen hilft Allrad nicht. Bremsen kann jedes Auto mit allen vier Rädern, da zählen vor allem die Reifen und der Abstand. Der Schneemann hatte Pech. ⛄
+
+Wer in deinem Freundeskreis sagt immer „Ich hab doch Allrad“? Schick es dieser Person 👇
+
+Teil 1 (Antrieb), Teil 2 (Bremsen) und Teil 3 (Lenkung) findest du auf dem Profil.
+
+Quellen: auto motor und sport, Auto Bild, Volkswagen, Wikipedia (Differentialgetriebe, Allradantrieb).
+3D-Auto: „Generic passenger car pack“ von comrade1280, CC BY 4.0, bearbeitet (sketchfab.com/3d-models/20f9af9b8a404d5cb022ac6fe87f21f5). Umgebungslicht, Schnee und Reifen: Poly Haven (CC0).
+Animation und Stimme KI-generiert.
+
+#allrad #autotechnik #winter #autobauen #führerschein

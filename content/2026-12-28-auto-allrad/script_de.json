@@ -1,0 +1,105 @@
+{
+ "topic": "Auto bauen, Teil 4: Im Schnee (Allrad)",
+ "hold_after_speech": 0.7,
+ "scenes": [
+  {
+   "id": "S1",
+   "vo": "Dein Auto fährt, bremst und lenkt. Und im Schnee? Steht es."
+  },
+  {
+   "id": "S2",
+   "vo": "Easy: mehr Gas. Falsch. Nur zwei Räder ziehen, und die drehen durch. Also brauchst du Allrad."
+  },
+  {
+   "id": "S3",
+   "vo": "In der Kurve rollen vorne und hinten verschieden weit. Also brauchst du dazwischen eine Kupplung, sonst verspannt sich alles."
+  },
+  {
+   "id": "S4",
+   "vo": "Steht ein Rad auf Eis, dreht nur das eine durch. Also brauchst du einen Computer, der genau dieses Rad bremst."
+  },
+  {
+   "id": "S5",
+   "vo": "Und jetzt? Raus aus dem Schnee!"
+  },
+  {
+   "id": "S6",
+   "vo": "Nur beim Bremsen hilft dir Allrad kein Stück."
+  }
+ ],
+ "onscreen": {},
+ "labels": {
+  "S1": [],
+  "S2": [],
+  "S3": [],
+  "S4": [],
+  "S5": [],
+  "S6": []
+ },
+ "ui": {
+  "follow": "+  FOLGEN",
+  "cta": "Folge für mehr *Technik*"
+ },
+ "keywords": [
+  "Schnee",
+  "Falsch",
+  "zwei",
+  "Allrad",
+  "Kurve",
+  "Kupplung",
+  "Eis",
+  "Computer",
+  "Raus",
+  "Bremsen"
+ ],
+ "caption": "",
+ "hashtags": [],
+ "facts": [
+  {
+   "claim": "Allradantrieb hilft beim Anfahren auf Schnee, verkürzt aber den Bremsweg nicht: Bremsen kann jedes Auto mit allen vier Rädern",
+   "sources": [
+    "https://www.autobild.de/artikel/winter-mythos-allrad-28516855.html",
+    "https://www.auto-motor-und-sport.de/verkehr/sicher-autofahren-winter-mythen-allrad-reifen/",
+    "https://de.wikipedia.org/wiki/Allradantrieb",
+    "https://www.autohaus.de/nachrichten/test-von-gtue-und-ace-auch-allradler-brauchen-winterreifen-2017799.html"
+   ]
+  },
+  {
+   "claim": "Vorder- und Hinterräder rollen in der Kurve auf verschiedenen Bahnen; starr gekoppelte Achsen verspannen sich. Abhilfe: Mitteldifferenzial oder Lamellenkupplung (hier gezeigt)",
+   "sources": [
+    "https://www.auto-motor-und-sport.de/tech-zukunft/mechanische-differenzial-sperre/",
+    "https://de.wikipedia.org/wiki/Differentialgetriebe",
+    "https://www.mein-autolexikon.de/lexikon/antrieb/allradantrieb.pdf"
+   ]
+  },
+  {
+   "claim": "Offenes Differenzial: dreht ein Rad auf Eis durch, bekommt das andere fast keine Kraft. Elektronische Differenzialsperre/Traktionskontrolle bremst das durchdrehende Rad ab, dadurch geht Kraft an das Rad mit Halt",
+   "sources": [
+    "https://de.wikipedia.org/wiki/Differentialgetriebe",
+    "https://www.volkswagen.at/modelle/technologie/differential",
+    "https://www.auto-motor-und-sport.de/tech-zukunft/mechanische-differenzial-sperre/"
+   ]
+  },
+  {
+   "claim": "Beim Bremsen auf Schnee zählen vor allem die Reifen, nicht der Antrieb",
+   "sources": [
+    "https://www.autobild.de/artikel/winter-mythos-allrad-28516855.html",
+    "https://www.auto-motor-und-sport.de/verkehr/sicher-autofahren-winter-mythen-allrad-reifen/"
+   ]
+  }
+ ],
+ "trend": {
+  "why_this_topic": "Stärkste Serie (Teil 2: 974, Teil 3: 1.643 Aufrufe); Radar 25.12.: allrad 3,72, Reels in ‚fahrwerk‘ x2,6 vom Median; Winter, Skiurlaub",
+  "signals": [
+   "radar allrad 3.72",
+   "serie",
+   "bet: avg watch"
+  ]
+ },
+ "template": "lehrmittel",
+ "voice": {
+  "provider": "gemini",
+  "voice_id": "Achird",
+  "model": "gemini-3.8-flash-tts"
+ }
+}
