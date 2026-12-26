@@ -112,6 +112,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--out", default=os.path.join(REPO, "content/trends"))
     ap.add_argument("--today")
+    ap.add_argument("--budget", type=float, default=480, help="seconds for Wikipedia; topics beyond that keep their number of the last 3 days")
     a = ap.parse_args()
     today = datetime.date.fromisoformat(a.today) if a.today else datetime.date.today()
     topics = json.load(open(os.path.join(REPO, "content/topics.json"), encoding="utf-8"))["topics"]
@@ -136,16 +137,38 @@ def main():
     field_of = {t["id"]: t.get("field", t["cat"]) for t in topics}
     last = [e.get("field") or field_of.get(e.get("slug", ""), "auto")
             for e in sorted(log, key=lambda e: e.get("date", "")) if "zurückgezogen" not in e.get("status", "")][-4:]
+    # Wikipedia numbers are kept for 3 days: stalest first, and when the time is up the rest use the stored ones
+    cpath = os.path.join(a.out, "wiki_cache.json")
+    try:
+        cache = json.load(open(cpath, encoding="utf-8"))
+    except (OSError, ValueError):
+        cache = {}
+    t0 = time.time()
+
+    def views(title):
+        c = cache.get(title)
+        fresh = c and (today - datetime.date.fromisoformat(c["day"])).days <= 3
+        if fresh and (c["day"] == today.isoformat() or time.time() - t0 > a.budget):
+            return c["w"]
+        try:
+            time.sleep(1.0)                   # Wikimedia asks for gentle request rates
+            w = wiki_views(title, today)
+        except Exception:
+            if fresh:
+                return c["w"]
+            raise
+        cache[title] = {"day": today.isoformat(), "w": w}
+        return w
+
     res = []
-    for t in topics:
+    for t in sorted(topics, key=lambda t: cache.get(t["wiki"], {}).get("day", "")):
         recent = [s for s, d in done.items() if (s == t["id"] or s.endswith("-" + t["id"]) or s.startswith(t["id"]))
                   and (today - d).days < 120]
         if recent:
             continue
         r = {"id": t["id"], "title": t["title"], "cat": t["cat"], "score": 0.0, "reasons": []}
         try:
-            time.sleep(1.0)                   # Wikimedia asks for gentle request rates
-            w = wiki_views(t["wiki"], today)
+            w = views(t["wiki"])
             r["wiki"] = w
             interest = min(3.5, math.log10(w["views_per_day_7d"] + 1))
             r["score"] += interest
@@ -196,6 +219,7 @@ def main():
     os.makedirs(a.out, exist_ok=True)
     for name in ("latest.json", f"{today.isoformat()}.json"):
         json.dump(report, open(os.path.join(a.out, name), "w", encoding="utf-8"), ensure_ascii=False, indent=2)
+    json.dump(cache, open(cpath, "w", encoding="utf-8"), ensure_ascii=False, indent=0, sort_keys=True)
     print(f"{len(res)} topics scored, {len(car_trends)} car/tech trends today, {len(errors)} errors")
     for r in top[:12]:
         print(f"  {r['score']:5.2f}  {r['title']}  ({'; '.join(r['reasons'])})")

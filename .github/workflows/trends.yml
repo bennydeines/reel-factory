@@ -17,7 +17,7 @@ concurrency:
 jobs:
   radar:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 30
     env:
       IG_KEY: ${{ secrets.IG_ACCESS_TOKEN }}
       IG_API_VERSION: ${{ vars.IG_API_VERSION }}
@@ -38,6 +38,16 @@ jobs:
           fi
           echo "::add-mask::$TOKEN"
           IG_TOKEN="$TOKEN" python3 pipeline/instagram.py insights --out content/instagram/insights.json
+      - name: Zahlen sofort speichern
+        # eigener Schritt: das Themen-Ranking dauert Minuten, die Zahlen sollen nicht darauf warten
+        run: |
+          git config user.name "reel-factory-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add content/instagram/insights.json
+          if git diff --cached --quiet; then echo "nichts Neues"; exit 0; fi
+          git commit -q -m "Instagram-Zahlen $(date -u +'%F %H:%M')"
+          for i in 1 2 3; do git push -q origin HEAD:main && exit 0; git pull -q --rebase origin main; done
+          echo "::warning::Zahlen noch nicht gespeichert, zweiter Versuch am Ende"
       - name: Themen-Ranking
         run: python3 pipeline/trends.py --out content/trends
       - name: Auf main speichern
