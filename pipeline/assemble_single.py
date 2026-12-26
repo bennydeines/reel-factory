@@ -83,6 +83,7 @@ caps[-1]["end"] = round(min(TOTAL, caps[-1]["end"] + 0.6), 3)
 tlp = os.path.join(ROOT, "anim/timeline.json")
 tl = json.load(open(tlp, encoding="utf-8")) if os.path.exists(tlp) else {}
 tl.update({"fps": 30, "total": TOTAL, "scenes": tl_scenes, "captions": caps})
+tl["words"] = [[w, round(LEAD_IN + x, 3), round(LEAD_IN + y, 3)] for w, x, y in al.get("word_times", [])]   # pipeline/words.py
 for key in ("onscreen", "labels", "ui"):
     if key in SCRIPT:
         tl[key] = SCRIPT[key]

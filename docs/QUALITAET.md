@@ -29,6 +29,14 @@ nur **leicht verbessern** bitte und **an den Markt anpassen**, was gefragt ist.�
 - **Feuer, Rauch, Wachs: `parts/kerze.js` (`KZ`)**, Vorbild `content/2026-12-27-kerze/scenes.js`. Rauch = berechnete Strömung (`KZ.smoke`), keine Sprites; Flamme = Streifen an einer Kurve (`KZ.flame`, flackert,
   wird ausgepustet, läuft am Rauch hinunter); Wachs leuchtet von innen (`KZ.fire`); Docht geflochten mit Glut; Streichholz; `KZ.half()` = aufgeschnittene Kerze. `KZ.play(w, {lit0, blow, front, match, smoke}, t)` spielt
   den ganzen Ablauf. Auch brauchbar für Streichholz, Feuerwerk-Zündschnur, Räucherstäbchen, Dampf.
+- **Gas, Glas, Flaschen, Lichterketten: `parts/sekt.js` (`SK`)** (26.12.), Vorbild `content/2026-12-27-sekt/scenes.js`. `SK.gas` = Strahl als berechnetes Volumen (Überschall-Stoß, Mach-Scheibe, blau oder weiß), `SK.flute`/
+  `SK.bottle` = klares und grünes Glas (klares Glas = schwarze Farbe + additive Mischung, zeigt nur Spiegelungen), `SK.fairy` = Lichterkette mit echten Unschärfekreisen, `SK.crystals`, `SK.ring` (Stoßwelle), `SK.gauge` (Manometer).
+  **`SK.tag(material, key, code, uniforms)`** hängt eigenen Shader-Code an jedes Material (Rauschen `n3`, Höhen `bumpH`, Glut über `totalEmissiveRadiance`), pro Material nur einmal aufrufen.
+- **Autos, Räder, Schnee: `parts/allrad.js` (`CAR`)** (26.12., nach `sekt.js` laden), Vorbild `content/2026-12-28-auto-allrad/scenes.js`. `CAR.car('hatchback', {snow, hero: 1, ghost})`: echtes Auto ohne Marke, vier drehbare Räder
+  (`userData.set({f, r, fl, st, p, hot})`), `ghost: 1` = Glaskarosse (vor dunklem Boden, `bg` ≤ .1). Dazu `CAR.wheel` (Reifen-Scan, Felge, Bremse), `CAR.driveline`, `CAR.clutch`, `CAR.tube` (verdrehbare Welle), `CAR.ecu` (Steuergerät),
+  `CAR.snow` (Höhenfeld mit Spurrillen), `CAR.spray` (Klumpen und Pulverschnee), `CAR.flakes`, `CAR.ice`, `CAR.snowman`, `CAR.splat` (Schnee auf der Linse). Mitfahrende Kamera: Auto stehen lassen und den Boden bewegen, sonst verwischt alles.
+  Neue Autos: `python3 -I tools/glb_model.py IN.glb OUT.js NAME --body "…"`. Der Autosatz ist **CC BY 4.0: in der Caption nennen** (Text in `LICENSES.md` der Vorlage).
+- **Schnitt auf das Wort** (26.12.): `reel.py voice` schreibt über `pipeline/words.py` die genauen Wortzeiten in die Timeline (`timeline.json` → `words`). Einstellungswechsel und Treffer (Einrasten, Aufprall) auf diese Zeiten legen, nicht schätzen.
 - **Licht für dunkle Szenen:** `dim: .36` dreht das Raumlicht herunter (Flamme wird zur Hauptlampe), `bg` regelt nur den Hintergrund, `gap: .35` hält feinen Rauch vor fernem Hintergrund scharf,
   `lightTurn: .42` holt Licht von der Kameraseite, wenn Dinge ohne Flamme zu dunkel sind. Heller Bokeh-Hintergrund frisst Rauch und Flamme: dort `bg` ≤ .4.
 - **Großer Titel:** `E.title(ctx, ['Kerze anzünden,', '*ohne* den Docht', 'zu berühren'], {y: 300})`, oben, solange der Hook läuft; Motiv in die untere Hälfte. Danach Untertitel bei y 1470; Hauptteil nie dahinter.

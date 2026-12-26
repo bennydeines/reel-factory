@@ -1937,6 +1937,129 @@
     "bleistift",
     "schulstart"
    ]
+  },
+  {
+   "id": "toaster",
+   "title": "Klack: Woher weiß der Toaster, wann er springen muss?",
+   "wiki": "Toaster",
+   "cat": "alltag",
+   "field": "alltag",
+   "season": [],
+   "keys": [
+    "toaster",
+    "toast"
+   ]
+  },
+  {
+   "id": "rauchmelder",
+   "title": "Woher weiß der Rauchmelder, dass es brennt?",
+   "wiki": "Brandmelder",
+   "cat": "alltag",
+   "field": "alltag",
+   "season": [
+    12,
+    1
+   ],
+   "keys": [
+    "rauchmelder",
+    "brand"
+   ]
+  },
+  {
+   "id": "fi-schalter",
+   "title": "Klack: Wie dir ein Schalter das Leben rettet (FI)",
+   "wiki": "Fehlerstrom-Schutzschalter",
+   "cat": "alltag",
+   "field": "alltag",
+   "season": [],
+   "keys": [
+    "stromschlag",
+    "sicherung"
+   ]
+  },
+  {
+   "id": "thermostat",
+   "title": "Woher weiß die Heizung, dass es warm genug ist?",
+   "wiki": "Thermostatventil",
+   "cat": "alltag",
+   "field": "alltag",
+   "season": [
+    11,
+    12,
+    1,
+    2
+   ],
+   "keys": [
+    "heizung",
+    "heizkosten"
+   ]
+  },
+  {
+   "id": "schnellkochtopf",
+   "title": "Warum kocht ein Schnellkochtopf schneller?",
+   "wiki": "Schnellkochtopf",
+   "cat": "alltag",
+   "field": "alltag",
+   "season": [],
+   "keys": [
+    "schnellkochtopf"
+   ]
+  },
+  {
+   "id": "feuerzeug",
+   "title": "Klick: Woher kommt der Funke im Feuerzeug?",
+   "wiki": "Feuerzeug",
+   "cat": "alltag",
+   "field": "alltag",
+   "season": [
+    12
+   ],
+   "keys": [
+    "feuerzeug"
+   ]
+  },
+  {
+   "id": "bewegungsmelder",
+   "title": "Woher weiß das Licht, dass du kommst?",
+   "wiki": "Bewegungsmelder",
+   "cat": "alltag",
+   "field": "alltag",
+   "season": [],
+   "keys": [
+    "bewegungsmelder"
+   ]
+  },
+  {
+   "id": "waermekissen",
+   "title": "Klick: Warum wird das Wärmekissen plötzlich heiß?",
+   "wiki": "Handwärmer",
+   "cat": "alltag",
+   "field": "alltag",
+   "season": [
+    11,
+    12,
+    1,
+    2
+   ],
+   "keys": [
+    "taschenwärmer",
+    "kälte"
+   ]
+  },
+  {
+   "id": "personenwaage",
+   "title": "Woher weiß die Waage, was du wiegst?",
+   "wiki": "Personenwaage",
+   "cat": "alltag",
+   "field": "alltag",
+   "season": [
+    1
+   ],
+   "keys": [
+    "abnehmen",
+    "waage",
+    "vorsätze"
+   ]
   }
  ]
 }

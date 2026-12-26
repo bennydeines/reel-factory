@@ -39,6 +39,7 @@ Ablauf in `docs/QUALITAET.md`, Abschnitt 2: Zahlen ansehen, eine Schwachstelle b
 - **Alle 2–3 Tage ein Auto-Reel** (Besitzer, 24.12.). Letztes Auto-Reel in `content/log.json` nachsehen; liegt es zwei Tage zurück, ist heute wieder eins dran.
 - 2 Themen aus **verschiedenen Gebieten**, höchstens **eins pro Tag aus Auto/Technik**, keins aus den letzten 30 Tagen
   (`content/log.json`). Neue Themen in `content/topics.json` ergänzen (id = slug, Wikipedia-Titel prüfen).
+- **Ein Reel pro Tag nach dem Muster „Klack / Woher weiß …?“** (seit 26.12.: Wasserkocher 3.007, Zapfpistole 1.618 Aufrufe): Alltagsding, bekanntes Geräusch, offene Frage, verstecktes Teil, 20–28 s.
 - **Test für ein gutes Thema** (mindestens drei Mal ja): Betrifft es jeden Zuschauer selbst (Körper, Alltag, Essen, Haustier)? Gibt es *eine*
   überraschende, belegbare Zahl oder einen Irrtum? Kann man das Ergebnis im ersten Bild zeigen? Würde man es heute noch jemandem erzählen?
 - **Versprochene Fortsetzungen zuerst:** Teil 3 (Lenkung, 24.12.) fragt die Zuschauer, was als Nächstes ins Auto kommt (im Bild: Turbo,
@@ -63,6 +64,7 @@ Ablauf in `docs/QUALITAET.md`, Abschnitt 2: Zahlen ansehen, eine Schwachstelle b
    Wörter. Sonst zweite Lesung: `--take take2`. Gut ist: DNSMOS OVRL über 3,3, 2,4–2,8 Wörter pro Sekunde. Kostenlos sind rund 10 Aufnahmen pro Tag und
    Modell (neu ab 9 Uhr), also höchstens 4 pro Reel. Meldung 503 = überlastet: nach ein paar Minuten noch einmal. Fällt Gemini ganz aus: `--local`.
    Nie während eines Renders prüfen oder aufnehmen (Whisper braucht alle Kerne).
+   Danach laufen die **genauen Wortzeiten** automatisch (`pipeline/words.py`); in `anim/timeline.json` stehen sie unter `words`. Schnitte und Treffer darauf legen.
 5. `reel.py timeline`, dann `reel.py scenecheck` (Whisper hört jede Szene einzeln: steckt in jeder Szene genau ihr Text?
    Wenn nicht: die passende Pause aus der Ausgabe nehmen, `reel.py voice WORK --align-only --pin "…Satzende.=Sekunde"`,
    Timeline neu, wieder scenecheck). Danach **eigene Animation** in `anim/scenes.js` (keine Platzhalter!) im Look **„Echt“**

@@ -67,6 +67,7 @@ if __name__ == "__main__":
     x = read_hdr(a[1])
     if "--wb" in a:                                 # neutral white balance (0..1): takes out the colour cast of lamps
         m = np.exp(np.log(x + 1e-3).mean((0, 1))); x = (x * (m @ [.2126, .7152, .0722] / m) ** float(g("--wb", 1))).astype(np.float32)
+    if "--tint" in a: x = (x * np.array([float(v) for v in g("--tint", "1,1,1").split(",")], np.float32)).astype(np.float32)      # after --wb: warmer or cooler, e.g. 1.12,1,.82
     if "--preview" in a:
         from PIL import Image
         Image.fromarray(tonemap(shrink(x, 1024))).save(g("--preview", ""), quality=88)

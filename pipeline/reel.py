@@ -243,6 +243,7 @@ def cmd_voice(a):
         run(cmd)
     elif r.returncode != 0:
         sys.exit(r.returncode)
+    run(["python3", os.path.join(PIPE, "words.py"), a.work, "--take", a.take], check=False)      # exact word times instead of the estimate
     run(["python3", os.path.join(PIPE, "check_voice.py"), out + ".wav", "--ref-file", p, "--dnsmos"], check=False)
 
 

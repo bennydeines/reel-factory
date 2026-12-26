@@ -2,6 +2,27 @@
 
 Quelle: `content/instagram/insights.json` (täglich). Neue Einträge oben. Erst ab mehreren Reels belastbar.
 
+## 2026-12-26: Wasserkocher schlägt alles, die Serie „Klack“ ist bestätigt
+| Reel (Stand 26.12., 4:47 UTC) | Länge | Aufrufe | Reichweite | Ø Wiedergabe | Likes | Teilen | Gespeichert |
+|---|---|---|---|---|---|---|---|
+| **Wasserkocher (25.12. 18 Uhr, nach 12 h)** | 25,2 s | **3.007** | 2.362 | 11,8 s (47 %) | 14 | 0 | 1 |
+| Lenkung, Auto bauen 3 (24.12. 12 Uhr) | 31,2 s | 1.649 | 1.488 | 13,3 s (43 %) | 10 | 1 | 2 |
+| Zapfpistole (23.12. 18 Uhr) | 21,9 s | 1.618 | 1.358 | 10,8 s (49 %) | 12 | 2 | 1 |
+| Bremsen, Auto bauen 2 (23.12. 12 Uhr) | 32,5 s | 976 | 869 | 14,3 s (44 %) | 10 | 0 | 0 |
+| Gehirn (25.12. 12 Uhr) | 26,4 s | 316 | 272 | 8,3 s (31 %) | 0 | 0 | 0 |
+| Wankel (24.12. 18 Uhr) | 22,0 s | 134 | 111 | 7,8 s (36 %) | 1 | 0 | 1 |
+
+- **Wette vom 24.12. gewonnen:** Das Muster „Klack. Woher weiß er das?“ trägt auch ohne Auto. Beide „Klack“-Reels liegen über 1.600.
+- **Grenze sichtbar:** Alle Reels mit mindestens 43 % angesehenem Anteil kamen auf rund 1.000 oder mehr, alle mit höchstens 36 % blieben unter 600 (bester: Turbo, 591 bei rund 26 %). Wenige Reels, also ein Hinweis, kein Beweis.
+  Prüfgröße für jedes neue Reel ist also **Ø Wiedergabe ≥ 43 %**.
+- **Was nicht zieht:** Zahlenfakt über den Körper (Gehirn) und Spezialwissen (Wankel). Es fehlt der Gegenstand, den jeder kennt, und die offene Frage.
+- **Schwachstelle bleibt:** Weiterleitungen 0 bis 2 je Reel, Kommentare 0, 4 Follower. Deshalb haben die zwei Reels von heute eine Person, der man sie schickt (wer an Silvester die Flasche öffnet; wer immer „Ich hab doch Allrad“ sagt).
+- **Serie „Klack / Woher weiß …“** ausgebaut: Toaster, Rauchmelder, FI-Schalter, Thermostat, Feuerzeug, Wärmekissen, Bewegungsmelder, Waage, Schnellkochtopf stehen jetzt im Themenpool. Mindestens **ein Reel pro Tag** aus diesem Muster.
+- **Wetten von heute:**
+  - **Sekt (27.12. 18 Uhr, 28,1 s, Sadaltager):** Alltagsding + Knall + falsche Fährte („nicht der Korken“). Prüfen: ≥ 43 % angesehen, mehr als 2 Weiterleitungen.
+  - **Allrad, Auto bauen 4 (28.12. 12 Uhr, 29,1 s, Achird):** stärkste Serie, erstmals mit echtem Auto im Schnee und einem Gag am Ende. Prüfen: mehr als 1.649 (Teil 3), Ø ≥ 14 s.
+- **Technik des Tages:** Schnitte sitzen jetzt auf dem gesprochenen Wort (`pipeline/words.py`), Gasstrahl als berechnetes Volumen, klares Glas, echte Autos mit drehenden Rädern (`tools/glb_model.py`), Schnee mit Spurrillen und Klumpen.
+
 ## 2026-12-25 Produktion: die ersten zwei Reels im Look „Echt“
 - **Stand (24.12., 10:35 UTC, neuere Zahlen gab es heute früh noch nicht):** Zapfpistole 1.615 Aufrufe (Reichweite 1.357, Ø 10,8 s, 2 Weiterleitungen), Bremsen 936 (Ø 14,3 s), Turbo 588, 3 Follower, 0 Kommentare.
   Lenkung und Wankel sind seit 24.12. online, noch ohne Zahlen.
