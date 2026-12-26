@@ -39,44 +39,6 @@
       "field": "geschichte"
     },
     {
-      "id": "thermostat",
-      "title": "Woher weiß die Heizung, dass es warm genug ist?",
-      "cat": "alltag",
-      "score": 6.47,
-      "reasons": [
-        "Wikipedia 45 Aufrufe/Tag",
-        "Abwechslung (alltag zuletzt nicht dabei)",
-        "Saison",
-        "Google-Trend: energiekosten",
-        "eigene Reels in 'alltag': x6.69 vom Median"
-      ],
-      "wiki": {
-        "views_per_day_7d": 45.4,
-        "views_per_day_before": 73.9,
-        "momentum": 0.61
-      },
-      "field": "alltag"
-    },
-    {
-      "id": "rauchmelder",
-      "title": "Woher weiß der Rauchmelder, dass es brennt?",
-      "cat": "alltag",
-      "score": 6.15,
-      "reasons": [
-        "Wikipedia 21 Aufrufe/Tag",
-        "Abwechslung (alltag zuletzt nicht dabei)",
-        "Saison",
-        "Google-Trend: hofgeismar",
-        "eigene Reels in 'alltag': x6.69 vom Median"
-      ],
-      "wiki": {
-        "views_per_day_7d": 21.3,
-        "views_per_day_before": 25.8,
-        "momentum": 0.83
-      },
-      "field": "alltag"
-    },
-    {
       "id": "antikythera",
       "title": "Der älteste Computer der Welt",
       "cat": "geschichte",
@@ -103,7 +65,7 @@
         "Interesse steigt (x1.39)",
         "Abwechslung (alltag zuletzt nicht dabei)",
         "Saison",
-        "eigene Reels in 'alltag': x6.69 vom Median"
+        "eigene Reels in 'alltag': x8.02 vom Median"
       ],
       "wiki": {
         "views_per_day_7d": 63.3,
@@ -113,25 +75,8 @@
       "field": "alltag"
     },
     {
-      "id": "inflation",
-      "title": "Warum wird dein Geld weniger wert?",
-      "cat": "geld",
-      "score": 4.74,
-      "reasons": [
-        "Wikipedia 86 Aufrufe/Tag",
-        "Abwechslung (geld zuletzt nicht dabei)",
-        "Google-Trend: kalte progression"
-      ],
-      "wiki": {
-        "views_per_day_7d": 86.4,
-        "views_per_day_before": 135.2,
-        "momentum": 0.64
-      },
-      "field": "geld"
-    },
-    {
       "id": "geldschein",
-      "title": "Was steckt in einem Euro-Schein?",
+      "title": "Woher weiß der Kopierer, dass das ein Geldschein ist?",
       "cat": "geld",
       "score": 4.6,
       "reasons": [
@@ -147,21 +92,22 @@
       "field": "geld"
     },
     {
-      "id": "solarzelle",
-      "title": "Wie macht eine Solarzelle Strom?",
-      "cat": "technik",
-      "score": 4.56,
+      "id": "thermostat",
+      "title": "Heizung auf 5: Warum wird es nicht schneller warm?",
+      "cat": "alltag",
+      "score": 4.47,
       "reasons": [
-        "Wikipedia 56 Aufrufe/Tag",
-        "Abwechslung (technik zuletzt nicht dabei)",
-        "Google-Trend: prosumer aufschlag pv"
+        "Wikipedia 45 Aufrufe/Tag",
+        "Abwechslung (alltag zuletzt nicht dabei)",
+        "Saison",
+        "eigene Reels in 'alltag': x8.02 vom Median"
       ],
       "wiki": {
-        "views_per_day_7d": 55.9,
-        "views_per_day_before": 80.2,
-        "momentum": 0.7
+        "views_per_day_7d": 45.4,
+        "views_per_day_before": 73.9,
+        "momentum": 0.61
       },
-      "field": "technik"
+      "field": "alltag"
     },
     {
       "id": "feuerwerk",
@@ -241,7 +187,7 @@
         "Wikipedia 22 Aufrufe/Tag",
         "Abwechslung (alltag zuletzt nicht dabei)",
         "Saison",
-        "eigene Reels in 'alltag': x6.69 vom Median"
+        "eigene Reels in 'alltag': x8.02 vom Median"
       ],
       "wiki": {
         "views_per_day_7d": 22.0,
@@ -249,6 +195,40 @@
         "momentum": 0.75
       },
       "field": "alltag"
+    },
+    {
+      "id": "rauchmelder",
+      "title": "Woher weiß der Rauchmelder, dass es brennt?",
+      "cat": "alltag",
+      "score": 4.15,
+      "reasons": [
+        "Wikipedia 21 Aufrufe/Tag",
+        "Abwechslung (alltag zuletzt nicht dabei)",
+        "Saison",
+        "eigene Reels in 'alltag': x8.02 vom Median"
+      ],
+      "wiki": {
+        "views_per_day_7d": 21.3,
+        "views_per_day_before": 25.8,
+        "momentum": 0.83
+      },
+      "field": "alltag"
+    },
+    {
+      "id": "zeit-hoehe",
+      "title": "Vergeht die Zeit auf einem Berg schneller?",
+      "cat": "physik",
+      "score": 4.05,
+      "reasons": [
+        "Wikipedia 111 Aufrufe/Tag",
+        "Google-Trend: neues aus büttenwarder"
+      ],
+      "wiki": {
+        "views_per_day_7d": 111.4,
+        "views_per_day_before": 125.9,
+        "momentum": 0.88
+      },
+      "field": "physik"
     },
     {
       "id": "oktopus",
@@ -288,12 +268,12 @@
       "id": "immunsystem",
       "title": "Was tut dein Körper bei Fieber?",
       "cat": "koerper",
-      "score": 3.77,
+      "score": 3.78,
       "reasons": [
         "Wikipedia 109 Aufrufe/Tag",
         "Abwechslung (koerper zuletzt nicht dabei)",
         "Saison",
-        "eigene Reels in 'koerper': x0.93 vom Median"
+        "eigene Reels in 'koerper': x0.94 vom Median"
       ],
       "wiki": {
         "views_per_day_7d": 109.1,
@@ -419,65 +399,74 @@
         "momentum": 0.77
       },
       "field": "natur"
-    }
-  ],
-  "google_trends_car": [
+    },
     {
-      "title": "energiekosten",
-      "traffic": "500+",
-      "news": [
-        "„Blaues Wunder“: Pop warnt vor Heizkosten-Sprung in 2027",
-        "Top News im Newsticker +++ Verbraucherzentralen: Auch 2027 ein teures Jahr +++",
-        "Steigende Heizkosten: Verbraucherschützer fordern neue Informationspflicht für Vermieter"
-      ]
+      "id": "kater",
+      "title": "Was passiert bei einem Kater im Körper?",
+      "cat": "koerper",
+      "score": 3.38,
+      "reasons": [
+        "Wikipedia 43 Aufrufe/Tag",
+        "Abwechslung (koerper zuletzt nicht dabei)",
+        "Saison",
+        "eigene Reels in 'koerper': x0.94 vom Median"
+      ],
+      "wiki": {
+        "views_per_day_7d": 43.1,
+        "views_per_day_before": 41.7,
+        "momentum": 1.04
+      },
+      "field": "koerper"
     }
   ],
+  "google_trends_car": [],
   "google_trends_top": [
     {
-      "title": "hofgeismar",
-      "traffic": "200+"
-    },
-    {
-      "title": "the lowdown",
-      "traffic": "10000+"
-    },
-    {
-      "title": "weihnachtsvideo schröder",
-      "traffic": "200+"
-    },
-    {
-      "title": "adam back",
-      "traffic": "1000+"
-    },
-    {
-      "title": "prosumer aufschlag pv",
-      "traffic": "1000+"
-    },
-    {
-      "title": "romelu lukaku",
+      "title": "fernsehsender",
       "traffic": "500+"
     },
     {
-      "title": "top agrar",
-      "traffic": "100+"
+      "title": "polizei berlin",
+      "traffic": "200+"
     },
     {
-      "title": "cristiano ronaldo",
+      "title": "fc fulham – brighton",
+      "traffic": "200+"
+    },
+    {
+      "title": "ipswich – brentford",
+      "traffic": "200+"
+    },
+    {
+      "title": "neues aus büttenwarder",
       "traffic": "2000+"
     },
     {
-      "title": "energiekosten",
-      "traffic": "500+"
+      "title": "matvey kislyak",
+      "traffic": "200+"
     },
     {
-      "title": "kalte progression",
-      "traffic": "5000+"
+      "title": "everton – sunderland",
+      "traffic": "200+"
+    },
+    {
+      "title": "thomas häßler",
+      "traffic": "200+"
+    },
+    {
+      "title": "focus",
+      "traffic": "2000+"
+    },
+    {
+      "title": "tottenham – bournemouth",
+      "traffic": "1000+"
     }
   ],
   "own_reels": {
     "category_vs_median": {
-      "alltag": 6.69,
-      "koerper": 0.93,
+      "komfort": 0.58,
+      "alltag": 8.02,
+      "koerper": 0.94,
       "antrieb": 0.36,
       "fahrwerk": 2.61,
       "sicherheit": 0.4,
@@ -485,8 +474,16 @@
     },
     "reels": [
       {
+        "id": "17948169702390914",
+        "views": 216,
+        "topic": "scheinwerfer",
+        "cat": "komfort",
+        "first_line": "🦌 Rentiere haben im Winter blaue Augen. Aber nur innen.",
+        "timestamp": "2026-12-26T11:00:40+0000"
+      },
+      {
         "id": "18294744889295141",
-        "views": 3392,
+        "views": 4382,
         "topic": "wasserkocher",
         "cat": "alltag",
         "first_line": "☕ Klack. Und das Wasser kocht. Aber woher weiß er das?",
@@ -494,7 +491,7 @@
       },
       {
         "id": "18664149997058742",
-        "views": 349,
+        "views": 350,
         "topic": "schlaf-gehirn",
         "cat": "koerper",
         "first_line": "🧠 Rund 100 Gramm Zucker am Tag. So viel verbraucht dein Gehirn, auch wenn du nur",
