@@ -62,5 +62,9 @@ Rechnung dahinter: 10.000 im Schnitt braucht nicht zehn gleich gute Reels. Ein A
 
 ## Weitere Reichweite
 - **Test-Reels** (nur Nicht-Follower sehen sie, ideal zum Testen von Einstiegen): gehen über die API (`trial_params`), laut mehreren Fachseiten aber erst **ab 200 Followern** bei Business-Konten. Sobald 200 erreicht sind, einbauen.
-- **Facebook, YouTube Shorts, TikTok:** neue Plattformen, brauchen den Besitzer (siehe Bericht vom 26.12.). Nichts dort ohne sein Ja.
+- **Facebook:** In der Instagram-App (Kontenübersicht) lässt sich „künftige Reels automatisch teilen“ einschalten. Ob das auch für Reels gilt, die über die API kommen, ist nicht belegt: nach dem Einschalten am nächsten Reel prüfen.
+  Facebook-Aufrufe zählen nicht zum Ziel, sie werden getrennt genannt.
+- **YouTube Shorts:** Hochladen über die API braucht ein Google-Projekt des Besitzers; laut Googles Doku bleiben Videos ungeprüfter Projekte privat (eine Fachseite meldet eine Lockerung vom 2.11.2026, nicht bestätigt).
+- **TikTok:** App-Prüfung offen (`docs/TIKTOK.md`).
+- Neue Plattformen nur mit Ja des Besitzers.
 - **Nicht:** gekaufte Aufrufe, Like-Gruppen, fremde Videos, irreführende Einstiege.
