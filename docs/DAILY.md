@@ -79,6 +79,10 @@ Ablauf in `docs/QUALITAET.md`, Abschnitt 2: Zahlen ansehen, eine Schwachstelle b
    (30 s Reel: 60–90 min, im Hintergrund, nie zwei gleichzeitig, setzt nach einem Abbruch fort),
    danach `pipeline/finish.sh WORK <Titelbild-Sekunde>` im Hintergrund: wartet auf den Render, setzt ihn bei Abbruch fort, macht Ton, Mischung, Titelbild
    und `reel.py verify` (muss „OK“ sagen).
+   **Vor dem vollen Render** das Titelbild und je Szene ein Bild in voller Größe ansehen (`--stills` ohne `--preview`, n 12): feine Ränder um das
+   Hauptmotiv sieht man in der Vorschau nicht (26.12. Sekt: 241 Bilder neu gerendert, 70 min verloren). Muss doch etwas neu: nur die betroffenen
+   Bilder aus `out/frames` in einen anderen Ordner verschieben, dann weiterrendern. Hintergrund-Aufträge enden nach 2 h, `finish.sh` danach einfach neu starten.
+   **Feine Linien:** meldet `verify` „stray lines“, dann `check_lines.py video_noaudio.mp4 --fix …`, ersetzen und `finish.sh` noch einmal (hat alle Linien entfernt).
    **Titelbild:** Titel und Motiv müssen in einer halben Sekunde klar sein. Eine Sekunde aus dem Hook nehmen, in der der Titelstreifen steht
    und das Motiv ganz zu sehen ist (kein Explosionsbild, kein Detail). Ansehen, auch im Profilraster (Ausschnitt 1080×1440 ab y 240).
    Neu machen: `reel.py cover WORK --t <Sekunde>` (~1 min).
