@@ -41,7 +41,7 @@ Rechnung dahinter: 10.000 im Schnitt braucht nicht zehn gleich gute Reels. Ein A
 | Termin | Thema (id) | Einstieg (Entwurf) | Wem schickt man das? | Fakten |
 |---|---|---|---|---|
 | 28.12. 18:00 | `thermostat` | „Dir ist kalt. Du drehst auf 5. Wird's schneller warm?“ | wer immer auf 5 dreht | Verbraucherzentrale (Stufe 3 ≈ 20 °C, 5 heizt nicht schneller), Jade Hochschule (Fühler dehnt sich aus) |
-| 29.12. 12:00 | `feuerwerk` | „Bumm. Ein Herz. Woher weiß die Rakete das?“ | Silvester-Begleitung | **offen**: Fachquelle zur Anordnung der Sterne suchen, sonst nicht machen |
+| 29.12. 12:00 | `feuerwerk` | „Bumm. Ein Herz. Woher weiß die Rakete das?“ Falsche Fährte: Sie weiß es nicht. Das Herz liegt flach als Muster in der Kugel und kann auch kopfüber stehen; von der Seite ist es nur ein Strich | Silvester-Begleitung | Patent US9879953 (Lage im Raum ist Zufall); **noch eine Fachquelle** zur Anordnung der Sterne nötig (bisher nur Blogs), sonst tauschen |
 | 29.12. 18:00 | `feuerzeug` | „Klick. Keine Batterie. Woher kommt der Funke?“ | Raucher, Grillmeister | offen (Piezo) |
 | 30.12. 12:00 | `tank-pfeil` (Auto) | „Links oder rechts? Dein Auto verrät es dir.“ | wer an der Zapfsäule falsch steht | Auto Bild u. a.; **nicht jedes Auto** hat den Pfeil |
 | 30.12. 18:00 | `rauchmelder` | „Er riecht nichts. Woher weiß er, dass es brennt?“ | wer den piependen Melder abmontiert | offen (Streulicht) |
