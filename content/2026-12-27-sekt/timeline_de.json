@@ -1,0 +1,478 @@
+{
+  "fps": 30,
+  "scenes": [
+    {
+      "id": "S1",
+      "start": 0.0,
+      "end": 3.345
+    },
+    {
+      "id": "S2",
+      "start": 3.345,
+      "end": 6.07
+    },
+    {
+      "id": "S3",
+      "start": 6.07,
+      "end": 12.365
+    },
+    {
+      "id": "S4",
+      "start": 12.365,
+      "end": 17.27
+    },
+    {
+      "id": "S5",
+      "start": 17.27,
+      "end": 22.5
+    },
+    {
+      "id": "S6",
+      "start": 22.5,
+      "end": 28.09
+    }
+  ],
+  "total": 28.09,
+  "captions": [
+    {
+      "start": 0.05,
+      "end": 1.59,
+      "text": "Wenn der Sektkorken knallt,"
+    },
+    {
+      "start": 1.59,
+      "end": 3.49,
+      "text": "ist etwas schneller als der *Schall*."
+    },
+    {
+      "start": 3.49,
+      "end": 4.47,
+      "text": "Nicht der *Korken*."
+    },
+    {
+      "start": 4.47,
+      "end": 6.31,
+      "text": "Der schafft nur rund sechzig Sachen."
+    },
+    {
+      "start": 6.31,
+      "end": 8.47,
+      "text": "Sondern das *Gas* dahinter."
+    },
+    {
+      "start": 8.47,
+      "end": 10.23,
+      "text": "In der Flasche drückt es etwa"
+    },
+    {
+      "start": 10.23,
+      "end": 12.55,
+      "text": "*dreimal* so stark wie im Autoreifen."
+    },
+    {
+      "start": 12.55,
+      "end": 14.8,
+      "text": "Dann schießt es raus wie bei einer *Rakete*,"
+    },
+    {
+      "start": 14.8,
+      "end": 17.51,
+      "text": "und wird dabei minus neunzig Grad *kalt*."
+    },
+    {
+      "start": 17.51,
+      "end": 19.3,
+      "text": "Ist die Flasche zimmerwarm,"
+    },
+    {
+      "start": 19.3,
+      "end": 22.65,
+      "text": "entsteht sogar *blauer* Nebel: winziges Trockeneis."
+    },
+    {
+      "start": 22.65,
+      "end": 23.59,
+      "text": "Und der Knall?"
+    },
+    {
+      "start": 23.59,
+      "end": 25.99,
+      "text": "Zum Teil ein kleiner *Überschallknall*,"
+    },
+    {
+      "start": 25.99,
+      "end": 27.992,
+      "text": "mitten im Wohnzimmer."
+    }
+  ],
+  "onscreen": {},
+  "labels": {
+    "S1": [],
+    "S2": [],
+    "S3": [],
+    "S4": [],
+    "S5": [],
+    "S6": []
+  },
+  "ui": {
+    "follow": "+  FOLGEN",
+    "cta": "Folge für mehr *Technik*"
+  },
+  "words": [
+    [
+      "Wenn",
+      0.05,
+      0.23
+    ],
+    [
+      "der",
+      0.23,
+      0.31
+    ],
+    [
+      "Sektkorken",
+      0.31,
+      1.03
+    ],
+    [
+      "knallt,",
+      1.03,
+      1.59
+    ],
+    [
+      "ist",
+      1.59,
+      1.83
+    ],
+    [
+      "etwas",
+      1.83,
+      2.07
+    ],
+    [
+      "schneller",
+      2.07,
+      2.55
+    ],
+    [
+      "als",
+      2.55,
+      2.71
+    ],
+    [
+      "der",
+      2.71,
+      2.87
+    ],
+    [
+      "Schall.",
+      2.87,
+      3.2
+    ],
+    [
+      "Nicht",
+      3.49,
+      3.67
+    ],
+    [
+      "der",
+      3.67,
+      3.75
+    ],
+    [
+      "Korken.",
+      3.75,
+      4.2
+    ],
+    [
+      "Der",
+      4.47,
+      4.52
+    ],
+    [
+      "schafft",
+      4.47,
+      4.87
+    ],
+    [
+      "nur",
+      4.87,
+      4.95
+    ],
+    [
+      "rund",
+      4.95,
+      5.11
+    ],
+    [
+      "sechzig",
+      5.11,
+      5.75
+    ],
+    [
+      "Sachen.",
+      5.75,
+      5.83
+    ],
+    [
+      "Sondern",
+      6.31,
+      7.03
+    ],
+    [
+      "das",
+      7.03,
+      7.19
+    ],
+    [
+      "Gas",
+      7.19,
+      7.67
+    ],
+    [
+      "dahinter.",
+      7.67,
+      8.16
+    ],
+    [
+      "In",
+      8.47,
+      8.64
+    ],
+    [
+      "der",
+      8.79,
+      8.95
+    ],
+    [
+      "Flasche",
+      8.95,
+      9.35
+    ],
+    [
+      "drückt",
+      9.35,
+      9.75
+    ],
+    [
+      "es",
+      9.75,
+      9.91
+    ],
+    [
+      "etwa",
+      9.91,
+      10.23
+    ],
+    [
+      "dreimal",
+      10.23,
+      10.71
+    ],
+    [
+      "so",
+      10.71,
+      10.87
+    ],
+    [
+      "stark",
+      10.87,
+      11.27
+    ],
+    [
+      "wie",
+      11.27,
+      11.43
+    ],
+    [
+      "im",
+      11.43,
+      11.59
+    ],
+    [
+      "Autoreifen.",
+      11.59,
+      12.18
+    ],
+    [
+      "Dann",
+      12.55,
+      12.64
+    ],
+    [
+      "schießt",
+      12.75,
+      13.19
+    ],
+    [
+      "es",
+      13.19,
+      13.27
+    ],
+    [
+      "raus",
+      13.27,
+      13.59
+    ],
+    [
+      "wie",
+      13.59,
+      13.75
+    ],
+    [
+      "bei",
+      13.75,
+      13.83
+    ],
+    [
+      "einer",
+      13.83,
+      14.07
+    ],
+    [
+      "Rakete,",
+      14.07,
+      14.54
+    ],
+    [
+      "und",
+      14.8,
+      14.87
+    ],
+    [
+      "wird",
+      14.87,
+      15.03
+    ],
+    [
+      "dabei",
+      15.03,
+      15.35
+    ],
+    [
+      "minus",
+      15.35,
+      15.91
+    ],
+    [
+      "neunzig",
+      15.91,
+      16.47
+    ],
+    [
+      "Grad",
+      16.47,
+      16.79
+    ],
+    [
+      "kalt.",
+      16.79,
+      17.03
+    ],
+    [
+      "Ist",
+      17.51,
+      17.69
+    ],
+    [
+      "die",
+      17.91,
+      18.07
+    ],
+    [
+      "Flasche",
+      18.07,
+      18.39
+    ],
+    [
+      "zimmerwarm,",
+      18.39,
+      19.14
+    ],
+    [
+      "entsteht",
+      19.3,
+      19.67
+    ],
+    [
+      "sogar",
+      19.67,
+      19.95
+    ],
+    [
+      "blauer",
+      20.06,
+      20.39
+    ],
+    [
+      "Nebel:",
+      20.39,
+      20.82
+    ],
+    [
+      "winziges",
+      21.11,
+      21.67
+    ],
+    [
+      "Trockeneis.",
+      21.67,
+      22.35
+    ],
+    [
+      "Und",
+      22.65,
+      22.71
+    ],
+    [
+      "der",
+      22.71,
+      22.87
+    ],
+    [
+      "Knall?",
+      22.87,
+      23.29
+    ],
+    [
+      "Zum",
+      23.59,
+      23.75
+    ],
+    [
+      "Teil",
+      23.75,
+      24.15
+    ],
+    [
+      "ein",
+      24.15,
+      24.39
+    ],
+    [
+      "kleiner",
+      24.39,
+      24.87
+    ],
+    [
+      "Überschallknall,",
+      24.87,
+      25.69
+    ],
+    [
+      "mitten",
+      25.99,
+      26.17
+    ],
+    [
+      "im",
+      26.47,
+      26.63
+    ],
+    [
+      "Wohnzimmer.",
+      26.63,
+      27.392
+    ]
+  ]
+}

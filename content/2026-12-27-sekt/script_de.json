@@ -1,0 +1,115 @@
+{
+  "topic": "Sektkorken: Was hier schneller ist als der Schall",
+  "hold_after_speech": 0.7,
+  "scenes": [
+    {
+      "id": "S1",
+      "vo": "Wenn der Sektkorken knallt, ist etwas schneller als der Schall."
+    },
+    {
+      "id": "S2",
+      "vo": "Nicht der Korken. Der schafft nur rund sechzig Sachen."
+    },
+    {
+      "id": "S3",
+      "vo": "Sondern das Gas dahinter. In der Flasche drückt es etwa dreimal so stark wie im Autoreifen."
+    },
+    {
+      "id": "S4",
+      "vo": "Dann schießt es raus wie bei einer Rakete, und wird dabei minus neunzig Grad kalt."
+    },
+    {
+      "id": "S5",
+      "vo": "Ist die Flasche zimmerwarm, entsteht sogar blauer Nebel: winziges Trockeneis."
+    },
+    {
+      "id": "S6",
+      "vo": "Und der Knall? Zum Teil ein kleiner Überschallknall, mitten im Wohnzimmer."
+    }
+  ],
+  "onscreen": {},
+  "labels": {
+    "S1": [],
+    "S2": [],
+    "S3": [],
+    "S4": [],
+    "S5": [],
+    "S6": []
+  },
+  "ui": {
+    "follow": "+  FOLGEN",
+    "cta": "Folge für mehr *Technik*"
+  },
+  "keywords": [
+    "Schall",
+    "Korken",
+    "Gas",
+    "dreimal",
+    "Rakete",
+    "kalt",
+    "blauer",
+    "Trockeneis",
+    "Überschallknall"
+  ],
+  "caption": "",
+  "hashtags": [],
+  "facts": [
+    {
+      "claim": "Beim Knallenlassen strömt das Gas (CO2 mit etwas Wasserdampf) in der ersten Millisekunde schneller als der Schall aus dem Flaschenhals (Druckverhältnis weit über dem kritischen Wert 1,83; Mach-Scheiben sichtbar), Vergleich der Autoren mit einem Raketenstrahl",
+      "sources": [
+        "https://doi.org/10.1126/sciadv.aav5528",
+        "https://www.tuwien.at/tu-wien/aktuelles/news/endlich-geklaert-die-physik-des-sektkorkenknallens",
+        "https://arxiv.org/abs/2312.12271"
+      ]
+    },
+    {
+      "claim": "Der Korken fliegt mit etwa 15 m/s (Messung) bis 20 m/s (Simulation) = 54 bis 72 km/h, viel langsamer als das Gas",
+      "sources": [
+        "https://doi.org/10.1126/sciadv.aav5528",
+        "https://www.tuwien.at/tu-wien/aktuelles/news/endlich-geklaert-die-physik-des-sektkorkenknallens"
+      ]
+    },
+    {
+      "claim": "Druck in der Flasche bei 20 °C etwa 7,5 bar, rund das Dreifache eines Autoreifens",
+      "sources": [
+        "https://doi.org/10.1126/sciadv.aav5528",
+        "https://www.pharmazeutische-zeitung.de/verletzungsgefahr-fuer-das-auge-wird-weiter-unterschaetzt-144415/seite/2/"
+      ]
+    },
+    {
+      "claim": "Das Gas kühlt sich beim Ausdehnen auf etwa -90 °C ab (Flasche mit 20 °C; laut TU Wien örtlich bis -130 °C)",
+      "sources": [
+        "https://doi.org/10.1126/sciadv.aav5528",
+        "https://www.tuwien.at/tu-wien/aktuelles/news/endlich-geklaert-die-physik-des-sektkorkenknallens"
+      ]
+    },
+    {
+      "claim": "Bei 20 °C warmer Flasche ist der Nebel blau: winzige Trockeneis-Teilchen auf Eiskeimen streuen vor allem blaues Licht; aus kälteren Flaschen kommt der gewohnte grauweiße Nebel aus Wasser",
+      "sources": [
+        "https://doi.org/10.1126/sciadv.aav5528",
+        "https://doi.org/10.1038/s41598-017-10702-6"
+      ]
+    },
+    {
+      "claim": "Der Knall setzt sich aus dem plötzlichen Ausdehnen des Korkens und der Stoßwelle des Überschallstrahls zusammen",
+      "sources": [
+        "https://www.tuwien.at/tu-wien/aktuelles/news/endlich-geklaert-die-physik-des-sektkorkenknallens",
+        "https://www.derstandard.at/story/3000000200622/gas-in-sektflasche-erreicht-ueberschallgeschwindigkeit"
+      ]
+    }
+  ],
+  "trend": {
+    "why_this_topic": "Silvester in vier Tagen, Radar 25.12.: sekt 4,69 (Wikipedia-Interesse x1,55); Muster Zapfpistole: Alltagsding + bekanntes Geräusch + überraschende Ursache",
+    "signals": [
+      "radar sekt 4.69",
+      "saison silvester",
+      "bet: shares"
+    ]
+  },
+  "template": "lehrmittel",
+  "voice": {
+    "provider": "gemini",
+    "voice_id": "Sadaltager",
+    "model": "gemini-3.8-flash-tts"
+  }
+}
