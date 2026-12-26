@@ -1,31 +1,62 @@
 {
-  "time": "2026-12-26T10:13:20Z",
+  "time": "2026-12-26T14:42:24Z",
   "account": {
     "username": "wissenmitben",
-    "followers_count": 4,
-    "media_count": 14
+    "followers_count": 3,
+    "media_count": 15
+  },
+  "account_day": {
+    "profile_views": 0,
+    "accounts_engaged": 25,
+    "views": 4798
   },
   "media": [
     {
+      "id": "17948169702390914",
+      "caption": "🦌 Rentiere haben im Winter blaue Augen. Aber nur innen.\n\nHinter der Netzhaut sitzt ein Spiegel, das Tapetum. Er wirft Licht zurück, damit das Auge im Dunkeln mehr sieht. Bei Katzen leuchtet er im Scheinwerfer.\n\n☀️ Im Sommer schimmert er beim Rentier golden.\n❄️ In der Polarnacht rücken die feinen Fasern darin enger zusammen. Dann wirft er vor allem blaues Licht zurück. Die Iris, also das, was man von außen als Augenfarbe sieht, bleibt braun.\n\nDie Netzhaut wird im Winter viel lichtempfindlicher. Wie viel davon genau am blauen Spiegel liegt, wird noch erforscht.\n\nWem erzählst du das heute am Weihnachtstisch? 🎄👇\n\nQuellen: Stokkan u. a. 2013 und Fosbury & Jeffery 2022 (Proceedings of the Royal Society B).\n3D-Modell Rentier: „Advent 2 : reindeer“ von redkaratz, Sketchfab, CC BY 4.0, bearbeitet (Fell ergänzt).\nGehirnmodell im Puppenkopf: HuBMAP CCF 3D Reference Object Library / Allen Institute, CC BY 4.0, bearbeitet.\nAnimation und Stimme KI-generiert.\n\n#rentier #wissen #tiere #weihnachten #natur",
+      "comments_count": 0,
+      "like_count": 4,
+      "media_product_type": "REELS",
+      "media_type": "VIDEO",
+      "permalink": "https://www.instagram.com/reel/DhaMf0Qpn4S/",
+      "timestamp": "2026-12-26T11:00:40+0000",
+      "is_ai_generated": true,
+      "insights": {
+        "views": 216,
+        "reach": 184,
+        "likes": 4,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 5,
+        "ig_reels_avg_watch_time": 8636,
+        "ig_reels_video_view_total_time": 1589109,
+        "reels_skip_rate": 34.4,
+        "reposts": 1
+      }
+    },
+    {
       "id": "18294744889295141",
       "caption": "☕ Klack. Und das Wasser kocht. Aber woher weiß er das?\n\nEin normaler Wasserkocher misst gar nicht das Wasser. Er wartet auf den Dampf: Der zieht durch einen kleinen Kanal, oft im Griff, zu einem runden Blech aus zwei Metallen. Wird es heiß, springt es um wie der Deckel eines Marmeladenglases und drückt den Schalter weg. Das ist das Klack.\n\n🏔️ Deshalb klappt es auch auf der Zugspitze, wo Wasser schon bei rund 90 °C kocht.\n🫖 Bei offenem Deckel zieht der Dampf nach oben weg und der Kocher kocht weiter. Bitte nicht ausprobieren: Dampf ist heiß, und Deckel zu spart Strom.\n\nModelle mit Temperaturwahl messen zusätzlich mit einem Fühler.\n\nWas in deiner Küche macht noch Klack und du weißt nicht, warum? 👇\n\nQuellen: Ingenia (Royal Academy of Engineering), US-Patent 6914514, Wikipedia „Wasserkocher“.\nGehirnmodell im Puppenkopf: HuBMAP CCF 3D Reference Object Library / Allen Institute, CC BY 4.0, bearbeitet.\nHöhendaten Zugspitze: Mapzen Terrain Tiles; EU-DEM mit Copernicus-Daten, finanziert von der EU; © offene Daten Österreichs, DGM; SRTM/USGS.\nAnimation und Stimme KI-generiert.\n\n#wasserkocher #wissen #alltagswissen #physik #technik",
-      "comments_count": 0,
-      "like_count": 17,
+      "comments_count": 1,
+      "like_count": 20,
       "media_product_type": "REELS",
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/DhYQ5ryI9av/",
       "timestamp": "2026-12-25T17:00:38+0000",
       "is_ai_generated": true,
       "insights": {
-        "views": 3392,
-        "reach": 2631,
-        "likes": 17,
-        "comments": 0,
+        "views": 4382,
+        "reach": 3285,
+        "likes": 20,
+        "comments": 1,
         "shares": 0,
         "saved": 1,
-        "total_interactions": 18,
-        "ig_reels_avg_watch_time": 11954,
-        "ig_reels_video_view_total_time": 31404720
+        "total_interactions": 22,
+        "ig_reels_avg_watch_time": 12564,
+        "ig_reels_video_view_total_time": 41211985,
+        "reels_skip_rate": 34.4,
+        "reposts": 0
       }
     },
     {
@@ -39,15 +70,17 @@
       "timestamp": "2026-12-25T11:00:50+0000",
       "is_ai_generated": true,
       "insights": {
-        "views": 349,
-        "reach": 298,
+        "views": 350,
+        "reach": 299,
         "likes": 0,
         "comments": 0,
         "shares": 0,
         "saved": 0,
         "total_interactions": 0,
-        "ig_reels_avg_watch_time": 8430,
-        "ig_reels_video_view_total_time": 2495324
+        "ig_reels_avg_watch_time": 8453,
+        "ig_reels_video_view_total_time": 2510707,
+        "reels_skip_rate": 43.9,
+        "reposts": 0
       }
     },
     {
@@ -69,7 +102,9 @@
         "saved": 1,
         "total_interactions": 2,
         "ig_reels_avg_watch_time": 7819,
-        "ig_reels_video_view_total_time": 867998
+        "ig_reels_video_view_total_time": 867998,
+        "reels_skip_rate": 53.2,
+        "reposts": 0
       }
     },
     {
@@ -91,7 +126,9 @@
         "saved": 2,
         "total_interactions": 13,
         "ig_reels_avg_watch_time": 13333,
-        "ig_reels_video_view_total_time": 19652865
+        "ig_reels_video_view_total_time": 19652865,
+        "reels_skip_rate": 33.3,
+        "reposts": 0
       }
     },
     {
@@ -113,7 +150,9 @@
         "saved": 1,
         "total_interactions": 15,
         "ig_reels_avg_watch_time": 10801,
-        "ig_reels_video_view_total_time": 14667924
+        "ig_reels_video_view_total_time": 14667924,
+        "reels_skip_rate": 35.6,
+        "reposts": 0
       }
     },
     {
@@ -135,7 +174,9 @@
         "saved": 0,
         "total_interactions": 10,
         "ig_reels_avg_watch_time": 14266,
-        "ig_reels_video_view_total_time": 12454558
+        "ig_reels_video_view_total_time": 12454558,
+        "reels_skip_rate": 31,
+        "reposts": 0
       }
     },
     {
@@ -157,7 +198,9 @@
         "saved": 0,
         "total_interactions": 4,
         "ig_reels_avg_watch_time": 10038,
-        "ig_reels_video_view_total_time": 3322818
+        "ig_reels_video_view_total_time": 3322818,
+        "reels_skip_rate": 43.6,
+        "reposts": 0
       }
     },
     {
@@ -179,7 +222,9 @@
         "saved": 1,
         "total_interactions": 4,
         "ig_reels_avg_watch_time": 10970,
-        "ig_reels_video_view_total_time": 3697019
+        "ig_reels_video_view_total_time": 3697019,
+        "reels_skip_rate": 42,
+        "reposts": 0
       }
     },
     {
@@ -201,7 +246,9 @@
         "saved": 1,
         "total_interactions": 3,
         "ig_reels_avg_watch_time": 4213,
-        "ig_reels_video_view_total_time": 455106
+        "ig_reels_video_view_total_time": 455106,
+        "reels_skip_rate": 72.6,
+        "reposts": 0
       }
     },
     {
@@ -223,7 +270,9 @@
         "saved": 0,
         "total_interactions": 2,
         "ig_reels_avg_watch_time": 6245,
-        "ig_reels_video_view_total_time": 936796
+        "ig_reels_video_view_total_time": 936796,
+        "reels_skip_rate": 46.6,
+        "reposts": 0
       }
     },
     {
@@ -245,7 +294,9 @@
         "saved": 0,
         "total_interactions": 4,
         "ig_reels_avg_watch_time": 11326,
-        "ig_reels_video_view_total_time": 1665063
+        "ig_reels_video_view_total_time": 1665063,
+        "reels_skip_rate": 41.3,
+        "reposts": 0
       }
     },
     {
@@ -267,7 +318,9 @@
         "saved": 2,
         "total_interactions": 17,
         "ig_reels_avg_watch_time": 9539,
-        "ig_reels_video_view_total_time": 5046567
+        "ig_reels_video_view_total_time": 5046567,
+        "reels_skip_rate": 51.4,
+        "reposts": 0
       }
     },
     {
@@ -297,5 +350,8 @@
       "insights_error": "Die Medien wurden gepostet, bevor das Konto des Nutzers zuletzt von einem persönlichen Konto in ein Unternehmenskonto umgewandelt wurde."
     }
   ],
-  "notes": {}
+  "notes": {
+    "facebook_views": "Wird zurückgegeben, wenn crossposted_views oder facebook_views für Reels verwendet wird, die nicht auf Facebook crossgepostet werden.",
+    "crossposted_views": "Wird zurückgegeben, wenn crossposted_views oder facebook_views für Reels verwendet wird, die nicht auf Facebook crossgepostet werden."
+  }
 }
