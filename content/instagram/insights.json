@@ -1,38 +1,62 @@
 {
-  "time": "2026-12-27T10:27:40Z",
+  "time": "2026-12-27T15:53:18Z",
   "account": {
     "username": "wissenmitben",
     "followers_count": 3,
-    "media_count": 16
+    "media_count": 17
   },
   "account_day": {
-    "profile_views": 1,
-    "accounts_engaged": 42,
-    "views": 7527
+    "profile_views": 2,
+    "accounts_engaged": 63,
+    "views": 10641
   },
   "media": [
+    {
+      "id": "18203106814393881",
+      "caption": "🕯️ Der Rauch einer Kerze ist eine Zündschnur.\n\nWas in der Flamme brennt, ist vor allem Wachsdampf. Der Docht saugt flüssiges Wachs hoch, die Hitze macht daraus Dampf, und der Dampf brennt.\n\nPustest du die Kerze aus, sind Docht und Wachs noch ein paar Sekunden heiß genug, und es steigt weiter Dampf auf. In der kühlen Luft wird er zu winzigen Wachströpfchen: Das ist der weiße Rauch. Hältst du eine Flamme hinein, läuft das Feuer an ihm entlang zurück zum Docht.\n\n🎬 Im Video läuft das Feuer in Zeitlupe. In echt ist es ein kurzer Augenblick.\n\n⚠️ Nur mit Erwachsenen ausprobieren: Haare und Ärmel weg, nichts Brennbares in der Nähe, und nicht bei Kerzen im Glas.\n\nWem zeigst du den Trick heute? 👇\n\nQuellen: Chemiedidaktik Uni Wien und Uni Gießen, Weizmann-Institut, Scientific American, ORF okidoki.\nUmgebungslicht: Poly Haven (CC0).\nAnimation und Stimme KI-generiert.\n\n#kerze #experiment #wissen #physik #chemie",
+      "comments_count": 0,
+      "like_count": 0,
+      "media_product_type": "REELS",
+      "media_type": "VIDEO",
+      "permalink": "https://www.instagram.com/reel/DhcxXEJobT1/",
+      "timestamp": "2026-12-27T11:01:20+0000",
+      "is_ai_generated": true,
+      "insights": {
+        "views": 586,
+        "reach": 489,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 0,
+        "ig_reels_avg_watch_time": 8155,
+        "ig_reels_video_view_total_time": 3947031,
+        "reels_skip_rate": 35.8,
+        "reposts": 0
+      }
+    },
     {
       "id": "18069075950801093",
       "caption": "🚗 Klack! Woher weiß dein Gurt, dass du bremst?\n\nIn vielen Gurtrollen steckt eine kleine Stahlkugel in einer Mulde. Bremst du hart, rollt sie los und drückt einen Hebel hoch. Der greift in ein Rad mit Zähnen, und die Rolle sitzt fest.\n\n⛰️ Am steilen Hang reicht manchmal schon die Schwerkraft. Laut UN-Regel Nr. 16 darf der Sensor bis 12 Grad Neigung nicht sperren, bei mehr als 27 Grad muss er. Dazwischen kommt es auf den Gurt an.\n\n🔎 Vereinfacht gezeigt: In echt stoppt der Hebel erst eine kleine Steuerscheibe, und die löst dann die kräftige Sperrklinke aus. Manche Gurte haben statt der Kugel einen kleinen Kippkörper.\n\nKlemmt der Gurt auch auf ebener Strecke, wenn du ihn langsam ziehst? Dann lass ihn in der Werkstatt prüfen.\n\nIst dir das am Hang schon mal passiert? 👇\n\nQuellen: UN-Regelung Nr. 16, Patente US 3921931 und US 12214745, Bordbücher von Land Rover und Volvo.\n3D-Modell und Umgebungslicht: Poly Haven (CC0).\nAnimation und Stimme KI-generiert.\n\n#auto #sicherheitsgurt #autowissen #technik #wissen",
       "comments_count": 0,
-      "like_count": 15,
+      "like_count": 31,
       "media_product_type": "REELS",
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/Dha1sSwtEOu/",
       "timestamp": "2026-12-26T17:00:40+0000",
       "is_ai_generated": true,
       "insights": {
-        "views": 4396,
-        "reach": 3259,
-        "likes": 15,
+        "views": 6927,
+        "reach": 5134,
+        "likes": 31,
         "comments": 0,
-        "shares": 2,
-        "saved": 2,
-        "total_interactions": 19,
-        "ig_reels_avg_watch_time": 9660,
-        "ig_reels_video_view_total_time": 31986654,
-        "reels_skip_rate": 41.1,
-        "reposts": 0
+        "shares": 3,
+        "saved": 4,
+        "total_interactions": 39,
+        "ig_reels_avg_watch_time": 10311,
+        "ig_reels_video_view_total_time": 53330556,
+        "reels_skip_rate": 38.4,
+        "reposts": 1
       }
     },
     {
@@ -46,16 +70,16 @@
       "timestamp": "2026-12-26T11:00:40+0000",
       "is_ai_generated": true,
       "insights": {
-        "views": 616,
-        "reach": 493,
+        "views": 662,
+        "reach": 546,
         "likes": 10,
         "comments": 0,
         "shares": 0,
         "saved": 0,
         "total_interactions": 11,
-        "ig_reels_avg_watch_time": 13017,
-        "ig_reels_video_view_total_time": 6495495,
-        "reels_skip_rate": 32.5,
+        "ig_reels_avg_watch_time": 12728,
+        "ig_reels_video_view_total_time": 7026314,
+        "reels_skip_rate": 33.7,
         "reposts": 1
       }
     },
@@ -70,15 +94,15 @@
       "timestamp": "2026-12-25T17:00:38+0000",
       "is_ai_generated": true,
       "insights": {
-        "views": 5807,
-        "reach": 4447,
+        "views": 5866,
+        "reach": 4491,
         "likes": 26,
         "comments": 1,
-        "shares": 1,
+        "shares": 2,
         "saved": 2,
-        "total_interactions": 31,
-        "ig_reels_avg_watch_time": 13020,
-        "ig_reels_video_view_total_time": 57603263,
+        "total_interactions": 32,
+        "ig_reels_avg_watch_time": 13051,
+        "ig_reels_video_view_total_time": 58314519,
         "reels_skip_rate": 33.2,
         "reposts": 1
       }
