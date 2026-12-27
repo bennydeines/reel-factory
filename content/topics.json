@@ -1537,22 +1537,6 @@
    ]
   },
   {
-   "id": "schwarzpulver",
-   "title": "Wer hat das Feuerwerk erfunden?",
-   "wiki": "Schwarzpulver",
-   "cat": "geschichte",
-   "field": "geschichte",
-   "season": [
-    12,
-    1
-   ],
-   "keys": [
-    "feuerwerk",
-    "böller",
-    "silvester"
-   ]
-  },
-  {
    "id": "weihnachtsbaum",
    "title": "Seit wann steht ein Baum im Wohnzimmer?",
    "wiki": "Weihnachtsbaum",

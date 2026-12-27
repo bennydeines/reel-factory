@@ -2,6 +2,21 @@
 
 Quelle: `content/instagram/insights.json` (täglich). Neue Einträge oben. Erst ab mehreren Reels belastbar.
 
+## 2026-12-27: Gurt ist der neue Bestwert, Rätsel am Alltagsding zum dritten Mal vorn
+| Reel (Stand 27.12., 15:53 UTC) | nach | Aufrufe | gesehen | Sofort weg |
+|---|---|---|---|---|
+| **Gurt (26.12. 18 Uhr)** | 23 h | **6.927** | 52 % | 38 % |
+| Wasserkocher (25.12. 18 Uhr) | 47 h | 5.866 | 52 % | 33 % |
+| Rentier (26.12. 12 Uhr) | 29 h | 662 | 49 % | 34 % |
+| Kerze (27.12. 12 Uhr) | 5 h | 586 | 40 % | 36 % |
+
+- **Ziel:** Schnitt der letzten 10 Reels 1.212, Median 518, es fehlt Faktor 8,2 (Reels ab 24 h; der Gurt zählt ab morgen mit).
+- **Muster:** Zapfpistole 1.618 → Wasserkocher 5.866 → Gurt 6.927. Alle drei: Alltagsding, bekanntes Geräusch, verstecktes Teil, 18-Uhr-Termin. Uhrzeit und Muster lassen sich noch nicht trennen: Am 29.12. läuft mit dem Feuerzeug
+  ein echtes „Klick“-Rätsel um 12 Uhr, das zeigt, was davon zählt.
+- **Weiterleitungen bleiben schwach** (0,04 bis 0,15 % der Aufrufe). Beim Thermostat deshalb eine Person im Bild und in der Caption, der man es schickt: wer immer auf 5 dreht.
+- **Wette Thermostat (28.12. 18 Uhr, 24,2 s, Sadaltager):** ≥ 48 % gesehen, > 2 Weiterleitungen, > 3.000 Aufrufe nach 24 h.
+- **Technik des Tages:** Mechanik aus zwei Zahlen gerechnet (Stufe, Temperatur), Wasserströmung an einer Kurve, geteiltes Bild mit gemeinsamer Uhr (`parts/heizung.js`).
+
 ## 2026-12-26 nachmittags: Neues Ziel, 10.000 im Schnitt bis 15. Januar
 **Besitzer:** „Manche Videos laufen gut, bitte bis Mitte Januar 10k im Durchschnitt.“ → `content/plan_10k.md`, Messlatte `pipeline/ziel.py`.
 - **Der erste Satz entscheidet mehr als das Thema:** Rätsel am Alltagsding 1.618 und 3.392, Problemkette 374 → 976 → 1.649, Zahl, Behauptung und Erklärung 114 bis 591. Ab jetzt nur noch die ersten zwei.
@@ -94,10 +109,8 @@ Schwachstelle laut Zahlen: fast keine Weiterleitungen und Kommentare; laut Besit
 - Vorsicht: Beide Reels vom 23.12. liefen in 3D-Technik-Look mit der Stimme Sadaltager. Ob der neue Look und Achird besser sind, zeigt erst das Gehirn-Reel.
 - **Stimmen:** Achird und Sadaltager im Wechsel (Besitzer). Damit lassen sie sich vergleichen: im Log steht, welche es war.
 - **Musik:** Rückmeldung zur berechneten Zupfmusik: „sooo kacke“. Messung bestätigt es (Ähnlichkeit mit „cooler Beat“ 0,07; echtes Funk-Stück 0,52). Seitdem echte CC0-Musik.
-- **Nächste Themen (Reihenfolge):** Wasserkocher (nächstes freies Reel, 20–22 s, Sadaltager) → Rentieraugen (bis 26.12.) → **Feuerwerk-Herz (29. oder 30.12., muss vor
-  Silvester raus)** → Aufzug. Feuerwerk: Quellen wissenschaft.de „Was Formen und Farben an den Himmel zaubert“, tuev-nord.de „Wie funktioniert Feuerwerk“,
-  aip.org „Firework shapes“ (Sterne liegen in Herzform auf Pappe in der Kugel, Zerlegerladung treibt sie gleichmäßig auseinander; von der Seite sieht man nur einen Strich).
-  Keine Anleitung zum Bauen, nur das Prinzip.
+- **Nächste Themen (Reihenfolge):** Wasserkocher (nächstes freies Reel, 20–22 s, Sadaltager) → Rentieraugen (bis 26.12.) → Aufzug. (Das geplante
+  Silvester-Thema ist am 27.12. gestrichen, siehe `plan_10k.md`.)
 
 ## 2026-12-23: Stimme, Look, Themen neu (Rückmeldung von Zuschauern über den Besitzer)
 **Rückmeldung:** Stimme „zu nervig“, Bilder „ein bisschen zu KI-mäßig“, ~200 Aufrufe sind zu wenig, nicht mehr nur Autos.
