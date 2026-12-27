@@ -1,5 +1,5 @@
 {
-  "time": "2026-12-27T15:53:18Z",
+  "time": "2026-12-27T16:13:06Z",
   "account": {
     "username": "wissenmitben",
     "followers_count": 3,
@@ -7,8 +7,8 @@
   },
   "account_day": {
     "profile_views": 2,
-    "accounts_engaged": 63,
-    "views": 10641
+    "accounts_engaged": 65,
+    "views": 10836
   },
   "media": [
     {
@@ -22,16 +22,16 @@
       "timestamp": "2026-12-27T11:01:20+0000",
       "is_ai_generated": true,
       "insights": {
-        "views": 586,
-        "reach": 489,
+        "views": 592,
+        "reach": 504,
         "likes": 0,
         "comments": 0,
         "shares": 0,
         "saved": 0,
         "total_interactions": 0,
-        "ig_reels_avg_watch_time": 8155,
-        "ig_reels_video_view_total_time": 3947031,
-        "reels_skip_rate": 35.8,
+        "ig_reels_avg_watch_time": 8103,
+        "ig_reels_video_view_total_time": 4051685,
+        "reels_skip_rate": 37.5,
         "reposts": 0
       }
     },
@@ -46,16 +46,16 @@
       "timestamp": "2026-12-26T17:00:40+0000",
       "is_ai_generated": true,
       "insights": {
-        "views": 6927,
-        "reach": 5134,
+        "views": 7038,
+        "reach": 5244,
         "likes": 31,
         "comments": 0,
         "shares": 3,
         "saved": 4,
         "total_interactions": 39,
-        "ig_reels_avg_watch_time": 10311,
-        "ig_reels_video_view_total_time": 53330556,
-        "reels_skip_rate": 38.4,
+        "ig_reels_avg_watch_time": 10329,
+        "ig_reels_video_view_total_time": 54002674,
+        "reels_skip_rate": 38.5,
         "reposts": 1
       }
     },
@@ -71,15 +71,15 @@
       "is_ai_generated": true,
       "insights": {
         "views": 662,
-        "reach": 546,
+        "reach": 547,
         "likes": 10,
         "comments": 0,
         "shares": 0,
         "saved": 0,
         "total_interactions": 11,
-        "ig_reels_avg_watch_time": 12728,
-        "ig_reels_video_view_total_time": 7026314,
-        "reels_skip_rate": 33.7,
+        "ig_reels_avg_watch_time": 12708,
+        "ig_reels_video_view_total_time": 7027732,
+        "reels_skip_rate": 33.9,
         "reposts": 1
       }
     },
@@ -94,16 +94,16 @@
       "timestamp": "2026-12-25T17:00:38+0000",
       "is_ai_generated": true,
       "insights": {
-        "views": 5866,
-        "reach": 4491,
+        "views": 5874,
+        "reach": 4499,
         "likes": 26,
         "comments": 1,
         "shares": 2,
         "saved": 2,
         "total_interactions": 32,
-        "ig_reels_avg_watch_time": 13051,
-        "ig_reels_video_view_total_time": 58314519,
-        "reels_skip_rate": 33.2,
+        "ig_reels_avg_watch_time": 13043,
+        "ig_reels_video_view_total_time": 58395875,
+        "reels_skip_rate": 33.3,
         "reposts": 1
       }
     },
