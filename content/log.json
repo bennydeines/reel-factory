@@ -229,8 +229,10 @@
     "topic": "Was ist am Sektkorken schneller als der Schall? (Gas statt Korken, blauer Nebel, Überschallknall)",
     "lang": "de",
     "voice": "gemini/Sadaltager",
-    "status": "geplant 2026-12-27 18:00 (Dauerfreigabe, Instagram-Prüfung FINISHED)",
-    "posted": null,
+    "status": "auf Instagram veröffentlicht (API, nach Freigabe)",
+    "posted": {
+      "instagram": "https://www.instagram.com/reel/DhdainmAJYs/"
+    },
     "length_s": 28.1,
     "trend": "Trend-Radar 26.12. (sekt 5,08), Silvester; Wette: ≥ 43 % angesehen und > 2 Weiterleitungen",
     "music": "coins",
