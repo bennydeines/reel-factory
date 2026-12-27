@@ -1,0 +1,15 @@
+{
+  "slug": "2026-12-28-thermostat",
+  "status": "approved",
+  "publish_at": "2026-12-28T17:00:00Z",
+  "publish_at_local": "2026-12-28 18:00",
+  "video_url": "https://raw.githubusercontent.com/bennydeines/reel-factory-site/media-2026-12-28-thermostat/reel.mp4",
+  "share_to_feed": true,
+  "caption": "🌡️ Heizung auf 5: Wird es dann schneller warm? Nein. Nur länger.\n\nIm Thermostatkopf steckt ein Fühler. Wird der Raum warm, dehnt er sich aus und drückt das Ventil zu. Ist es kalt, steht das Ventil bei Stufe 3 schon ganz offen. Mehr Wasser kommt dann auch bei Stufe 5 nicht durch.\n\nDie Zahl ist also kein Gaspedal, sondern ein Ziel:\n→ Stufe 3: rund 20 °C\n→ Stufe 5: rund 28 °C\n\nEhrlich dazu: Das gilt für klassische Drehköpfe. Die genauen Grade hängen vom Hersteller und von der Einbaustelle ab. Kurz vor dem Ziel drosselt das Ventil langsam, das letzte Stück dauert bei 3 deshalb etwas länger. Der Hub im Ventil ist in der Animation größer gezeichnet als in echt.\n\nWer dreht bei euch immer auf 5? Schick es dieser Person 👇\n\nQuellen: Verbraucherzentrale, Berliner Mieterverein, co2online, Baunetz Wissen.\nRaumlicht, Wand, Boden, Topf und Pflanze: Poly Haven (CC0).\nAnimation und Stimme KI-generiert.\n\n#heizung #thermostat #heizkostensparen #winter #wissen",
+  "approved": {
+    "at": "2026-12-27T16:47:19Z",
+    "by": "owner (standing approval)",
+    "note": "Dauerfreigabe des Besitzers vom 21.12.2026"
+  },
+  "cover_url": "https://raw.githubusercontent.com/bennydeines/reel-factory-site/media-2026-12-28-thermostat/cover.jpg"
+}
