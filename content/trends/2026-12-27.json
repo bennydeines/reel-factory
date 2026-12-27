@@ -39,21 +39,21 @@
       "field": "geschichte"
     },
     {
-      "id": "rauchmelder",
-      "title": "Woher weiß der Rauchmelder, dass es brennt?",
+      "id": "waermekissen",
+      "title": "Klick: Warum wird das Wärmekissen plötzlich heiß?",
       "cat": "alltag",
       "score": 6.17,
       "reasons": [
-        "Wikipedia 23 Aufrufe/Tag",
+        "Wikipedia 22 Aufrufe/Tag",
         "Abwechslung (alltag zuletzt nicht dabei)",
         "Saison",
-        "Google-Trend: würzburg",
-        "eigene Reels in 'alltag': x6.39 vom Median"
+        "Google-Trend: kaltfront",
+        "eigene Reels in 'alltag': x6.34 vom Median"
       ],
       "wiki": {
-        "momentum": 0.88,
-        "views_per_day_7d": 22.6,
-        "views_per_day_before": 25.6
+        "momentum": 0.77,
+        "views_per_day_7d": 22.4,
+        "views_per_day_before": 29.3
       },
       "field": "alltag"
     },
@@ -75,6 +75,24 @@
       "field": "geschichte"
     },
     {
+      "id": "kalender",
+      "title": "Warum hat der Februar nur 28 Tage?",
+      "cat": "geschichte",
+      "score": 5.67,
+      "reasons": [
+        "Wikipedia 73 Aufrufe/Tag",
+        "Abwechslung (geschichte zuletzt nicht dabei)",
+        "Saison",
+        "Google-Trend: kaltfront"
+      ],
+      "wiki": {
+        "momentum": 1.24,
+        "views_per_day_7d": 72.7,
+        "views_per_day_before": 58.7
+      },
+      "field": "geschichte"
+    },
+    {
       "id": "feuerzeug",
       "title": "Klick: Woher kommt der Funke im Feuerzeug?",
       "cat": "alltag",
@@ -84,7 +102,7 @@
         "Interesse steigt (x1.43)",
         "Abwechslung (alltag zuletzt nicht dabei)",
         "Saison",
-        "eigene Reels in 'alltag': x6.39 vom Median"
+        "eigene Reels in 'alltag': x6.34 vom Median"
       ],
       "wiki": {
         "momentum": 1.43,
@@ -94,22 +112,41 @@
       "field": "alltag"
     },
     {
-      "id": "schwarzpulver",
-      "title": "Wer hat das Feuerwerk erfunden?",
-      "cat": "geschichte",
-      "score": 4.83,
+      "id": "kater",
+      "title": "Was passiert bei einem Kater im Körper?",
+      "cat": "koerper",
+      "score": 4.96,
       "reasons": [
-        "Wikipedia 234 Aufrufe/Tag",
-        "Interesse steigt (x1.33)",
-        "Abwechslung (geschichte zuletzt nicht dabei)",
-        "Saison"
+        "Wikipedia 36 Aufrufe/Tag",
+        "Abwechslung (koerper zuletzt nicht dabei)",
+        "Saison",
+        "Google-Trend: das kochstudio, kaltfront",
+        "eigene Reels in 'koerper': x0.59 vom Median"
       ],
       "wiki": {
-        "momentum": 1.33,
-        "views_per_day_7d": 234.4,
-        "views_per_day_before": 175.7
+        "momentum": 0.86,
+        "views_per_day_7d": 36.4,
+        "views_per_day_before": 42.5
       },
-      "field": "geschichte"
+      "field": "koerper"
+    },
+    {
+      "id": "tuerschloss",
+      "title": "Wie funktioniert ein Türschloss?",
+      "cat": "alltag",
+      "score": 4.61,
+      "reasons": [
+        "Wikipedia 5 Aufrufe/Tag",
+        "Abwechslung (alltag zuletzt nicht dabei)",
+        "Google-Trend: pyrotechnik",
+        "eigene Reels in 'alltag': x6.34 vom Median"
+      ],
+      "wiki": {
+        "momentum": 0.68,
+        "views_per_day_7d": 5.4,
+        "views_per_day_before": 8.0
+      },
+      "field": "alltag"
     },
     {
       "id": "thermostat",
@@ -120,7 +157,7 @@
         "Wikipedia 43 Aufrufe/Tag",
         "Abwechslung (alltag zuletzt nicht dabei)",
         "Saison",
-        "eigene Reels in 'alltag': x6.39 vom Median"
+        "eigene Reels in 'alltag': x6.34 vom Median"
       ],
       "wiki": {
         "momentum": 0.59,
@@ -200,41 +237,6 @@
       "field": "weltraum"
     },
     {
-      "id": "flugzeugfenster",
-      "title": "Warum ist im Flugzeugfenster ein Loch?",
-      "cat": "technik",
-      "score": 4.22,
-      "reasons": [
-        "Wikipedia 25 Aufrufe/Tag",
-        "Abwechslung (technik zuletzt nicht dabei)",
-        "Google-Trend: michael olise"
-      ],
-      "wiki": {
-        "momentum": 0.83,
-        "views_per_day_7d": 25.3,
-        "views_per_day_before": 30.5
-      },
-      "field": "technik"
-    },
-    {
-      "id": "waermekissen",
-      "title": "Klick: Warum wird das Wärmekissen plötzlich heiß?",
-      "cat": "alltag",
-      "score": 4.17,
-      "reasons": [
-        "Wikipedia 22 Aufrufe/Tag",
-        "Abwechslung (alltag zuletzt nicht dabei)",
-        "Saison",
-        "eigene Reels in 'alltag': x6.39 vom Median"
-      ],
-      "wiki": {
-        "momentum": 0.77,
-        "views_per_day_7d": 22.4,
-        "views_per_day_before": 29.3
-      },
-      "field": "alltag"
-    },
-    {
       "id": "iss",
       "title": "Warum schwebt man auf der ISS?",
       "cat": "weltraum",
@@ -251,24 +253,6 @@
         "views_per_day_before": 293.7
       },
       "field": "weltraum"
-    },
-    {
-      "id": "traeume",
-      "title": "Warum träumen wir?",
-      "cat": "koerper",
-      "score": 4.06,
-      "reasons": [
-        "Wikipedia 45 Aufrufe/Tag",
-        "Abwechslung (koerper zuletzt nicht dabei)",
-        "Google-Trend: alexander zverev",
-        "eigene Reels in 'koerper': x0.6 vom Median"
-      ],
-      "wiki": {
-        "momentum": 0.86,
-        "views_per_day_7d": 45.1,
-        "views_per_day_before": 52.8
-      },
-      "field": "koerper"
     },
     {
       "id": "schneeflocke",
@@ -342,12 +326,12 @@
       "id": "immunsystem",
       "title": "Was tut dein Körper bei Fieber?",
       "cat": "koerper",
-      "score": 3.44,
+      "score": 3.43,
       "reasons": [
         "Wikipedia 109 Aufrufe/Tag",
         "Abwechslung (koerper zuletzt nicht dabei)",
         "Saison",
-        "eigene Reels in 'koerper': x0.6 vom Median"
+        "eigene Reels in 'koerper': x0.59 vom Median"
       ],
       "wiki": {
         "momentum": 1.19,
@@ -371,6 +355,25 @@
         "views_per_day_before": 507.1
       },
       "field": "natur"
+    },
+    {
+      "id": "standheizung",
+      "title": "Standheizung: Warmes Auto ohne Motor",
+      "cat": "komfort",
+      "score": 3.38,
+      "reasons": [
+        "Wikipedia 17 Aufrufe/Tag",
+        "auto zuletzt 2 von 4",
+        "Saison",
+        "Google-Trend: kaltfront",
+        "eigene Reels in 'komfort': x1.12 vom Median"
+      ],
+      "wiki": {
+        "momentum": 0.73,
+        "views_per_day_7d": 17.4,
+        "views_per_day_before": 24.0
+      },
+      "field": "auto"
     },
     {
       "id": "eis-schwimmt",
@@ -426,60 +429,60 @@
   "google_trends_car": [],
   "google_trends_top": [
     {
-      "title": "man utd vs nottm forest",
+      "title": "fc bayern news",
+      "traffic": "10000+"
+    },
+    {
+      "title": "infranken.de",
+      "traffic": "500+"
+    },
+    {
+      "title": "soldat",
       "traffic": "200+"
+    },
+    {
+      "title": "das kochstudio",
+      "traffic": "200+"
+    },
+    {
+      "title": "callan rydz",
+      "traffic": "500+"
+    },
+    {
+      "title": "pyrotechnik",
+      "traffic": "200+"
+    },
+    {
+      "title": "28. dezember",
+      "traffic": "1000+"
+    },
+    {
+      "title": "man utd vs nottm forest",
+      "traffic": "1000+"
+    },
+    {
+      "title": "kaltfront",
+      "traffic": "10000+"
     },
     {
       "title": "hochwasser",
       "traffic": "200+"
-    },
-    {
-      "title": "rheinmetall aktie",
-      "traffic": "20000+"
-    },
-    {
-      "title": "würzburg",
-      "traffic": "500+"
-    },
-    {
-      "title": "al-nassr vs al wasl",
-      "traffic": "200+"
-    },
-    {
-      "title": "fany bertrand",
-      "traffic": "200+"
-    },
-    {
-      "title": "ballistische rakete",
-      "traffic": "2000+"
-    },
-    {
-      "title": "michael olise",
-      "traffic": "5000+"
-    },
-    {
-      "title": "catherine prinzessin von wales",
-      "traffic": "2000+"
-    },
-    {
-      "title": "alexander zverev",
-      "traffic": "1000+"
     }
   ],
   "own_reels": {
     "category_vs_median": {
       "weltraum": 1.0,
-      "sicherheit": 6.04,
-      "komfort": 1.13,
-      "alltag": 6.39,
-      "koerper": 0.6,
+      "sicherheit": 6.08,
+      "komfort": 1.12,
+      "alltag": 6.34,
+      "koerper": 0.59,
       "antrieb": 0.23,
-      "fahrwerk": 1.67
+      "fahrwerk": 1.65
     },
     "reels": [
       {
         "id": "18203106814393881",
-        "views": 586,
+        "views": 592,
         "topic": "iss",
         "cat": "weltraum",
         "first_line": "🕯️ Der Rauch einer Kerze ist eine Zündschnur.",
@@ -487,7 +490,7 @@
       },
       {
         "id": "18069075950801093",
-        "views": 6927,
+        "views": 7038,
         "topic": "gurt-kugel",
         "cat": "sicherheit",
         "first_line": "🚗 Klack! Woher weiß dein Gurt, dass du bremst?",
@@ -503,7 +506,7 @@
       },
       {
         "id": "18294744889295141",
-        "views": 5866,
+        "views": 5874,
         "topic": "wasserkocher",
         "cat": "alltag",
         "first_line": "☕ Klack. Und das Wasser kocht. Aber woher weiß er das?",
