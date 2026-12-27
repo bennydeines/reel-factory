@@ -1709,23 +1709,6 @@
    ]
   },
   {
-   "id": "feuerwerk",
-   "title": "Wie kommt ein Herz aus Feuerwerk an den Himmel?",
-   "wiki": "Feuerwerk",
-   "cat": "physik",
-   "field": "physik",
-   "season": [
-    12,
-    1
-   ],
-   "keys": [
-    "feuerwerk",
-    "silvester",
-    "böller",
-    "raketen"
-   ]
-  },
-  {
    "id": "seifenblase",
    "title": "Warum schillert eine Seifenblase?",
    "wiki": "Seifenblase",

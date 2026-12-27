@@ -52,24 +52,25 @@ Rechnung dahinter: 10.000 im Schnitt braucht nicht zehn gleich gute Reels. Ein A
 | Termin | Thema (id) | Einstieg (Entwurf) | Wem schickt man das? | Fakten |
 |---|---|---|---|---|
 | 28.12. 18:00 | `thermostat` | „Dir ist kalt. Du drehst auf 5. Wird's schneller warm?“ | wer immer auf 5 dreht | Verbraucherzentrale (Stufe 3 ≈ 20 °C, 5 heizt nicht schneller), Jade Hochschule (Fühler dehnt sich aus) |
-| 29.12. 12:00 | `feuerwerk` | „Bumm. Ein Herz. Woher weiß die Rakete das?“ Falsche Fährte: Sie weiß es nicht. Das Herz liegt flach als Muster in der Kugel und kann auch kopfüber stehen; von der Seite ist es nur ein Strich | Silvester-Begleitung | Patent US9879953 (Lage im Raum ist Zufall); **noch eine Fachquelle** zur Anordnung der Sterne nötig (bisher nur Blogs), sonst tauschen |
-| 29.12. 18:00 | `feuerzeug` | „Klick. Keine Batterie. Woher kommt der Funke?“ | Raucher, Grillmeister | offen (Piezo) |
+| 29.12. 12:00 | `feuerzeug` | „Klick. Keine Batterie. Woher kommt der Funke?“ | Raucher, Grillmeister | offen (Piezo) |
+| 29.12. 18:00 | `rauchmelder` | „Er riecht nichts. Woher weiß er, dass es brennt?“ | wer den piependen Melder abmontiert | offen (Streulicht) |
 | 30.12. 12:00 | `tank-pfeil` (Auto) | „Links oder rechts? Dein Auto verrät es dir.“ | wer an der Zapfsäule falsch steht | Auto Bild u. a.; **nicht jedes Auto** hat den Pfeil |
-| 30.12. 18:00 | `rauchmelder` | „Er riecht nichts. Woher weiß er, dass es brennt?“ | wer den piependen Melder abmontiert | offen (Streulicht) |
+| 30.12. 18:00 | `toaster` | „Klack. Fertig. Woher weiß der Toaster das?“ | Frühstücksrunde | Notiz in `content/ideen/toaster.md` |
 | 31.12. 12:00 | Zweitschuss | bestes Reel seit 25.12. | | |
 | 1.1. 12:00 | `personenwaage` | „Du stellst dich drauf. Woher weiß sie das?“ | wer Vorsätze hat | offen (Dehnungsmessstreifen) |
-| 1.1. 18:00 | `toaster` | „Klack. Fertig. Woher weiß der Toaster das?“ | Frühstücksrunde | Notiz in `content/ideen/toaster.md` |
+| 1.1. 18:00 | `waermekissen` | „Klick. Und es wird heiß. Ohne Strom.“ | wer immer friert | offen |
 | 2.1. 12:00 | `abs` = Auto bauen, Teil 5 | „Vollbremsung. Und du rutschst geradeaus.“ | Fahranfänger | offen |
 | 2.1. 18:00 | `drucker-punkte` | „Halt dein Blatt unter blaues Licht. Was ist das?“ | wer im Büro druckt | TU Dresden 2018, EFF; „viele Farblaserdrucker“, nicht Tinte, nicht alle Marken |
 | 3.1. 12:00 | `flugzeugfenster` | „Im Flugzeugfenster ist ein Loch. Absicht?“ | wer bald fliegt | Aero International (Airbus): Druckausgleich, beschlägt nicht |
 | 3.1. 18:00 | Zweitschuss | | | |
-| 4.1. 12:00 | `waermekissen` | „Klick. Und es wird heiß. Ohne Strom.“ | wer immer friert | offen |
+| 4.1. 12:00 | `wasserhahn-sensor` | „Du hältst die Hand hin. Woher weiß er das?“ | wer am Bahnhofsklo vergeblich wedelt | offen (Infrarot) |
 | 4.1. 18:00 | `geldschein` | „Der Kopierer streikt. Woher weiß er, dass das Geld ist?“ | | ULD-Bericht 2019, Kuhn 2002. Erkennung nur teils geklärt: nichts behaupten, was geheim ist. **Eigenen Fantasieschein zeigen**, keinen echten |
 | 5.1. 12:00 | `fi-schalter` | „Klack. Strom weg. Er hat dir das Leben gerettet.“ | wer den Sicherungskasten verflucht | offen |
 | 5.1. 18:00 | Zweitschuss | | | |
-| ab 6.1. | nach Zahlen aus: `schiebetuer`, `wasserhahn-sensor`, `bewegungsmelder`, `stiftkappe-loch`, `schloss-loch`, `jeans-tasche`, `streusalz`, `schnellkochtopf`, `aufzug`, Auto bauen 6 | | | |
+| ab 6.1. | nach Zahlen aus: `schiebetuer`, `bewegungsmelder`, `stiftkappe-loch`, `schloss-loch`, `jeans-tasche`, `streusalz`, `schnellkochtopf`, `aufzug`, Auto bauen 6 | | | |
 
 **Aussortiert:** schwarze Punkte am Rand der Autoscheibe. Die Quellen widersprechen sich beim Zweck (Zierde oder Wärmeausgleich).
+Feuerwerk (27.12.): Die Recherche dazu hat die Sitzung blockiert. Ersetzt durch Feuerzeug, Rauchmelder rückt nach. Keine Themen rund um Feuerwerk, Sprengstoff oder Waffen, auch nicht recherchieren.
 
 ## Weitere Reichweite
 - **Test-Reels** (nur Nicht-Follower sehen sie, ideal zum Testen von Einstiegen): gehen über die API (`trial_params`), laut mehreren Fachseiten aber erst **ab 200 Followern** bei Business-Konten. Sobald 200 erreicht sind, einbauen.
