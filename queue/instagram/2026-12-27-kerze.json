@@ -1,6 +1,6 @@
 {
   "slug": "2026-12-27-kerze",
-  "status": "approved",
+  "status": "published",
   "publish_at": "2026-12-27T11:00:00Z",
   "publish_at_local": "2026-12-27 12:00",
   "video_url": "https://raw.githubusercontent.com/bennydeines/reel-factory-site/media-2026-12-27-kerze/reel.mp4",
@@ -11,5 +11,8 @@
     "by": "owner (standing approval)",
     "note": "Dauerfreigabe des Besitzers vom 21.12.2026"
   },
-  "cover_url": "https://raw.githubusercontent.com/bennydeines/reel-factory-site/media-2026-12-27-kerze/cover.jpg"
+  "cover_url": "https://raw.githubusercontent.com/bennydeines/reel-factory-site/media-2026-12-27-kerze/cover.jpg",
+  "published_at": "2026-12-27T11:01:29Z",
+  "permalink": "https://www.instagram.com/reel/DhcxXEJobT1/",
+  "media_id": "18203106814393881"
 }
