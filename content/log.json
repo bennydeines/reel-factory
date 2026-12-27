@@ -248,5 +248,18 @@
     "trend": "Serie Auto bauen (Teil 3: 1.649 Aufrufe), Winter; Auto-Reel alle 2–3 Tage; Wette: > 1.649 Aufrufe und Ø ≥ 14 s",
     "music": "make-funk",
     "hook": "problemkette"
+  },
+  {
+    "date": "2026-12-28",
+    "slug": "thermostat",
+    "topic": "Heizung auf 5: Wird es jetzt schneller warm? (Fühler, Stift, Ventil; Stufe 3 gegen Stufe 5)",
+    "lang": "de",
+    "voice": "gemini/Sadaltager",
+    "status": "fertig",
+    "posted": null,
+    "length_s": 24.2,
+    "trend": "Plan 10k, Winter, Rätsel am Alltagsding (Gurt 6.927, Wasserkocher 5.866); Wette: ≥ 48 % gesehen, > 2 Weiterleitungen, > 3.000 nach 24 h",
+    "music": "funked-up",
+    "hook": "raetsel"
   }
 ]

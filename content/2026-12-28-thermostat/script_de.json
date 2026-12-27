@@ -1,0 +1,102 @@
+{
+  "topic": "Heizung auf 5: Wird es schneller warm? (Thermostatventil von innen)",
+  "hold_after_speech": 0.6,
+  "scenes": [
+    {
+      "id": "S1",
+      "vo": "Heizung auf fünf. Wird's jetzt schneller warm?"
+    },
+    {
+      "id": "S2",
+      "vo": "Beim Herd klappt das. Höher heißt heißer."
+    },
+    {
+      "id": "S3",
+      "vo": "Aber hier drin steckt ein Fühler. Wird's warm, dehnt er sich aus und drückt das Ventil zu."
+    },
+    {
+      "id": "S4",
+      "vo": "Ist es kalt, steht das Ventil schon bei drei ganz offen."
+    },
+    {
+      "id": "S5",
+      "vo": "Fünf heizt also nicht schneller. Nur länger. Bis rund achtundzwanzig Grad."
+    },
+    {
+      "id": "S6",
+      "vo": "Drei reicht für zwanzig Grad. Und wer dreht da schon wieder hoch?"
+    }
+  ],
+  "onscreen": {
+    "S1": "",
+    "S2": "",
+    "S3": "",
+    "S4": "",
+    "S5": "",
+    "S6": ""
+  },
+  "labels": {
+    "S1": [],
+    "S2": [],
+    "S3": [],
+    "S4": [],
+    "S5": [],
+    "S6": []
+  },
+  "ui": {},
+  "keywords": [
+    "schneller",
+    "Herd",
+    "Fühler",
+    "Ventil",
+    "drei",
+    "länger",
+    "achtundzwanzig",
+    "zwanzig",
+    "hoch"
+  ],
+  "caption": "",
+  "hashtags": [],
+  "facts": [
+    {
+      "claim": "Höhere Stufe heizt den Raum nicht schneller; die Stufe steht für eine Raumtemperatur, es wird nur länger geheizt",
+      "sources": [
+        "https://www.verbraucherzentrale.de/wissen/energie/heizen-und-warmwasser/heizkosten-sparen-thermostat-richtig-einstellen-und-wechseln-7940",
+        "https://www.berliner-mieterverein.de/recht/infoblaetter/info-33-thermostatventile-regeln-die-raumtemperatur-funktionsweise-richtige-bedienung-fehler-stoerungen-und-mietrecht.htm"
+      ]
+    },
+    {
+      "claim": "Im kalten Raum ist das Ventil schon bei Stufe 3 maximal geöffnet",
+      "sources": [
+        "https://www.berliner-mieterverein.de/recht/infoblaetter/info-33-thermostatventile-regeln-die-raumtemperatur-funktionsweise-richtige-bedienung-fehler-stoerungen-und-mietrecht.htm",
+        "https://www.sbz-monteur.de/sites/default/files/sbzm_pdf/file_281489.pdf"
+      ],
+      "note": "Nahe der Zieltemperatur drosselt das Ventil allmählich (steht in der Caption)"
+    },
+    {
+      "claim": "Stufe 3 = etwa 20 °C, Stufe 5 = etwa 28 °C",
+      "sources": [
+        "https://www.verbraucherzentrale.de/wissen/energie/heizen-und-warmwasser/heizkosten-sparen-thermostat-richtig-einstellen-und-wechseln-7940"
+      ]
+    },
+    {
+      "claim": "Fühler (Faltenbalg mit Flüssigkeit, Gas oder Wachs) dehnt sich bei Wärme aus und drückt über einen Stift das Ventil zu; beim Abkühlen öffnet eine Feder",
+      "sources": [
+        "https://www.co2online.de/energie-sparen/heizenergie-sparen/thermostate/heizungsthermostat-funktionsweise/",
+        "https://www.baunetzwissen.de/heizung/fachwissen/regelung/thermostatventile-161256"
+      ]
+    }
+  ],
+  "trend": {
+    "why_this_topic": "Winter, Alltagsding, das jeder täglich anfasst; Rätsel-Einstieg (Wasserkocher, Gurt)",
+    "signals": [
+      "Plan 10k, 28.12. 18:00"
+    ]
+  },
+  "template": "lehrmittel",
+  "voice": {
+    "provider": "gemini",
+    "voice_id": "Sadaltager",
+    "model": "gemini-3.8-flash-tts"
+  }
+}
