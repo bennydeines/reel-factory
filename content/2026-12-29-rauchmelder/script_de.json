@@ -1,0 +1,97 @@
+{
+  "topic": "Rauchmelder ohne Nase: Woher weiß er, dass es brennt? (Streulicht)",
+  "hold_after_speech": 0.6,
+  "scenes": [
+    {
+      "id": "S1",
+      "vo": "Er hat keine Nase. Wie riecht er Rauch?"
+    },
+    {
+      "id": "S2",
+      "vo": "Innen ist es stockdunkel. Eine Lampe blitzt, daneben sitzt ein Auge."
+    },
+    {
+      "id": "S3",
+      "vo": "Und das Auge sieht: nichts. Absicht. Die Lampe zielt vorbei."
+    },
+    {
+      "id": "S4",
+      "vo": "Zieht Rauch rein, prallt das Licht an den Teilchen ab. Mitten ins Auge. Alarm!"
+    },
+    {
+      "id": "S5",
+      "vo": "Er riecht also gar nichts. Er sieht den Rauch."
+    },
+    {
+      "id": "S6",
+      "vo": "Und du? Im Schlaf weckt dich der Geruch kaum. Er schon."
+    }
+  ],
+  "onscreen": {
+    "S1": "",
+    "S2": "",
+    "S3": "",
+    "S4": "",
+    "S5": "",
+    "S6": ""
+  },
+  "labels": {
+    "S1": [],
+    "S2": [],
+    "S3": [],
+    "S4": [],
+    "S5": [],
+    "S6": []
+  },
+  "ui": {},
+  "keywords": [
+    "Nase",
+    "stockdunkel",
+    "Lampe",
+    "Auge",
+    "nichts",
+    "vorbei",
+    "Rauch",
+    "Alarm",
+    "sieht",
+    "Schlaf"
+  ],
+  "caption": "",
+  "hashtags": [],
+  "facts": [
+    {
+      "claim": "Optischer Rauchwarnmelder: Eine Leuchtdiode gibt Infrarot-Lichtimpulse ab, die am Sensor vorbeizielen; Rauchteilchen streuen das Licht auf die Fotozelle, das löst den Alarm aus",
+      "sources": [
+        "https://www.baunetzwissen.de/glossar/s/streulichtverfahren-7880807",
+        "https://www.haustechnikdialog.de/SHKwissen/1234/Optische-Rauchmelder",
+        "https://www.lehrerfortbildung-bw.de/u_matnatech/physik/bs/6bg/6bg1/4optik/licht/optik_licht_rauchmelder_loe.pdf"
+      ]
+    },
+    {
+      "claim": "Ein Labyrinth hält Licht von außen aus der Messkammer fern",
+      "sources": [
+        "https://data.epo.org/publication-server/rest/v1.2/patents/EP2407949NWA1/document.pdf"
+      ]
+    },
+    {
+      "claim": "Gerüche wecken Schlafende kaum, Töne schon",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/15164891/ (Carskadon & Herz 2004, Sleep, 6 Personen)",
+        "https://www.oekotest.de/bauen-wohnen/Ratgeber-Rauchmelder_104160_1.html"
+      ],
+      "note": "kleine Studie: 'kaum', nicht 'nie'"
+    }
+  ],
+  "trend": {
+    "why_this_topic": "Woher-weiß-er-Rätsel am Alltagsding, jeder hat ihn an der Decke",
+    "signals": [
+      "Plan 10k, 29.12."
+    ]
+  },
+  "template": "lehrmittel",
+  "voice": {
+    "provider": "gemini",
+    "voice_id": "Sadaltager",
+    "model": "gemini-3.8-flash-tts"
+  }
+}

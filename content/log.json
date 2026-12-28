@@ -276,5 +276,18 @@
     "trend": "Plan 10k, Ersatz für Feuerwerk, Rätsel am Alltagsding mit Klick; Wette: ≥ 48 % gesehen, > 2.500 nach 24 h, zeigt ob 12 Uhr so gut läuft wie 18 Uhr",
     "music": "sleep-funk",
     "hook": "raetsel"
+  },
+  {
+    "date": "2026-12-29",
+    "slug": "rauchmelder",
+    "topic": "Er hat keine Nase: Wie riecht der Rauchmelder Rauch? (dunkle Kammer, Lampe zielt am Sensor vorbei, Rauch streut das Licht)",
+    "lang": "de",
+    "voice": "gemini/Sadaltager",
+    "status": "geplant 2026-12-29 18:00 (Dauerfreigabe, Instagram-Prüfung FINISHED)",
+    "posted": null,
+    "length_s": 22.8,
+    "trend": "Plan 10k, Rätsel am Alltagsding, Fortsetzung zum Feuerzeug vom Mittag; Wette: ≥ 48 % gesehen, > 3.000 nach 24 h, > 3 Weiterleitungen",
+    "music": "coins",
+    "hook": "raetsel"
   }
 ]
