@@ -1,6 +1,6 @@
 {
   "slug": "2026-12-28-auto-allrad",
-  "status": "approved",
+  "status": "published",
   "publish_at": "2026-12-28T11:00:00Z",
   "publish_at_local": "2026-12-28 12:00",
   "video_url": "https://raw.githubusercontent.com/bennydeines/reel-factory-site/media-2026-12-28-auto-allrad/reel.mp4",
@@ -11,5 +11,8 @@
     "by": "owner (standing approval)",
     "note": "Dauerfreigabe des Besitzers vom 21.12.2026"
   },
-  "cover_url": "https://raw.githubusercontent.com/bennydeines/reel-factory-site/media-2026-12-28-auto-allrad/cover.jpg"
+  "cover_url": "https://raw.githubusercontent.com/bennydeines/reel-factory-site/media-2026-12-28-auto-allrad/cover.jpg",
+  "published_at": "2026-12-28T11:00:51Z",
+  "permalink": "https://www.instagram.com/reel/DhfWFaWR-M5/",
+  "media_id": "17989008419901656"
 }

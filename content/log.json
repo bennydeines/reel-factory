@@ -244,8 +244,10 @@
     "topic": "Auto bauen, Teil 4: Im Schnee steht es (Allrad, Kupplung, Bremseingriff; hilft nicht beim Bremsen)",
     "lang": "de",
     "voice": "gemini/Achird",
-    "status": "geplant 2026-12-28 12:00 (Dauerfreigabe, Instagram-Prüfung FINISHED)",
-    "posted": null,
+    "status": "auf Instagram veröffentlicht (API, nach Freigabe)",
+    "posted": {
+      "instagram": "https://www.instagram.com/reel/DhfWFaWR-M5/"
+    },
     "length_s": 29.1,
     "trend": "Serie Auto bauen (Teil 3: 1.649 Aufrufe), Winter; Auto-Reel alle 2–3 Tage; Wette: > 1.649 Aufrufe und Ø ≥ 14 s",
     "music": "make-funk",
