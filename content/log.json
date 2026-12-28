@@ -259,8 +259,10 @@
     "topic": "Heizung auf 5: Wird es jetzt schneller warm? (Fühler, Stift, Ventil; Stufe 3 gegen Stufe 5)",
     "lang": "de",
     "voice": "gemini/Sadaltager",
-    "status": "geplant 2026-12-28 18:00 (Dauerfreigabe, Instagram-Prüfung FINISHED)",
-    "posted": null,
+    "status": "auf Instagram veröffentlicht (API, nach Freigabe)",
+    "posted": {
+      "instagram": "https://www.instagram.com/reel/Dhf_SFOA_37/"
+    },
     "length_s": 24.2,
     "trend": "Plan 10k, Winter, Rätsel am Alltagsding (Gurt 6.927, Wasserkocher 5.866); Wette: ≥ 48 % gesehen, > 2 Weiterleitungen, > 3.000 nach 24 h",
     "music": "funked-up",
