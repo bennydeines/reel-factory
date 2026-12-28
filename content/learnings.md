@@ -2,6 +2,15 @@
 
 Quelle: `content/instagram/insights.json` (täglich). Neue Einträge oben. Erst ab mehreren Reels belastbar.
 
+## 2026-12-28: Zwei Rätsel mit gemeinsamem Bauteil (Feuerzeug, Rauchmelder)
+
+- **Stand (Zahlen vom 27.12., 16:13 UTC):** Schnitt der letzten 10 Reels 1.213, Median 518, es fehlt Faktor 8,2.
+- **Wette Feuerzeug (29.12. 12 Uhr, 25,8 s, Achird):** ≥ 48 % gesehen, > 2.500 Aufrufe nach 24 h. Läuft es am Mittag so gut wie die Abend-Rätsel, zählt das Muster und nicht die Uhrzeit.
+- **Wette Rauchmelder (29.12. 18 Uhr, 22,8 s, Sadaltager):** ≥ 48 % gesehen, > 3.000 Aufrufe nach 24 h, > 3 Weiterleitungen (Person: wer den Melder abgenommen hat).
+- **Neu ausprobiert:** Das Feuerzeug endet beim Rauchmelder, der sechs Stunden später kommt. Ob jemand vom einen zum anderen wandert, zeigen die Profilaufrufe.
+- **Bewegungsprobe lohnt sich:** Sie fand einen vernebelten Einstieg und 0,8 s Stillstand im Rauchmelder, bevor der lange Render lief.
+- **Technik des Tages:** Rauch als echtes Volumen, Blick aus der Sicht des Sensors, Hammerschlag mit einer einzigen Zeitlupen-Uhr über zwei Szenen.
+
 ## 2026-12-27: Gurt ist der neue Bestwert, Rätsel am Alltagsding zum dritten Mal vorn
 | Reel (Stand 27.12., 15:53 UTC) | nach | Aufrufe | gesehen | Sofort weg |
 |---|---|---|---|---|

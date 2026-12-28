@@ -57,7 +57,8 @@ def svf(x, fc, q=0.7, mode="bp"):
     """state-variable filter; fc may be an array (per sample). mode bp | lp | hp"""
     fc = np.broadcast_to(np.asarray(fc, dtype=float), x.shape)
     f = 2 * np.sin(np.pi * np.clip(fc, 20, SR / 6) / SR)
-    return _svf_loop(np.asarray(x, dtype=np.float64), np.ascontiguousarray(f), 1 / q, {"bp": 0, "lp": 1, "hp": 2}[mode])
+    fm = float(np.max(f)); damp = min(1 / q, .92 * (2 / fm - fm / 2))      # a wide filter at a high frequency would blow up
+    return _svf_loop(np.asarray(x, dtype=np.float64), np.ascontiguousarray(f), damp, {"bp": 0, "lp": 1, "hp": 2}[mode])
 
 
 def boxcar(x, n):
