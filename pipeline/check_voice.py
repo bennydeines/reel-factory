@@ -113,6 +113,7 @@ def words(t):
     """lower-case word list; number words become digits and 'komma' between numbers is dropped,
     so 'zwölf komma vier' == '12,4' and 'fünfundvierzig prozent' == '45 %'"""
     t = t.lower().replace("ß", "ss").replace("%", " prozent ")
+    t = re.sub(r"(?<=\d)\.(?=\d{3}(?!\d))", "", t)                    # 10.000 is one number: "zehntausend" == "10.000"
     ws = re.sub(r"[^a-zäöü0-9 ]+", " ", t).split()
     ws = [str(_num(w)) if _num(w) is not None else w for w in ws]
     out = []

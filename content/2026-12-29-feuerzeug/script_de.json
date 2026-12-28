@@ -1,0 +1,98 @@
+{
+  "topic": "Feuerzeug ohne Batterie: Woher kommt der Funke? (Piezozünder von innen)",
+  "hold_after_speech": 0.6,
+  "scenes": [
+    {
+      "id": "S1",
+      "vo": "Klick. Keine Batterie. Woher kommt der Funke?"
+    },
+    {
+      "id": "S2",
+      "vo": "Ein Feuerstein? Hat es auch nicht."
+    },
+    {
+      "id": "S3",
+      "vo": "Dafür steckt ein winziger Hammer drin. Du drückst, eine Feder spannt sich, und dann lässt sie los."
+    },
+    {
+      "id": "S4",
+      "vo": "Der Hammer knallt auf einen Kristall. Der wird gestaucht, und genau das macht Strom. Rund zehntausend Volt."
+    },
+    {
+      "id": "S5",
+      "vo": "Die springen als Funke durchs Gas. Und es brennt."
+    },
+    {
+      "id": "S6",
+      "vo": "Andersrum geht's auch: Strom rein, Kristall zittert. So piept dein Rauchmelder."
+    }
+  ],
+  "onscreen": {
+    "S1": "",
+    "S2": "",
+    "S3": "",
+    "S4": "",
+    "S5": "",
+    "S6": ""
+  },
+  "labels": {
+    "S1": [],
+    "S2": [],
+    "S3": [],
+    "S4": [],
+    "S5": [],
+    "S6": []
+  },
+  "ui": {},
+  "keywords": [
+    "Funke",
+    "Feuerstein",
+    "Hammer",
+    "Feder",
+    "Kristall",
+    "Strom",
+    "zehntausend",
+    "Gas",
+    "Rauchmelder"
+  ],
+  "caption": "",
+  "hashtags": [],
+  "facts": [
+    {
+      "claim": "Piezofeuerzeug: Tastendruck spannt eine Feder, ein federbelasteter Hammer schlägt auf einen Piezokristall (PZT); die Verformung erzeugt Hochspannung, der Funke zündet das Gas. Keine Batterie, kein Feuerstein",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Piezo_ignition",
+        "https://www.lernhelfer.de/schuelerlexikon/physik-abitur/artikel/piezoelektrischer-effekt",
+        "https://patents.google.com/patent/DE1782239C3/de"
+      ]
+    },
+    {
+      "claim": "Rund 10.000 Volt",
+      "sources": [
+        "https://www.geo.uni-bremen.de/kristall/KriMI-Poster_DOCs/04c_Poster%20Quarz.pdf (über 10.000 V)",
+        "https://www.energiefluss24.de/batteriespeicher/piezozuender (10.000 bis 20.000 V)"
+      ],
+      "note": "lernhelfer.de und Patent DE2505236C2: mehrere Kilovolt; je nach Bauart, deshalb 'rund'"
+    },
+    {
+      "claim": "Umgekehrt verformt Spannung den Kristall; Rauchwarnmelder haben Piezo-Alarmgeber",
+      "sources": [
+        "https://www.lernhelfer.de/schuelerlexikon/physik-abitur/artikel/piezoelektrischer-effekt",
+        "https://www.abus.com (Rauchwarnmelder: Piezo-Alarmgeber)",
+        "https://data.epo.org/publication-server/rest/v1.2/patents/EP2073178NWB1/document.pdf"
+      ]
+    }
+  ],
+  "trend": {
+    "why_this_topic": "Klick-Rätsel am Alltagsding (Gurt 7.038, Wasserkocher 5.874), diesmal um 12 Uhr",
+    "signals": [
+      "Plan 10k, 29.12."
+    ]
+  },
+  "template": "lehrmittel",
+  "voice": {
+    "provider": "gemini",
+    "voice_id": "Achird",
+    "model": "gemini-3.8-flash-tts"
+  }
+}

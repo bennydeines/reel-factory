@@ -1,0 +1,15 @@
+🔥 Klick, Flamme. Aber ohne Batterie: Woher kommt der Funke im Feuerzeug?
+
+In Druck-Feuerzeugen steckt ein winziger Hammer. Dein Daumen spannt eine Feder, sie lässt los, und der Hammer knallt auf einen Piezo-Kristall. Wird der gestaucht, verschieben sich darin Ladungen. So entsteht Spannung: rund 10.000 Volt, je nach Bauart auch mehr. Der Funke springt durchs Gas, fertig.
+
+Andersrum klappt es auch: Strom rein, Kristall zittert. So piept ein Rauchmelder.
+
+Ehrlich dazu: Der „Kristall“ ist meistens eine Keramik. Feuerzeuge mit Reibrad arbeiten anders, die haben wirklich einen Feuerstein. Gas und Funke sind in der Animation sichtbarer als in echt, der Kristall wird viel weniger gestaucht.
+
+Wer hat immer ein Feuerzeug dabei? Schick es dieser Person 👇
+
+Quellen: Uni Bremen, Lernhelfer, energiefluss24, Wikipedia (Piezo ignition).
+Raumlicht, Tisch, Wand und Reibrad-Feuerzeug: Poly Haven (CC0).
+Animation und Stimme KI-generiert.
+
+#feuerzeug #physik #technik #piezo #wissen
