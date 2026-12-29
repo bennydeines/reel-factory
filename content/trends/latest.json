@@ -1,22 +1,22 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "how_to_read": "suggestions = Themen aus content/topics.json, nach Punkten sortiert (Wikipedia-Interesse 0-3.5, steigendes Interesse bis +2, Abwechslung +0.8/-1, Saison +1, Google-Trend-Treffer +2, eigene Kategorie -0.5..+1). google_trends_car = heutige Suchtrends in DE mit Auto-/Technikbezug (Anlass für ein aktuelles Thema außerhalb der Liste).",
   "suggestions": [
     {
       "id": "weihnachtsbaum",
       "title": "Seit wann steht ein Baum im Wohnzimmer?",
       "cat": "geschichte",
-      "score": 7.08,
+      "score": 7.03,
       "reasons": [
-        "Wikipedia 1901 Aufrufe/Tag",
-        "Interesse steigt (x4.13)",
+        "Wikipedia 1694 Aufrufe/Tag",
+        "Interesse steigt (x3.32)",
         "Abwechslung (geschichte zuletzt nicht dabei)",
         "Saison"
       ],
       "wiki": {
-        "momentum": 4.13,
-        "views_per_day_7d": 1901.3,
-        "views_per_day_before": 460.7
+        "views_per_day_7d": 1694.1,
+        "views_per_day_before": 510.0,
+        "momentum": 3.32
       },
       "field": "geschichte"
     },
@@ -24,17 +24,17 @@
       "id": "weihnachtsfrieden",
       "title": "Als der Krieg an Weihnachten Pause machte",
       "cat": "geschichte",
-      "score": 6.84,
+      "score": 6.81,
       "reasons": [
-        "Wikipedia 1101 Aufrufe/Tag",
-        "Interesse steigt (x4.46)",
+        "Wikipedia 1016 Aufrufe/Tag",
+        "Interesse steigt (x3.75)",
         "Abwechslung (geschichte zuletzt nicht dabei)",
         "Saison"
       ],
       "wiki": {
-        "momentum": 4.46,
-        "views_per_day_7d": 1101.0,
-        "views_per_day_before": 247.0
+        "views_per_day_7d": 1016.3,
+        "views_per_day_before": 270.9,
+        "momentum": 3.75
       },
       "field": "geschichte"
     },
@@ -42,89 +42,51 @@
       "id": "antikythera",
       "title": "Der älteste Computer der Welt",
       "cat": "geschichte",
-      "score": 5.83,
+      "score": 5.88,
       "reasons": [
-        "Wikipedia 1081 Aufrufe/Tag",
-        "Interesse steigt (x5.86)",
+        "Wikipedia 1190 Aufrufe/Tag",
+        "Interesse steigt (x6.48)",
         "Abwechslung (geschichte zuletzt nicht dabei)"
       ],
       "wiki": {
-        "momentum": 5.86,
-        "views_per_day_7d": 1081.3,
-        "views_per_day_before": 184.5
+        "views_per_day_7d": 1190.0,
+        "views_per_day_before": 183.5,
+        "momentum": 6.48
       },
       "field": "geschichte"
+    },
+    {
+      "id": "zeit-hoehe",
+      "title": "Vergeht die Zeit auf einem Berg schneller?",
+      "cat": "physik",
+      "score": 4.85,
+      "reasons": [
+        "Wikipedia 112 Aufrufe/Tag",
+        "Abwechslung (physik zuletzt nicht dabei)",
+        "Google-Trend: schwäbische zeitung"
+      ],
+      "wiki": {
+        "views_per_day_7d": 112.0,
+        "views_per_day_before": 125.0,
+        "momentum": 0.9
+      },
+      "field": "physik"
     },
     {
       "id": "iss",
       "title": "Warum schwebt man auf der ISS?",
       "cat": "weltraum",
-      "score": 5.31,
+      "score": 4.67,
       "reasons": [
         "Wikipedia 482 Aufrufe/Tag",
         "Interesse steigt (x1.65)",
         "Abwechslung (weltraum zuletzt nicht dabei)",
-        "eigene Reels in 'weltraum': x1.53 vom Median"
+        "eigene Reels in 'weltraum': x0.89 vom Median"
       ],
       "wiki": {
+        "momentum": 1.65,
         "views_per_day_7d": 481.9,
-        "views_per_day_before": 292.6,
-        "momentum": 1.65
-      },
-      "field": "weltraum"
-    },
-    {
-      "id": "kater",
-      "title": "Was passiert bei einem Kater im Körper?",
-      "cat": "koerper",
-      "score": 4.93,
-      "reasons": [
-        "Wikipedia 39 Aufrufe/Tag",
-        "Abwechslung (koerper zuletzt nicht dabei)",
-        "Saison",
-        "Google-Trend: zuschuss",
-        "eigene Reels in 'koerper': x0.53 vom Median"
-      ],
-      "wiki": {
-        "views_per_day_7d": 38.7,
-        "views_per_day_before": 42.9,
-        "momentum": 0.9
-      },
-      "field": "koerper"
-    },
-    {
-      "id": "polarlicht",
-      "title": "Wie entsteht ein Polarlicht?",
-      "cat": "weltraum",
-      "score": 4.89,
-      "reasons": [
-        "Wikipedia 363 Aufrufe/Tag",
-        "Abwechslung (weltraum zuletzt nicht dabei)",
-        "Saison",
-        "eigene Reels in 'weltraum': x1.53 vom Median"
-      ],
-      "wiki": {
-        "views_per_day_7d": 363.0,
-        "views_per_day_before": 319.5,
-        "momentum": 1.14
-      },
-      "field": "weltraum"
-    },
-    {
-      "id": "mond-entfernung",
-      "title": "Warum entfernt sich der Mond von uns?",
-      "cat": "weltraum",
-      "score": 4.88,
-      "reasons": [
-        "Wikipedia 745 Aufrufe/Tag",
-        "Interesse steigt (x1.34)",
-        "Abwechslung (weltraum zuletzt nicht dabei)",
-        "eigene Reels in 'weltraum': x1.53 vom Median"
-      ],
-      "wiki": {
-        "views_per_day_7d": 744.7,
-        "views_per_day_before": 555.5,
-        "momentum": 1.34
+        "views_per_day_before": 292.6
       },
       "field": "weltraum"
     },
@@ -132,16 +94,16 @@
       "id": "gold",
       "title": "Woher kommt das Gold in deinem Ring?",
       "cat": "physik",
-      "score": 4.36,
+      "score": 4.37,
       "reasons": [
-        "Wikipedia 358 Aufrufe/Tag",
+        "Wikipedia 367 Aufrufe/Tag",
         "Abwechslung (physik zuletzt nicht dabei)",
         "Saison"
       ],
       "wiki": {
-        "momentum": 0.92,
-        "views_per_day_7d": 358.0,
-        "views_per_day_before": 391.2
+        "views_per_day_7d": 367.1,
+        "views_per_day_before": 387.9,
+        "momentum": 0.95
       },
       "field": "physik"
     },
@@ -156,44 +118,45 @@
         "Saison"
       ],
       "wiki": {
+        "momentum": 0.69,
         "views_per_day_7d": 327.3,
-        "views_per_day_before": 471.5,
-        "momentum": 0.69
+        "views_per_day_before": 471.5
       },
       "field": "technik"
     },
     {
-      "id": "geldschein",
-      "title": "Woher weiß der Kopierer, dass das ein Geldschein ist?",
-      "cat": "geld",
-      "score": 4.31,
-      "reasons": [
-        "Wikipedia 777 Aufrufe/Tag",
-        "Interesse steigt (x1.31)",
-        "Abwechslung (geld zuletzt nicht dabei)"
-      ],
-      "wiki": {
-        "momentum": 1.31,
-        "views_per_day_7d": 777.3,
-        "views_per_day_before": 594.2
-      },
-      "field": "geld"
-    },
-    {
-      "id": "sternschnuppe",
-      "title": "Was verglüht da eigentlich bei einer Sternschnuppe?",
+      "id": "polarlicht",
+      "title": "Wie entsteht ein Polarlicht?",
       "cat": "weltraum",
-      "score": 4.08,
+      "score": 4.25,
       "reasons": [
-        "Wikipedia 55 Aufrufe/Tag",
+        "Wikipedia 363 Aufrufe/Tag",
         "Abwechslung (weltraum zuletzt nicht dabei)",
         "Saison",
-        "eigene Reels in 'weltraum': x1.53 vom Median"
+        "eigene Reels in 'weltraum': x0.89 vom Median"
       ],
       "wiki": {
-        "views_per_day_7d": 54.9,
-        "views_per_day_before": 73.4,
-        "momentum": 0.75
+        "momentum": 1.14,
+        "views_per_day_7d": 363.0,
+        "views_per_day_before": 319.5
+      },
+      "field": "weltraum"
+    },
+    {
+      "id": "mond-entfernung",
+      "title": "Warum entfernt sich der Mond von uns?",
+      "cat": "weltraum",
+      "score": 4.24,
+      "reasons": [
+        "Wikipedia 745 Aufrufe/Tag",
+        "Interesse steigt (x1.34)",
+        "Abwechslung (weltraum zuletzt nicht dabei)",
+        "eigene Reels in 'weltraum': x0.89 vom Median"
+      ],
+      "wiki": {
+        "momentum": 1.34,
+        "views_per_day_7d": 744.7,
+        "views_per_day_before": 555.5
       },
       "field": "weltraum"
     },
@@ -201,16 +164,33 @@
       "id": "schokolade",
       "title": "Warum schmilzt Schokolade im Mund?",
       "cat": "essen",
-      "score": 4.02,
+      "score": 4.05,
       "reasons": [
-        "Wikipedia 163 Aufrufe/Tag",
+        "Wikipedia 178 Aufrufe/Tag",
         "Abwechslung (essen zuletzt nicht dabei)",
         "Saison"
       ],
       "wiki": {
-        "momentum": 1.05,
-        "views_per_day_7d": 163.1,
-        "views_per_day_before": 155.9
+        "views_per_day_7d": 177.9,
+        "views_per_day_before": 155.0,
+        "momentum": 1.15
+      },
+      "field": "essen"
+    },
+    {
+      "id": "kaffee",
+      "title": "Was macht Kaffee mit deinem Gehirn?",
+      "cat": "essen",
+      "score": 4.0,
+      "reasons": [
+        "Wikipedia 328 Aufrufe/Tag",
+        "Interesse steigt (x1.34)",
+        "Abwechslung (essen zuletzt nicht dabei)"
+      ],
+      "wiki": {
+        "views_per_day_7d": 328.0,
+        "views_per_day_before": 245.0,
+        "momentum": 1.34
       },
       "field": "essen"
     },
@@ -225,26 +205,44 @@
         "Saison"
       ],
       "wiki": {
+        "momentum": 1.0,
         "views_per_day_7d": 150.0,
-        "views_per_day_before": 150.5,
-        "momentum": 1.0
+        "views_per_day_before": 150.5
       },
       "field": "natur"
+    },
+    {
+      "id": "immunsystem",
+      "title": "Was tut dein Körper bei Fieber?",
+      "cat": "koerper",
+      "score": 3.88,
+      "reasons": [
+        "Wikipedia 114 Aufrufe/Tag",
+        "Abwechslung (koerper zuletzt nicht dabei)",
+        "Saison",
+        "eigene Reels in 'koerper': x1.02 vom Median"
+      ],
+      "wiki": {
+        "momentum": 1.23,
+        "views_per_day_7d": 113.9,
+        "views_per_day_before": 92.6
+      },
+      "field": "koerper"
     },
     {
       "id": "abs",
       "title": "Wie funktioniert ABS?",
       "cat": "sicherheit",
-      "score": 3.74,
+      "score": 3.73,
       "reasons": [
-        "Wikipedia 54 Aufrufe/Tag",
+        "Wikipedia 52 Aufrufe/Tag",
         "Saison",
-        "eigene Reels in 'sicherheit': x6.29 vom Median"
+        "eigene Reels in 'sicherheit': x6.38 vom Median"
       ],
       "wiki": {
-        "views_per_day_7d": 53.6,
+        "views_per_day_7d": 52.3,
         "views_per_day_before": 53.4,
-        "momentum": 1.0
+        "momentum": 0.98
       },
       "field": "auto"
     },
@@ -259,11 +257,27 @@
         "Saison"
       ],
       "wiki": {
-        "momentum": 1.24,
-        "views_per_day_7d": 72.7,
-        "views_per_day_before": 58.7
+        "views_per_day_7d": 73.0,
+        "views_per_day_before": 59.5,
+        "momentum": 1.23
       },
       "field": "geschichte"
+    },
+    {
+      "id": "geldschein",
+      "title": "Woher weiß der Kopierer, dass das ein Geldschein ist?",
+      "cat": "geld",
+      "score": 3.6,
+      "reasons": [
+        "Wikipedia 626 Aufrufe/Tag",
+        "Abwechslung (geld zuletzt nicht dabei)"
+      ],
+      "wiki": {
+        "views_per_day_7d": 625.9,
+        "views_per_day_before": 622.8,
+        "momentum": 1.0
+      },
+      "field": "geld"
     },
     {
       "id": "winterschlaf",
@@ -276,28 +290,64 @@
         "Saison"
       ],
       "wiki": {
+        "momentum": 0.85,
         "views_per_day_7d": 57.0,
-        "views_per_day_before": 67.2,
-        "momentum": 0.85
+        "views_per_day_before": 67.2
       },
       "field": "tiere"
+    },
+    {
+      "id": "sternschnuppe",
+      "title": "Was verglüht da eigentlich bei einer Sternschnuppe?",
+      "cat": "weltraum",
+      "score": 3.44,
+      "reasons": [
+        "Wikipedia 55 Aufrufe/Tag",
+        "Abwechslung (weltraum zuletzt nicht dabei)",
+        "Saison",
+        "eigene Reels in 'weltraum': x0.89 vom Median"
+      ],
+      "wiki": {
+        "momentum": 0.75,
+        "views_per_day_7d": 54.9,
+        "views_per_day_before": 73.4
+      },
+      "field": "weltraum"
     },
     {
       "id": "esp",
       "title": "ESP: Warum schleudert dein Auto nicht?",
       "cat": "sicherheit",
-      "score": 3.43,
+      "score": 3.42,
       "reasons": [
-        "Wikipedia 26 Aufrufe/Tag",
+        "Wikipedia 25 Aufrufe/Tag",
         "Saison",
-        "eigene Reels in 'sicherheit': x6.29 vom Median"
+        "eigene Reels in 'sicherheit': x6.38 vom Median"
       ],
       "wiki": {
-        "views_per_day_7d": 26.0,
-        "views_per_day_before": 33.4,
-        "momentum": 0.78
+        "views_per_day_7d": 25.4,
+        "views_per_day_before": 33.2,
+        "momentum": 0.77
       },
       "field": "auto"
+    },
+    {
+      "id": "kater",
+      "title": "Was passiert bei einem Kater im Körper?",
+      "cat": "koerper",
+      "score": 3.42,
+      "reasons": [
+        "Wikipedia 39 Aufrufe/Tag",
+        "Abwechslung (koerper zuletzt nicht dabei)",
+        "Saison",
+        "eigene Reels in 'koerper': x1.02 vom Median"
+      ],
+      "wiki": {
+        "momentum": 0.9,
+        "views_per_day_7d": 38.7,
+        "views_per_day_before": 42.9
+      },
+      "field": "koerper"
     },
     {
       "id": "mariana",
@@ -309,29 +359,11 @@
         "Abwechslung (natur zuletzt nicht dabei)"
       ],
       "wiki": {
+        "momentum": 0.82,
         "views_per_day_7d": 417.3,
-        "views_per_day_before": 507.1,
-        "momentum": 0.82
+        "views_per_day_before": 507.1
       },
       "field": "natur"
-    },
-    {
-      "id": "immunsystem",
-      "title": "Was tut dein Körper bei Fieber?",
-      "cat": "koerper",
-      "score": 3.39,
-      "reasons": [
-        "Wikipedia 114 Aufrufe/Tag",
-        "Abwechslung (koerper zuletzt nicht dabei)",
-        "Saison",
-        "eigene Reels in 'koerper': x0.53 vom Median"
-      ],
-      "wiki": {
-        "views_per_day_7d": 113.9,
-        "views_per_day_before": 92.6,
-        "momentum": 1.23
-      },
-      "field": "koerper"
     },
     {
       "id": "eis-schwimmt",
@@ -344,9 +376,9 @@
         "Saison"
       ],
       "wiki": {
+        "momentum": 0.63,
         "views_per_day_7d": 33.6,
-        "views_per_day_before": 53.7,
-        "momentum": 0.63
+        "views_per_day_before": 53.7
       },
       "field": "natur"
     },
@@ -361,136 +393,121 @@
         "Saison"
       ],
       "wiki": {
+        "momentum": 0.79,
         "views_per_day_7d": 32.7,
-        "views_per_day_before": 41.5,
-        "momentum": 0.79
+        "views_per_day_before": 41.5
       },
       "field": "technik"
-    },
-    {
-      "id": "reifendruck",
-      "title": "Warum dein Auto bei Kälte Luftdruck-Alarm gibt",
-      "cat": "sicherheit",
-      "score": 3.29,
-      "reasons": [
-        "Wikipedia 18 Aufrufe/Tag",
-        "Saison",
-        "eigene Reels in 'sicherheit': x6.29 vom Median"
-      ],
-      "wiki": {
-        "views_per_day_7d": 18.4,
-        "views_per_day_before": 45.7,
-        "momentum": 0.4
-      },
-      "field": "auto"
-    },
-    {
-      "id": "baertierchen",
-      "title": "Bärtierchen: Wie überlebt man das Weltall?",
-      "cat": "tiere",
-      "score": 3.28,
-      "reasons": [
-        "Wikipedia 299 Aufrufe/Tag",
-        "Abwechslung (tiere zuletzt nicht dabei)"
-      ],
-      "wiki": {
-        "views_per_day_7d": 298.7,
-        "views_per_day_before": 425.2,
-        "momentum": 0.7
-      },
-      "field": "tiere"
     },
     {
       "id": "blauwal",
       "title": "Wie groß ist das Herz eines Blauwals?",
       "cat": "tiere",
-      "score": 3.28,
+      "score": 3.29,
       "reasons": [
-        "Wikipedia 301 Aufrufe/Tag",
+        "Wikipedia 311 Aufrufe/Tag",
         "Abwechslung (tiere zuletzt nicht dabei)"
       ],
       "wiki": {
-        "momentum": 0.84,
-        "views_per_day_7d": 300.7,
-        "views_per_day_before": 358.2
+        "views_per_day_7d": 310.9,
+        "views_per_day_before": 355.1,
+        "momentum": 0.88
       },
       "field": "tiere"
     }
   ],
   "google_trends_car": [
     {
-      "title": "polizeiinspektion cuxhaven",
-      "traffic": "200+",
+      "title": "a3",
+      "traffic": "2000+",
       "news": [
-        "Polizei-News Cuxhaven, 28.12.26: 2 Einbrüche",
-        "2 Einbrüche",
-        "Polizei-News Cuxhaven, 28.12.26: Zusammenstoß zwischen PKW und Fußgängerin"
+        "Teurer Boxenstopp für einen Lamborghini auf der A3 im Landkreis Straubing-Bogen",
+        "Kontrolle an der Autobahn: Zoll stoppt Luxus-Sportwagen im Wert von 550.000 Euro",
+        "Lambo beschlagnahmt! Zoll kassiert Supersportwagen im Wert von 550.000 Euro ein"
       ]
     },
     {
-      "title": "cyprien sarrazin",
-      "traffic": "200+",
+      "title": "schwäbische zeitung",
+      "traffic": "500+",
       "news": [
-        "Ski-Weltcup-Unfall in Bormio: Cyprien Sarrazin und die Stimme nach dem Sturz"
+        "Stau: Unfall auf der B 30 mit mehreren Verletzten",
+        "Unfall auf der B 30 bei Steinenberg",
+        "Bad Waldsee: Auffahrunfall auf der B30, zwei Menschen verletzt +++ Konstanz: Einbrecher stiehlt Tresor aus Restaurant"
       ]
     }
   ],
   "google_trends_top": [
     {
-      "title": "claude",
+      "title": "fritz",
+      "traffic": "500+"
+    },
+    {
+      "title": "simon jocher",
+      "traffic": "200+"
+    },
+    {
+      "title": "seeblockade",
+      "traffic": "200+"
+    },
+    {
+      "title": "a3",
       "traffic": "2000+"
     },
     {
-      "title": "rusia",
+      "title": "leonard prescott",
       "traffic": "200+"
     },
     {
-      "title": "polizeiinspektion cuxhaven",
+      "title": "marco büchel",
+      "traffic": "2000+"
+    },
+    {
+      "title": "ivo muser",
+      "traffic": "500+"
+    },
+    {
+      "title": "schwäbische zeitung",
+      "traffic": "500+"
+    },
+    {
+      "title": "wow forever wuber addon",
+      "traffic": "500+"
+    },
+    {
+      "title": "star wars",
       "traffic": "200+"
-    },
-    {
-      "title": "cyprien sarrazin",
-      "traffic": "200+"
-    },
-    {
-      "title": "stefan effenberg",
-      "traffic": "200+"
-    },
-    {
-      "title": "brian schottenheimer",
-      "traffic": "200+"
-    },
-    {
-      "title": "zuschuss",
-      "traffic": "100+"
-    },
-    {
-      "title": "rentenalter",
-      "traffic": "1000+"
-    },
-    {
-      "title": "румыния",
-      "traffic": "200+"
-    },
-    {
-      "title": "haber",
-      "traffic": "100+"
     }
   ],
   "own_reels": {
     "category_vs_median": {
-      "fahrwerk": 1.36,
-      "weltraum": 1.53,
-      "sicherheit": 6.29,
+      "weltraum": 0.89,
+      "koerper": 1.02,
+      "fahrwerk": 1.98,
+      "sicherheit": 6.38,
       "komfort": 1.0,
-      "alltag": 5.65,
-      "koerper": 0.53,
+      "alltag": 5.66,
       "antrieb": 0.2
     },
     "reels": [
       {
+        "id": "18664907266045971",
+        "views": 1,
+        "topic": "iss",
+        "cat": "weltraum",
+        "first_line": "🔥 Klick, Flamme. Aber ohne Batterie: Woher kommt der Funke im Feuerzeug?",
+        "timestamp": "2026-12-29T11:01:10+0000"
+      },
+      {
+        "id": "17972876193239531",
+        "views": 1001,
+        "topic": "herz",
+        "cat": "koerper",
+        "first_line": "🌡️ Heizung auf 5: Wird es dann schneller warm? Nein. Nur länger.",
+        "timestamp": "2026-12-28T17:00:39+0000"
+      },
+      {
         "id": "17989008419901656",
-        "views": 837,
+        "views": 1926,
         "topic": "bremsen",
         "cat": "fahrwerk",
         "first_line": "❄️ Auto bauen, Teil 4: Es fährt, bremst und lenkt. Und im Schnee? Steht es.",
@@ -498,7 +515,7 @@
       },
       {
         "id": "18112291115249274",
-        "views": 3628,
+        "views": 3929,
         "topic": "iss",
         "cat": "weltraum",
         "first_line": "🍾 Peng! Und etwas ist schneller als der Schall. Der Korken ist es nicht.",
@@ -506,7 +523,7 @@
       },
       {
         "id": "18203106814393881",
-        "views": 1441,
+        "views": 1455,
         "topic": "iss",
         "cat": "weltraum",
         "first_line": "🕯️ Der Rauch einer Kerze ist eine Zündschnur.",
@@ -514,7 +531,7 @@
       },
       {
         "id": "18069075950801093",
-        "views": 8216,
+        "views": 8341,
         "topic": "gurt-kugel",
         "cat": "sicherheit",
         "first_line": "🚗 Klack! Woher weiß dein Gurt, dass du bremst?",
@@ -530,7 +547,7 @@
       },
       {
         "id": "18294744889295141",
-        "views": 5903,
+        "views": 5916,
         "topic": "wasserkocher",
         "cat": "alltag",
         "first_line": "☕ Klack. Und das Wasser kocht. Aber woher weiß er das?",
@@ -570,7 +587,7 @@
       },
       {
         "id": "17998688106098720",
-        "views": 976,
+        "views": 977,
         "topic": "bremsen",
         "cat": "fahrwerk",
         "first_line": "🛑 Auto bauen, Teil 2: Es fährt. Aber hält es auch an?",
