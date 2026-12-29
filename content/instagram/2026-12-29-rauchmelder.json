@@ -1,6 +1,6 @@
 {
-  "time": "2026-12-28T07:01:22Z",
-  "mode": "check",
+  "time": "2026-12-29T17:00:00Z",
+  "mode": "publish",
   "video_url": "https://raw.githubusercontent.com/bennydeines/reel-factory-site/media-2026-12-29-rauchmelder/reel.mp4",
   "username": "wissenmitben",
   "quota": {
@@ -11,9 +11,12 @@
     }
   },
   "is_ai_generated_sent": true,
-  "container_id": "17980807532981924",
+  "container_id": "17981122367981924",
   "attempts": 1,
   "status_code": "FINISHED",
   "status": "Finished: Media has been uploaded and it is ready to be published.",
-  "result": "checked: video accepted by Instagram, NOT published"
+  "media_id": "17954273217371518",
+  "permalink": "https://www.instagram.com/reel/DhikE53h9go/",
+  "is_ai_generated": true,
+  "result": "published"
 }

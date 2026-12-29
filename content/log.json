@@ -289,8 +289,10 @@
     "topic": "Er hat keine Nase: Wie riecht der Rauchmelder Rauch? (dunkle Kammer, Lampe zielt am Sensor vorbei, Rauch streut das Licht)",
     "lang": "de",
     "voice": "gemini/Sadaltager",
-    "status": "geplant 2026-12-29 18:00 (Dauerfreigabe, Instagram-Prüfung FINISHED)",
-    "posted": null,
+    "status": "auf Instagram veröffentlicht (API, nach Freigabe)",
+    "posted": {
+      "instagram": "https://www.instagram.com/reel/DhikE53h9go/"
+    },
     "length_s": 22.8,
     "trend": "Plan 10k, Rätsel am Alltagsding, Fortsetzung zum Feuerzeug vom Mittag; Wette: ≥ 48 % gesehen, > 3.000 nach 24 h, > 3 Weiterleitungen",
     "music": "coins",
