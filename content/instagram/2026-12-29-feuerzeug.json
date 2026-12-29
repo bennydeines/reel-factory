@@ -1,6 +1,6 @@
 {
-  "time": "2026-12-28T06:01:02Z",
-  "mode": "check",
+  "time": "2026-12-29T11:00:01Z",
+  "mode": "publish",
   "video_url": "https://raw.githubusercontent.com/bennydeines/reel-factory-site/media-2026-12-29-feuerzeug/reel.mp4",
   "username": "wissenmitben",
   "quota": {
@@ -11,9 +11,12 @@
     }
   },
   "is_ai_generated_sent": true,
-  "container_id": "17980796735981924",
+  "container_id": "17981061035981924",
   "attempts": 1,
   "status_code": "FINISHED",
   "status": "Finished: Media has been uploaded and it is ready to be published.",
-  "result": "checked: video accepted by Instagram, NOT published"
+  "media_id": "18664907266045971",
+  "permalink": "https://www.instagram.com/reel/Dhh68FPi7k-/",
+  "is_ai_generated": true,
+  "result": "published"
 }
