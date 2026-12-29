@@ -1,0 +1,94 @@
+{
+  "topic": "Woher weiß der Toaster, wann der Toast fertig ist? (Magnet, Feder, Zeitschaltung)",
+  "hold_after_speech": 0.6,
+  "scenes": [
+    {
+      "id": "S1",
+      "vo": "Klack. Fertig. Woher weiß der Toaster das?"
+    },
+    {
+      "id": "S2",
+      "vo": "Guckt er, wie braun dein Brot ist? Nein."
+    },
+    {
+      "id": "S3",
+      "vo": "Zieh mal den Stecker: Bei vielen bleibt der Hebel dann nicht unten. Den hält nämlich nur ein Magnet."
+    },
+    {
+      "id": "S4",
+      "vo": "Und daneben läuft eine Uhr. Zeit um, Strom weg, Magnet lässt los. Klack."
+    },
+    {
+      "id": "S5",
+      "vo": "Dein Brot ist ihm egal. Deshalb wird die zweite Runde oft dunkler: gleiche Zeit, aber innen ist es schon heiß."
+    }
+  ],
+  "onscreen": {
+    "S1": "",
+    "S2": "",
+    "S3": "",
+    "S4": "",
+    "S5": ""
+  },
+  "labels": {
+    "S1": [],
+    "S2": [],
+    "S3": [],
+    "S4": [],
+    "S5": []
+  },
+  "ui": {},
+  "keywords": [
+    "Toaster",
+    "Brot",
+    "Stecker",
+    "Hebel",
+    "Magnet",
+    "Uhr",
+    "Zeit",
+    "dunkler",
+    "heiß"
+  ],
+  "caption": "",
+  "hashtags": [],
+  "facts": [
+    {
+      "claim": "Ein Elektromagnet hält den Schlitten gegen die Feder unten; ohne Strom bleibt der Hebel nicht unten",
+      "sources": [
+        "https://www.ifixit.com/Wiki/Toaster_Will_Not_Stay_Down",
+        "https://www.ifixit.com/Guide/Schieber+bleibt+nicht+unten+-+Reparatur/127715",
+        "https://home.howstuffworks.com/toaster3.htm",
+        "https://www.hausjournal.net/toaster-rastet-nicht-ein"
+      ],
+      "note": "gilt für viele, nicht alle: deshalb \"bei vielen\""
+    },
+    {
+      "claim": "Ein Zeitglied (Kondensator/Chip) schaltet den Magneten ab; der Regler ändert die Zeit",
+      "sources": [
+        "https://electronics.howstuffworks.com/toaster4.htm",
+        "https://www.snopes.com/a-toaster-dial-is-for-minutes-not-level-of-toasty-ness/ (Bräunung, Zahlen sind keine Minuten)",
+        "https://de.ifixit.com/Anleitung/2+-+Toasters+-+How+do+they+work-/132261?lang=en"
+      ],
+      "note": "ältere Geräte: Bimetall; einzelne Geräte haben Sensoren. Steht in der Caption"
+    },
+    {
+      "claim": "Von Durchgang zu Durchgang wird der Toast dunkler, weil sich der Innenraum weiter aufheizt",
+      "sources": [
+        "https://www.test.de/news/Toaster-im-Test-der-Stiftung-Warentest-Nur-sechs-von-30-Toastern-braeunen-halbwegs-gleichmaessig-6355396-0/",
+        "https://www.payback.de/ratgeber/schon-gewusst/zahl-toaster"
+      ]
+    }
+  ],
+  "trend": {
+    "why_this_topic": "Nachfolger zum Wasserkocher (5.903 Aufrufe, 52 % gesehen), gleiches Klack-Rätsel",
+    "signals": [
+      "Plan 10k, Zweitschuss"
+    ]
+  },
+  "template": "lehrmittel",
+  "voice": {
+    "provider": "gemini",
+    "voice_id": "Achird",
+    "model": "gemini-3.8-flash-tts"
+  }
+}

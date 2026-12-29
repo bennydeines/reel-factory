@@ -293,5 +293,18 @@
     "trend": "Plan 10k, Rätsel am Alltagsding, Fortsetzung zum Feuerzeug vom Mittag; Wette: ≥ 48 % gesehen, > 3.000 nach 24 h, > 3 Weiterleitungen",
     "music": "coins",
     "hook": "raetsel"
+  },
+  {
+    "date": "2026-12-30",
+    "slug": "toaster",
+    "topic": "Woher weiß der Toaster, wann der Toast fertig ist? (Elektromagnet hält den Hebel, Zeitschaltung, zweite Runde dunkler)",
+    "lang": "de",
+    "voice": "gemini/Achird",
+    "status": "fertig, Instagram-Prüfung läuft",
+    "posted": null,
+    "length_s": 24.2,
+    "trend": "Plan 10k, Rätsel am Alltagsding, Nachfolger vom Wasserkocher; Wette: ≥ 48 % gesehen, > 3.500 nach 24 h",
+    "music": "make-funk",
+    "hook": "raetsel"
   }
 ]

@@ -2,6 +2,16 @@
 
 Quelle: `content/instagram/insights.json` (täglich). Neue Einträge oben. Erst ab mehreren Reels belastbar.
 
+## 2026-12-29: Toaster als Nachfolger des Wasserkochers, erster Körper-Beitrag als Röntgenbild
+
+- **Stand (Zahlen vom 28.12., 11:45 UTC):** Schnitt der letzten 10 Reels 2.134, Median 1.208, bestes Gurt mit 8.216, es fehlt Faktor 4,7. Das Zwischenziel für den 31.12. (2.000) ist erreicht, hängt aber an zwei Ausreißern (Gurt, Wasserkocher).
+- **Rätsel bleiben weit vorn:** 5.246 im Schnitt (3 Reels) gegen 1.441 (Trick) und 1.002 (Problemkette). Sekt lag nach 19 h bei 3.628. Allrad: nur 29 % gesehen nach 1 h (früher Wert).
+- **Wette Toaster (30.12. 12 Uhr, 24,2 s, Achird):** gleiche Bauart wie der Wasserkocher („Klack“, Küche, verstecktes Teil), dazu ein Test zum Selbermachen (Stecker raus, Hebel drücken). ≥ 48 % gesehen, > 3.500 Aufrufe nach 24 h.
+- **Wette Fingerknacken (30.12. 18 Uhr, 24,8 s, Sadaltager):** Das Gehirn-Reel (Körper, Zahl) lief mit 352 schlecht. Hier Körper **mit** Geräusch, Frage und Mythos, den jeder kennt. ≥ 48 % gesehen, > 4.000 Aufrufe, > 5 Weiterleitungen (Person: wer ständig knackt).
+  Läuft es gut, lag es beim Gehirn am Einstieg und nicht am Feld Körper.
+- **Technik des Tages:** Röntgenbild aus echter durchstrahlter Dicke (schnell und sofort glaubwürdig), Gewebeschnitt als Formel, Brot mit Bräunung als Regler.
+- **Stimme:** Zu lange Fassung (26,5 s) nicht schneller drehen, sondern einen Satz streichen und neu sprechen lassen (24,2 s).
+
 ## 2026-12-28: Zwei Rätsel mit gemeinsamem Bauteil (Feuerzeug, Rauchmelder)
 
 - **Stand (Zahlen vom 27.12., 16:13 UTC):** Schnitt der letzten 10 Reels 1.213, Median 518, es fehlt Faktor 8,2.
