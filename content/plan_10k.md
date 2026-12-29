@@ -54,8 +54,8 @@ Rechnung dahinter: 10.000 im Schnitt braucht nicht zehn gleich gute Reels. Ein A
 | 28.12. 18:00 | `thermostat` | „Dir ist kalt. Du drehst auf 5. Wird's schneller warm?“ | wer immer auf 5 dreht | Verbraucherzentrale (Stufe 3 ≈ 20 °C, 5 heizt nicht schneller), Jade Hochschule (Fühler dehnt sich aus) |
 | 29.12. 12:00 | `feuerzeug` | „Klick. Keine Batterie. Woher kommt der Funke?“ | Raucher, Grillmeister | Entwurf und Belege in `content/ideen/feuerzeug.md` |
 | 29.12. 18:00 | `rauchmelder` | „Er hat keine Nase. Wie riecht er Rauch?“ | wer den piependen Melder abmontiert | Baunetz Wissen, HaustechnikDialog, Lehrerfortbildung BW (Streulicht), Carskadon & Herz 2004 (Geruch weckt kaum) |
-| 30.12. 12:00 | `tank-pfeil` (Auto) | „Links oder rechts? Dein Auto verrät es dir.“ | wer an der Zapfsäule falsch steht | Auto Bild u. a.; **nicht jedes Auto** hat den Pfeil |
-| 30.12. 18:00 | `toaster` | „Klack. Fertig. Woher weiß der Toaster das?“ | Frühstücksrunde | Notiz in `content/ideen/toaster.md` |
+| 30.12. 12:00 | `toaster` | „Klack. Fertig. Woher weiß der Toaster das?“ | Frühstücksrunde | iFixit, HowStuffWorks, Stiftung Warentest (zweite Runde dunkler) |
+| 30.12. 18:00 | `fingerknacken` (Körper) | „Knack. Machst du dir damit die Finger kaputt?“ | wer ständig neben dir knackt | Kawchuk 2015, Unger 1998, deWeber 2011 (PubMed) |
 | 31.12. 12:00 | Zweitschuss | bestes Reel seit 25.12. | | |
 | 1.1. 12:00 | `personenwaage` | „Du stellst dich drauf. Woher weiß sie das?“ | wer Vorsätze hat | offen (Dehnungsmessstreifen) |
 | 1.1. 18:00 | `waermekissen` | „Klick. Und es wird heiß. Ohne Strom.“ | wer immer friert | offen |
@@ -67,6 +67,7 @@ Rechnung dahinter: 10.000 im Schnitt braucht nicht zehn gleich gute Reels. Ein A
 | 4.1. 18:00 | `geldschein` | „Der Kopierer streikt. Woher weiß er, dass das Geld ist?“ | | ULD-Bericht 2019, Kuhn 2002. Erkennung nur teils geklärt: nichts behaupten, was geheim ist. **Eigenen Fantasieschein zeigen**, keinen echten |
 | 5.1. 12:00 | `fi-schalter` | „Klack. Strom weg. Er hat dir das Leben gerettet.“ | wer den Sicherungskasten verflucht | offen |
 | 5.1. 18:00 | Zweitschuss | | | |
+| offen | `tank-pfeil` (Auto) | „Links oder rechts? Dein Auto verrät es dir.“ | wer an der Zapfsäule falsch steht | Auto Bild u. a.; **nicht jedes Auto** hat den Pfeil |
 | ab 6.1. | nach Zahlen aus: `schiebetuer`, `bewegungsmelder`, `stiftkappe-loch`, `schloss-loch`, `jeans-tasche`, `streusalz`, `schnellkochtopf`, `aufzug`, Auto bauen 6 | | | |
 
 **Aussortiert:** schwarze Punkte am Rand der Autoscheibe. Die Quellen widersprechen sich beim Zweck (Zierde oder Wärmeausgleich).
