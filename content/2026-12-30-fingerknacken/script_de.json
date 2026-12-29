@@ -1,0 +1,98 @@
+{
+  "topic": "Fingerknacken: Was knackt da, und macht es die Finger kaputt? (Gasblase im Gelenk, Selbstversuch über 50 Jahre)",
+  "hold_after_speech": 0.6,
+  "scenes": [
+    {
+      "id": "S1",
+      "vo": "Knack. Machst du dir damit die Finger kaputt?"
+    },
+    {
+      "id": "S2",
+      "vo": "Klingt nach Knochen. Falsch. Dazwischen steckt Flüssigkeit, und darin ist Gas gelöst."
+    },
+    {
+      "id": "S3",
+      "vo": "Du ziehst, der Druck fällt, und zack: eine Gasblase. Die macht den Knack."
+    },
+    {
+      "id": "S4",
+      "vo": "Sofort noch mal? Geht nicht. Rund zwanzig Minuten Pause."
+    },
+    {
+      "id": "S5",
+      "vo": "Und kaputt? Ein Arzt hat fünfzig Jahre lang geknackt. Täglich. Aber nur links."
+    },
+    {
+      "id": "S6",
+      "vo": "Und? Arthritis? In keiner Hand."
+    }
+  ],
+  "onscreen": {
+    "S1": "",
+    "S2": "",
+    "S3": "",
+    "S4": "",
+    "S5": "",
+    "S6": ""
+  },
+  "labels": {
+    "S1": [],
+    "S2": [],
+    "S3": [],
+    "S4": [],
+    "S5": [],
+    "S6": []
+  },
+  "ui": {},
+  "keywords": [
+    "Finger",
+    "Knochen",
+    "Flüssigkeit",
+    "Gas",
+    "Druck",
+    "Gasblase",
+    "zwanzig",
+    "fünfzig",
+    "links",
+    "Arthritis"
+  ],
+  "caption": "",
+  "hashtags": [],
+  "facts": [
+    {
+      "claim": "Beim Ziehen trennen sich die Gelenkflächen ruckartig, der Druck in der Gelenkflüssigkeit fällt, gelöstes Gas bildet eine Blase; Spalt im Mittel 0,93 mm vorher, 1,89 mm nachher; im selben Moment knackt es",
+      "sources": [
+        "https://doi.org/10.1371/journal.pone.0119470 (Kawchuk 2015, MRT, 10 Gelenke, 1 Person)"
+      ],
+      "note": "Ob das Entstehen oder das teilweise Zusammenfallen der Blase den Ton macht, ist umstritten: https://pmc.ncbi.nlm.nih.gov/articles/PMC5876406/ (Chandran Suja & Barakat 2018). Deshalb neutral: \"Die macht den Knack\""
+    },
+    {
+      "claim": "Danach rund 20 Minuten Pause, bis das Gelenk wieder knacken kann",
+      "sources": [
+        "https://doi.org/10.1371/journal.pone.0119470 (approximately 20 minutes)",
+        "https://doi.org/10.1136/ard.30.4.348 (Unsworth 1971)"
+      ]
+    },
+    {
+      "claim": "Arzt Donald Unger: 50 Jahre lang mindestens zweimal am Tag nur die linke Hand, keine Arthritis, kein Unterschied zwischen den Händen",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/9588755/ (Unger 1998)",
+        "https://www.scientificamerican.com/article/crack-research/",
+        "https://www.bioestadistica.uma.es/baron/apuntes/clase/articulos/knucle-cracking.pdf"
+      ],
+      "note": "nur eine Person. Größere Studien: deWeber 2011 (215 Personen) kein Zusammenhang mit Arthrose; Castellanos 1990 (300) kein Zusammenhang mit Arthritis, aber öfter geschwollene Hände und schwächerer Griff. Steht in der Caption"
+    }
+  ],
+  "trend": {
+    "why_this_topic": "Körper statt Technik, jeder kennt eine Person, die knackt; Rätselmuster (Schnitt 5.246)",
+    "signals": [
+      "Plan 10k, anderes Gebiet"
+    ]
+  },
+  "template": "lehrmittel",
+  "voice": {
+    "provider": "gemini",
+    "voice_id": "Sadaltager",
+    "model": "gemini-3.8-flash-tts"
+  }
+}
