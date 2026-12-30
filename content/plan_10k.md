@@ -56,7 +56,8 @@ Rechnung dahinter: 10.000 im Schnitt braucht nicht zehn gleich gute Reels. Ein A
 | 29.12. 18:00 | `rauchmelder` | „Er hat keine Nase. Wie riecht er Rauch?“ | wer den piependen Melder abmontiert | Baunetz Wissen, HaustechnikDialog, Lehrerfortbildung BW (Streulicht), Carskadon & Herz 2004 (Geruch weckt kaum) |
 | 30.12. 12:00 | `toaster` | „Klack. Fertig. Woher weiß der Toaster das?“ | Frühstücksrunde | iFixit, HowStuffWorks, Stiftung Warentest (zweite Runde dunkler) |
 | 30.12. 18:00 | `fingerknacken` (Körper) | „Knack. Machst du dir damit die Finger kaputt?“ | wer ständig neben dir knackt | Kawchuk 2015, Unger 1998, deWeber 2011 (PubMed) |
-| 31.12. 12:00 | Zweitschuss | bestes Reel seit 25.12. | | |
+| 31.12. 12:00 | `blinker` (Zweitschuss zum Gurt, Auto) | „Klick, klack. Was klickt da eigentlich beim Blinken?“ | wer nie blinkt | Wikipedia (Fahrtrichtungsanzeiger, Blinkgeber), taz, Volvo Cars, Jalopnik; „oft“, nicht jedes Auto |
+| 31.12. 18:00 | `sektloeffel` (Zweitschuss zum Sekt, Mythos) | „Löffel in die Sektflasche. Prickelt er dann morgen noch?“ | wer auf den Löffel schwört | Zare/McGee 1994, Champagnerverband, Liger-Belair 2010/2012 (PubMed) |
 | 1.1. 12:00 | `personenwaage` | „Du stellst dich drauf. Woher weiß sie das?“ | wer Vorsätze hat | offen (Dehnungsmessstreifen) |
 | 1.1. 18:00 | `waermekissen` | „Klick. Und es wird heiß. Ohne Strom.“ | wer immer friert | offen |
 | 2.1. 12:00 | `abs` = Auto bauen, Teil 5 | „Vollbremsung. Und du rutschst geradeaus.“ | Fahranfänger | offen |

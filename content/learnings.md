@@ -2,6 +2,15 @@
 
 Quelle: `content/instagram/insights.json` (täglich). Neue Einträge oben. Erst ab mehreren Reels belastbar.
 
+## 2026-12-30: Zwei Zweitschüsse für Silvester (Blinker nach dem Gurt, Sektlöffel nach dem Sekt)
+
+- **Stand (Zahlen vom 29.12., 11:14 UTC):** Schnitt der letzten 10 Reels 2.599, Median 1.638, bestes Gurt mit 8.341, es fehlt Faktor 3,8. Das Zwischenziel für den 31.12. (2.000) ist geschafft, das nächste (5.1.: 4.000 und ein Reel über 10.000) noch weit weg.
+- **Thermostat ist der erste schwache Rätsel-Einstieg:** 1.001 Aufrufe nach 18 h, 60 % sofort weg, 31 % gesehen. Unterschied zu Wasserkocher, Gurt und Sekt: kein Geräusch und keine Bewegung in Bild 0, nur ein Drehknopf an der Wand. **Regel: Rätsel allein reicht nicht. In Sekunde 0 muss etwas passieren, das man hört und sieht.**
+- **Rätsel bleiben vorn**, der Schnitt sank mit dem Thermostat von 5.246 auf 4.951 (4 Reels); Trick 1.455, Problemkette 1.234. Allrad (Problemkette) 1.926 nach 24 h.
+- **Wette Blinker (31.12. 12 Uhr, 23,6 s, Achird):** Zweitschuss zum Gurt (Auto, bekanntes Geräusch, verstecktes Teil), Bild 0 ist der blinkende Pfeil mit Klick. ≥ 48 % gesehen, ≤ 35 % sofort weg, > 4.000 Aufrufe nach 24 h.
+- **Wette Sektlöffel (31.12. 18 Uhr, 25,5 s, Sadaltager):** Zweitschuss zum Sekt, Anlass Silvester, Mythos, den jeder kennt. ≥ 48 % gesehen, > 5.000 Aufrufe nach 24 h, > 8 Weiterleitungen (Person: wer auf den Löffel schwört). Risiko: Am Silvesterabend schauen viele gar nicht aufs Handy.
+- **Technik des Tages:** Zweig, der sich biegt und mit Fasern bricht; Lautsprecher hinter dem Tacho; Kühlschrank mit Tür als wiederverwendbarer Raum; Lichterkette hinter dem Tisch macht jede dunkle Küche festlich.
+
 ## 2026-12-29: Toaster als Nachfolger des Wasserkochers, erster Körper-Beitrag als Röntgenbild
 
 - **Stand (Zahlen vom 28.12., 11:45 UTC):** Schnitt der letzten 10 Reels 2.134, Median 1.208, bestes Gurt mit 8.216, es fehlt Faktor 4,7. Das Zwischenziel für den 31.12. (2.000) ist erreicht, hängt aber an zwei Ausreißern (Gurt, Wasserkocher).

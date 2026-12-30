@@ -2139,6 +2139,32 @@
    "keys": [
     "wasserhahn"
    ]
+  },
+  {
+   "id": "blinker",
+   "title": "Was klickt da eigentlich beim Blinken?",
+   "wiki": "Fahrtrichtungsanzeiger",
+   "cat": "elektrik",
+   "field": "auto",
+   "season": [],
+   "keys": [
+    "blinker"
+   ]
+  },
+  {
+   "id": "sektloeffel",
+   "title": "Hält der Löffel in der Flasche den Sekt frisch?",
+   "wiki": "Schaumwein",
+   "cat": "essen",
+   "field": "essen",
+   "season": [
+    12,
+    1
+   ],
+   "keys": [
+    "sekt",
+    "silvester"
+   ]
   }
  ]
 }
