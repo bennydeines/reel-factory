@@ -1,0 +1,110 @@
+{
+  "topic": "Was klickt da beim Blinken? (früher Relais, heute oft Lautsprecher, bei Volvo zerbrochene Zweige)",
+  "hold_after_speech": 0.6,
+  "scenes": [
+    {
+      "id": "S1",
+      "vo": "Klick, klack. Was klickt da eigentlich beim Blinken?"
+    },
+    {
+      "id": "S2",
+      "vo": "Die Lampe? Nein. Die macht keinen Mucks."
+    },
+    {
+      "id": "S3",
+      "vo": "Früher war es ein Relais: Ein Magnet zieht einen Schalter an und lässt ihn wieder los."
+    },
+    {
+      "id": "S4",
+      "vo": "Heute macht das oft ein Chip. Völlig lautlos."
+    },
+    {
+      "id": "S5",
+      "vo": "Das Klicken kommt dann aus einem Lautsprecher. Dein Auto spielt es dir nur vor."
+    },
+    {
+      "id": "S6",
+      "vo": "Volvo hat dafür sogar Zweige zerbrochen. Rund dreihundert Stück, im Wald."
+    }
+  ],
+  "onscreen": {
+    "S1": "",
+    "S2": "",
+    "S3": "",
+    "S4": "",
+    "S5": "",
+    "S6": ""
+  },
+  "labels": {
+    "S1": [],
+    "S2": [],
+    "S3": [],
+    "S4": [],
+    "S5": [],
+    "S6": []
+  },
+  "ui": {},
+  "keywords": [
+    "klickt",
+    "Lampe",
+    "Relais",
+    "Magnet",
+    "Chip",
+    "lautlos",
+    "Lautsprecher",
+    "Zweige",
+    "dreihundert"
+  ],
+  "caption": "",
+  "hashtags": [],
+  "facts": [
+    {
+      "claim": "Das Klicken kam ursprünglich vom Blinkgeber bzw. Relais (Bimetall, Hitzdraht oder Elektromagnet, der einen Schaltanker anzieht)",
+      "sources": [
+        "https://de.wikipedia.org/wiki/Blinkgeber",
+        "https://patents.google.com/patent/DE1036721B/de",
+        "https://www.ebay.de/blog/motors/blinkerrelais",
+        "https://www.slashgear.com/1840909/turn-signals-clicking-sound-reason/"
+      ]
+    },
+    {
+      "claim": "Vollelektronische Blinkgeber haben oft kein Relais mehr; der Ton kommt dann meist aus einem kleinen Lautsprecher („aus einem kleinen Lautsprecher unterm Lenkrad“, taz). Nicht in jedem Auto: manche haben weiter ein Relais, einzelne sogar eines nur fürs Geräusch. Deshalb „oft“ und „dann“",
+      "sources": [
+        "https://taz.de/!471951",
+        "https://de.wikipedia.org/wiki/Fahrtrichtungsanzeiger",
+        "https://de.wikipedia.org/wiki/Blinkgeber",
+        "https://www.jalopnik.com/heres-why-your-turn-signals-make-that-clicking-noise-1793380845/"
+      ]
+    },
+    {
+      "claim": "Volvo: Der Blinkerton entstand aus dem Knacken von Zweigen aus einem schwedischen Wald, rund 300 wurden für die Aufnahme zerbrochen (Sounddesigner Fredrik Hagman). Volvo nennt keine vollständige Modellliste",
+      "sources": [
+        "https://www.volvocars.com/intl/news/why-your-volvo-turn-signal-started-in-a-swedish-forest/",
+        "https://autos.yahoo.com/ev-and-future-tech/articles/yes-youre-hearing-snapping-twigs-144500209.html",
+        "https://www.aol.com/news/volvo-snapped-stick-turn-signal-175500792.html",
+        "https://revbuzz.com/content/1019/volvo-creates-signature-turn-signal-sound-from-snapped-twig"
+      ]
+    },
+    {
+      "claim": "Caption: Klickt der Blinker plötzlich hektisch schnell, ist meist eine Blinkerlampe kaputt",
+      "sources": [
+        "https://www.autobild.de/artikel/blinker-blinkt-zu-schnell-20583149.html",
+        "https://www.ebay.de/blog/motors/blinker-blinkt-zu-schnell",
+        "https://de.wikipedia.org/wiki/Blinkgeber"
+      ]
+    }
+  ],
+  "trend": {
+    "why_this_topic": "Zweitschuss zum Gurt (8.341): bekanntes Geräusch im Auto, falsche Fährte, verstecktes Teil; Auto-Reel nach drei Tagen wieder dran",
+    "signals": [
+      "ziel.py: gurt-kugel nachlegen",
+      "Rätsel im Schnitt 4.951"
+    ]
+  },
+  "template": "lehrmittel",
+  "voice": {
+    "provider": "gemini",
+    "voice_id": "Achird",
+    "model": "gemini-3.8-flash-tts"
+  }
+}
