@@ -1,5 +1,5 @@
 {
-  "time": "2026-12-30T05:26:27Z",
+  "time": "2026-12-30T10:53:37Z",
   "account": {
     "username": "wissenmitben",
     "followers_count": 7,
@@ -7,8 +7,8 @@
   },
   "account_day": {
     "profile_views": 1,
-    "accounts_engaged": 53,
-    "views": 5981
+    "accounts_engaged": 20,
+    "views": 2382
   },
   "media": [
     {
@@ -22,16 +22,16 @@
       "timestamp": "2026-12-29T17:00:39+0000",
       "is_ai_generated": true,
       "insights": {
-        "views": 186,
-        "reach": 159,
+        "views": 194,
+        "reach": 165,
         "likes": 1,
         "comments": 0,
         "shares": 0,
         "saved": 0,
         "total_interactions": 1,
-        "ig_reels_avg_watch_time": 6331,
-        "ig_reels_video_view_total_time": 1019340,
-        "reels_skip_rate": 60,
+        "ig_reels_avg_watch_time": 6345,
+        "ig_reels_video_view_total_time": 1059737,
+        "reels_skip_rate": 60.8,
         "reposts": 0
       }
     },
@@ -46,15 +46,15 @@
       "timestamp": "2026-12-29T11:01:10+0000",
       "is_ai_generated": true,
       "insights": {
-        "views": 2021,
-        "reach": 1513,
+        "views": 2029,
+        "reach": 1519,
         "likes": 16,
         "comments": 0,
         "shares": 0,
         "saved": 2,
         "total_interactions": 18,
-        "ig_reels_avg_watch_time": 12883,
-        "ig_reels_video_view_total_time": 19414923,
+        "ig_reels_avg_watch_time": 12885,
+        "ig_reels_video_view_total_time": 19508301,
         "reels_skip_rate": 38.1,
         "reposts": 0
       }
@@ -70,15 +70,15 @@
       "timestamp": "2026-12-28T17:00:39+0000",
       "is_ai_generated": true,
       "insights": {
-        "views": 1082,
-        "reach": 904,
+        "views": 1086,
+        "reach": 907,
         "likes": 6,
         "comments": 0,
         "shares": 6,
         "saved": 2,
         "total_interactions": 14,
-        "ig_reels_avg_watch_time": 7325,
-        "ig_reels_video_view_total_time": 6644070,
+        "ig_reels_avg_watch_time": 7312,
+        "ig_reels_video_view_total_time": 6654630,
         "reels_skip_rate": 60.2,
         "reposts": 0
       }
@@ -118,15 +118,15 @@
       "timestamp": "2026-12-27T17:01:01+0000",
       "is_ai_generated": true,
       "insights": {
-        "views": 3945,
-        "reach": 2988,
+        "views": 3955,
+        "reach": 2997,
         "likes": 25,
         "comments": 0,
         "shares": 3,
         "saved": 3,
         "total_interactions": 31,
-        "ig_reels_avg_watch_time": 13672,
-        "ig_reels_video_view_total_time": 42547848,
+        "ig_reels_avg_watch_time": 13682,
+        "ig_reels_video_view_total_time": 42663112,
         "reels_skip_rate": 29.6,
         "reposts": 0
       }
@@ -142,15 +142,15 @@
       "timestamp": "2026-12-27T11:01:20+0000",
       "is_ai_generated": true,
       "insights": {
-        "views": 1456,
+        "views": 1457,
         "reach": 1216,
         "likes": 4,
         "comments": 0,
         "shares": 1,
         "saved": 0,
         "total_interactions": 5,
-        "ig_reels_avg_watch_time": 8648,
-        "ig_reels_video_view_total_time": 10491005,
+        "ig_reels_avg_watch_time": 8644,
+        "ig_reels_video_view_total_time": 10493987,
         "reels_skip_rate": 35.9,
         "reposts": 0
       }
@@ -214,15 +214,15 @@
       "timestamp": "2026-12-25T17:00:38+0000",
       "is_ai_generated": true,
       "insights": {
-        "views": 5928,
-        "reach": 4545,
+        "views": 5938,
+        "reach": 4551,
         "likes": 26,
         "comments": 1,
         "shares": 2,
         "saved": 2,
         "total_interactions": 32,
-        "ig_reels_avg_watch_time": 13028,
-        "ig_reels_video_view_total_time": 58941686,
+        "ig_reels_avg_watch_time": 13033,
+        "ig_reels_video_view_total_time": 59041920,
         "reels_skip_rate": 33.4,
         "reposts": 1
       }
@@ -286,16 +286,16 @@
       "timestamp": "2026-12-24T11:00:37+0000",
       "is_ai_generated": true,
       "insights": {
-        "views": 1658,
-        "reach": 1499,
+        "views": 1659,
+        "reach": 1500,
         "likes": 10,
         "comments": 0,
         "shares": 1,
         "saved": 2,
         "total_interactions": 13,
-        "ig_reels_avg_watch_time": 13338,
-        "ig_reels_video_view_total_time": 19780480,
-        "reels_skip_rate": 33.3,
+        "ig_reels_avg_watch_time": 13329,
+        "ig_reels_video_view_total_time": 19781573,
+        "reels_skip_rate": 33.4,
         "reposts": 0
       }
     },
