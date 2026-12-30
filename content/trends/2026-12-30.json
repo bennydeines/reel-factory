@@ -6,17 +6,17 @@
       "id": "weihnachtsbaum",
       "title": "Seit wann steht ein Baum im Wohnzimmer?",
       "cat": "geschichte",
-      "score": 7.03,
+      "score": 6.99,
       "reasons": [
-        "Wikipedia 1694 Aufrufe/Tag",
-        "Interesse steigt (x3.32)",
+        "Wikipedia 1541 Aufrufe/Tag",
+        "Interesse steigt (x2.88)",
         "Abwechslung (geschichte zuletzt nicht dabei)",
         "Saison"
       ],
       "wiki": {
-        "momentum": 3.32,
-        "views_per_day_7d": 1694.1,
-        "views_per_day_before": 510.0
+        "views_per_day_7d": 1541.4,
+        "views_per_day_before": 535.4,
+        "momentum": 2.88
       },
       "field": "geschichte"
     },
@@ -24,17 +24,36 @@
       "id": "weihnachtsfrieden",
       "title": "Als der Krieg an Weihnachten Pause machte",
       "cat": "geschichte",
-      "score": 6.81,
+      "score": 6.78,
       "reasons": [
-        "Wikipedia 1016 Aufrufe/Tag",
-        "Interesse steigt (x3.75)",
+        "Wikipedia 944 Aufrufe/Tag",
+        "Interesse steigt (x3.33)",
         "Abwechslung (geschichte zuletzt nicht dabei)",
         "Saison"
       ],
       "wiki": {
-        "momentum": 3.75,
-        "views_per_day_7d": 1016.3,
-        "views_per_day_before": 270.9
+        "views_per_day_7d": 943.6,
+        "views_per_day_before": 283.4,
+        "momentum": 3.33
+      },
+      "field": "geschichte"
+    },
+    {
+      "id": "kalender",
+      "title": "Warum hat der Februar nur 28 Tage?",
+      "cat": "geschichte",
+      "score": 6.29,
+      "reasons": [
+        "Wikipedia 77 Aufrufe/Tag",
+        "Interesse steigt (x1.3)",
+        "Abwechslung (geschichte zuletzt nicht dabei)",
+        "Saison",
+        "Google-Trend: neujahr"
+      ],
+      "wiki": {
+        "views_per_day_7d": 77.3,
+        "views_per_day_before": 59.6,
+        "momentum": 1.3
       },
       "field": "geschichte"
     },
@@ -50,11 +69,29 @@
         "eigene Reels in 'weltraum': x1.77 vom Median"
       ],
       "wiki": {
+        "momentum": 1.81,
         "views_per_day_7d": 524.7,
-        "views_per_day_before": 290.3,
-        "momentum": 1.81
+        "views_per_day_before": 290.3
       },
       "field": "weltraum"
+    },
+    {
+      "id": "schneeflocke",
+      "title": "Warum hat jede Schneeflocke sechs Ecken?",
+      "cat": "natur",
+      "score": 5.91,
+      "reasons": [
+        "Wikipedia 129 Aufrufe/Tag",
+        "Abwechslung (natur zuletzt nicht dabei)",
+        "Saison",
+        "Google-Trend: neujahr"
+      ],
+      "wiki": {
+        "momentum": 0.83,
+        "views_per_day_7d": 129.0,
+        "views_per_day_before": 155.5
+      },
+      "field": "natur"
     },
     {
       "id": "antikythera",
@@ -62,33 +99,53 @@
       "cat": "geschichte",
       "score": 5.88,
       "reasons": [
-        "Wikipedia 1190 Aufrufe/Tag",
-        "Interesse steigt (x6.48)",
+        "Wikipedia 1213 Aufrufe/Tag",
+        "Interesse steigt (x6.6)",
         "Abwechslung (geschichte zuletzt nicht dabei)"
       ],
       "wiki": {
-        "momentum": 6.48,
-        "views_per_day_7d": 1190.0,
-        "views_per_day_before": 183.5
+        "views_per_day_7d": 1212.9,
+        "views_per_day_before": 183.8,
+        "momentum": 6.6
       },
       "field": "geschichte"
     },
     {
-      "id": "fi-schalter",
-      "title": "Klack: Wie dir ein Schalter das Leben rettet (FI)",
+      "id": "waermekissen",
+      "title": "Klick: Warum wird das Wärmekissen plötzlich heiß?",
       "cat": "alltag",
-      "score": 5.27,
+      "score": 5.33,
       "reasons": [
-        "Wikipedia 186 Aufrufe/Tag",
-        "Google-Trend: brand",
+        "Wikipedia 21 Aufrufe/Tag",
+        "Saison",
+        "Google-Trend: ausgesetzte hundewelpen",
         "eigene Reels in 'alltag': x4.6 vom Median"
       ],
       "wiki": {
-        "momentum": 0.61,
-        "views_per_day_7d": 186.3,
-        "views_per_day_before": 303.8
+        "views_per_day_7d": 20.6,
+        "views_per_day_before": 30.0,
+        "momentum": 0.69
       },
       "field": "alltag"
+    },
+    {
+      "id": "kater",
+      "title": "Was passiert bei einem Kater im Körper?",
+      "cat": "koerper",
+      "score": 5.31,
+      "reasons": [
+        "Wikipedia 42 Aufrufe/Tag",
+        "Abwechslung (koerper zuletzt nicht dabei)",
+        "Saison",
+        "Google-Trend: neujahr",
+        "eigene Reels in 'koerper': x0.88 vom Median"
+      ],
+      "wiki": {
+        "momentum": 0.98,
+        "views_per_day_7d": 41.7,
+        "views_per_day_before": 42.8
+      },
+      "field": "koerper"
     },
     {
       "id": "mond-entfernung",
@@ -102,9 +159,9 @@
         "eigene Reels in 'weltraum': x1.77 vom Median"
       ],
       "wiki": {
+        "momentum": 1.39,
         "views_per_day_7d": 771.1,
-        "views_per_day_before": 553.2,
-        "momentum": 1.39
+        "views_per_day_before": 553.2
       },
       "field": "weltraum"
     },
@@ -120,26 +177,63 @@
         "eigene Reels in 'weltraum': x1.77 vom Median"
       ],
       "wiki": {
+        "momentum": 1.13,
         "views_per_day_7d": 362.6,
-        "views_per_day_before": 320.2,
-        "momentum": 1.13
+        "views_per_day_before": 320.2
       },
       "field": "weltraum"
+    },
+    {
+      "id": "streusalz",
+      "title": "Warum schmilzt Salz das Eis, obwohl es friert?",
+      "cat": "natur",
+      "score": 5.09,
+      "reasons": [
+        "Wikipedia 19 Aufrufe/Tag",
+        "Abwechslung (natur zuletzt nicht dabei)",
+        "Saison",
+        "Google-Trend: neujahr"
+      ],
+      "wiki": {
+        "views_per_day_7d": 18.7,
+        "views_per_day_before": 35.2,
+        "momentum": 0.53
+      },
+      "field": "natur"
+    },
+    {
+      "id": "kassenband",
+      "title": "Warum stehen Süßigkeiten an der Kasse?",
+      "cat": "geld",
+      "score": 4.77,
+      "reasons": [
+        "Wikipedia 0 Aufrufe/Tag",
+        "Interesse steigt (x1.43)",
+        "Abwechslung (geld zuletzt nicht dabei)",
+        "Saison",
+        "Google-Trend: schadstoff"
+      ],
+      "wiki": {
+        "views_per_day_7d": 0.3,
+        "views_per_day_before": 0.2,
+        "momentum": 1.43
+      },
+      "field": "geld"
     },
     {
       "id": "gold",
       "title": "Woher kommt das Gold in deinem Ring?",
       "cat": "physik",
-      "score": 4.37,
+      "score": 4.36,
       "reasons": [
-        "Wikipedia 367 Aufrufe/Tag",
+        "Wikipedia 362 Aufrufe/Tag",
         "Abwechslung (physik zuletzt nicht dabei)",
         "Saison"
       ],
       "wiki": {
-        "momentum": 0.95,
-        "views_per_day_7d": 367.1,
-        "views_per_day_before": 387.9
+        "views_per_day_7d": 362.4,
+        "views_per_day_before": 387.5,
+        "momentum": 0.94
       },
       "field": "physik"
     },
@@ -155,9 +249,9 @@
         "eigene Reels in 'weltraum': x1.77 vom Median"
       ],
       "wiki": {
+        "momentum": 0.73,
         "views_per_day_7d": 53.4,
-        "views_per_day_before": 73.2,
-        "momentum": 0.73
+        "views_per_day_before": 73.2
       },
       "field": "weltraum"
     },
@@ -172,77 +266,60 @@
         "Saison"
       ],
       "wiki": {
+        "momentum": 0.67,
         "views_per_day_7d": 311.7,
-        "views_per_day_before": 468.2,
-        "momentum": 0.67
+        "views_per_day_before": 468.2
       },
       "field": "technik"
     },
     {
-      "id": "schneeflocke",
-      "title": "Warum hat jede Schneeflocke sechs Ecken?",
-      "cat": "natur",
-      "score": 3.91,
+      "id": "schiebetuer",
+      "title": "Woher weiß die Tür im Supermarkt, dass du kommst?",
+      "cat": "alltag",
+      "score": 3.87,
       "reasons": [
-        "Wikipedia 129 Aufrufe/Tag",
-        "Abwechslung (natur zuletzt nicht dabei)",
-        "Saison"
+        "Wikipedia 6 Aufrufe/Tag",
+        "Google-Trend: schadstoff",
+        "eigene Reels in 'alltag': x4.6 vom Median"
       ],
       "wiki": {
-        "views_per_day_7d": 129.0,
-        "views_per_day_before": 155.5,
-        "momentum": 0.83
+        "views_per_day_7d": 6.4,
+        "views_per_day_before": 6.5,
+        "momentum": 1.0
       },
-      "field": "natur"
+      "field": "alltag"
     },
     {
       "id": "immunsystem",
       "title": "Was tut dein Körper bei Fieber?",
       "cat": "koerper",
-      "score": 3.7,
+      "score": 3.71,
       "reasons": [
         "Wikipedia 106 Aufrufe/Tag",
         "Abwechslung (koerper zuletzt nicht dabei)",
         "Saison",
-        "eigene Reels in 'koerper': x0.87 vom Median"
+        "eigene Reels in 'koerper': x0.88 vom Median"
       ],
       "wiki": {
+        "momentum": 1.13,
         "views_per_day_7d": 106.3,
-        "views_per_day_before": 94.5,
-        "momentum": 1.13
+        "views_per_day_before": 94.5
       },
       "field": "koerper"
-    },
-    {
-      "id": "kalender",
-      "title": "Warum hat der Februar nur 28 Tage?",
-      "cat": "geschichte",
-      "score": 3.67,
-      "reasons": [
-        "Wikipedia 73 Aufrufe/Tag",
-        "Abwechslung (geschichte zuletzt nicht dabei)",
-        "Saison"
-      ],
-      "wiki": {
-        "momentum": 1.23,
-        "views_per_day_7d": 73.0,
-        "views_per_day_before": 59.5
-      },
-      "field": "geschichte"
     },
     {
       "id": "geldschein",
       "title": "Woher weiß der Kopierer, dass das ein Geldschein ist?",
       "cat": "geld",
-      "score": 3.6,
+      "score": 3.58,
       "reasons": [
-        "Wikipedia 626 Aufrufe/Tag",
+        "Wikipedia 598 Aufrufe/Tag",
         "Abwechslung (geld zuletzt nicht dabei)"
       ],
       "wiki": {
-        "momentum": 1.0,
-        "views_per_day_7d": 625.9,
-        "views_per_day_before": 622.8
+        "views_per_day_7d": 598.0,
+        "views_per_day_before": 629.6,
+        "momentum": 0.95
       },
       "field": "geld"
     },
@@ -257,9 +334,9 @@
         "Saison"
       ],
       "wiki": {
+        "momentum": 0.78,
         "views_per_day_7d": 52.3,
-        "views_per_day_before": 67.2,
-        "momentum": 0.78
+        "views_per_day_before": 67.2
       },
       "field": "tiere"
     },
@@ -273,11 +350,27 @@
         "Abwechslung (natur zuletzt nicht dabei)"
       ],
       "wiki": {
+        "momentum": 0.84,
         "views_per_day_7d": 424.0,
-        "views_per_day_before": 505.1,
-        "momentum": 0.84
+        "views_per_day_before": 505.1
       },
       "field": "natur"
+    },
+    {
+      "id": "kaffee",
+      "title": "Was macht Kaffee mit deinem Gehirn?",
+      "cat": "essen",
+      "score": 3.36,
+      "reasons": [
+        "Wikipedia 344 Aufrufe/Tag",
+        "Interesse steigt (x1.41)"
+      ],
+      "wiki": {
+        "views_per_day_7d": 343.7,
+        "views_per_day_before": 243.8,
+        "momentum": 1.41
+      },
+      "field": "essen"
     },
     {
       "id": "eis-schwimmt",
@@ -290,29 +383,27 @@
         "Saison"
       ],
       "wiki": {
+        "momentum": 0.62,
         "views_per_day_7d": 33.0,
-        "views_per_day_before": 53.2,
-        "momentum": 0.62
+        "views_per_day_before": 53.2
       },
       "field": "natur"
     },
     {
-      "id": "kater",
-      "title": "Was passiert bei einem Kater im Körper?",
-      "cat": "koerper",
-      "score": 3.3,
+      "id": "blauwal",
+      "title": "Wie groß ist das Herz eines Blauwals?",
+      "cat": "tiere",
+      "score": 3.31,
       "reasons": [
-        "Wikipedia 42 Aufrufe/Tag",
-        "Abwechslung (koerper zuletzt nicht dabei)",
-        "Saison",
-        "eigene Reels in 'koerper': x0.87 vom Median"
+        "Wikipedia 320 Aufrufe/Tag",
+        "Abwechslung (tiere zuletzt nicht dabei)"
       ],
       "wiki": {
-        "views_per_day_7d": 41.7,
-        "views_per_day_before": 42.8,
-        "momentum": 0.98
+        "views_per_day_7d": 319.6,
+        "views_per_day_before": 352.7,
+        "momentum": 0.91
       },
-      "field": "koerper"
+      "field": "tiere"
     },
     {
       "id": "baertierchen",
@@ -324,144 +415,72 @@
         "Abwechslung (tiere zuletzt nicht dabei)"
       ],
       "wiki": {
+        "momentum": 0.73,
         "views_per_day_7d": 305.9,
-        "views_per_day_before": 421.5,
-        "momentum": 0.73
+        "views_per_day_before": 421.5
       },
       "field": "tiere"
-    },
-    {
-      "id": "blauwal",
-      "title": "Wie groß ist das Herz eines Blauwals?",
-      "cat": "tiere",
-      "score": 3.29,
-      "reasons": [
-        "Wikipedia 311 Aufrufe/Tag",
-        "Abwechslung (tiere zuletzt nicht dabei)"
-      ],
-      "wiki": {
-        "momentum": 0.88,
-        "views_per_day_7d": 310.9,
-        "views_per_day_before": 355.1
-      },
-      "field": "tiere"
-    },
-    {
-      "id": "waermekissen",
-      "title": "Klick: Warum wird das Wärmekissen plötzlich heiß?",
-      "cat": "alltag",
-      "score": 3.29,
-      "reasons": [
-        "Wikipedia 18 Aufrufe/Tag",
-        "Saison",
-        "eigene Reels in 'alltag': x4.6 vom Median"
-      ],
-      "wiki": {
-        "momentum": 0.62,
-        "views_per_day_7d": 18.4,
-        "views_per_day_before": 29.8
-      },
-      "field": "alltag"
-    },
-    {
-      "id": "flugzeug-auftrieb",
-      "title": "Warum fliegt ein Flugzeug?",
-      "cat": "technik",
-      "score": 3.28,
-      "reasons": [
-        "Wikipedia 29 Aufrufe/Tag",
-        "Abwechslung (technik zuletzt nicht dabei)",
-        "Saison"
-      ],
-      "wiki": {
-        "views_per_day_7d": 29.3,
-        "views_per_day_before": 41.5,
-        "momentum": 0.71
-      },
-      "field": "technik"
-    },
-    {
-      "id": "oktopus",
-      "title": "Warum hat ein Oktopus drei Herzen?",
-      "cat": "tiere",
-      "score": 3.25,
-      "reasons": [
-        "Wikipedia 279 Aufrufe/Tag",
-        "Abwechslung (tiere zuletzt nicht dabei)"
-      ],
-      "wiki": {
-        "views_per_day_7d": 279.3,
-        "views_per_day_before": 221.6,
-        "momentum": 1.26
-      },
-      "field": "tiere"
-    },
-    {
-      "id": "schokolade",
-      "title": "Warum schmilzt Schokolade im Mund?",
-      "cat": "essen",
-      "score": 3.25,
-      "reasons": [
-        "Wikipedia 178 Aufrufe/Tag",
-        "Saison"
-      ],
-      "wiki": {
-        "momentum": 1.15,
-        "views_per_day_7d": 177.9,
-        "views_per_day_before": 155.0
-      },
-      "field": "essen"
     }
   ],
-  "google_trends_car": [],
+  "google_trends_car": [
+    {
+      "title": "neujahr",
+      "traffic": "500+",
+      "news": [
+        "Wetter-Vorhersage - Neues Jahr beginnt mit Sturm und Schnee - Panorama - SZ.de",
+        "Baden-Württemberg: Silvester-Wetter 2026: Das sind die Aussichten für Baden-Württemberg",
+        "Zum Jahreswechsel wird es in Hessen nass und windig"
+      ]
+    }
+  ],
   "google_trends_top": [
     {
-      "title": "skispringen",
-      "traffic": "20000+"
-    },
-    {
-      "title": "lotterie",
+      "title": "kevin doets",
       "traffic": "200+"
     },
     {
-      "title": "brand",
+      "title": "ausgesetzte hundewelpen",
       "traffic": "200+"
     },
     {
-      "title": "dividende",
+      "title": "rathenow",
+      "traffic": "100+"
+    },
+    {
+      "title": "kim jong un",
+      "traffic": "2000+"
+    },
+    {
+      "title": "dortmund",
+      "traffic": "2000+"
+    },
+    {
+      "title": "asyl",
       "traffic": "500+"
     },
     {
-      "title": "facharzt",
-      "traffic": "100+"
+      "title": "neujahr",
+      "traffic": "500+"
     },
     {
-      "title": "lakers – rockets",
+      "title": "trierischer volksfreund",
       "traffic": "200+"
     },
     {
-      "title": "darts-wm 2027",
-      "traffic": "10000+"
+      "title": "nick woltemade",
+      "traffic": "5000+"
     },
     {
-      "title": "bürgergeld auszahlung januar 2027",
-      "traffic": "100+"
-    },
-    {
-      "title": "cooper flagg",
-      "traffic": "100+"
-    },
-    {
-      "title": "lotto eurojackpot ziehung",
-      "traffic": "20000+"
+      "title": "schadstoff",
+      "traffic": "200+"
     }
   ],
   "own_reels": {
     "category_vs_median": {
-      "sicherheit": 0.23,
+      "sicherheit": 0.24,
       "weltraum": 1.77,
-      "koerper": 0.87,
-      "fahrwerk": 1.6,
+      "koerper": 0.88,
+      "fahrwerk": 1.61,
       "komfort": 0.81,
       "alltag": 4.6,
       "antrieb": 0.16
@@ -469,7 +488,7 @@
     "reels": [
       {
         "id": "17954273217371518",
-        "views": 186,
+        "views": 194,
         "topic": "abs",
         "cat": "sicherheit",
         "first_line": "👃 Ein Rauchmelder hat keine Nase. Wie riecht er dann den Rauch? Gar nicht. Er si",
@@ -477,7 +496,7 @@
       },
       {
         "id": "18664907266045971",
-        "views": 2021,
+        "views": 2029,
         "topic": "iss",
         "cat": "weltraum",
         "first_line": "🔥 Klick, Flamme. Aber ohne Batterie: Woher kommt der Funke im Feuerzeug?",
@@ -485,7 +504,7 @@
       },
       {
         "id": "17972876193239531",
-        "views": 1082,
+        "views": 1086,
         "topic": "herz",
         "cat": "koerper",
         "first_line": "🌡️ Heizung auf 5: Wird es dann schneller warm? Nein. Nur länger.",
@@ -501,7 +520,7 @@
       },
       {
         "id": "18112291115249274",
-        "views": 3945,
+        "views": 3955,
         "topic": "iss",
         "cat": "weltraum",
         "first_line": "🍾 Peng! Und etwas ist schneller als der Schall. Der Korken ist es nicht.",
@@ -509,7 +528,7 @@
       },
       {
         "id": "18203106814393881",
-        "views": 1456,
+        "views": 1457,
         "topic": "iss",
         "cat": "weltraum",
         "first_line": "🕯️ Der Rauch einer Kerze ist eine Zündschnur.",
@@ -533,7 +552,7 @@
       },
       {
         "id": "18294744889295141",
-        "views": 5928,
+        "views": 5938,
         "topic": "wasserkocher",
         "cat": "alltag",
         "first_line": "☕ Klack. Und das Wasser kocht. Aber woher weiß er das?",
@@ -557,7 +576,7 @@
       },
       {
         "id": "18105046643453828",
-        "views": 1658,
+        "views": 1659,
         "topic": "bremsen",
         "cat": "fahrwerk",
         "first_line": "🛞 Auto bauen, Teil 3: Es fährt, es bremst. Und in der Kurve? Geradeaus.",
