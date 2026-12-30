@@ -1,0 +1,106 @@
+{
+  "topic": "Löffel in der Sektflasche: Hält er den Sekt prickelnd? (Blindtest, Kälte statt Löffel)",
+  "hold_after_speech": 0.6,
+  "scenes": [
+    {
+      "id": "S1",
+      "vo": "Löffel in die Sektflasche. Prickelt er dann morgen noch?"
+    },
+    {
+      "id": "S2",
+      "vo": "Am nächsten Tag: Tatsächlich, er prickelt! Also hilft der Löffel?"
+    },
+    {
+      "id": "S3",
+      "vo": "Ein Chemiker hat es getestet: Flaschen mit und ohne Löffel, einen Tag im Kühlschrank, dann blind probiert."
+    },
+    {
+      "id": "S4",
+      "vo": "Kein Unterschied. Das Gas zieht einfach am Löffel vorbei."
+    },
+    {
+      "id": "S5",
+      "vo": "Es war die Kälte. Kalter Sekt hält sein Gas besser fest."
+    },
+    {
+      "id": "S6",
+      "vo": "Also ab in den Kühlschrank. Und der Löffel? Für den Nachtisch."
+    }
+  ],
+  "onscreen": {
+    "S1": "",
+    "S2": "",
+    "S3": "",
+    "S4": "",
+    "S5": "",
+    "S6": ""
+  },
+  "labels": {
+    "S1": [],
+    "S2": [],
+    "S3": [],
+    "S4": [],
+    "S5": [],
+    "S6": []
+  },
+  "ui": {},
+  "keywords": [
+    "Löffel",
+    "prickelt",
+    "Chemiker",
+    "blind",
+    "Unterschied",
+    "Gas",
+    "Kälte",
+    "Kühlschrank",
+    "Nachtisch"
+  ],
+  "caption": "",
+  "hashtags": [],
+  "facts": [
+    {
+      "claim": "Test 1994: Richard Zare (Chemiker, Stanford) und Harold McGee stellten geöffnete Flaschen mit und ohne Löffel 26 Stunden in den Kühlschrank, acht Laien probierten blind: kein Unterschied durch den Löffel",
+      "sources": [
+        "https://www.scientificamerican.com/article/sparkling-wine-teaspoon-myth/",
+        "https://web.stanford.edu/group/Zarelab/news_bubbles.html",
+        "https://www.sciencefriday.com/segments/champagne-science/"
+      ]
+    },
+    {
+      "claim": "Auch der Champagnerverband (CIVC) maß in Épernay: Druck fiel offen und mit Löffel gleich, ein dichter Verschluss hielt das Gas zurück",
+      "sources": [
+        "https://www.irishtimes.com/life-and-style/food-and-drink/does-a-teaspoon-keep-the-fizz-in-a-bottle-of-bubbly-1.4038921",
+        "https://www.scientificamerican.com/article/sparkling-wine-teaspoon-myth/",
+        "https://homebeautiful.com.au/put-the-fizz-back-into-champagne"
+      ]
+    },
+    {
+      "claim": "Offener Schaumwein perlt auch nach zwölf Stunden noch, mit oder ohne Löffel",
+      "sources": [
+        "https://www.planet-wissen.de/gesellschaft/trinken/champagner/pwiebleibtdergeoeffnetechampagnerlaengerfrischwennmaneinensilbernenloeffelindenflaschenhalshaengt102.html",
+        "https://www.srf.ch/sendungen/einstein/fuenfmalklug/was-nuetzt-ein-silberloeffel-in-der-sektflasche"
+      ]
+    },
+    {
+      "claim": "Je kälter der Champagner, desto weniger gelöstes CO2 verliert er (gemessen beim Einschenken bei 4, 12 und 18 °C); kalte Flüssigkeit hält mehr CO2",
+      "sources": [
+        "https://doi.org/10.1021/jf101239w",
+        "https://doi.org/10.1021/jf303574m",
+        "https://coop.ch/de/weine/weinwelt/wein-expertise/weinwissen/weinmythen.html"
+      ]
+    }
+  ],
+  "trend": {
+    "why_this_topic": "Anlass Silvester (18 Uhr, die Flasche steht auf dem Tisch), Zweitschuss zum Sekt (3.929), Alltagsmythos, den fast jeder kennt",
+    "signals": [
+      "ziel.py: sekt nachlegen",
+      "Silvester 31.12."
+    ]
+  },
+  "template": "lehrmittel",
+  "voice": {
+    "provider": "gemini",
+    "voice_id": "Sadaltager",
+    "model": "gemini-3.8-flash-tts"
+  }
+}
