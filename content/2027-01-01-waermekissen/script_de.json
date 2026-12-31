@@ -1,0 +1,105 @@
+{
+  "topic": "Klick: Warum wird das Wärmekissen heiß, ohne Strom? (unterkühltes Salz, versteckte Kristalle in Rissen des Plättchens, Wärme aus dem Kochtopf)",
+  "hold_after_speech": 0.6,
+  "scenes": [
+    {
+      "id": "S1",
+      "vo": "Klick. Und das Kissen wird heiß. Ohne Strom. Wo kommt die Wärme her?"
+    },
+    {
+      "id": "S2",
+      "vo": "Aus dem Plättchen? Nein, das ist nur Blech."
+    },
+    {
+      "id": "S3",
+      "vo": "Drin ist geschmolzenes Salz. Das müsste längst fest sein. Ihm fehlt nur ein Anfang."
+    },
+    {
+      "id": "S4",
+      "vo": "Und den versteckt das Plättchen: winzige Kristalle in feinen Rissen."
+    },
+    {
+      "id": "S5",
+      "vo": "Klick, sie sind frei, und alles erstarrt. Und die Wärme vom Auskochen kommt wieder raus."
+    },
+    {
+      "id": "S6",
+      "vo": "Also ab in den Topf. Und klick."
+    }
+  ],
+  "onscreen": {
+    "S1": "",
+    "S2": "",
+    "S3": "",
+    "S4": "",
+    "S5": "",
+    "S6": ""
+  },
+  "labels": {
+    "S1": [],
+    "S2": [],
+    "S3": [],
+    "S4": [],
+    "S5": [],
+    "S6": []
+  },
+  "ui": {},
+  "keywords": [
+    "heiß",
+    "Strom",
+    "Plättchen",
+    "Blech",
+    "Salz",
+    "Anfang",
+    "Kristalle",
+    "Rissen",
+    "erstarrt",
+    "Wärme",
+    "Topf",
+    "klick"
+  ],
+  "caption": "",
+  "hashtags": [],
+  "facts": [
+    {
+      "claim": "Inhalt: Natriumacetat-Trihydrat (ein Salz mit Wasser), schmilzt bei rund 58 °C und bleibt beim Abkühlen flüssig (unterkühlte Schmelze, unter Umständen bis −20 °C)",
+      "sources": [
+        "https://www.lehrerfortbildung-bw.de/u_matnatech/chemie/bs/6bg/6bg1/lpe_6_ionen_und_salze/w%C3%A4rmekissen-versuchsanleitung.pdf",
+        "https://pro-physik.de/zeitschriften/download/20131",
+        "https://en.wikipedia.org/wiki/Sodium_acetate"
+      ]
+    },
+    {
+      "claim": "Das Knicken des Plättchens setzt winzige Impfkristalle frei, die in feinen Rissen bzw. zwischen Metallflächen stecken und das Auskochen überstehen",
+      "sources": [
+        "https://doi.org/10.1119/1.2830533",
+        "https://doi.org/10.1039/D0CE01454K",
+        "https://doi.org/10.1039/D4CE00487F"
+      ]
+    },
+    {
+      "claim": "Beim Erstarren wird die Schmelzwärme frei (rund 264–289 kJ/kg); das Kissen wird etwa 55 °C warm",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Sodium_acetate",
+        "https://asset.conrad.com/media10/add/160267/c1/-/gl/002522239ML00/upute-za-rukovanje-2522239-grijac-za-ruke-2-st-2522239-radno-vrijeme-maks-1-h.pdf"
+      ]
+    },
+    {
+      "claim": "Wieder aufladen: einige Minuten in kochendes Wasser, bis alle Kristalle geschmolzen sind, dann abkühlen lassen",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Sodium_acetate",
+        "https://www.biwak.com/out/biwak/img/pdf/020160_Funktion.pdf"
+      ]
+    }
+  ],
+  "trend": {
+    "why_this_topic": "",
+    "signals": []
+  },
+  "template": "lehrmittel",
+  "voice": {
+    "provider": "gemini",
+    "voice_id": "Sadaltager",
+    "model": "gemini-3.8-flash-tts"
+  }
+}
