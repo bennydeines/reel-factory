@@ -1,0 +1,110 @@
+{
+  "topic": "Woher weiß die Personenwaage, was du wiegst? (Metall in den Füßen verbiegt sich, Dehnungsmessstreifen, ein Sechstel auf dem Mond)",
+  "hold_after_speech": 0.6,
+  "scenes": [
+    {
+      "id": "S1",
+      "vo": "Neues Jahr. Ab auf die Waage. Woher weiß sie, was du wiegst?"
+    },
+    {
+      "id": "S2",
+      "vo": "Schraub sie auf: fast leer! Der Trick steckt in den Füßen."
+    },
+    {
+      "id": "S3",
+      "vo": "Da sitzt ein Stück Metall, und du verbiegst es. Unsichtbar wenig."
+    },
+    {
+      "id": "S4",
+      "vo": "Darauf klebt ein Zickzack aus hauchdünnem Metall. Es wird länger, und der Strom kommt schlechter durch."
+    },
+    {
+      "id": "S5",
+      "vo": "Sie misst also nur, wie fest du drückst. Auf dem Mond: ein Sechstel!"
+    },
+    {
+      "id": "S6",
+      "vo": "Abgenommen hast du trotzdem nichts."
+    }
+  ],
+  "onscreen": {
+    "S1": "",
+    "S2": "",
+    "S3": "",
+    "S4": "",
+    "S5": "",
+    "S6": ""
+  },
+  "labels": {
+    "S1": [],
+    "S2": [],
+    "S3": [],
+    "S4": [],
+    "S5": [],
+    "S6": []
+  },
+  "ui": {},
+  "keywords": [
+    "Waage",
+    "leer",
+    "Füßen",
+    "verbiegst",
+    "Zickzack",
+    "Strom",
+    "drückst",
+    "Mond",
+    "nichts"
+  ],
+  "caption": "",
+  "hashtags": [],
+  "facts": [
+    {
+      "claim": "Die elektronische Personenwaage ist eine Federwaage mit sehr steifer Feder; die Auslenkung wird mit Dehnungsmessstreifen elektrisch gemessen",
+      "sources": [
+        "https://de.wikipedia.org/wiki/Personenwaage",
+        "https://ojs.dpg-physik.de/index.php/phydid-b/article/download/1089/1179/5176"
+      ]
+    },
+    {
+      "claim": "In vielen digitalen Waagen sitzt an jeder der vier Ecken eine Wägezelle, oft direkt im Fuß; von jeder führen drei Leitungen zur Platine",
+      "sources": [
+        "https://ojs.dpg-physik.de/index.php/phydid-b/article/download/1089/1179/5176",
+        "https://leancrew.com/all-this/2010/07/bathroom-scales-and-robert-hooke/",
+        "https://learn.sparkfun.com/tutorials/getting-started-with-load-cells/all"
+      ]
+    },
+    {
+      "claim": "Das Metall verbiegt sich nur im Mikrometer-Bereich",
+      "sources": [
+        "https://pro-physik.de/zeitschriften/download/14239",
+        "https://de.wikipedia.org/wiki/W%C3%A4gezelle"
+      ]
+    },
+    {
+      "claim": "Dehnungsmessstreifen: dünne Metallbahn im Mäander; gedehnt wird sie länger und dünner, der Widerstand steigt",
+      "sources": [
+        "https://infosys.beckhoff.com/content/1031/ioanalogmanual/23022261259.html",
+        "https://de.wikipedia.org/wiki/Dehnungsmessstreifen",
+        "https://studyflix.de/elektrotechnik/dehnungsmessung-798"
+      ]
+    },
+    {
+      "claim": "Auf dem Mond ist die Schwerkraft rund ein Sechstel; die Masse bleibt gleich (84 kg auf der Erde -> Anzeige rund 13,9 kg)",
+      "sources": [
+        "https://science.nasa.gov/moon/facts/",
+        "https://www.esa.int/ESA_Multimedia/Images/2021/09/Moon_facts_Gravity",
+        "https://www.asc-csa.gc.ca/eng/youth-educators/moon-a-whole-new-world-for-educators.asp"
+      ]
+    }
+  ],
+  "trend": {
+    "why_this_topic": "",
+    "signals": []
+  },
+  "template": "lehrmittel",
+  "voice": {
+    "provider": "gemini",
+    "voice_id": "Achird",
+    "model": "gemini-3.8-flash-tts"
+  }
+}
