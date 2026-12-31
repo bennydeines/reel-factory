@@ -334,8 +334,10 @@
     "topic": "Was klickt beim Blinken? (früher Relais, heute oft ein Lautsprecher, Volvo nahm brechende Zweige auf)",
     "lang": "de",
     "voice": "gemini/Achird",
-    "status": "geplant 2026-12-31 12:00 (Dauerfreigabe, Instagram-Prüfung FINISHED)",
-    "posted": null,
+    "status": "auf Instagram veröffentlicht (API, nach Freigabe)",
+    "posted": {
+      "instagram": "https://www.instagram.com/reel/DhnEfLGt_z4/"
+    },
     "length_s": 23.6,
     "trend": "Plan 10k, Zweitschuss zum Gurt (Auto, Geräusch, verstecktes Teil); Wette: ≥ 48 % gesehen, > 4.000 nach 24 h",
     "music": "sleep-funk",
