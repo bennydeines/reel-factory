@@ -2,6 +2,15 @@
 
 Quelle: `content/instagram/insights.json` (täglich). Neue Einträge oben. Erst ab mehreren Reels belastbar.
 
+## 2026-12-31: Zwei Alltagsrätsel für Neujahr (Personenwaage, Wärmekissen)
+
+- **Stand (Zahlen vom 30.12., 10:53 UTC):** Schnitt der letzten 10 Reels 2.554, Median 1.558, bestes Gurt mit 8.354, es fehlt Faktor 3,9. Nächstes Zwischenziel 5.1.: 4.000 und ein Reel über 10.000.
+- **Wette Wärmekissen (1.1. 18 Uhr, 25,9 s, Sadaltager):** Klick und sichtbare Verwandlung in Sekunde 0 (Kristalle schießen durch das rote Kissen), dazu ein Ding, das im Winter fast jeder in der Tasche hat. ≥ 50 % gesehen, ≤ 33 % sofort weg, > 6.000 Aufrufe nach 24 h, > 10 Weiterleitungen (Person: wer immer friert).
+- **Wette Personenwaage (1.1. 12 Uhr, 25,2 s, Achird):** Anlass Neujahr, Blick auf die eigenen Füße (jeder erkennt sich wieder), aufgeschraubtes Gerät, Mond als Überraschung. ≥ 48 % gesehen, > 4.000 Aufrufe nach 24 h, > 5 Weiterleitungen (Person: wer Vorsätze hat). Ton bleibt freundlich, keine Kommentare zum Gewicht.
+- **Vergleich, auf den es ankommt:** Beide sind Rätsel. Das Wärmekissen hat ein Geräusch und eine Verwandlung im ersten Bild, die Waage nur eine Zahl, die losrast. Läuft das Kissen deutlich besser, zählt „etwas verwandelt sich“ mehr als „etwas wird aufgeschraubt“.
+- **Technik des Tages:** Strick als Shader (Handschuh aus dem Handmodell, Socke aus einer Formel), Flüssigkeit im Kissen mit wachsenden Kristallnadeln, Wärmebild-Blick, gefliester Badboden, Mond mit Erde. Eine Ente als wiederkehrender Gag (Bad, dann Mond).
+- **Quellen:** Fachartikel waren nur über Zusammenfassungen erreichbar, deshalb steht in der Caption ausdrücklich, dass es ältere Erklärungen gab.
+
 ## 2026-12-30: Zwei Zweitschüsse für Silvester (Blinker nach dem Gurt, Sektlöffel nach dem Sekt)
 
 - **Stand (Zahlen vom 29.12., 11:14 UTC):** Schnitt der letzten 10 Reels 2.599, Median 1.638, bestes Gurt mit 8.341, es fehlt Faktor 3,8. Das Zwischenziel für den 31.12. (2.000) ist geschafft, das nächste (5.1.: 4.000 und ein Reel über 10.000) noch weit weg.

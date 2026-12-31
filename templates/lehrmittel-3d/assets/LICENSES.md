@@ -5,6 +5,7 @@
 | Räume (HDRI), Oberflächen und Gegenstände (`ph/`, `hdri/`) | Poly Haven, polyhaven.com | CC0 | keine, wir nennen sie trotzdem |
 | Autos (`car/`: hatchback, sedan, compact, offroad, wagon, suv) | „Generic passenger car pack“ von comrade1280, https://sketchfab.com/3d-models/20f9af9b8a404d5cb022ac6fe87f21f5 | CC BY 4.0 | **Name, Titel, Lizenz und „bearbeitet“ in der Caption** |
 | Hand mit Gelenken (`hand.js`) | npm `@webxr-input-profiles/assets` 1.0.20, `generic-hand/right.glb`, umgewandelt mit `tools/hand_model.py` | MIT, Copyright (c) 2019 Amazon | Lizenztext unten behalten, in der Caption nennen |
+| Erde (`img/erde.js`, 2048 Pixel) | NASA Blue Marble, Bilddatei aus npm `three-globe` 2.45.7 (MIT) | gemeinfrei (NASA) | in der Caption „Erde: NASA Blue Marble“ nennen |
 
 Textbaustein für die Caption: `3D-Auto: „Generic passenger car pack“ von comrade1280, CC BY 4.0, bearbeitet (sketchfab.com/3d-models/20f9af9b8a404d5cb022ac6fe87f21f5).`
 

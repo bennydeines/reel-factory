@@ -353,5 +353,31 @@
     "trend": "Plan 10k, Zweitschuss zum Sekt, Silvester-Anlass, Küchenmythos; Wette: ≥ 48 % gesehen, > 5.000 nach 24 h, > 8 Weiterleitungen",
     "music": "coins",
     "hook": "raetsel"
+  },
+  {
+    "date": "2027-01-01",
+    "slug": "personenwaage",
+    "topic": "Woher weiß die Waage, was du wiegst? (Metallplatten in den Füßen, Dehnungsmessstreifen, Mond)",
+    "lang": "de",
+    "voice": "gemini/Achird",
+    "status": "in Arbeit",
+    "posted": null,
+    "length_s": 25.2,
+    "trend": "Plan 10k, Neujahrsvorsätze, Alltagsding aufgeschraubt; Wette: ≥ 48 % gesehen, > 4.000 nach 24 h, > 5 Weiterleitungen",
+    "music": "funked-up",
+    "hook": "raetsel"
+  },
+  {
+    "date": "2027-01-01",
+    "slug": "waermekissen",
+    "topic": "Klick, und das Kissen wird heiß: woher kommt die Wärme? (unterkühltes Salz, Kristalle in Rissen)",
+    "lang": "de",
+    "voice": "gemini/Sadaltager",
+    "status": "in Arbeit",
+    "posted": null,
+    "length_s": 25.9,
+    "trend": "Plan 10k, Trend-Radar 30.12. (5,33), Winter, Klick wie Wasserkocher/Gurt; Wette: ≥ 50 % gesehen, > 6.000 nach 24 h, > 10 Weiterleitungen",
+    "music": "make-funk",
+    "hook": "raetsel"
   }
 ]

@@ -124,3 +124,10 @@ Musik daraus wird bewusst nicht benutzt (Content-ID nicht geprüft).
 | chalk-2 | 0.27 s | CC0 1.0 | https://freesound.org/s/398491/ ("writing - chalk - center 01.wav" by Anthousai on Freesound) |
 | chalk-3 | 0.27 s | CC0 1.0 | https://freesound.org/s/398491/ ("writing - chalk - center 01.wav" by Anthousai on Freesound) |
 | chalk-4 | 0.27 s | CC0 1.0 | https://freesound.org/s/398491/ ("writing - chalk - center 01.wav" by Anthousai on Freesound) |
+| duck-1 | 0.24 s | CC0 1.0 | https://freesound.org/s/201285/ ("Rubber duck toy squeaking.wav" by panmaterac on Freesound) |
+| duck-2 | 0.32 s | CC0 1.0 | https://freesound.org/s/201285/ ("Rubber duck toy squeaking.wav" by panmaterac on Freesound) |
+| barefoot-1 | 0.24 s | CC0 1.0 | https://freesound.org/s/197401/ ("01-12 Footsteps, Tile, Male Barefoot, Fast Pace.wav" by SpliceSound on Freesound) |
+| barefoot-2 | 0.24 s | CC0 1.0 | https://freesound.org/s/197401/ ("01-12 Footsteps, Tile, Male Barefoot, Fast Pace.wav" by SpliceSound on Freesound) |
+| ice-crack-1 | 0.30 s | CC0 1.0 | https://freesound.org/s/262635/ ("Ice Crack 1" by j_p_higgins on Freesound) |
+| pot-boil-1 | 4.50 s | CC0 1.0 | https://freesound.org/s/379829/ ("Boiling pot" by eguaus on Freesound) |
+| coin-land-1 | 0.55 s | CC0 1.0 | https://freesound.org/s/218912/ ("rotqtion1dime.wav" by vumseplutten1709 on Freesound) |

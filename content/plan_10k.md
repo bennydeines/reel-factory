@@ -58,8 +58,8 @@ Rechnung dahinter: 10.000 im Schnitt braucht nicht zehn gleich gute Reels. Ein A
 | 30.12. 18:00 | `fingerknacken` (Körper) | „Knack. Machst du dir damit die Finger kaputt?“ | wer ständig neben dir knackt | Kawchuk 2015, Unger 1998, deWeber 2011 (PubMed) |
 | 31.12. 12:00 | `blinker` (Zweitschuss zum Gurt, Auto) | „Klick, klack. Was klickt da eigentlich beim Blinken?“ | wer nie blinkt | Wikipedia (Fahrtrichtungsanzeiger, Blinkgeber), taz, Volvo Cars, Jalopnik; „oft“, nicht jedes Auto |
 | 31.12. 18:00 | `sektloeffel` (Zweitschuss zum Sekt, Mythos) | „Löffel in die Sektflasche. Prickelt er dann morgen noch?“ | wer auf den Löffel schwört | Zare/McGee 1994, Champagnerverband, Liger-Belair 2010/2012 (PubMed) |
-| 1.1. 12:00 | `personenwaage` | „Du stellst dich drauf. Woher weiß sie das?“ | wer Vorsätze hat | offen (Dehnungsmessstreifen) |
-| 1.1. 18:00 | `waermekissen` | „Klick. Und es wird heiß. Ohne Strom.“ | wer immer friert | offen |
+| 1.1. 12:00 | `personenwaage` | „Neues Jahr. Ab auf die Waage. Woher weiß sie, was du wiegst?“ | wer Vorsätze hat | Wikipedia (Personenwaage, Dehnungsmessstreifen), PhyDid, Beckhoff, NASA; „viele digitale Waagen“, nie „keine Feder“ sagen |
+| 1.1. 18:00 | `waermekissen` | „Klick. Und das Kissen wird heiß. Ohne Strom. Wo kommt die Wärme her?“ | wer immer friert | Sandnes 2008, CrystEngComm 2021/2024 (Kristalle in Rissen), Wikipedia; ältere Erklärungen in der Caption erwähnt |
 | 2.1. 12:00 | `abs` = Auto bauen, Teil 5 | „Vollbremsung. Und du rutschst geradeaus.“ | Fahranfänger | offen |
 | 2.1. 18:00 | `drucker-punkte` | „Halt dein Blatt unter blaues Licht. Was ist das?“ | wer im Büro druckt | TU Dresden 2018, EFF; „viele Farblaserdrucker“, nicht Tinte, nicht alle Marken |
 | 3.1. 12:00 | `flugzeugfenster` | „Im Flugzeugfenster ist ein Loch. Absicht?“ | wer bald fliegt | Aero International (Airbus): Druckausgleich, beschlägt nicht |
