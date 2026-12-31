@@ -349,8 +349,10 @@
     "topic": "Hält der Löffel in der Flasche den Sekt frisch? (Blindtest ohne Unterschied, Kälte hält die Kohlensäure)",
     "lang": "de",
     "voice": "gemini/Sadaltager",
-    "status": "geplant 2026-12-31 18:00 (Dauerfreigabe, Instagram-Prüfung FINISHED)",
-    "posted": null,
+    "status": "auf Instagram veröffentlicht (API, nach Freigabe)",
+    "posted": {
+      "instagram": "https://www.instagram.com/reel/Dhntqi6hnh5/"
+    },
     "length_s": 25.5,
     "trend": "Plan 10k, Zweitschuss zum Sekt, Silvester-Anlass, Küchenmythos; Wette: ≥ 48 % gesehen, > 5.000 nach 24 h, > 8 Weiterleitungen",
     "music": "coins",
