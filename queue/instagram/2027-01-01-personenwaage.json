@@ -1,0 +1,15 @@
+{
+  "slug": "2027-01-01-personenwaage",
+  "status": "approved",
+  "publish_at": "2027-01-01T11:00:00Z",
+  "publish_at_local": "2027-01-01 12:00",
+  "video_url": "https://raw.githubusercontent.com/bennydeines/reel-factory-site/media-2027-01-01-personenwaage/reel.mp4",
+  "share_to_feed": true,
+  "caption": "🧦 Neues Jahr, ab auf die Waage. Aber woher weiß das Ding eigentlich, was du wiegst?\n\nSchraubst du sie auf, ist sie fast leer. Der Trick steckt in den Füßen: In vielen digitalen Waagen sitzt an jeder Ecke eine kleine Metallplatte. Stehst du drauf, verbiegt sie sich, unsichtbar wenig.\n\nAuf dem Metall klebt ein hauchdünner Streifen im Zickzack, ein Dehnungsmessstreifen. Wird er gedehnt, wird er etwas länger und dünner, und der Strom kommt schlechter durch. Diesen winzigen Unterschied rechnet die Waage in Kilo um.\n\n🌙 Sie misst also nur, wie fest du drückst. Auf dem Mond wäre das ein Sechstel: aus 84 kg würden rund 14 kg (ohne Raumanzug gerechnet). Abgenommen hättest du nichts, deine Masse bleibt gleich.\n\n👉 Tipp: Stell die Waage auf harten, ebenen Boden. Auf Teppich misst sie oft falsch.\n\nEhrlich dazu: Biegung und Streifen sind hier stark vergrößert, und nicht jede Waage ist innen gleich gebaut.\n\nSchick das jemandem mit Neujahrsvorsätzen 😄\n\nQuellen: Wikipedia (Personenwaage, Dehnungsmessstreifen), PhyDid (Deutsche Physikalische Gesellschaft), pro-physik, Beckhoff, NASA (Moon Facts), ESA, Herstellerangaben (harter Boden).\nErde: NASA Blue Marble. Umgebungslicht, Oberflächen und Ente: Poly Haven (CC0). Geräusche: Freesound (CC0).\nAnimation und Stimme KI-generiert.\n\n#waage #neujahr #physik #wissen #technikerklärt",
+  "approved": {
+    "at": "2026-12-31T07:34:10Z",
+    "by": "owner (standing approval)",
+    "note": "Dauerfreigabe des Besitzers vom 21.12.2026"
+  },
+  "cover_url": "https://raw.githubusercontent.com/bennydeines/reel-factory-site/media-2027-01-01-personenwaage/cover.jpg"
+}

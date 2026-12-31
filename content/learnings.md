@@ -9,6 +9,7 @@ Quelle: `content/instagram/insights.json` (täglich). Neue Einträge oben. Erst 
 - **Wette Personenwaage (1.1. 12 Uhr, 25,2 s, Achird):** Anlass Neujahr, Blick auf die eigenen Füße (jeder erkennt sich wieder), aufgeschraubtes Gerät, Mond als Überraschung. ≥ 48 % gesehen, > 4.000 Aufrufe nach 24 h, > 5 Weiterleitungen (Person: wer Vorsätze hat). Ton bleibt freundlich, keine Kommentare zum Gewicht.
 - **Vergleich, auf den es ankommt:** Beide sind Rätsel. Das Wärmekissen hat ein Geräusch und eine Verwandlung im ersten Bild, die Waage nur eine Zahl, die losrast. Läuft das Kissen deutlich besser, zählt „etwas verwandelt sich“ mehr als „etwas wird aufgeschraubt“.
 - **Technik des Tages:** Strick als Shader (Handschuh aus dem Handmodell, Socke aus einer Formel), Flüssigkeit im Kissen mit wachsenden Kristallnadeln, Wärmebild-Blick, gefliester Badboden, Mond mit Erde. Eine Ente als wiederkehrender Gag (Bad, dann Mond).
+- **Endkontrolle hat sich gelohnt:** Erst der fertige Kontaktbogen zeigte eine verirrte „59°“ am unteren Rand, eine dünne Linie im Wärmebild und abstehende Ringe an der Waagen-Abdeckung. Alles behoben, nur die betroffenen Bilder neu gerendert (Dateien in `out/frames` löschen, `render.mjs` ergänzt sie, 5 Minuten statt 50). **Regel: Zahlen nie aus dem Bild schieben, sondern gar nicht zeichnen.**
 - **Quellen:** Fachartikel waren nur über Zusammenfassungen erreichbar, deshalb steht in der Caption ausdrücklich, dass es ältere Erklärungen gab.
 
 ## 2026-12-30: Zwei Zweitschüsse für Silvester (Blinker nach dem Gurt, Sektlöffel nach dem Sekt)
