@@ -1,6 +1,6 @@
 {
-  "time": "2026-12-31T06:38:10Z",
-  "mode": "check",
+  "time": "2027-01-01T17:00:01Z",
+  "mode": "publish",
   "video_url": "https://raw.githubusercontent.com/bennydeines/reel-factory-site/media-2027-01-01-waermekissen/reel.mp4",
   "username": "wissenmitben",
   "quota": {
@@ -11,9 +11,12 @@
     }
   },
   "is_ai_generated_sent": true,
-  "container_id": "17981462822981924",
+  "container_id": "17981880383981924",
   "attempts": 1,
   "status_code": "FINISHED",
   "status": "Finished: Media has been uploaded and it is ready to be published.",
-  "result": "checked: video accepted by Instagram, NOT published"
+  "media_id": "18292249678294520",
+  "permalink": "https://www.instagram.com/reel/DhqSds5ynBe/",
+  "is_ai_generated": true,
+  "result": "published"
 }
