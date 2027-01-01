@@ -1,0 +1,644 @@
+{
+  "date": "2027-01-01",
+  "how_to_read": "suggestions = Themen aus content/topics.json, nach Punkten sortiert (Wikipedia-Interesse 0-3.5, steigendes Interesse bis +2, Abwechslung +0.8/-1, Saison +1, Google-Trend-Treffer +2, eigene Kategorie -0.5..+1). google_trends_car = heutige Suchtrends in DE mit Auto-/Technikbezug (Anlass für ein aktuelles Thema außerhalb der Liste).",
+  "suggestions": [
+    {
+      "id": "antikythera",
+      "title": "Der älteste Computer der Welt",
+      "cat": "geschichte",
+      "score": 5.9,
+      "reasons": [
+        "Wikipedia 1257 Aufrufe/Tag",
+        "Interesse steigt (x6.87)",
+        "Abwechslung (geschichte zuletzt nicht dabei)"
+      ],
+      "wiki": {
+        "views_per_day_7d": 1256.7,
+        "views_per_day_before": 182.8,
+        "momentum": 6.87
+      },
+      "field": "geschichte"
+    },
+    {
+      "id": "iss",
+      "title": "Warum schwebt man auf der ISS?",
+      "cat": "weltraum",
+      "score": 5.49,
+      "reasons": [
+        "Wikipedia 538 Aufrufe/Tag",
+        "Interesse steigt (x1.85)",
+        "Abwechslung (weltraum zuletzt nicht dabei)",
+        "eigene Reels in 'weltraum': x1.26 vom Median"
+      ],
+      "wiki": {
+        "momentum": 1.85,
+        "views_per_day_7d": 538.3,
+        "views_per_day_before": 291.0
+      },
+      "field": "weltraum"
+    },
+    {
+      "id": "kater",
+      "title": "Was passiert bei einem Kater im Körper?",
+      "cat": "koerper",
+      "score": 5.36,
+      "reasons": [
+        "Wikipedia 41 Aufrufe/Tag",
+        "Abwechslung (koerper zuletzt nicht dabei)",
+        "Saison",
+        "Google-Trend: erfurt, lotterie, silvester tote",
+        "eigene Reels in 'koerper': x0.94 vom Median"
+      ],
+      "wiki": {
+        "momentum": 0.97,
+        "views_per_day_7d": 41.1,
+        "views_per_day_before": 42.5
+      },
+      "field": "koerper"
+    },
+    {
+      "id": "weihnachtsfrieden",
+      "title": "Als der Krieg an Weihnachten Pause machte",
+      "cat": "geschichte",
+      "score": 4.8,
+      "reasons": [
+        "Wikipedia 555 Aufrufe/Tag",
+        "Interesse steigt (x1.63)",
+        "Abwechslung (geschichte zuletzt nicht dabei)"
+      ],
+      "wiki": {
+        "views_per_day_7d": 554.9,
+        "views_per_day_before": 339.7,
+        "momentum": 1.63
+      },
+      "field": "geschichte"
+    },
+    {
+      "id": "polarlicht",
+      "title": "Wie entsteht ein Polarlicht?",
+      "cat": "weltraum",
+      "score": 4.65,
+      "reasons": [
+        "Wikipedia 387 Aufrufe/Tag",
+        "Abwechslung (weltraum zuletzt nicht dabei)",
+        "Saison",
+        "eigene Reels in 'weltraum': x1.26 vom Median"
+      ],
+      "wiki": {
+        "momentum": 1.22,
+        "views_per_day_7d": 386.6,
+        "views_per_day_before": 316.6
+      },
+      "field": "weltraum"
+    },
+    {
+      "id": "waermepumpe",
+      "title": "Wärmepumpe: Heizen mit kalter Luft",
+      "cat": "technik",
+      "score": 4.58,
+      "reasons": [
+        "Wikipedia 308 Aufrufe/Tag",
+        "Abwechslung (technik zuletzt nicht dabei)",
+        "Saison",
+        "eigene Reels in 'technik': x1.29 vom Median"
+      ],
+      "wiki": {
+        "views_per_day_7d": 307.9,
+        "views_per_day_before": 461.5,
+        "momentum": 0.67
+      },
+      "field": "technik"
+    },
+    {
+      "id": "weihnachtsbaum",
+      "title": "Seit wann steht ein Baum im Wohnzimmer?",
+      "cat": "geschichte",
+      "score": 4.52,
+      "reasons": [
+        "Wikipedia 877 Aufrufe/Tag",
+        "Interesse steigt (x1.39)",
+        "Abwechslung (geschichte zuletzt nicht dabei)"
+      ],
+      "wiki": {
+        "views_per_day_7d": 876.6,
+        "views_per_day_before": 631.5,
+        "momentum": 1.39
+      },
+      "field": "geschichte"
+    },
+    {
+      "id": "kalender",
+      "title": "Warum hat der Februar nur 28 Tage?",
+      "cat": "geschichte",
+      "score": 4.49,
+      "reasons": [
+        "Wikipedia 84 Aufrufe/Tag",
+        "Interesse steigt (x1.38)",
+        "Abwechslung (geschichte zuletzt nicht dabei)",
+        "Saison"
+      ],
+      "wiki": {
+        "views_per_day_7d": 83.9,
+        "views_per_day_before": 60.7,
+        "momentum": 1.38
+      },
+      "field": "geschichte"
+    },
+    {
+      "id": "mond-entfernung",
+      "title": "Warum entfernt sich der Mond von uns?",
+      "cat": "weltraum",
+      "score": 3.91,
+      "reasons": [
+        "Wikipedia 708 Aufrufe/Tag",
+        "Abwechslung (weltraum zuletzt nicht dabei)",
+        "eigene Reels in 'weltraum': x1.26 vom Median"
+      ],
+      "wiki": {
+        "momentum": 1.26,
+        "views_per_day_7d": 707.9,
+        "views_per_day_before": 561.7
+      },
+      "field": "weltraum"
+    },
+    {
+      "id": "schneeflocke",
+      "title": "Warum hat jede Schneeflocke sechs Ecken?",
+      "cat": "natur",
+      "score": 3.91,
+      "reasons": [
+        "Wikipedia 129 Aufrufe/Tag",
+        "Abwechslung (natur zuletzt nicht dabei)",
+        "Saison"
+      ],
+      "wiki": {
+        "momentum": 0.82,
+        "views_per_day_7d": 128.7,
+        "views_per_day_before": 157.3
+      },
+      "field": "natur"
+    },
+    {
+      "id": "immunsystem",
+      "title": "Was tut dein Körper bei Fieber?",
+      "cat": "koerper",
+      "score": 3.77,
+      "reasons": [
+        "Wikipedia 107 Aufrufe/Tag",
+        "Abwechslung (koerper zuletzt nicht dabei)",
+        "Saison",
+        "eigene Reels in 'koerper': x0.94 vom Median"
+      ],
+      "wiki": {
+        "momentum": 1.13,
+        "views_per_day_7d": 107.3,
+        "views_per_day_before": 95.3
+      },
+      "field": "koerper"
+    },
+    {
+      "id": "schwarzes-loch",
+      "title": "Was passiert, wenn du in ein schwarzes Loch fällst?",
+      "cat": "weltraum",
+      "score": 3.72,
+      "reasons": [
+        "Wikipedia 461 Aufrufe/Tag",
+        "Abwechslung (weltraum zuletzt nicht dabei)",
+        "eigene Reels in 'weltraum': x1.26 vom Median"
+      ],
+      "wiki": {
+        "momentum": 0.85,
+        "views_per_day_7d": 461.0,
+        "views_per_day_before": 542.0
+      },
+      "field": "weltraum"
+    },
+    {
+      "id": "geldschein",
+      "title": "Woher weiß der Kopierer, dass das ein Geldschein ist?",
+      "cat": "geld",
+      "score": 3.51,
+      "reasons": [
+        "Wikipedia 515 Aufrufe/Tag",
+        "Abwechslung (geld zuletzt nicht dabei)"
+      ],
+      "wiki": {
+        "views_per_day_7d": 515.4,
+        "views_per_day_before": 649.3,
+        "momentum": 0.79
+      },
+      "field": "geld"
+    },
+    {
+      "id": "winterschlaf",
+      "title": "Was macht ein Igel im Winterschlaf?",
+      "cat": "tiere",
+      "score": 3.51,
+      "reasons": [
+        "Wikipedia 50 Aufrufe/Tag",
+        "Abwechslung (tiere zuletzt nicht dabei)",
+        "Saison"
+      ],
+      "wiki": {
+        "momentum": 0.74,
+        "views_per_day_7d": 50.1,
+        "views_per_day_before": 67.6
+      },
+      "field": "tiere"
+    },
+    {
+      "id": "zinseszins",
+      "title": "Was macht Zinseszins mit 100 Euro?",
+      "cat": "geld",
+      "score": 3.44,
+      "reasons": [
+        "Wikipedia 43 Aufrufe/Tag",
+        "Abwechslung (geld zuletzt nicht dabei)",
+        "Saison"
+      ],
+      "wiki": {
+        "views_per_day_7d": 42.9,
+        "views_per_day_before": 61.8,
+        "momentum": 0.69
+      },
+      "field": "geld"
+    },
+    {
+      "id": "mariana",
+      "title": "Wie sieht es am tiefsten Punkt des Meeres aus?",
+      "cat": "natur",
+      "score": 3.43,
+      "reasons": [
+        "Wikipedia 424 Aufrufe/Tag",
+        "Abwechslung (natur zuletzt nicht dabei)"
+      ],
+      "wiki": {
+        "momentum": 0.84,
+        "views_per_day_7d": 424.0,
+        "views_per_day_before": 504.6
+      },
+      "field": "natur"
+    },
+    {
+      "id": "kaffee",
+      "title": "Was macht Kaffee mit deinem Gehirn?",
+      "cat": "essen",
+      "score": 3.4,
+      "reasons": [
+        "Wikipedia 348 Aufrufe/Tag",
+        "Interesse steigt (x1.43)"
+      ],
+      "wiki": {
+        "views_per_day_7d": 348.4,
+        "views_per_day_before": 244.2,
+        "momentum": 1.43
+      },
+      "field": "essen"
+    },
+    {
+      "id": "gold",
+      "title": "Woher kommt das Gold in deinem Ring?",
+      "cat": "physik",
+      "score": 3.37,
+      "reasons": [
+        "Wikipedia 367 Aufrufe/Tag",
+        "Abwechslung (physik zuletzt nicht dabei)"
+      ],
+      "wiki": {
+        "views_per_day_7d": 367.1,
+        "views_per_day_before": 385.0,
+        "momentum": 0.95
+      },
+      "field": "physik"
+    },
+    {
+      "id": "muskelkater",
+      "title": "Was ist Muskelkater wirklich?",
+      "cat": "koerper",
+      "score": 3.34,
+      "reasons": [
+        "Wikipedia 39 Aufrufe/Tag",
+        "Abwechslung (koerper zuletzt nicht dabei)",
+        "Saison",
+        "eigene Reels in 'koerper': x0.94 vom Median"
+      ],
+      "wiki": {
+        "momentum": 0.92,
+        "views_per_day_7d": 38.6,
+        "views_per_day_before": 42.0
+      },
+      "field": "koerper"
+    },
+    {
+      "id": "baertierchen",
+      "title": "Bärtierchen: Wie überlebt man das Weltall?",
+      "cat": "tiere",
+      "score": 3.3,
+      "reasons": [
+        "Wikipedia 319 Aufrufe/Tag",
+        "Abwechslung (tiere zuletzt nicht dabei)"
+      ],
+      "wiki": {
+        "momentum": 0.76,
+        "views_per_day_7d": 318.7,
+        "views_per_day_before": 418.1
+      },
+      "field": "tiere"
+    },
+    {
+      "id": "flugzeugfenster",
+      "title": "Warum ist im Flugzeugfenster ein Loch?",
+      "cat": "technik",
+      "score": 3.29,
+      "reasons": [
+        "Wikipedia 39 Aufrufe/Tag",
+        "Interesse steigt (x1.3)",
+        "Abwechslung (technik zuletzt nicht dabei)",
+        "eigene Reels in 'technik': x1.29 vom Median"
+      ],
+      "wiki": {
+        "views_per_day_7d": 38.9,
+        "views_per_day_before": 29.8,
+        "momentum": 1.3
+      },
+      "field": "technik"
+    },
+    {
+      "id": "eis-schwimmt",
+      "title": "Warum schwimmt Eis?",
+      "cat": "natur",
+      "score": 3.29,
+      "reasons": [
+        "Wikipedia 30 Aufrufe/Tag",
+        "Abwechslung (natur zuletzt nicht dabei)",
+        "Saison"
+      ],
+      "wiki": {
+        "momentum": 0.56,
+        "views_per_day_7d": 29.7,
+        "views_per_day_before": 53.4
+      },
+      "field": "natur"
+    },
+    {
+      "id": "blauwal",
+      "title": "Wie groß ist das Herz eines Blauwals?",
+      "cat": "tiere",
+      "score": 3.27,
+      "reasons": [
+        "Wikipedia 293 Aufrufe/Tag",
+        "Abwechslung (tiere zuletzt nicht dabei)"
+      ],
+      "wiki": {
+        "views_per_day_7d": 292.6,
+        "views_per_day_before": 350.5,
+        "momentum": 0.83
+      },
+      "field": "tiere"
+    },
+    {
+      "id": "oktopus",
+      "title": "Warum hat ein Oktopus drei Herzen?",
+      "cat": "tiere",
+      "score": 3.21,
+      "reasons": [
+        "Wikipedia 258 Aufrufe/Tag",
+        "Abwechslung (tiere zuletzt nicht dabei)"
+      ],
+      "wiki": {
+        "momentum": 1.15,
+        "views_per_day_7d": 257.7,
+        "views_per_day_before": 223.9
+      },
+      "field": "tiere"
+    }
+  ],
+  "google_trends_car": [
+    {
+      "title": "silvester tote",
+      "traffic": "500+",
+      "news": [
+        "Silvester: Mann (39) stirbt in Niedersachsen durch Feuerwerk",
+        "Silvester in Deutschland: Mann stirbt durch Feuerwerksunfall",
+        "Niedersachsen: 39-Jähriger bei Unfall mit Feuerwerk tödlich verletzt"
+      ]
+    }
+  ],
+  "google_trends_top": [
+    {
+      "title": "weather",
+      "traffic": "500+"
+    },
+    {
+      "title": "new york time",
+      "traffic": "2000+"
+    },
+    {
+      "title": "erfurt",
+      "traffic": "200+"
+    },
+    {
+      "title": "best online casino",
+      "traffic": "100+"
+    },
+    {
+      "title": "schauspieler",
+      "traffic": "200+"
+    },
+    {
+      "title": "lotterie",
+      "traffic": "10000+"
+    },
+    {
+      "title": "suns – knicks",
+      "traffic": "100+"
+    },
+    {
+      "title": "عيد رأس السنة",
+      "traffic": "100+"
+    },
+    {
+      "title": "silvester tote",
+      "traffic": "500+"
+    },
+    {
+      "title": "thunder – heat",
+      "traffic": "500+"
+    }
+  ],
+  "own_reels": {
+    "category_vs_median": {
+      "technik": 1.29,
+      "weltraum": 1.26,
+      "koerper": 0.94,
+      "sicherheit": 0.17,
+      "fahrwerk": 1.14,
+      "komfort": 0.58,
+      "alltag": 3.29,
+      "antrieb": 0.12
+    },
+    "reels": [
+      {
+        "id": "18358414579271763",
+        "views": 1497,
+        "topic": "kuehlschrank",
+        "cat": "technik",
+        "first_line": "🥄 Löffel in die Flasche, und der Sekt bleibt spritzig? Den Trick kennt fast jede",
+        "timestamp": "2026-12-31T17:00:50+0000"
+      },
+      {
+        "id": "18106446992650491",
+        "views": 1532,
+        "topic": "iss",
+        "cat": "weltraum",
+        "first_line": "🚗 Klick, klack. Und was klickt da eigentlich, wenn du blinkst?",
+        "timestamp": "2026-12-31T11:00:47+0000"
+      },
+      {
+        "id": "18063619466597754",
+        "views": 1224,
+        "topic": "knochen",
+        "cat": "koerper",
+        "first_line": "🦴 Knack. Machst du dir damit die Finger kaputt?",
+        "timestamp": "2026-12-30T17:00:50+0000"
+      },
+      {
+        "id": "17906999802655370",
+        "views": 1416,
+        "topic": "iss",
+        "cat": "weltraum",
+        "first_line": "🍞 Klack. Fertig. Aber woher weiß der Toaster, wann dein Toast gut ist? Gar nicht",
+        "timestamp": "2026-12-30T11:01:07+0000"
+      },
+      {
+        "id": "17954273217371518",
+        "views": 202,
+        "topic": "abs",
+        "cat": "sicherheit",
+        "first_line": "👃 Ein Rauchmelder hat keine Nase. Wie riecht er dann den Rauch? Gar nicht. Er si",
+        "timestamp": "2026-12-29T17:00:39+0000"
+      },
+      {
+        "id": "18664907266045971",
+        "views": 2041,
+        "topic": "iss",
+        "cat": "weltraum",
+        "first_line": "🔥 Klick, Flamme. Aber ohne Batterie: Woher kommt der Funke im Feuerzeug?",
+        "timestamp": "2026-12-29T11:01:10+0000"
+      },
+      {
+        "id": "17972876193239531",
+        "views": 1092,
+        "topic": "herz",
+        "cat": "koerper",
+        "first_line": "🌡️ Heizung auf 5: Wird es dann schneller warm? Nein. Nur länger.",
+        "timestamp": "2026-12-28T17:00:39+0000"
+      },
+      {
+        "id": "17989008419901656",
+        "views": 1936,
+        "topic": "bremsen",
+        "cat": "fahrwerk",
+        "first_line": "❄️ Auto bauen, Teil 4: Es fährt, bremst und lenkt. Und im Schnee? Steht es.",
+        "timestamp": "2026-12-28T11:00:39+0000"
+      },
+      {
+        "id": "18112291115249274",
+        "views": 3978,
+        "topic": "iss",
+        "cat": "weltraum",
+        "first_line": "🍾 Peng! Und etwas ist schneller als der Schall. Der Korken ist es nicht.",
+        "timestamp": "2026-12-27T17:01:01+0000"
+      },
+      {
+        "id": "18203106814393881",
+        "views": 1457,
+        "topic": "iss",
+        "cat": "weltraum",
+        "first_line": "🕯️ Der Rauch einer Kerze ist eine Zündschnur.",
+        "timestamp": "2026-12-27T11:01:20+0000"
+      },
+      {
+        "id": "18069075950801093",
+        "views": 8370,
+        "topic": "gurt-kugel",
+        "cat": "sicherheit",
+        "first_line": "🚗 Klack! Woher weiß dein Gurt, dass du bremst?",
+        "timestamp": "2026-12-26T17:00:40+0000"
+      },
+      {
+        "id": "17948169702390914",
+        "views": 666,
+        "topic": "scheinwerfer",
+        "cat": "komfort",
+        "first_line": "🦌 Rentiere haben im Winter blaue Augen. Aber nur innen.",
+        "timestamp": "2026-12-26T11:00:40+0000"
+      },
+      {
+        "id": "18294744889295141",
+        "views": 5994,
+        "topic": "wasserkocher",
+        "cat": "alltag",
+        "first_line": "☕ Klack. Und das Wasser kocht. Aber woher weiß er das?",
+        "timestamp": "2026-12-25T17:00:38+0000"
+      },
+      {
+        "id": "18664149997058742",
+        "views": 353,
+        "topic": "schlaf-gehirn",
+        "cat": "koerper",
+        "first_line": "🧠 Rund 100 Gramm Zucker am Tag. So viel verbraucht dein Gehirn, auch wenn du nur",
+        "timestamp": "2026-12-25T11:00:50+0000"
+      },
+      {
+        "id": "18105096527118665",
+        "views": 134,
+        "topic": "wankelmotor",
+        "cat": "antrieb",
+        "first_line": "🔺 Ein Motor ohne Zylinder und ohne Ventile. Und er läuft trotzdem.",
+        "timestamp": "2026-12-24T17:00:36+0000"
+      },
+      {
+        "id": "18105046643453828",
+        "views": 1660,
+        "topic": "bremsen",
+        "cat": "fahrwerk",
+        "first_line": "🛞 Auto bauen, Teil 3: Es fährt, es bremst. Und in der Kurve? Geradeaus.",
+        "timestamp": "2026-12-24T11:00:37+0000"
+      },
+      {
+        "id": "18096658796222903",
+        "views": 1618,
+        "topic": "zapfpistole",
+        "cat": "alltag",
+        "first_line": "⛽ Klack. Und der Tank ist voll. Aber woher weiß die Zapfpistole das?",
+        "timestamp": "2026-12-23T17:00:40+0000"
+      },
+      {
+        "id": "17998688106098720",
+        "views": 978,
+        "topic": "bremsen",
+        "cat": "fahrwerk",
+        "first_line": "🛑 Auto bauen, Teil 2: Es fährt. Aber hält es auch an?",
+        "timestamp": "2026-12-23T11:00:39+0000"
+      },
+      {
+        "id": "18035536703916297",
+        "views": 375,
+        "topic": "viertakt",
+        "cat": "antrieb",
+        "first_line": "💥 In deinem Motor knallt es 100-mal. Pro Sekunde.",
+        "timestamp": "2026-12-22T17:01:01+0000"
+      },
+      {
+        "id": "17923707141551852",
+        "views": 374,
+        "topic": "bremsen",
+        "cat": "fahrwerk",
+        "first_line": "🔧 Du willst ein Auto bauen? Motor rein, Räder dran, fertig? Leider nein.",
+        "timestamp": "2026-12-22T11:00:40+0000"
+      }
+    ]
+  },
+  "errors": []
+}
