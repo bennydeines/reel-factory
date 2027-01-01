@@ -1,0 +1,117 @@
+{
+  "topic": "Warum tritt das Bremspedal bei einer Vollbremsung zurück? (ABS: Bremse los, Bremse zu, rund zehnmal pro Sekunde; die Pumpe drückt Bremsflüssigkeit zurück)",
+  "hold_after_speech": 0.6,
+  "scenes": [
+    {
+      "id": "S1",
+      "vo": "Vollbremsung. Und das Pedal tritt zurück! Warum?"
+    },
+    {
+      "id": "S2",
+      "vo": "Ist da was kaputt? Nein."
+    },
+    {
+      "id": "S3",
+      "vo": "Wenn die Räder blockieren, rutschst du nur noch geradeaus. Egal, wohin du lenkst."
+    },
+    {
+      "id": "S4",
+      "vo": "Ein Sensor merkt das. Und die Bremse lässt kurz los. Packt wieder zu. Rund zehnmal pro Sekunde."
+    },
+    {
+      "id": "S5",
+      "vo": "Dabei drückt eine Pumpe die Bremsflüssigkeit zurück. Bis unter deinen Fuß."
+    },
+    {
+      "id": "S6",
+      "vo": "Also: nicht erschrecken. Voll drauf bleiben. Und lenken!"
+    }
+  ],
+  "onscreen": {
+    "S1": "",
+    "S2": "",
+    "S3": "",
+    "S4": "",
+    "S5": "",
+    "S6": ""
+  },
+  "labels": {
+    "S1": [],
+    "S2": [],
+    "S3": [],
+    "S4": [],
+    "S5": [],
+    "S6": []
+  },
+  "ui": {},
+  "keywords": [
+    "Pedal",
+    "kaputt",
+    "blockieren",
+    "geradeaus",
+    "Sensor",
+    "zehnmal",
+    "Pumpe",
+    "Fuß",
+    "drauf",
+    "lenken"
+  ],
+  "caption": "",
+  "hashtags": [],
+  "facts": [
+    {
+      "claim": "Blockieren die Reifen, lassen sich keine Seitenkräfte übertragen; ein Lenkeinschlag bewirkt dann keine Richtungsänderung",
+      "sources": [
+        "https://de.wikipedia.org/wiki/Antiblockiersystem",
+        "https://www.mobile.de/magazin/artikel/antiblockiersystem-abs"
+      ]
+    },
+    {
+      "claim": "An jedem Rad misst ein Sensor die Drehzahl; fällt sie sprunghaft, senkt die Steuerung den Bremsdruck an diesem Rad",
+      "sources": [
+        "https://de.wikipedia.org/wiki/Antiblockiersystem",
+        "https://www.finn.com/auto/ratgeber/lexikon-abs"
+      ]
+    },
+    {
+      "claim": "Das Arbeitsspiel (Druck senken, wieder erhöhen) wiederholt sich etwa zehnmal pro Sekunde",
+      "sources": [
+        "https://de.wikipedia.org/wiki/Antiblockiersystem",
+        "https://www.allianzdirect.de/kfz-versicherung/anti-blockier-system-ratgeber/"
+      ]
+    },
+    {
+      "claim": "Eine elektrische Pumpe fördert die abgelassene Bremsflüssigkeit in Richtung Hauptbremszylinder zurück; das spürt man als Vibrieren im Pedal, das Pedal wird dabei zurückgedrückt",
+      "sources": [
+        "https://de.wikipedia.org/wiki/Antiblockiersystem",
+        "https://patents.google.com/patent/DE19624492A1/de",
+        "https://corpora.tika.apache.org/base/docs/govdocs1/144/144771.html"
+      ]
+    },
+    {
+      "claim": "Das Pulsieren ist kein Defekt; Fuß fest auf dem Pedal lassen und lenken",
+      "sources": [
+        "https://www.tesla.com/ownersmanual/model3/de_lu/GUID-3DFFB071-C0F6-474D-8A45-17BE1A006365.html",
+        "https://www.huk.de/fahrzeuge/ratgeber/verkehrssicherheit/gefahrenbremsung.html",
+        "https://corpora.tika.apache.org/base/docs/govdocs1/144/144771.html"
+      ]
+    },
+    {
+      "claim": "Auf Schnee oder Schotter kann der Bremsweg mit ABS länger sein (nur Caption)",
+      "sources": [
+        "https://de.wikipedia.org/wiki/Antiblockiersystem",
+        "https://www.mobile.de/magazin/artikel/antiblockiersystem-abs"
+      ]
+    }
+  ],
+  "trend": {
+    "why_this_topic": "Auto-Reel ist fällig, Winter, Fortsetzung von Auto bauen 4; Rätsel statt Problemkette, weil Rätsel 2,5-mal so viele Aufrufe bringen",
+    "signals": []
+  },
+  "template": "lehrmittel",
+  "voice": {
+    "provider": "gemini",
+    "voice_id": "Achird",
+    "model": "gemini-3.8-flash-tts"
+  }
+}

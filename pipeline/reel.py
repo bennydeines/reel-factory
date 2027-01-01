@@ -367,6 +367,7 @@ def cmd_mux(a):
 def cmd_cover(a):
     tl = json.load(open(W(a.work, "anim/timeline.json"), encoding="utf-8"))
     tl["captions"] = []
+    tl["cover"] = True        # title 70 px lower: the 3:4 grid crop starts at y = 240
     json.dump(tl, open(W(a.work, "anim/timeline_cover.json"), "w", encoding="utf-8"), ensure_ascii=False)
     png = W(a.work, "out/cover.png")
     run(["node", "render.mjs", "--timeline", "timeline_cover.json", "--still", str(a.t), "--out", png],
