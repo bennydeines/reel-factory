@@ -1,16 +1,40 @@
 {
-  "time": "2027-01-01T05:37:10Z",
+  "time": "2027-01-01T11:18:31Z",
   "account": {
     "username": "wissenmitben",
     "followers_count": 7,
-    "media_count": 26
+    "media_count": 27
   },
   "account_day": {
-    "profile_views": 1,
-    "accounts_engaged": 27,
-    "views": 5756
+    "profile_views": 0,
+    "accounts_engaged": 21,
+    "views": 3401
   },
   "media": [
+    {
+      "id": "18141880156788623",
+      "caption": "🧦 Neues Jahr, ab auf die Waage. Aber woher weiß das Ding eigentlich, was du wiegst?\n\nSchraubst du sie auf, ist sie fast leer. Der Trick steckt in den Füßen: In vielen digitalen Waagen sitzt an jeder Ecke eine kleine Metallplatte. Stehst du drauf, verbiegt sie sich, unsichtbar wenig.\n\nAuf dem Metall klebt ein hauchdünner Streifen im Zickzack, ein Dehnungsmessstreifen. Wird er gedehnt, wird er etwas länger und dünner, und der Strom kommt schlechter durch. Diesen winzigen Unterschied rechnet die Waage in Kilo um.\n\n🌙 Sie misst also nur, wie fest du drückst. Auf dem Mond wäre das ein Sechstel: aus 84 kg würden rund 14 kg (ohne Raumanzug gerechnet). Abgenommen hättest du nichts, deine Masse bleibt gleich.\n\n👉 Tipp: Stell die Waage auf harten, ebenen Boden. Auf Teppich misst sie oft falsch.\n\nEhrlich dazu: Biegung und Streifen sind hier stark vergrößert, und nicht jede Waage ist innen gleich gebaut.\n\nSchick das jemandem mit Neujahrsvorsätzen 😄\n\nQuellen: Wikipedia (Personenwaage, Dehnungsmessstreifen), PhyDid (Deutsche Physikalische Gesellschaft), pro-physik, Beckhoff, NASA (Moon Facts), ESA, Herstellerangaben (harter Boden).\nErde: NASA Blue Marble. Umgebungslicht, Oberflächen und Ente: Poly Haven (CC0). Geräusche: Freesound (CC0).\nAnimation und Stimme KI-generiert.\n\n#waage #neujahr #physik #wissen #technikerklärt",
+      "comments_count": 0,
+      "like_count": 0,
+      "media_product_type": "REELS",
+      "media_type": "VIDEO",
+      "permalink": "https://www.instagram.com/reel/DhppTaGJCet/",
+      "timestamp": "2027-01-01T11:00:47+0000",
+      "is_ai_generated": true,
+      "insights": {
+        "views": 0,
+        "reach": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 0,
+        "ig_reels_avg_watch_time": 0,
+        "ig_reels_video_view_total_time": 0,
+        "reels_skip_rate": 0,
+        "reposts": 0
+      }
+    },
     {
       "id": "18358414579271763",
       "caption": "🥄 Löffel in die Flasche, und der Sekt bleibt spritzig? Den Trick kennt fast jeder. Und er scheint sogar zu funktionieren.\n\nAm nächsten Tag prickelt der Sekt nämlich wirklich noch. Nur liegt das nicht am Löffel. 1994 haben der Chemiker Richard Zare (Stanford) und Harold McGee geöffnete Flaschen mit und ohne Löffel 26 Stunden in den Kühlschrank gestellt und acht Leute blind probieren lassen. Ergebnis: kein Unterschied durch den Löffel.\n\n❄️ Was wirklich hilft, ist Kälte: Je kälter der Sekt, desto besser hält er seine Kohlensäure. Eine offene Flasche perlt im Kühlschrank auch nach zwölf Stunden noch, mit oder ohne Löffel.\n\n👉 Für heute Nacht: Flasche sofort zurück in den Kühlschrank, am besten mit einem dichten Sektverschluss. Der Champagnerverband hat gemessen, dass nur der dichte Verschluss den Druck hält.\n\nEhrlich dazu: Der Test von 1994 war klein und keine strenge Studie. Die wieder verschlossenen Flaschen schnitten dort sogar schlechter ab, warum, ist unklar.\n\nWer schwört bei euch auf den Löffel? Schick es dieser Person 😄 Kommt gut ins neue Jahr!\n\nQuellen: Scientific American, Stanford (Zarelab), Irish Times (Messung des Champagnerverbands), Planet Wissen, Liger-Belair u. a. 2010 und 2012 (doi.org/10.1021/jf101239w, doi.org/10.1021/jf303574m).\nUmgebungslicht und Modelle: Poly Haven (CC0). Geräusche: Freesound (CC0).\nAnimation und Stimme KI-generiert.\n\n#sekt #silvester #mythos #wissen #küchentipps",
@@ -22,16 +46,16 @@
       "timestamp": "2026-12-31T17:00:50+0000",
       "is_ai_generated": true,
       "insights": {
-        "views": 1497,
-        "reach": 1141,
+        "views": 1510,
+        "reach": 1152,
         "likes": 7,
         "comments": 0,
         "shares": 0,
         "saved": 2,
         "total_interactions": 9,
-        "ig_reels_avg_watch_time": 11330,
-        "ig_reels_video_view_total_time": 13189083,
-        "reels_skip_rate": 41.3,
+        "ig_reels_avg_watch_time": 11368,
+        "ig_reels_video_view_total_time": 13323512,
+        "reels_skip_rate": 41.4,
         "reposts": 0
       }
     },
@@ -46,16 +70,16 @@
       "timestamp": "2026-12-31T11:00:47+0000",
       "is_ai_generated": true,
       "insights": {
-        "views": 1532,
-        "reach": 1108,
+        "views": 1543,
+        "reach": 1112,
         "likes": 7,
         "comments": 0,
         "shares": 0,
         "saved": 0,
         "total_interactions": 7,
-        "ig_reels_avg_watch_time": 11013,
-        "ig_reels_video_view_total_time": 12191771,
-        "reels_skip_rate": 44.1,
+        "ig_reels_avg_watch_time": 11005,
+        "ig_reels_video_view_total_time": 12248936,
+        "reels_skip_rate": 43.8,
         "reposts": 0
       }
     },
@@ -70,16 +94,16 @@
       "timestamp": "2026-12-30T17:00:50+0000",
       "is_ai_generated": true,
       "insights": {
-        "views": 1224,
+        "views": 1225,
         "reach": 1014,
         "likes": 3,
         "comments": 0,
         "shares": 1,
         "saved": 2,
         "total_interactions": 6,
-        "ig_reels_avg_watch_time": 7204,
-        "ig_reels_video_view_total_time": 7341048,
-        "reels_skip_rate": 59.7,
+        "ig_reels_avg_watch_time": 7197,
+        "ig_reels_video_view_total_time": 7341879,
+        "reels_skip_rate": 59.8,
         "reposts": 0
       }
     },
@@ -262,15 +286,15 @@
       "timestamp": "2026-12-26T17:00:40+0000",
       "is_ai_generated": true,
       "insights": {
-        "views": 8370,
-        "reach": 6126,
+        "views": 8372,
+        "reach": 6132,
         "likes": 40,
         "comments": 0,
         "shares": 3,
         "saved": 5,
         "total_interactions": 49,
-        "ig_reels_avg_watch_time": 10534,
-        "ig_reels_video_view_total_time": 66064217,
+        "ig_reels_avg_watch_time": 10533,
+        "ig_reels_video_view_total_time": 66078325,
         "reels_skip_rate": 37.9,
         "reposts": 1
       }
@@ -586,19 +610,6 @@
         "reels_skip_rate": 51.4,
         "reposts": 0
       }
-    },
-    {
-      "id": "18408748117206102",
-      "caption": "How do brakes work?\n#Car #technologie #goodtoknow",
-      "comments_count": 0,
-      "like_count": 1,
-      "media_product_type": "REELS",
-      "media_type": "VIDEO",
-      "permalink": "https://www.instagram.com/reel/DhH-1yphF9a/",
-      "timestamp": "2026-12-19T09:14:53+0000",
-      "is_ai_generated": true,
-      "insights": {},
-      "insights_error": "Die Medien wurden gepostet, bevor das Konto des Nutzers zuletzt von einem persönlichen Konto in ein Unternehmenskonto umgewandelt wurde."
     }
   ],
   "notes": {
