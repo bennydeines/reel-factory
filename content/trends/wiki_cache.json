@@ -1,33 +1,33 @@
 {
 "Abstandsregeltempomat": {
-"day": "2026-12-31",
+"day": "2027-01-01",
 "w": {
-"momentum": 1.01,
-"views_per_day_7d": 4.4,
-"views_per_day_before": 4.4
+"momentum": 1.06,
+"views_per_day_7d": 4.6,
+"views_per_day_before": 4.3
 }
 },
 "AdBlue": {
-"day": "2026-12-31",
+"day": "2027-01-01",
 "w": {
 "momentum": 0.96,
-"views_per_day_7d": 92.1,
-"views_per_day_before": 96.4
+"views_per_day_7d": 92.6,
+"views_per_day_before": 96.0
 }
 },
 "Anlasser": {
-"day": "2026-12-31",
+"day": "2027-01-01",
 "w": {
-"momentum": 0.82,
-"views_per_day_7d": 7.7,
+"momentum": 0.81,
+"views_per_day_7d": 7.6,
 "views_per_day_before": 9.4
 }
 },
 "Antiblockiersystem": {
-"day": "2026-12-31",
+"day": "2027-01-01",
 "w": {
-"momentum": 0.93,
-"views_per_day_7d": 50.0,
+"momentum": 0.92,
+"views_per_day_7d": 49.6,
 "views_per_day_before": 53.8
 }
 },
@@ -40,59 +40,59 @@
 }
 },
 "Aquaplaning": {
-"day": "2026-12-31",
+"day": "2027-01-01",
 "w": {
-"momentum": 1.2,
-"views_per_day_7d": 15.1,
-"views_per_day_before": 12.6
+"momentum": 1.12,
+"views_per_day_7d": 14.3,
+"views_per_day_before": 12.7
 }
 },
 "Auftausalz": {
-"day": "2026-12-30",
+"day": "2027-01-01",
 "w": {
-"momentum": 0.53,
-"views_per_day_7d": 18.7,
+"momentum": 0.55,
+"views_per_day_7d": 19.3,
 "views_per_day_before": 35.2
 }
 },
 "Aufzugsanlage": {
-"day": "2026-12-30",
+"day": "2027-01-01",
 "w": {
-"momentum": 0.78,
-"views_per_day_7d": 49.3,
-"views_per_day_before": 63.1
+"momentum": 0.82,
+"views_per_day_7d": 50.9,
+"views_per_day_before": 61.8
 }
 },
 "Automatikgetriebe": {
-"day": "2026-12-31",
+"day": "2027-01-01",
 "w": {
-"momentum": 1.03,
-"views_per_day_7d": 46.1,
-"views_per_day_before": 44.7
+"momentum": 1.01,
+"views_per_day_7d": 44.4,
+"views_per_day_before": 44.1
 }
 },
 "Bewegungsmelder": {
-"day": "2026-12-30",
+"day": "2027-01-01",
 "w": {
-"momentum": 0.93,
-"views_per_day_7d": 21.4,
-"views_per_day_before": 23.1
+"momentum": 0.91,
+"views_per_day_7d": 20.6,
+"views_per_day_before": 22.7
 }
 },
 "Blauwal": {
-"day": "2026-12-30",
+"day": "2027-01-01",
 "w": {
-"momentum": 0.91,
-"views_per_day_7d": 319.6,
-"views_per_day_before": 352.7
+"momentum": 0.83,
+"views_per_day_7d": 292.6,
+"views_per_day_before": 350.5
 }
 },
 "Bleistift": {
-"day": "2026-12-30",
+"day": "2027-01-01",
 "w": {
-"momentum": 1.26,
-"views_per_day_7d": 111.6,
-"views_per_day_before": 88.4
+"momentum": 1.34,
+"views_per_day_7d": 117.1,
+"views_per_day_before": 87.7
 }
 },
 "Blinder Fleck (Auge)": {
@@ -120,11 +120,11 @@
 }
 },
 "Brennstoffzellenfahrzeug": {
-"day": "2026-12-31",
+"day": "2027-01-01",
 "w": {
-"momentum": 0.63,
-"views_per_day_7d": 12.1,
-"views_per_day_before": 19.3
+"momentum": 0.65,
+"views_per_day_7d": 12.4,
+"views_per_day_before": 19.1
 }
 },
 "Bärtierchen": {
@@ -136,43 +136,43 @@
 }
 },
 "Capsaicin": {
-"day": "2026-12-30",
+"day": "2027-01-01",
 "w": {
-"momentum": 0.86,
-"views_per_day_7d": 95.3,
-"views_per_day_before": 110.9
+"momentum": 0.87,
+"views_per_day_7d": 94.9,
+"views_per_day_before": 108.7
 }
 },
 "Cheops-Pyramide": {
-"day": "2026-12-30",
+"day": "2027-01-01",
 "w": {
-"momentum": 1.18,
-"views_per_day_7d": 444.6,
-"views_per_day_before": 378.2
+"momentum": 1.17,
+"views_per_day_7d": 440.3,
+"views_per_day_before": 376.0
 }
 },
 "Coffein": {
-"day": "2026-12-30",
+"day": "2027-01-01",
 "w": {
-"momentum": 1.41,
-"views_per_day_7d": 343.7,
-"views_per_day_before": 243.8
+"momentum": 1.43,
+"views_per_day_7d": 348.4,
+"views_per_day_before": 244.2
 }
 },
 "Common-Rail-Einspritzung": {
-"day": "2026-12-31",
+"day": "2027-01-01",
 "w": {
-"momentum": 0.88,
-"views_per_day_7d": 65.1,
-"views_per_day_before": 73.7
+"momentum": 1.0,
+"views_per_day_7d": 72.6,
+"views_per_day_before": 72.8
 }
 },
 "Crashtest": {
-"day": "2026-12-31",
+"day": "2027-01-01",
 "w": {
-"momentum": 1.02,
-"views_per_day_7d": 19.6,
-"views_per_day_before": 19.2
+"momentum": 1.03,
+"views_per_day_7d": 19.3,
+"views_per_day_before": 18.8
 }
 },
 "Dichteanomalie": {
@@ -184,27 +184,27 @@
 }
 },
 "Dieselmotor": {
-"day": "2026-12-31",
+"day": "2027-01-01",
 "w": {
-"momentum": 0.94,
-"views_per_day_7d": 238.9,
-"views_per_day_before": 255.2
+"momentum": 0.95,
+"views_per_day_7d": 240.6,
+"views_per_day_before": 253.3
 }
 },
 "Dieselrußpartikelfilter": {
-"day": "2026-12-31",
+"day": "2027-01-01",
 "w": {
-"momentum": 0.7,
-"views_per_day_7d": 24.4,
-"views_per_day_before": 34.9
+"momentum": 0.73,
+"views_per_day_7d": 25.3,
+"views_per_day_before": 34.5
 }
 },
 "Differentialgetriebe": {
-"day": "2026-12-31",
+"day": "2027-01-01",
 "w": {
-"momentum": 1.0,
-"views_per_day_7d": 64.0,
-"views_per_day_before": 64.1
+"momentum": 1.04,
+"views_per_day_7d": 66.3,
+"views_per_day_before": 63.9
 }
 },
 "Donner": {
@@ -216,27 +216,27 @@
 }
 },
 "Doppelkupplungsgetriebe": {
-"day": "2026-12-31",
+"day": "2027-01-01",
 "w": {
-"momentum": 0.96,
-"views_per_day_7d": 128.0,
-"views_per_day_before": 133.5
+"momentum": 0.97,
+"views_per_day_7d": 127.9,
+"views_per_day_before": 132.4
 }
 },
 "Drag Reduction System": {
-"day": "2026-12-31",
+"day": "2027-01-01",
 "w": {
-"momentum": 0.62,
-"views_per_day_7d": 6.0,
-"views_per_day_before": 9.7
+"momentum": 0.65,
+"views_per_day_7d": 6.1,
+"views_per_day_before": 9.4
 }
 },
 "Druckkabine": {
-"day": "2026-12-30",
+"day": "2027-01-01",
 "w": {
-"momentum": 0.98,
-"views_per_day_7d": 29.9,
-"views_per_day_before": 30.5
+"momentum": 1.3,
+"views_per_day_7d": 38.9,
+"views_per_day_before": 29.8
 }
 },
 "Dynamischer Auftrieb": {
@@ -256,19 +256,19 @@
 }
 },
 "Einparkhilfe": {
-"day": "2026-12-31",
+"day": "2027-01-01",
 "w": {
-"momentum": 1.1,
-"views_per_day_7d": 8.3,
+"momentum": 0.97,
+"views_per_day_7d": 7.3,
 "views_per_day_before": 7.5
 }
 },
 "Elektromotor": {
-"day": "2026-12-31",
+"day": "2027-01-01",
 "w": {
 "momentum": 0.66,
-"views_per_day_7d": 105.3,
-"views_per_day_before": 160.0
+"views_per_day_7d": 105.4,
+"views_per_day_before": 159.3
 }
 },
 "Erdbeben": {
@@ -280,43 +280,43 @@
 }
 },
 "Eurobanknoten": {
-"day": "2026-12-30",
+"day": "2027-01-01",
 "w": {
-"momentum": 0.95,
-"views_per_day_7d": 598.0,
-"views_per_day_before": 629.6
+"momentum": 0.79,
+"views_per_day_7d": 515.4,
+"views_per_day_before": 649.3
 }
 },
 "Fahrdynamikregelung": {
-"day": "2026-12-31",
+"day": "2027-01-01",
 "w": {
-"momentum": 0.75,
-"views_per_day_7d": 24.7,
-"views_per_day_before": 33.1
+"momentum": 0.76,
+"views_per_day_7d": 25.1,
+"views_per_day_before": 33.2
 }
 },
 "Fahrzeugkatalysator": {
-"day": "2026-12-31",
+"day": "2027-01-01",
 "w": {
-"momentum": 0.78,
-"views_per_day_7d": 40.1,
+"momentum": 0.77,
+"views_per_day_7d": 39.4,
 "views_per_day_before": 51.2
 }
 },
 "Februar": {
-"day": "2026-12-30",
+"day": "2027-01-01",
 "w": {
-"momentum": 1.3,
-"views_per_day_7d": 77.3,
-"views_per_day_before": 59.6
+"momentum": 1.38,
+"views_per_day_7d": 83.9,
+"views_per_day_before": 60.7
 }
 },
 "Fehlerstrom-Schutzschalter": {
-"day": "2026-12-30",
+"day": "2027-01-01",
 "w": {
-"momentum": 0.6,
-"views_per_day_7d": 181.4,
-"views_per_day_before": 302.4
+"momentum": 0.65,
+"views_per_day_7d": 192.9,
+"views_per_day_before": 298.5
 }
 },
 "Feuerwerk": {
@@ -352,35 +352,35 @@
 }
 },
 "Geckos": {
-"day": "2026-12-30",
+"day": "2027-01-01",
 "w": {
-"momentum": 0.95,
-"views_per_day_7d": 117.9,
-"views_per_day_before": 124.3
+"momentum": 0.99,
+"views_per_day_7d": 120.3,
+"views_per_day_before": 121.4
 }
 },
 "Geschwindigkeitsüberwachung": {
-"day": "2026-12-31",
+"day": "2027-01-01",
 "w": {
-"momentum": 1.07,
-"views_per_day_7d": 13.1,
+"momentum": 1.02,
+"views_per_day_7d": 12.6,
 "views_per_day_before": 12.3
 }
 },
 "Global Positioning System": {
-"day": "2026-12-31",
+"day": "2027-01-01",
 "w": {
-"momentum": 0.8,
-"views_per_day_7d": 102.7,
-"views_per_day_before": 128.1
+"momentum": 0.79,
+"views_per_day_7d": 100.9,
+"views_per_day_before": 127.2
 }
 },
 "Gold": {
-"day": "2026-12-30",
+"day": "2027-01-01",
 "w": {
-"momentum": 0.94,
-"views_per_day_7d": 362.4,
-"views_per_day_before": 387.5
+"momentum": 0.95,
+"views_per_day_7d": 367.1,
+"views_per_day_before": 385.0
 }
 },
 "Gähnen": {
@@ -408,11 +408,11 @@
 }
 },
 "Head-up-Display": {
-"day": "2026-12-31",
+"day": "2027-01-01",
 "w": {
-"momentum": 0.79,
+"momentum": 0.8,
 "views_per_day_7d": 29.0,
-"views_per_day_before": 36.6
+"views_per_day_before": 36.1
 }
 },
 "Herz": {
@@ -432,18 +432,18 @@
 }
 },
 "Hybridelektrokraftfahrzeug": {
-"day": "2026-12-31",
+"day": "2027-01-01",
 "w": {
-"momentum": 1.05,
-"views_per_day_7d": 86.0,
-"views_per_day_before": 82.1
+"momentum": 0.93,
+"views_per_day_7d": 77.0,
+"views_per_day_before": 82.4
 }
 },
 "Impulskauf": {
-"day": "2026-12-30",
+"day": "2027-01-01",
 "w": {
-"momentum": 1.43,
-"views_per_day_7d": 0.3,
+"momentum": 2.14,
+"views_per_day_7d": 0.4,
 "views_per_day_before": 0.2
 }
 },
@@ -456,11 +456,11 @@
 }
 },
 "Inflation": {
-"day": "2026-12-30",
+"day": "2027-01-01",
 "w": {
-"momentum": 0.68,
-"views_per_day_7d": 89.1,
-"views_per_day_before": 130.7
+"momentum": 0.74,
+"views_per_day_7d": 95.0,
+"views_per_day_before": 128.1
 }
 },
 "Internationale Raumstation": {
@@ -472,11 +472,11 @@
 }
 },
 "Jeans": {
-"day": "2026-12-30",
+"day": "2027-01-01",
 "w": {
-"momentum": 1.28,
-"views_per_day_7d": 119.3,
-"views_per_day_before": 93.4
+"momentum": 1.34,
+"views_per_day_7d": 124.3,
+"views_per_day_before": 92.5
 }
 },
 "Kater (Alkoholintoxikation)": {
@@ -488,23 +488,23 @@
 }
 },
 "Keyless Go": {
-"day": "2026-12-31",
+"day": "2027-01-01",
 "w": {
-"momentum": 0.44,
-"views_per_day_7d": 11.1,
-"views_per_day_before": 25.2
+"momentum": 0.48,
+"views_per_day_7d": 11.9,
+"views_per_day_before": 25.0
 }
 },
 "Klimaanlage": {
-"day": "2026-12-31",
+"day": "2027-01-01",
 "w": {
-"momentum": 0.78,
-"views_per_day_7d": 33.4,
-"views_per_day_before": 43.0
+"momentum": 0.73,
+"views_per_day_7d": 31.4,
+"views_per_day_before": 42.9
 }
 },
 "Knautschzone": {
-"day": "2026-12-31",
+"day": "2027-01-01",
 "w": {
 "momentum": 0.61,
 "views_per_day_7d": 6.1,
@@ -520,10 +520,10 @@
 }
 },
 "Kraftstoffanzeige": {
-"day": "2026-12-30",
+"day": "2027-01-01",
 "w": {
-"momentum": 0.83,
-"views_per_day_7d": 3.6,
+"momentum": 0.86,
+"views_per_day_7d": 3.7,
 "views_per_day_before": 4.3
 }
 },
@@ -536,67 +536,67 @@
 }
 },
 "Kugelschreiber": {
-"day": "2026-12-31",
+"day": "2027-01-01",
 "w": {
-"momentum": 0.83,
-"views_per_day_7d": 56.3,
-"views_per_day_before": 67.9
+"momentum": 0.81,
+"views_per_day_7d": 54.6,
+"views_per_day_before": 67.1
 }
 },
 "Kupplung": {
-"day": "2026-12-31",
+"day": "2027-01-01",
 "w": {
-"momentum": 0.7,
-"views_per_day_7d": 20.0,
-"views_per_day_before": 28.7
+"momentum": 0.61,
+"views_per_day_7d": 17.6,
+"views_per_day_before": 28.9
 }
 },
 "Kühlschrank": {
-"day": "2026-12-31",
+"day": "2027-01-01",
 "w": {
-"momentum": 0.88,
-"views_per_day_7d": 76.4,
-"views_per_day_before": 87.3
+"momentum": 0.91,
+"views_per_day_7d": 79.0,
+"views_per_day_before": 86.8
 }
 },
 "Ladestation (Elektrofahrzeug)": {
-"day": "2026-12-31",
+"day": "2027-01-01",
 "w": {
-"momentum": 0.86,
-"views_per_day_7d": 31.1,
-"views_per_day_before": 36.0
+"momentum": 0.89,
+"views_per_day_7d": 31.7,
+"views_per_day_before": 35.5
 }
 },
 "Lichtmaschine": {
-"day": "2026-12-31",
+"day": "2027-01-01",
 "w": {
-"momentum": 0.69,
-"views_per_day_7d": 57.6,
-"views_per_day_before": 83.1
+"momentum": 0.73,
+"views_per_day_7d": 59.9,
+"views_per_day_before": 82.3
 }
 },
 "Lithium-Ionen-Akkumulator": {
-"day": "2026-12-31",
+"day": "2027-01-01",
 "w": {
-"momentum": 0.68,
-"views_per_day_7d": 122.7,
-"views_per_day_before": 181.0
+"momentum": 0.69,
+"views_per_day_7d": 123.7,
+"views_per_day_before": 179.7
 }
 },
 "Luftreifen": {
-"day": "2026-12-31",
+"day": "2027-01-01",
 "w": {
-"momentum": 1.07,
-"views_per_day_7d": 1.7,
+"momentum": 0.9,
+"views_per_day_7d": 1.4,
 "views_per_day_before": 1.6
 }
 },
 "Machine Identification Code": {
-"day": "2026-12-30",
+"day": "2027-01-01",
 "w": {
-"momentum": 0.73,
-"views_per_day_7d": 24.1,
-"views_per_day_before": 33.3
+"momentum": 0.65,
+"views_per_day_7d": 21.7,
+"views_per_day_before": 33.2
 }
 },
 "Marianengraben": {
@@ -608,11 +608,11 @@
 }
 },
 "Mechanismus von Antikythera": {
-"day": "2026-12-30",
+"day": "2027-01-01",
 "w": {
-"momentum": 6.6,
-"views_per_day_7d": 1212.9,
-"views_per_day_before": 183.8
+"momentum": 6.87,
+"views_per_day_7d": 1256.7,
+"views_per_day_before": 182.8
 }
 },
 "Meteor": {
@@ -624,11 +624,11 @@
 }
 },
 "Mikrowellenherd": {
-"day": "2026-12-31",
+"day": "2027-01-01",
 "w": {
-"momentum": 1.14,
-"views_per_day_7d": 100.3,
-"views_per_day_before": 88.2
+"momentum": 1.1,
+"views_per_day_7d": 97.4,
+"views_per_day_before": 88.4
 }
 },
 "Mond": {
@@ -640,11 +640,11 @@
 }
 },
 "Motoröl": {
-"day": "2026-12-31",
+"day": "2027-01-01",
 "w": {
-"momentum": 0.86,
-"views_per_day_7d": 34.4,
-"views_per_day_before": 40.2
+"momentum": 0.84,
+"views_per_day_7d": 33.7,
+"views_per_day_before": 40.1
 }
 },
 "Muskelkater": {
@@ -656,18 +656,18 @@
 }
 },
 "Null": {
-"day": "2026-12-30",
+"day": "2027-01-01",
 "w": {
-"momentum": 0.83,
-"views_per_day_7d": 301.9,
-"views_per_day_before": 361.6
+"momentum": 0.9,
+"views_per_day_7d": 323.0,
+"views_per_day_before": 358.4
 }
 },
 "Nutzbremse": {
-"day": "2026-12-31",
+"day": "2027-01-01",
 "w": {
-"momentum": 0.96,
-"views_per_day_7d": 16.1,
+"momentum": 0.94,
+"views_per_day_7d": 15.7,
 "views_per_day_before": 16.7
 }
 },
@@ -680,11 +680,11 @@
 }
 },
 "Opus caementitium": {
-"day": "2026-12-30",
+"day": "2027-01-01",
 "w": {
-"momentum": 0.74,
-"views_per_day_7d": 2.6,
-"views_per_day_before": 3.5
+"momentum": 0.85,
+"views_per_day_7d": 2.9,
+"views_per_day_before": 3.4
 }
 },
 "Personenwaage": {
@@ -696,10 +696,10 @@
 }
 },
 "Pistolenkrebse": {
-"day": "2026-12-30",
+"day": "2027-01-01",
 "w": {
-"momentum": 0.79,
-"views_per_day_7d": 0.1,
+"momentum": 0.0,
+"views_per_day_7d": 0.0,
 "views_per_day_before": 0.2
 }
 },
@@ -712,27 +712,27 @@
 }
 },
 "Popcorn": {
-"day": "2026-12-30",
+"day": "2027-01-01",
 "w": {
-"momentum": 0.86,
-"views_per_day_7d": 47.0,
-"views_per_day_before": 54.5
+"momentum": 0.96,
+"views_per_day_7d": 51.0,
+"views_per_day_before": 52.9
 }
 },
 "QWERTZ-Tastaturbelegung": {
-"day": "2026-12-30",
+"day": "2027-01-01",
 "w": {
-"momentum": 0.97,
-"views_per_day_7d": 2.0,
+"momentum": 0.68,
+"views_per_day_7d": 1.4,
 "views_per_day_before": 2.1
 }
 },
 "Rayleigh-Streuung": {
-"day": "2026-12-30",
+"day": "2027-01-01",
 "w": {
-"momentum": 0.79,
-"views_per_day_7d": 29.7,
-"views_per_day_before": 37.4
+"momentum": 0.8,
+"views_per_day_7d": 29.9,
+"views_per_day_before": 37.1
 }
 },
 "Regenbogen": {
@@ -744,11 +744,11 @@
 }
 },
 "Regensensor": {
-"day": "2026-12-31",
+"day": "2027-01-01",
 "w": {
-"momentum": 1.26,
+"momentum": 1.27,
 "views_per_day_7d": 8.1,
-"views_per_day_before": 6.5
+"views_per_day_before": 6.4
 }
 },
 "Reifendruckkontrollsystem": {
@@ -760,35 +760,35 @@
 }
 },
 "Reißverschluss": {
-"day": "2026-12-30",
+"day": "2027-01-01",
 "w": {
-"momentum": 0.92,
-"views_per_day_7d": 88.6,
-"views_per_day_before": 96.5
+"momentum": 0.96,
+"views_per_day_7d": 91.3,
+"views_per_day_before": 95.4
 }
 },
 "Sauerteig": {
-"day": "2026-12-30",
+"day": "2027-01-01",
 "w": {
-"momentum": 0.92,
-"views_per_day_7d": 191.4,
-"views_per_day_before": 207.2
+"momentum": 1.0,
+"views_per_day_7d": 201.7,
+"views_per_day_before": 201.4
 }
 },
 "Scheinwerfer": {
-"day": "2026-12-31",
+"day": "2027-01-01",
 "w": {
-"momentum": 0.87,
-"views_per_day_7d": 21.9,
-"views_per_day_before": 25.2
+"momentum": 0.94,
+"views_per_day_7d": 23.7,
+"views_per_day_before": 25.3
 }
 },
 "Schiebetür": {
-"day": "2026-12-30",
+"day": "2027-01-01",
 "w": {
-"momentum": 1.0,
-"views_per_day_7d": 6.4,
-"views_per_day_before": 6.5
+"momentum": 0.95,
+"views_per_day_7d": 6.0,
+"views_per_day_before": 6.3
 }
 },
 "Schlaf": {
@@ -816,19 +816,19 @@
 }
 },
 "Schnellkochtopf": {
-"day": "2026-12-30",
+"day": "2027-01-01",
 "w": {
-"momentum": 1.21,
-"views_per_day_7d": 65.4,
-"views_per_day_before": 54.0
+"momentum": 1.24,
+"views_per_day_7d": 66.4,
+"views_per_day_before": 53.6
 }
 },
 "Schokolade": {
-"day": "2026-12-30",
+"day": "2027-01-01",
 "w": {
-"momentum": 1.2,
-"views_per_day_7d": 186.4,
-"views_per_day_before": 154.9
+"momentum": 1.12,
+"views_per_day_7d": 175.0,
+"views_per_day_before": 156.6
 }
 },
 "Schwarzes Loch": {
@@ -848,18 +848,18 @@
 }
 },
 "Seifenblase": {
-"day": "2026-12-30",
+"day": "2027-01-01",
 "w": {
-"momentum": 1.13,
-"views_per_day_7d": 11.0,
-"views_per_day_before": 9.7
+"momentum": 0.9,
+"views_per_day_7d": 9.0,
+"views_per_day_before": 10.0
 }
 },
 "Servolenkung": {
-"day": "2026-12-31",
+"day": "2027-01-01",
 "w": {
-"momentum": 1.05,
-"views_per_day_7d": 26.4,
+"momentum": 1.0,
+"views_per_day_7d": 25.1,
 "views_per_day_before": 25.2
 }
 },
@@ -888,31 +888,31 @@
 }
 },
 "Spiegel": {
-"day": "2026-12-30",
+"day": "2027-01-01",
 "w": {
-"momentum": 0.91,
-"views_per_day_7d": 50.9,
-"views_per_day_before": 56.1
+"momentum": 0.92,
+"views_per_day_7d": 51.3,
+"views_per_day_before": 55.7
 }
 },
 "Spurhalteassistent": {
-"day": "2026-12-31",
+"day": "2027-01-01",
 "w": {
-"momentum": 0.69,
-"views_per_day_7d": 7.3,
-"views_per_day_before": 10.5
+"momentum": 0.62,
+"views_per_day_7d": 6.6,
+"views_per_day_before": 10.6
 }
 },
 "Standheizung": {
-"day": "2026-12-31",
+"day": "2027-01-01",
 "w": {
-"momentum": 0.68,
-"views_per_day_7d": 16.4,
-"views_per_day_before": 24.2
+"momentum": 0.62,
+"views_per_day_7d": 15.1,
+"views_per_day_before": 24.3
 }
 },
 "Stellreflex": {
-"day": "2026-12-30",
+"day": "2027-01-01",
 "w": {
 "momentum": null,
 "views_per_day_7d": 0.0,
@@ -920,11 +920,19 @@
 }
 },
 "Stoßdämpfer": {
-"day": "2026-12-31",
+"day": "2027-01-01",
 "w": {
-"momentum": 1.27,
-"views_per_day_7d": 7.7,
-"views_per_day_before": 6.1
+"momentum": 1.15,
+"views_per_day_7d": 7.1,
+"views_per_day_before": 6.2
+}
+},
+"Thermopapier": {
+"day": "2027-01-01",
+"w": {
+"momentum": 1.0,
+"views_per_day_7d": 15.4,
+"views_per_day_before": 15.4
 }
 },
 "Thermostatventil": {
@@ -944,10 +952,10 @@
 }
 },
 "Toter Winkel": {
-"day": "2026-12-31",
+"day": "2027-01-01",
 "w": {
-"momentum": 0.64,
-"views_per_day_7d": 5.6,
+"momentum": 0.62,
+"views_per_day_7d": 5.4,
 "views_per_day_before": 8.7
 }
 },
@@ -992,11 +1000,11 @@
 }
 },
 "Vorhängeschloss": {
-"day": "2026-12-30",
+"day": "2027-01-01",
 "w": {
-"momentum": 0.86,
-"views_per_day_7d": 6.1,
-"views_per_day_before": 7.2
+"momentum": 0.76,
+"views_per_day_7d": 5.4,
+"views_per_day_before": 7.1
 }
 },
 "Voyager 1": {
@@ -1016,43 +1024,43 @@
 }
 },
 "Wasserhahn": {
-"day": "2026-12-30",
+"day": "2027-01-01",
 "w": {
-"momentum": 0.8,
-"views_per_day_7d": 21.9,
-"views_per_day_before": 27.3
+"momentum": 0.94,
+"views_per_day_7d": 25.4,
+"views_per_day_before": 27.1
 }
 },
 "Wasserklosett": {
-"day": "2026-12-30",
+"day": "2027-01-01",
 "w": {
-"momentum": 0.49,
-"views_per_day_7d": 1.0,
+"momentum": 0.66,
+"views_per_day_7d": 1.3,
 "views_per_day_before": 2.0
 }
 },
 "Weihnachtsbaum": {
-"day": "2026-12-30",
+"day": "2027-01-01",
 "w": {
-"momentum": 2.88,
-"views_per_day_7d": 1541.4,
-"views_per_day_before": 535.4
+"momentum": 1.39,
+"views_per_day_7d": 876.6,
+"views_per_day_before": 631.5
 }
 },
 "Weihnachtsfrieden (Erster Weltkrieg)": {
-"day": "2026-12-30",
+"day": "2027-01-01",
 "w": {
-"momentum": 3.33,
-"views_per_day_7d": 943.6,
-"views_per_day_before": 283.4
+"momentum": 1.63,
+"views_per_day_7d": 554.9,
+"views_per_day_before": 339.7
 }
 },
 "Winterreifen": {
-"day": "2026-12-31",
+"day": "2027-01-01",
 "w": {
-"momentum": 0.57,
-"views_per_day_7d": 2.0,
-"views_per_day_before": 3.5
+"momentum": 0.71,
+"views_per_day_7d": 2.4,
+"views_per_day_before": 3.4
 }
 },
 "Winterschlaf": {
@@ -1064,67 +1072,67 @@
 }
 },
 "Wireless Local Area Network": {
-"day": "2026-12-30",
+"day": "2027-01-01",
 "w": {
-"momentum": 0.76,
-"views_per_day_7d": 83.1,
-"views_per_day_before": 109.6
+"momentum": 0.82,
+"views_per_day_7d": 89.1,
+"views_per_day_before": 108.3
 }
 },
 "Wärmepumpe": {
-"day": "2026-12-31",
+"day": "2027-01-01",
 "w": {
 "momentum": 0.67,
-"views_per_day_7d": 312.6,
-"views_per_day_before": 466.0
+"views_per_day_7d": 307.9,
+"views_per_day_before": 461.5
 }
 },
 "Zahnriemen": {
-"day": "2026-12-31",
+"day": "2027-01-01",
 "w": {
-"momentum": 0.65,
-"views_per_day_7d": 28.1,
-"views_per_day_before": 43.6
+"momentum": 0.61,
+"views_per_day_7d": 26.6,
+"views_per_day_before": 43.4
 }
 },
 "Zeitdilatation": {
-"day": "2026-12-30",
+"day": "2027-01-01",
 "w": {
-"momentum": 0.91,
-"views_per_day_7d": 112.7,
-"views_per_day_before": 124.0
+"momentum": 0.92,
+"views_per_day_7d": 110.4,
+"views_per_day_before": 120.1
 }
 },
 "Zinseszins": {
-"day": "2026-12-30",
+"day": "2027-01-01",
 "w": {
-"momentum": 0.64,
-"views_per_day_7d": 40.0,
-"views_per_day_before": 62.5
+"momentum": 0.69,
+"views_per_day_7d": 42.9,
+"views_per_day_before": 61.8
 }
 },
 "Zwiebel": {
-"day": "2026-12-30",
+"day": "2027-01-01",
 "w": {
-"momentum": 0.84,
-"views_per_day_7d": 95.9,
-"views_per_day_before": 113.7
+"momentum": 0.89,
+"views_per_day_7d": 100.0,
+"views_per_day_before": 112.2
 }
 },
 "Zylinderschloss": {
-"day": "2026-12-30",
+"day": "2027-01-01",
 "w": {
-"momentum": 0.85,
-"views_per_day_7d": 6.9,
-"views_per_day_before": 8.1
+"momentum": 0.91,
+"views_per_day_7d": 7.4,
+"views_per_day_before": 8.2
 }
 },
 "Zündkerze": {
-"day": "2026-12-31",
+"day": "2027-01-01",
 "w": {
-"momentum": 0.72,
-"views_per_day_7d": 24.9,
-"views_per_day_before": 34.7
+"momentum": 0.79,
+"views_per_day_7d": 27.3,
+"views_per_day_before": 34.4
 }
 }
 }
