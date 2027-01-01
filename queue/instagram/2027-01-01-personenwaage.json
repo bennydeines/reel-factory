@@ -1,6 +1,6 @@
 {
   "slug": "2027-01-01-personenwaage",
-  "status": "approved",
+  "status": "published",
   "publish_at": "2027-01-01T11:00:00Z",
   "publish_at_local": "2027-01-01 12:00",
   "video_url": "https://raw.githubusercontent.com/bennydeines/reel-factory-site/media-2027-01-01-personenwaage/reel.mp4",
@@ -11,5 +11,8 @@
     "by": "owner (standing approval)",
     "note": "Dauerfreigabe des Besitzers vom 21.12.2026"
   },
-  "cover_url": "https://raw.githubusercontent.com/bennydeines/reel-factory-site/media-2027-01-01-personenwaage/cover.jpg"
+  "cover_url": "https://raw.githubusercontent.com/bennydeines/reel-factory-site/media-2027-01-01-personenwaage/cover.jpg",
+  "published_at": "2027-01-01T11:00:57Z",
+  "permalink": "https://www.instagram.com/reel/DhppTaGJCet/",
+  "media_id": "18141880156788623"
 }

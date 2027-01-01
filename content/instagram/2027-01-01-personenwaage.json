@@ -1,6 +1,6 @@
 {
-  "time": "2026-12-31T07:32:13Z",
-  "mode": "check",
+  "time": "2027-01-01T11:00:00Z",
+  "mode": "publish",
   "video_url": "https://raw.githubusercontent.com/bennydeines/reel-factory-site/media-2027-01-01-personenwaage/reel.mp4",
   "username": "wissenmitben",
   "quota": {
@@ -11,9 +11,12 @@
     }
   },
   "is_ai_generated_sent": true,
-  "container_id": "17981469761981924",
+  "container_id": "17981813327981924",
   "attempts": 1,
   "status_code": "FINISHED",
   "status": "Finished: Media has been uploaded and it is ready to be published.",
-  "result": "checked: video accepted by Instagram, NOT published"
+  "media_id": "18141880156788623",
+  "permalink": "https://www.instagram.com/reel/DhppTaGJCet/",
+  "is_ai_generated": true,
+  "result": "published"
 }
