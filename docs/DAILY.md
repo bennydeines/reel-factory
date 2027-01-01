@@ -87,7 +87,7 @@ Ablauf in `docs/QUALITAET.md`, Abschnitt 2: Zahlen ansehen, eine Schwachstelle b
    Bilder aus `out/frames` in einen anderen Ordner verschieben, dann weiterrendern. Hintergrund-Aufträge enden nach 2 h, `finish.sh` danach einfach neu starten.
    **Feine Linien:** meldet `verify` „stray lines“, dann `check_lines.py video_noaudio.mp4 --fix …`, ersetzen und `finish.sh` noch einmal (hat alle Linien entfernt).
    **Titelbild:** Titel und Motiv müssen in einer halben Sekunde klar sein. Eine Sekunde aus dem Hook nehmen, in der der Titelstreifen steht
-   und das Motiv ganz zu sehen ist (kein Explosionsbild, kein Detail). Ansehen, auch im Profilraster (Ausschnitt 1080×1440 ab y 240).
+   und das Motiv ganz zu sehen ist (kein Explosionsbild, kein Detail). Ansehen, auch im Profilraster (Ausschnitt 1080×1440 ab y 240; `reel.py cover` setzt `E.title` seit 1.1. dafür 70 px tiefer).
    Neu machen: `reel.py cover WORK --t <Sekunde>` (~1 min).
 7. **Caption** `out/caption.txt`: Hook-Zeile mit Emoji, 2–3 kurze Absätze, eine Frage für Kommentare,
    Quellen in einer Zeile, Bildnachweise (Lizenz!), „Animation und Stimme KI-generiert.“, 4–5 passende Hashtags. Unter 2200 Zeichen.
@@ -95,7 +95,8 @@ Ablauf in `docs/QUALITAET.md`, Abschnitt 2: Zahlen ansehen, eine Schwachstelle b
 8. `reel.py save`, Eintrag in `content/log.json` (date, slug = Themen-id, topic, voice, length_s, music, **hook** = raetsel/problemkette/trick/zahl/behauptung/erklaerung für `ziel.py`, status „fertig“, posted null, trend = Gründe aus dem Radar), commit + push auf main.
 9. Instagram-Vorprüfung: `python3 pipeline/ig_outbox.py work/<s>/out/reel.mp4 <s> work/<s>/out/caption.txt
    --cover work/<s>/out/cover.jpg` (Modus check). Ergebnis nach ~2 min in `content/instagram/<s>.json`
-   (git pull): `status_code` FINISHED.
+   (`git fetch origin main && git merge --no-edit FETCH_HEAD`; ein bloßes `git pull` bricht bei eigenen Commits ab): `status_code` FINISHED.
+   Die Datei muss **lokal** liegen, sonst lehnt `ig_queue.py approve` ab.
 
 ## 3. Einplanen und zeigen
 Nur wenn **alles** stimmt: `reel.py verify` = OK, Instagram-Prüfung FINISHED, jede Zahl mit Quelle, KI-Hinweis in der Caption,
