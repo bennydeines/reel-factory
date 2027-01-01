@@ -383,5 +383,18 @@
     "trend": "Plan 10k, Trend-Radar 30.12. (5,33), Winter, Klick wie Wasserkocher/Gurt; Wette: ≥ 50 % gesehen, > 6.000 nach 24 h, > 10 Weiterleitungen",
     "music": "make-funk",
     "hook": "raetsel"
+  },
+  {
+    "date": "2027-01-02",
+    "slug": "abs",
+    "topic": "Vollbremsung: Warum tritt das Pedal zurück? (ABS, Sensor, Bremse löst und packt rund zehnmal pro Sekunde, Rückförderpumpe)",
+    "lang": "de",
+    "voice": "gemini/Achird",
+    "status": "geplant 2027-01-02 12:00 (Dauerfreigabe, Instagram-Prüfung FINISHED)",
+    "posted": null,
+    "length_s": 23.1,
+    "trend": "Plan 10k, Zweitschuss zu Gurt und Allrad, Rätsel mit Widerspruch; Wette: ≥ 48 % gesehen, ≤ 35 % sofort weg, > 4.000 nach 24 h, > 8 Weiterleitungen",
+    "music": "sleep-funk",
+    "hook": "raetsel"
   }
 ]
