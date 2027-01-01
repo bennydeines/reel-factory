@@ -60,8 +60,8 @@ Rechnung dahinter: 10.000 im Schnitt braucht nicht zehn gleich gute Reels. Ein A
 | 31.12. 18:00 | `sektloeffel` (Zweitschuss zum Sekt, Mythos) | „Löffel in die Sektflasche. Prickelt er dann morgen noch?“ | wer auf den Löffel schwört | Zare/McGee 1994, Champagnerverband, Liger-Belair 2010/2012 (PubMed) |
 | 1.1. 12:00 | `personenwaage` | „Neues Jahr. Ab auf die Waage. Woher weiß sie, was du wiegst?“ | wer Vorsätze hat | Wikipedia (Personenwaage, Dehnungsmessstreifen), PhyDid, Beckhoff, NASA; „viele digitale Waagen“, nie „keine Feder“ sagen |
 | 1.1. 18:00 | `waermekissen` | „Klick. Und das Kissen wird heiß. Ohne Strom. Wo kommt die Wärme her?“ | wer immer friert | Sandnes 2008, CrystEngComm 2021/2024 (Kristalle in Rissen), Wikipedia; ältere Erklärungen in der Caption erwähnt |
-| 2.1. 12:00 | `abs` = Auto bauen, Teil 5 | „Vollbremsung. Und du rutschst geradeaus.“ | Fahranfänger | offen |
-| 2.1. 18:00 | `drucker-punkte` | „Halt dein Blatt unter blaues Licht. Was ist das?“ | wer im Büro druckt | TU Dresden 2018, EFF; „viele Farblaserdrucker“, nicht Tinte, nicht alle Marken |
+| 2.1. 12:00 | `abs` (Rätsel statt „Auto bauen, Teil 5“) | „Vollbremsung. Und das Pedal tritt zurück! Warum?“ | wer gerade den Führerschein macht | Wikipedia, HUK, Tesla-Anleitung, Patentanmeldung |
+| 2.1. 18:00 | `kassenbon` (vorgezogen, statt `drucker-punkte`) | „Im Kassendrucker ist keine Tinte. Woher kommt dann die Schrift?“ | wer alle Bons sammelt | Wikipedia, UBA, Spektrum, ChemistryViews |
 | 3.1. 12:00 | `flugzeugfenster` | „Im Flugzeugfenster ist ein Loch. Absicht?“ | wer bald fliegt | Aero International (Airbus): Druckausgleich, beschlägt nicht |
 | 3.1. 18:00 | Zweitschuss | | | |
 | 4.1. 12:00 | `wasserhahn-sensor` | „Du hältst die Hand hin. Woher weiß er das?“ | wer am Bahnhofsklo vergeblich wedelt | offen (Infrarot) |
@@ -69,6 +69,8 @@ Rechnung dahinter: 10.000 im Schnitt braucht nicht zehn gleich gute Reels. Ein A
 | 5.1. 12:00 | `fi-schalter` | „Klack. Strom weg. Er hat dir das Leben gerettet.“ | wer den Sicherungskasten verflucht | offen |
 | 5.1. 18:00 | Zweitschuss | | | |
 | offen | `tank-pfeil` (Auto) | „Links oder rechts? Dein Auto verrät es dir.“ | wer an der Zapfsäule falsch steht | Auto Bild u. a.; **nicht jedes Auto** hat den Pfeil |
+| offen | `drucker-punkte` | „Halt dein Blatt unter blaues Licht. Was ist das?“ | wer im Büro druckt | TU Dresden 2018, EFF; „viele Farblaserdrucker“, nicht Tinte, nicht alle Marken |
+| offen | `kuehlschrank-tuer` | „Tür zu. Und sofort wieder auf? Geht nicht. Wer hält da fest?“ | wer immer zweimal an den Kühlschrank geht | noch zu prüfen (Luft kühlt ab, Unterdruck); Raum `LO.fridge` gibt es schon |
 | ab 6.1. | nach Zahlen aus: `schiebetuer`, `bewegungsmelder`, `stiftkappe-loch`, `schloss-loch`, `jeans-tasche`, `streusalz`, `schnellkochtopf`, `aufzug`, Auto bauen 6 | | | |
 
 **Aussortiert:** schwarze Punkte am Rand der Autoscheibe. Die Quellen widersprechen sich beim Zweck (Zierde oder Wärmeausgleich).

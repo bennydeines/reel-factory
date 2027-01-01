@@ -2,6 +2,16 @@
 
 Quelle: `content/instagram/insights.json` (täglich). Neue Einträge oben. Erst ab mehreren Reels belastbar.
 
+## 2027-01-01: Zwei Rätsel mit Widerspruch (ABS, Kassenbon)
+
+- **Stand (Zahlen vom 31.12., 11:11 UTC):** Schnitt der letzten 10 Reels 2.710, Median 1.696, bestes Gurt mit 8.354, es fehlt Faktor 3,7. Toaster 1.397 (56 % sofort weg), Fingerknacken 1.065 (58 % weg).
+- **Was die Gewinner gemeinsam haben:** Wasserkocher, Gurt, Sekt und Feuerzeug stellen eine Frage, deren Antwort man nicht erraten kann, und zeigen nach rund einer Sekunde das Innere. Thermostat, Rauchmelder, Toaster und Fingerknacken (56 bis 61 % sofort weg) zeigen ein ruhiges, helles Gerät und fragen etwas, das man zu kennen glaubt oder mit Ja oder Nein beantwortet. Vermutung aus acht Reels, kein Beweis.
+- **Folgen für heute:** ABS nicht als „Auto bauen, Teil 5“ (Problemkette liegt bei 1.237 im Schnitt), sondern als Rätsel mit Widerspruch: Ich trete, und das Pedal tritt zurück. `drucker-punkte` verschoben, dafür `kassenbon`: Drucker ohne Tinte, und jeder kann es mit dem Fingernagel nachprüfen.
+- **Wette ABS (2.1. 12 Uhr, 23,1 s, Achird):** Schlag und Rattern in Sekunde 0, glühende Bremse nach einer halben Sekunde. ≥ 48 % gesehen, ≤ 35 % sofort weg, > 4.000 Aufrufe nach 24 h, > 8 Weiterleitungen (Person: Fahranfänger).
+- **Wette Kassenbon (2.1. 18 Uhr, 24,8 s, Sadaltager):** Bon schießt in Bild 0 aus dem Drucker, leere Rolle nach gut einer Sekunde. ≥ 48 % gesehen, > 5.000 Aufrufe nach 24 h, überdurchschnittlich viele Speicherungen oder Kommentare, weil man es sofort selbst ausprobieren kann.
+- **Vergleich, auf den es ankommt:** Scheitern beide mit über 50 % sofort weg, liegt es nicht an der Frage, sondern am Bild oder Titel der ersten Sekunde. Dann als Nächstes nur den Einstieg ändern.
+- **Technik des Tages:** nasse Straße mit Regen und Spritzwasser, aufgeschnittene Bremshydraulik, Papierstreifen mit echtem 8-Punkte-Druckbild, schmelzende Körner unter dem Mikroskop, rechte Hand, die auf Papier kratzt. Musik hält an, wenn die Bremse loslässt, und setzt mit dem Zupacken wieder ein.
+
 ## 2026-12-31: Zwei Alltagsrätsel für Neujahr (Personenwaage, Wärmekissen)
 
 - **Stand (Zahlen vom 30.12., 10:53 UTC):** Schnitt der letzten 10 Reels 2.554, Median 1.558, bestes Gurt mit 8.354, es fehlt Faktor 3,9. Nächstes Zwischenziel 5.1.: 4.000 und ein Reel über 10.000.

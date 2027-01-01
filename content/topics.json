@@ -2165,6 +2165,29 @@
     "sekt",
     "silvester"
    ]
+  },
+  {
+   "id": "kassenbon",
+   "title": "Im Kassendrucker ist keine Tinte. Woher kommt die Schrift?",
+   "wiki": "Thermopapier",
+   "cat": "alltag",
+   "field": "alltag",
+   "season": [],
+   "keys": [
+    "kassenbon",
+    "bonpflicht"
+   ]
+  },
+  {
+   "id": "kuehlschrank-tuer",
+   "title": "Warum geht die Kühlschranktür direkt nach dem Schließen so schwer auf?",
+   "wiki": "Kühlschrank",
+   "cat": "alltag",
+   "field": "alltag",
+   "season": [],
+   "keys": [
+    "kühlschrank"
+   ]
   }
  ]
 }
