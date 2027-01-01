@@ -1,0 +1,126 @@
+{
+  "topic": "Der Kassendrucker hat keine Tinte. Woher kommt die Schrift? (Thermopapier: die Farbe steckt im Papier, Hitze macht sie sichtbar)",
+  "hold_after_speech": 0.6,
+  "scenes": [
+    {
+      "id": "S1",
+      "vo": "Im Kassendrucker ist keine Tinte. Woher kommt dann die Schrift?"
+    },
+    {
+      "id": "S2",
+      "vo": "Ein Laser? Nein. Nur eine Reihe winziger Heizpunkte."
+    },
+    {
+      "id": "S3",
+      "vo": "Denn die Farbe steckt schon im Papier. Unsichtbar."
+    },
+    {
+      "id": "S4",
+      "vo": "Zwei Stoffe, die sich erst beim Schmelzen treffen. Und zack: schwarz!"
+    },
+    {
+      "id": "S5",
+      "vo": "Glaubst du nicht? Kratz mal schnell mit dem Fingernagel drüber."
+    },
+    {
+      "id": "S6",
+      "vo": "Blöd nur: Das Ganze verblasst. Und wenn du den Bon brauchst, ist er leer."
+    }
+  ],
+  "onscreen": {
+    "S1": "",
+    "S2": "",
+    "S3": "",
+    "S4": "",
+    "S5": "",
+    "S6": ""
+  },
+  "labels": {
+    "S1": [],
+    "S2": [],
+    "S3": [],
+    "S4": [],
+    "S5": [],
+    "S6": []
+  },
+  "ui": {},
+  "keywords": [
+    "Tinte",
+    "Schrift",
+    "Laser",
+    "Heizpunkte",
+    "Papier",
+    "Unsichtbar",
+    "Schmelzen",
+    "schwarz",
+    "Fingernagel",
+    "verblasst",
+    "leer"
+  ],
+  "caption": "",
+  "hashtags": [],
+  "facts": [
+    {
+      "claim": "Die meisten Kassenbons sind Thermodirektdruck: ohne Tinte, Toner oder Farbband, auf beschichtetem Thermopapier",
+      "sources": [
+        "https://de.wikipedia.org/wiki/Thermodruck",
+        "https://de.wikipedia.org/wiki/Kassenbon",
+        "https://www.umweltbundesamt.de/themen/fragen-antworten-zur-bonpflicht"
+      ]
+    },
+    {
+      "claim": "Der Druckkopf ist eine Reihe kleiner Heizelemente über die ganze Papierbreite, üblich sind 6 bis 24 Punkte pro Millimeter",
+      "sources": [
+        "https://de.wikipedia.org/wiki/Thermopapier",
+        "https://de.wikipedia.org/wiki/Thermodruck"
+      ]
+    },
+    {
+      "claim": "In der Schicht liegen ein farbloser Leukofarbstoff und ein schwach saurer Entwickler getrennt vor; schmilzt das Lösungsmittel, treffen sie zusammen und werden dunkel",
+      "sources": [
+        "https://de.wikipedia.org/wiki/Thermopapier",
+        "https://www.spektrum.de/magazin/zauberei-mit-thermopapier/1838683",
+        "https://www.chemistryviews.org/?p=41618"
+      ]
+    },
+    {
+      "claim": "Haushaltsübliches Thermopapier verfärbt sich ab etwa 70 Grad (nur Caption)",
+      "sources": [
+        "https://de.wikipedia.org/wiki/Thermopapier"
+      ]
+    },
+    {
+      "claim": "Ein schnell über das Papier geriebener Fingernagel kann genug Reibungswärme für einen dunklen Strich erzeugen",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Thermal_paper",
+        "https://brothermobilesolutions.com/insights/article/understanding-direct-thermal-printing-technology/",
+        "https://paperrollproducts.com/thermal-vs-bond-receipt-paper/"
+      ]
+    },
+    {
+      "claim": "Die Schrift verblasst durch Licht, Wärme, Fett und Weichmacher, teils nach wenigen Wochen oder Monaten; Kopie oder Foto hilft",
+      "sources": [
+        "https://de.wikipedia.org/wiki/Thermopapier",
+        "https://www.ruv.de/presse/ruv-infocenter/pressemitteilungen/20141204-kassenzettel",
+        "https://www.ing.de/wissen/kassenzettel/"
+      ]
+    },
+    {
+      "claim": "Blaue Bons arbeiten ohne Entwickler: Hitze macht eine Deckschicht durchsichtig, darunter liegt Schwarz (nur Caption)",
+      "sources": [
+        "https://de.wikipedia.org/wiki/Thermopapier",
+        "https://www.umweltbundesamt.de/themen/fragen-antworten-zur-bonpflicht"
+      ]
+    }
+  ],
+  "trend": {
+    "why_this_topic": "Gleiche Bauart wie das Feuerzeug (Keine Batterie, woher kommt der Funke?), jeder hat das Ding täglich in der Hand, Verwandlung im ersten Bild",
+    "signals": []
+  },
+  "template": "lehrmittel",
+  "voice": {
+    "provider": "gemini",
+    "voice_id": "Sadaltager",
+    "model": "gemini-3.8-flash-tts"
+  }
+}

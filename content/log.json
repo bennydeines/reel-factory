@@ -396,5 +396,18 @@
     "trend": "Plan 10k, Zweitschuss zu Gurt und Allrad, Rätsel mit Widerspruch; Wette: ≥ 48 % gesehen, ≤ 35 % sofort weg, > 4.000 nach 24 h, > 8 Weiterleitungen",
     "music": "sleep-funk",
     "hook": "raetsel"
+  },
+  {
+    "date": "2027-01-02",
+    "slug": "kassenbon",
+    "topic": "Im Kassendrucker ist keine Tinte: woher kommt die Schrift? (Thermopapier, Heizpunkte, Farbstoff und Entwickler, Fingernagel-Test)",
+    "lang": "de",
+    "voice": "gemini/Sadaltager",
+    "status": "geplant 2027-01-02 18:00 (Dauerfreigabe, Instagram-Prüfung FINISHED)",
+    "posted": null,
+    "length_s": 24.8,
+    "trend": "Plan 10k, Alltagsding mit Widerspruch, sofort selbst prüfbar; Wette: ≥ 48 % gesehen, > 5.000 nach 24 h, mehr Speicherungen als üblich",
+    "music": "coins",
+    "hook": "raetsel"
   }
 ]
