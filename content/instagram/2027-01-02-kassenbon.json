@@ -1,6 +1,6 @@
 {
-  "time": "2027-01-01T07:04:00Z",
-  "mode": "check",
+  "time": "2027-01-02T17:00:01Z",
+  "mode": "publish",
   "video_url": "https://raw.githubusercontent.com/bennydeines/reel-factory-site/media-2027-01-02-kassenbon/reel.mp4",
   "username": "wissenmitben",
   "quota": {
@@ -11,9 +11,12 @@
     }
   },
   "is_ai_generated_sent": true,
-  "container_id": "17981774489981924",
+  "container_id": "17982072218981924",
   "attempts": 1,
   "status_code": "FINISHED",
   "status": "Finished: Media has been uploaded and it is ready to be published.",
-  "result": "checked: video accepted by Instagram, NOT published"
+  "media_id": "18135671731894798",
+  "permalink": "https://www.instagram.com/reel/Dhs3UNozzHy/",
+  "is_ai_generated": true,
+  "result": "published"
 }

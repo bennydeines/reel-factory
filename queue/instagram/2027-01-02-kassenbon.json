@@ -1,6 +1,6 @@
 {
   "slug": "2027-01-02-kassenbon",
-  "status": "approved",
+  "status": "published",
   "publish_at": "2027-01-02T17:00:00Z",
   "publish_at_local": "2027-01-02 18:00",
   "video_url": "https://raw.githubusercontent.com/bennydeines/reel-factory-site/media-2027-01-02-kassenbon/reel.mp4",
@@ -11,5 +11,8 @@
     "by": "owner (standing approval)",
     "note": "Dauerfreigabe des Besitzers vom 21.12.2026"
   },
-  "cover_url": "https://raw.githubusercontent.com/bennydeines/reel-factory-site/media-2027-01-02-kassenbon/cover.jpg"
+  "cover_url": "https://raw.githubusercontent.com/bennydeines/reel-factory-site/media-2027-01-02-kassenbon/cover.jpg",
+  "published_at": "2027-01-02T17:01:22Z",
+  "permalink": "https://www.instagram.com/reel/Dhs3UNozzHy/",
+  "media_id": "18135671731894798"
 }
