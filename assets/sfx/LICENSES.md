@@ -131,3 +131,9 @@ Musik daraus wird bewusst nicht benutzt (Content-ID nicht geprüft).
 | ice-crack-1 | 0.30 s | CC0 1.0 | https://freesound.org/s/262635/ ("Ice Crack 1" by j_p_higgins on Freesound) |
 | pot-boil-1 | 4.50 s | CC0 1.0 | https://freesound.org/s/379829/ ("Boiling pot" by eguaus on Freesound) |
 | coin-land-1 | 0.55 s | CC0 1.0 | https://freesound.org/s/218912/ ("rotqtion1dime.wav" by vumseplutten1709 on Freesound) |
+| fridge-close-1 | 0.80 s | CC0 1.0 | https://freesound.org/s/426363/ ("Fridge Door Closing" by pbharri on Freesound) |
+| fridge-open-1 | 0.80 s | CC0 1.0 | https://freesound.org/s/427089/ ("fridge open shut" by dr19 on Freesound) |
+| fridge-slam-rattle-1 | 1.10 s | CC0 1.0 | https://freesound.org/s/212956/ ("fridge, open, close.wav" by monotraum on Freesound) |
+| glass-shatter-1 | 0.72 s | CC0 1.0 | https://freesound.org/s/389804/ ("Shattering Glass" by krnash on Freesound) |
+| cabin-hum-1 | 4.00 s | CC0 1.0 | https://freesound.org/s/415925/ ("Exhaust Fan" by amy2018 on Freesound) |
+| tape-1 | 0.39 s | CC0 1.0 | https://freesound.org/s/223373/ ("Duct Tape 3" by natenaterson on Freesound) |

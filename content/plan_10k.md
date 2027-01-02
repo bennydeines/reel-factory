@@ -62,15 +62,14 @@ Rechnung dahinter: 10.000 im Schnitt braucht nicht zehn gleich gute Reels. Ein A
 | 1.1. 18:00 | `waermekissen` | „Klick. Und das Kissen wird heiß. Ohne Strom. Wo kommt die Wärme her?“ | wer immer friert | Sandnes 2008, CrystEngComm 2021/2024 (Kristalle in Rissen), Wikipedia; ältere Erklärungen in der Caption erwähnt |
 | 2.1. 12:00 | `abs` (Rätsel statt „Auto bauen, Teil 5“) | „Vollbremsung. Und das Pedal tritt zurück! Warum?“ | wer gerade den Führerschein macht | Wikipedia, HUK, Tesla-Anleitung, Patentanmeldung |
 | 2.1. 18:00 | `kassenbon` (vorgezogen, statt `drucker-punkte`) | „Im Kassendrucker ist keine Tinte. Woher kommt dann die Schrift?“ | wer alle Bons sammelt | Wikipedia, UBA, Spektrum, ChemistryViews |
-| 3.1. 12:00 | `flugzeugfenster` | „Im Flugzeugfenster ist ein Loch. Absicht?“ | wer bald fliegt | Aero International (Airbus): Druckausgleich, beschlägt nicht |
-| 3.1. 18:00 | Zweitschuss | | | |
+| 3.1. 12:00 | `flugzeugfenster` | „Da ist ein Loch im Flugzeugfenster! Warum saugt es dich nicht raus?“ | wer immer ans Fenster will | Travelbook, The Flying Engineer, Aerocorner, Fortune, Gizmodo, Aero International, IFLScience, Afar; „die meisten Passagierflugzeuge“ |
+| 3.1. 18:00 | `kuehlschrank-tuer` (statt Zweitschuss) | „Kühlschrank zu. Milch vergessen. Jetzt klemmt die Tür! Wer hält da fest?“ | wer immer zweimal an den Kühlschrank geht | Electrolux, Whirlpool, GE, Sub-Zero, LG, Naked Scientists, UBA; Dauer je nach Gerät 10 s bis Minuten |
 | 4.1. 12:00 | `wasserhahn-sensor` | „Du hältst die Hand hin. Woher weiß er das?“ | wer am Bahnhofsklo vergeblich wedelt | offen (Infrarot) |
 | 4.1. 18:00 | `geldschein` | „Der Kopierer streikt. Woher weiß er, dass das Geld ist?“ | | ULD-Bericht 2019, Kuhn 2002. Erkennung nur teils geklärt: nichts behaupten, was geheim ist. **Eigenen Fantasieschein zeigen**, keinen echten |
 | 5.1. 12:00 | `fi-schalter` | „Klack. Strom weg. Er hat dir das Leben gerettet.“ | wer den Sicherungskasten verflucht | offen |
 | 5.1. 18:00 | Zweitschuss | | | |
 | offen | `tank-pfeil` (Auto) | „Links oder rechts? Dein Auto verrät es dir.“ | wer an der Zapfsäule falsch steht | Auto Bild u. a.; **nicht jedes Auto** hat den Pfeil |
 | offen | `drucker-punkte` | „Halt dein Blatt unter blaues Licht. Was ist das?“ | wer im Büro druckt | TU Dresden 2018, EFF; „viele Farblaserdrucker“, nicht Tinte, nicht alle Marken |
-| offen | `kuehlschrank-tuer` | „Tür zu. Und sofort wieder auf? Geht nicht. Wer hält da fest?“ | wer immer zweimal an den Kühlschrank geht | noch zu prüfen (Luft kühlt ab, Unterdruck); Raum `LO.fridge` gibt es schon |
 | ab 6.1. | nach Zahlen aus: `schiebetuer`, `bewegungsmelder`, `stiftkappe-loch`, `schloss-loch`, `jeans-tasche`, `streusalz`, `schnellkochtopf`, `aufzug`, Auto bauen 6 | | | |
 
 **Aussortiert:** schwarze Punkte am Rand der Autoscheibe. Die Quellen widersprechen sich beim Zweck (Zierde oder Wärmeausgleich).
