@@ -1,0 +1,108 @@
+{
+  "topic": "Warum klemmt die Kühlschranktür direkt nach dem Schließen?",
+  "hold_after_speech": 1.0,
+  "scenes": [
+    {
+      "id": "S1",
+      "vo": "Kühlschrank zu. Milch vergessen. Jetzt klemmt die Tür! Wer hält da fest?"
+    },
+    {
+      "id": "S2",
+      "vo": "Der Magnet? Der zieht wie immer."
+    },
+    {
+      "id": "S3",
+      "vo": "Aber beim Öffnen ist kalte Luft rausgefallen. Und warme reingeströmt."
+    },
+    {
+      "id": "S4",
+      "vo": "Tür zu, die warme Luft kühlt ab. Und drinnen sinkt der Druck."
+    },
+    {
+      "id": "S5",
+      "vo": "Da hält also keiner fest. Da drückt einer: die Luft in deiner Küche!"
+    },
+    {
+      "id": "S6",
+      "vo": "Kurz warten, dann geht sie wieder leicht auf. Und die Milch? Wieder vergessen."
+    }
+  ],
+  "onscreen": {
+    "S1": "",
+    "S2": "",
+    "S3": "",
+    "S4": "",
+    "S5": "",
+    "S6": ""
+  },
+  "labels": {
+    "S1": [],
+    "S2": [],
+    "S3": [],
+    "S4": [],
+    "S5": [],
+    "S6": []
+  },
+  "ui": {
+    "follow": "+  FOLGEN",
+    "cta": "Folge für mehr *Technik*"
+  },
+  "keywords": [
+    "Milch",
+    "klemmt",
+    "fest?",
+    "Magnet?",
+    "kalte",
+    "warme",
+    "sinkt",
+    "drückt",
+    "Luft",
+    "warten,",
+    "vergessen."
+  ],
+  "caption": "",
+  "hashtags": [],
+  "facts": [
+    {
+      "claim": "Direkt nach dem Schließen geht eine Kühl- oder Gefrierschranktür schwerer auf: eingeströmte warme Luft kühlt ab, der Druck innen sinkt. Das ist normal, kein Defekt",
+      "sources": [
+        "https://support.electrolux.co.uk/support-articles/article/my-fridge-door-is-difficult-to-open",
+        "https://producthelp.whirlpool.com/Refrigeration/Full-Size_Refrigerators/Bottom_Freezer_Refrigerator/Door_Concerns/Hard_to_Open/Door_Hard_to_Open_-_Refrigerator",
+        "https://www.thenakedscientists.com/articles/questions/qotw-why-can-fridge-door-be-hard-open",
+        "https://hausjournal.net/kuehlschranktuer-geht-schwer-auf"
+      ]
+    },
+    {
+      "claim": "Beim Öffnen fließt die schwerere kalte Luft unten heraus, warme Raumluft strömt ein",
+      "sources": [
+        "https://umweltbundesamt.de/print/14941",
+        "https://www.t-online.de/heim-garten/haushaltstipps/haushaltsgeraete/id_100466890/gemuesefach-warum-es-im-kuehlschrank-unten-ist.html"
+      ]
+    },
+    {
+      "claim": "Nach kurzer Zeit gleicht sich der Druck aus und die Tür geht wieder normal auf: GE nennt 10 bis 15 Sekunden, Sub-Zero 30 bis 60 Sekunden, LG wenige Minuten",
+      "sources": [
+        "https://products.geappliances.com/appliance/gea-support-search-content?contentId=18946",
+        "https://www.subzero-wolf.com/assistance/answers/sub-zero-door-difficult-to-open",
+        "https://www.lg.com/us/support/help-library/doors-are-hard-to-open--1338414272549"
+      ]
+    },
+    {
+      "claim": "Messung mit dem Handy in einem Gefrierschrank: rund 2 hPa weniger, das sind bei etwa 1 m² Tür rund 200 Newton (nur Caption, eine einzelne Messung)",
+      "sources": [
+        "https://groverlab.org/hnbfpr/2025-06-18-freezer-vacuum.html"
+      ]
+    }
+  ],
+  "trend": {
+    "why_this_topic": "",
+    "signals": []
+  },
+  "template": "lehrmittel",
+  "voice": {
+    "provider": "gemini",
+    "voice_id": "Sadaltager",
+    "model": "gemini-3.8-flash-tts"
+  },
+  "hook": "raetsel"
+}
