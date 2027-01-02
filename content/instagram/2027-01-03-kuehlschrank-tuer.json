@@ -1,0 +1,19 @@
+{
+  "time": "2027-01-02T07:46:00Z",
+  "mode": "check",
+  "video_url": "https://raw.githubusercontent.com/bennydeines/reel-factory-site/media-2027-01-03-kuehlschrank-tuer/reel.mp4",
+  "username": "wissenmitben",
+  "quota": {
+    "quota_usage": 2,
+    "config": {
+      "quota_total": 100,
+      "quota_duration": 86400
+    }
+  },
+  "is_ai_generated_sent": true,
+  "container_id": "17981988062981924",
+  "attempts": 1,
+  "status_code": "FINISHED",
+  "status": "Finished: Media has been uploaded and it is ready to be published.",
+  "result": "checked: video accepted by Instagram, NOT published"
+}
