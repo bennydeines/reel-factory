@@ -1,0 +1,131 @@
+{
+  "topic": "Warum ist da ein Loch im Flugzeugfenster?",
+  "hold_after_speech": 1.0,
+  "scenes": [
+    {
+      "id": "S1",
+      "vo": "Da ist ein Loch im Flugzeugfenster! Warum saugt es dich nicht raus?"
+    },
+    {
+      "id": "S2",
+      "vo": "Pfusch? Nein, Absicht."
+    },
+    {
+      "id": "S3",
+      "vo": "Das Fenster hat nämlich drei Scheiben. Und das Loch steckt nur in der mittleren."
+    },
+    {
+      "id": "S4",
+      "vo": "Dadurch kommt die Kabinenluft bis zur äußeren. Und die trägt den ganzen Druck."
+    },
+    {
+      "id": "S5",
+      "vo": "Bricht sie, springt die mittlere ein."
+    },
+    {
+      "id": "S6",
+      "vo": "Und die, an der deine Nase klebt? Die schützt nur die anderen. Vor dir."
+    }
+  ],
+  "onscreen": {
+    "S1": "",
+    "S2": "",
+    "S3": "",
+    "S4": "",
+    "S5": "",
+    "S6": ""
+  },
+  "labels": {
+    "S1": [],
+    "S2": [],
+    "S3": [],
+    "S4": [],
+    "S5": [],
+    "S6": []
+  },
+  "ui": {
+    "follow": "+  FOLGEN",
+    "cta": "Folge für mehr *Technik*"
+  },
+  "keywords": [
+    "Loch",
+    "Absicht.",
+    "drei",
+    "mittleren.",
+    "äußeren.",
+    "Druck.",
+    "mittlere",
+    "Nase",
+    "dir."
+  ],
+  "caption": "",
+  "hashtags": [],
+  "facts": [
+    {
+      "claim": "Kabinenfenster von Passagierflugzeugen haben drei Scheiben: außen, Mitte, innen (Schutzscheibe)",
+      "sources": [
+        "https://www.travelbook.de/service/haetten-sies-gewusst-darum-haben-flugzeugfenster-immer-ein-loch-2",
+        "https://theflyingengineer.com/airplane-window-hole/",
+        "https://aerocorner.com/blog/what-are-airplane-windows-made-of/"
+      ]
+    },
+    {
+      "claim": "Das kleine Loch (Breather Hole) sitzt in der mittleren Scheibe und gleicht den Druck zwischen Kabine und Scheibenzwischenraum aus, damit nur die äußere Scheibe den Kabinendruck trägt",
+      "sources": [
+        "https://fortune.com/2015/06/01/airplane-window-holes/",
+        "https://gizmodo.com/why-is-there-a-hole-in-airplane-windows-1703660371",
+        "https://www.aerointernational.de/?p=267193"
+      ]
+    },
+    {
+      "claim": "Bricht die äußere Scheibe (extrem selten), trägt die mittlere als Reserve den Druck",
+      "sources": [
+        "https://www.iflscience.com/why-is-there-a-tiny-hole-in-airplane-windows-82433",
+        "https://aerocorner.com/blog/what-are-airplane-windows-made-of/",
+        "https://www.afar.com/magazine/why-airplane-windows-have-tiny-holes"
+      ]
+    },
+    {
+      "claim": "Die innere Scheibe (scratch pane) trägt nichts, sie schützt die tragenden Scheiben vor Berührung und Kratzern durch Passagiere",
+      "sources": [
+        "https://theflyingengineer.com/airplane-window-hole/",
+        "https://www.aircraftinteriorsinternational.com/news/airframer-news/aftermarket-scratch-panes-developed-for-boeing-737-sidewalls.html",
+        "https://www.berliner-kurier.de/panorama/flugzeug-loch-im-fenster-gelbes-dreieck-auf-dem-fluegel-wozu-ist-das-gut-li.2304598"
+      ]
+    },
+    {
+      "claim": "Nebenbei entweicht Feuchtigkeit durch das Loch, die Scheiben beschlagen weniger (nur Caption)",
+      "sources": [
+        "https://www.netzwelt.de/news/254069-kleine-loch-flugzeugfenster-wichtig.html",
+        "https://gizmodo.com/why-is-there-a-hole-in-airplane-windows-1703660371"
+      ]
+    },
+    {
+      "claim": "Verkehrsflugzeuge fliegen im Reiseflug in rund 10 km Höhe (Quellen nennen 9 bis 12 km, das Ärzteblatt etwa 10 bis 14 km)",
+      "sources": [
+        "https://www.aerzteblatt.de/archiv/medizinische-notfallsituationen-im-flugzeug-44130f3f-611e-427b-a6ed-fb2f9626310a",
+        "https://www.ingenieur.de/wie-hoch-fliegen-flugzeuge-und-warum-nicht-hoeher-9c86f2f7-f6a8-4fc6-93d7-21b105057296/",
+        "https://www.aerointernational.de/?p=345840"
+      ]
+    },
+    {
+      "claim": "Das Loch sitzt unten im Fenster, manchmal sammeln sich Eiskristalle darum (Bild und Caption)",
+      "sources": [
+        "https://www.afar.com/magazine/why-airplane-windows-have-tiny-holes",
+        "https://blog.waikato.ac.nz/physicsstop/?p=310",
+        "https://www.airhelp.com/en-int/blog/airplane-window-hole/"
+      ]
+    }
+  ],
+  "trend": {
+    "why_this_topic": "",
+    "signals": []
+  },
+  "template": "lehrmittel",
+  "voice": {
+    "provider": "gemini",
+    "voice_id": "Achird",
+    "model": "gemini-3.8-flash-tts"
+  },
+  "hook": "raetsel"
+}
