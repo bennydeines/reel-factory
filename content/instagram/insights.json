@@ -1,37 +1,61 @@
 {
-  "time": "2027-01-01T11:18:31Z",
+  "time": "2027-01-02T10:31:38Z",
   "account": {
     "username": "wissenmitben",
-    "followers_count": 7,
-    "media_count": 27
+    "followers_count": 8,
+    "media_count": 28
   },
   "account_day": {
-    "profile_views": 0,
-    "accounts_engaged": 21,
-    "views": 3401
+    "profile_views": 1,
+    "accounts_engaged": 16,
+    "views": 3149
   },
   "media": [
+    {
+      "id": "18292249678294520",
+      "caption": "🔥 Klick, und das Kissen in deiner Tasche wird rund 54 °C warm. Ohne Strom, ohne Akku. Woher kommt die Wärme?\n\nIm Kissen steckt Salz, aber kein Kochsalz, sondern Natriumacetat mit etwas Wasser. Es schmilzt bei etwa 58 °C. Kühlt es danach ab, müsste es längst wieder fest sein. Es bleibt trotzdem flüssig, weil ihm ein erster Kristall fehlt, an dem der Rest anwachsen kann.\n\nGenau den versteckt das Metallplättchen: In feinen Rissen überstehen winzige Kristalle sogar das Auskochen. Beim Knicken kommen sie frei, alles erstarrt, und die Wärme, die du beim Schmelzen hineingesteckt hast, kommt wieder heraus.\n\n👉 So lädst du es auf: ins kochende Wasser, bis wirklich kein Kristall mehr zu sehen ist (Anleitung beachten). Bleibt einer übrig, wird das Kissen beim Abkühlen gleich wieder hart.\n\nEhrlich dazu: Lange gab es auch andere Erklärungen, zum Beispiel abgeriebene Metallsplitter. Messungen von 2008 und 2021 sprechen für die Kristalle in den Rissen. Risse und Biegung sind hier stark vergrößert gezeigt.\n\n🧤 Schick das der Person, die immer friert.\n\nQuellen: Wikipedia (Natriumacetat), pro-physik, Sandnes 2008 (doi.org/10.1119/1.2830533), CrystEngComm 2021 (doi.org/10.1039/D0CE01454K) und 2024 (doi.org/10.1039/D4CE00487F), Herstellerangaben.\nUmgebungslicht und Oberflächen: Poly Haven (CC0). Handmodell: WebXR Input Profiles (MIT, © 2019 Amazon). Geräusche: Freesound (CC0).\nAnimation und Stimme KI-generiert.\n\n#wärmekissen #chemie #wissen #winter #alltagswissen",
+      "comments_count": 0,
+      "like_count": 9,
+      "media_product_type": "REELS",
+      "media_type": "VIDEO",
+      "permalink": "https://www.instagram.com/reel/DhqSds5ynBe/",
+      "timestamp": "2027-01-01T17:00:40+0000",
+      "is_ai_generated": true,
+      "insights": {
+        "views": 1420,
+        "reach": 1078,
+        "likes": 9,
+        "comments": 0,
+        "shares": 0,
+        "saved": 1,
+        "total_interactions": 11,
+        "ig_reels_avg_watch_time": 15869,
+        "ig_reels_video_view_total_time": 17440041,
+        "reels_skip_rate": 39.1,
+        "reposts": 1
+      }
+    },
     {
       "id": "18141880156788623",
       "caption": "🧦 Neues Jahr, ab auf die Waage. Aber woher weiß das Ding eigentlich, was du wiegst?\n\nSchraubst du sie auf, ist sie fast leer. Der Trick steckt in den Füßen: In vielen digitalen Waagen sitzt an jeder Ecke eine kleine Metallplatte. Stehst du drauf, verbiegt sie sich, unsichtbar wenig.\n\nAuf dem Metall klebt ein hauchdünner Streifen im Zickzack, ein Dehnungsmessstreifen. Wird er gedehnt, wird er etwas länger und dünner, und der Strom kommt schlechter durch. Diesen winzigen Unterschied rechnet die Waage in Kilo um.\n\n🌙 Sie misst also nur, wie fest du drückst. Auf dem Mond wäre das ein Sechstel: aus 84 kg würden rund 14 kg (ohne Raumanzug gerechnet). Abgenommen hättest du nichts, deine Masse bleibt gleich.\n\n👉 Tipp: Stell die Waage auf harten, ebenen Boden. Auf Teppich misst sie oft falsch.\n\nEhrlich dazu: Biegung und Streifen sind hier stark vergrößert, und nicht jede Waage ist innen gleich gebaut.\n\nSchick das jemandem mit Neujahrsvorsätzen 😄\n\nQuellen: Wikipedia (Personenwaage, Dehnungsmessstreifen), PhyDid (Deutsche Physikalische Gesellschaft), pro-physik, Beckhoff, NASA (Moon Facts), ESA, Herstellerangaben (harter Boden).\nErde: NASA Blue Marble. Umgebungslicht, Oberflächen und Ente: Poly Haven (CC0). Geräusche: Freesound (CC0).\nAnimation und Stimme KI-generiert.\n\n#waage #neujahr #physik #wissen #technikerklärt",
       "comments_count": 0,
-      "like_count": 0,
+      "like_count": 4,
       "media_product_type": "REELS",
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/DhppTaGJCet/",
       "timestamp": "2027-01-01T11:00:47+0000",
       "is_ai_generated": true,
       "insights": {
-        "views": 0,
-        "reach": 0,
-        "likes": 0,
+        "views": 1644,
+        "reach": 1307,
+        "likes": 4,
         "comments": 0,
         "shares": 0,
         "saved": 0,
-        "total_interactions": 0,
-        "ig_reels_avg_watch_time": 0,
-        "ig_reels_video_view_total_time": 0,
-        "reels_skip_rate": 0,
+        "total_interactions": 4,
+        "ig_reels_avg_watch_time": 10014,
+        "ig_reels_video_view_total_time": 13169128,
+        "reels_skip_rate": 45.6,
         "reposts": 0
       }
     },
@@ -46,16 +70,16 @@
       "timestamp": "2026-12-31T17:00:50+0000",
       "is_ai_generated": true,
       "insights": {
-        "views": 1510,
-        "reach": 1152,
+        "views": 1557,
+        "reach": 1185,
         "likes": 7,
         "comments": 0,
         "shares": 0,
         "saved": 2,
         "total_interactions": 9,
-        "ig_reels_avg_watch_time": 11368,
-        "ig_reels_video_view_total_time": 13323512,
-        "reels_skip_rate": 41.4,
+        "ig_reels_avg_watch_time": 11468,
+        "ig_reels_video_view_total_time": 13831104,
+        "reels_skip_rate": 40.7,
         "reposts": 0
       }
     },
@@ -63,23 +87,23 @@
       "id": "18106446992650491",
       "caption": "🚗 Klick, klack. Und was klickt da eigentlich, wenn du blinkst?\n\nDie Lampe ist es nicht, die leuchtet völlig lautlos. Früher war es ein Relais: Eine Spule wird zum Magneten, zieht einen kleinen Schalter an (klick) und lässt ihn wieder los (klack). So ging die Lampe an und aus, und das Geräusch gab es gratis dazu.\n\nHeute schaltet das in vielen Autos ein Chip. Der macht keinen Mucks. Damit du trotzdem hörst, dass du blinkst, spielt das Auto das Klicken über einen Lautsprecher ab.\n\n🌲 Volvo erzählt dazu eine schöne Geschichte: Für den Blinkerton hat der Sounddesigner rund 300 trockene Zweige im schwedischen Wald zerbrochen und aufgenommen.\n\n👉 Gut zu wissen: Klickt es plötzlich hektisch schnell, ist meistens eine Blinkerlampe kaputt.\n\nEhrlich dazu: Das gilt nicht für jedes Auto. In älteren klickt noch ein echtes Relais, und einzelne haben sogar eins nur für das Geräusch. Und nein, das hier ist keine Werbung.\n\nSchick das der Person, die nie blinkt 😇\n\nQuellen: Wikipedia (Fahrtrichtungsanzeiger, Blinkgeber), taz, Volvo Cars, Jalopnik, Auto Bild.\n3D-Auto: „Generic passenger car pack“ von comrade1280, CC BY 4.0, bearbeitet (sketchfab.com/3d-models/20f9af9b8a404d5cb022ac6fe87f21f5). Umgebungslicht und Oberflächen: Poly Haven (CC0). Geräusche: Freesound (CC0).\nAnimation und Stimme KI-generiert.\n\n#auto #blinker #technik #wissen #volvo",
       "comments_count": 0,
-      "like_count": 7,
+      "like_count": 8,
       "media_product_type": "REELS",
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/DhnEfLGt_z4/",
       "timestamp": "2026-12-31T11:00:47+0000",
       "is_ai_generated": true,
       "insights": {
-        "views": 1543,
-        "reach": 1112,
-        "likes": 7,
+        "views": 1560,
+        "reach": 1126,
+        "likes": 8,
         "comments": 0,
         "shares": 0,
         "saved": 0,
-        "total_interactions": 7,
-        "ig_reels_avg_watch_time": 11005,
-        "ig_reels_video_view_total_time": 12248936,
-        "reels_skip_rate": 43.8,
+        "total_interactions": 8,
+        "ig_reels_avg_watch_time": 11014,
+        "ig_reels_video_view_total_time": 12435276,
+        "reels_skip_rate": 43.7,
         "reposts": 0
       }
     },
@@ -94,16 +118,16 @@
       "timestamp": "2026-12-30T17:00:50+0000",
       "is_ai_generated": true,
       "insights": {
-        "views": 1225,
-        "reach": 1014,
+        "views": 1236,
+        "reach": 1026,
         "likes": 3,
         "comments": 0,
         "shares": 1,
         "saved": 2,
         "total_interactions": 6,
-        "ig_reels_avg_watch_time": 7197,
-        "ig_reels_video_view_total_time": 7341879,
-        "reels_skip_rate": 59.8,
+        "ig_reels_avg_watch_time": 7163,
+        "ig_reels_video_view_total_time": 7378332,
+        "reels_skip_rate": 59.9,
         "reposts": 0
       }
     },
@@ -166,15 +190,15 @@
       "timestamp": "2026-12-29T11:01:10+0000",
       "is_ai_generated": true,
       "insights": {
-        "views": 2041,
-        "reach": 1529,
+        "views": 2042,
+        "reach": 1530,
         "likes": 16,
         "comments": 0,
         "shares": 0,
         "saved": 2,
         "total_interactions": 18,
-        "ig_reels_avg_watch_time": 12892,
-        "ig_reels_video_view_total_time": 19661577,
+        "ig_reels_avg_watch_time": 12887,
+        "ig_reels_video_view_total_time": 19666353,
         "reels_skip_rate": 38,
         "reposts": 0
       }
@@ -190,16 +214,16 @@
       "timestamp": "2026-12-28T17:00:39+0000",
       "is_ai_generated": true,
       "insights": {
-        "views": 1092,
-        "reach": 912,
+        "views": 1093,
+        "reach": 913,
         "likes": 6,
         "comments": 0,
         "shares": 6,
         "saved": 2,
         "total_interactions": 14,
-        "ig_reels_avg_watch_time": 7286,
-        "ig_reels_video_view_total_time": 6667380,
-        "reels_skip_rate": 60.3,
+        "ig_reels_avg_watch_time": 7301,
+        "ig_reels_video_view_total_time": 6688016,
+        "reels_skip_rate": 60.2,
         "reposts": 0
       }
     },
@@ -238,16 +262,16 @@
       "timestamp": "2026-12-27T17:01:01+0000",
       "is_ai_generated": true,
       "insights": {
-        "views": 3978,
-        "reach": 3023,
+        "views": 3991,
+        "reach": 3032,
         "likes": 25,
         "comments": 0,
         "shares": 3,
         "saved": 3,
         "total_interactions": 31,
-        "ig_reels_avg_watch_time": 13657,
-        "ig_reels_video_view_total_time": 42870662,
-        "reels_skip_rate": 29.7,
+        "ig_reels_avg_watch_time": 13649,
+        "ig_reels_video_view_total_time": 42994567,
+        "reels_skip_rate": 29.6,
         "reposts": 0
       }
     },
@@ -262,16 +286,16 @@
       "timestamp": "2026-12-27T11:01:20+0000",
       "is_ai_generated": true,
       "insights": {
-        "views": 1457,
-        "reach": 1216,
+        "views": 1458,
+        "reach": 1217,
         "likes": 4,
         "comments": 0,
         "shares": 1,
         "saved": 0,
         "total_interactions": 5,
-        "ig_reels_avg_watch_time": 8640,
-        "ig_reels_video_view_total_time": 10497926,
-        "reels_skip_rate": 35.9,
+        "ig_reels_avg_watch_time": 8635,
+        "ig_reels_video_view_total_time": 10500286,
+        "reels_skip_rate": 36,
         "reposts": 0
       }
     },
@@ -286,15 +310,15 @@
       "timestamp": "2026-12-26T17:00:40+0000",
       "is_ai_generated": true,
       "insights": {
-        "views": 8372,
-        "reach": 6132,
+        "views": 8382,
+        "reach": 6144,
         "likes": 40,
         "comments": 0,
         "shares": 3,
         "saved": 5,
         "total_interactions": 49,
-        "ig_reels_avg_watch_time": 10533,
-        "ig_reels_video_view_total_time": 66078325,
+        "ig_reels_avg_watch_time": 10531,
+        "ig_reels_video_view_total_time": 66160806,
         "reels_skip_rate": 37.9,
         "reposts": 1
       }
@@ -334,15 +358,15 @@
       "timestamp": "2026-12-25T17:00:38+0000",
       "is_ai_generated": true,
       "insights": {
-        "views": 5994,
-        "reach": 4596,
+        "views": 5996,
+        "reach": 4598,
         "likes": 26,
         "comments": 1,
         "shares": 2,
         "saved": 2,
         "total_interactions": 32,
-        "ig_reels_avg_watch_time": 13031,
-        "ig_reels_video_view_total_time": 59634352,
+        "ig_reels_avg_watch_time": 13028,
+        "ig_reels_video_view_total_time": 59643791,
         "reels_skip_rate": 33.3,
         "reposts": 1
       }
@@ -584,30 +608,6 @@
         "ig_reels_avg_watch_time": 11326,
         "ig_reels_video_view_total_time": 1665063,
         "reels_skip_rate": 41.3,
-        "reposts": 0
-      }
-    },
-    {
-      "id": "18041722145663588",
-      "caption": "Wie funktioniert ein Turbo im Auto?\n#Auto #technologie #wissen",
-      "comments_count": 0,
-      "like_count": 14,
-      "media_product_type": "REELS",
-      "media_type": "VIDEO",
-      "permalink": "https://www.instagram.com/reel/DhIGpLlBNLU/",
-      "timestamp": "2026-12-19T10:23:03+0000",
-      "is_ai_generated": true,
-      "insights": {
-        "views": 591,
-        "reach": 522,
-        "likes": 14,
-        "comments": 0,
-        "shares": 1,
-        "saved": 2,
-        "total_interactions": 17,
-        "ig_reels_avg_watch_time": 9539,
-        "ig_reels_video_view_total_time": 5046567,
-        "reels_skip_rate": 51.4,
         "reposts": 0
       }
     }
