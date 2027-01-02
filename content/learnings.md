@@ -2,6 +2,16 @@
 
 Quelle: `content/instagram/insights.json` (täglich). Neue Einträge oben. Erst ab mehreren Reels belastbar.
 
+## 2027-01-02: Loch im Flugzeugfenster und die Milch als Hauptfigur
+
+- **Stand (Zahlen vom 1.1., 11:18 UTC, neuere gab es beim Schreiben nicht):** Schnitt der letzten 10 Reels 2.326, Median 1.500, bestes Gurt mit 8.372, es fehlt Faktor 4,3. Personenwaage und Wärmekissen sind erschienen, haben aber noch keine Zahlen.
+- **Wette Flugzeugfenster (3.1. 12 Uhr, 22,8 s, Achird):** Pfeifen und gelber Ring um das Loch in Bild 0, nach einer Sekunde mitten im Loch, dazu ein Satz, der Gänsehaut macht. ≥ 48 % gesehen, ≤ 36 % sofort weg, > 4.000 Aufrufe nach 24 h.
+- **Wette Kühlschranktür (3.1. 18 Uhr, 24,6 s, Sadaltager):** weißes Gerät, also eigentlich die schwache Gruppe (Thermostat, Rauchmelder). Gegenmittel: Die Tür knallt in der ersten Sekunde zu, und eine Milch mit Gesicht spielt mit. ≥ 50 % gesehen, ≤ 38 % sofort weg, > 4.000 Aufrufe nach 24 h.
+- **Vergleich, auf den es ankommt:** Hält die Milch die Leute länger als das Fenster, bekommt ab dann jedes Alltagsding eine Figur. Fällt sie mit über 50 % sofort weg durch, liegt es am weißen Gerät, und solche Themen fliegen aus dem Plan.
+- **Wenn das Zwischenziel vom 5.1. (Schnitt 4.000, ein Reel über 10.000) verfehlt wird:** Länge auf 15 bis 18 s kürzen und zwei neue Einstiege testen. Kandidaten mit Geräusch in Bild 0 liegen in `content/ideen/stiftkappe-loch.md` (Stiftkappe, Schnellkochtopf).
+- **Technik des Tages:** drei farbige Scheiben, die auseinanderklacken, Luft als Kügelchen, die von warm zu kalt wechseln, Kraftpfeile, Türdichtung im Schnitt, Figur aus Augen, Mund und zwei Strickhandschuhen. Echte Kühlschranktür als Geräusch.
+- **Endkontrolle:** Eine Tomate ragte zwischen den Gemüsefächern heraus, 146 von 590 Bildern neu gerendert. `check_lines.py` schlägt auch bei echten waagerechten Kanten an (Fensterblende): ansehen, dann mit `--fix` glätten.
+
 ## 2027-01-01: Zwei Rätsel mit Widerspruch (ABS, Kassenbon)
 
 - **Stand (Zahlen vom 31.12., 11:11 UTC):** Schnitt der letzten 10 Reels 2.710, Median 1.696, bestes Gurt mit 8.354, es fehlt Faktor 3,7. Toaster 1.397 (56 % sofort weg), Fingerknacken 1.065 (58 % weg).
