@@ -394,8 +394,10 @@
     "topic": "Vollbremsung: Warum tritt das Pedal zurück? (ABS, Sensor, Bremse löst und packt rund zehnmal pro Sekunde, Rückförderpumpe)",
     "lang": "de",
     "voice": "gemini/Achird",
-    "status": "geplant 2027-01-02 12:00 (Dauerfreigabe, Instagram-Prüfung FINISHED)",
-    "posted": null,
+    "status": "auf Instagram veröffentlicht (API, nach Freigabe)",
+    "posted": {
+      "instagram": "https://www.instagram.com/reel/DhsOFZShzjR/"
+    },
     "length_s": 23.1,
     "trend": "Plan 10k, Zweitschuss zu Gurt und Allrad, Rätsel mit Widerspruch; Wette: ≥ 48 % gesehen, ≤ 35 % sofort weg, > 4.000 nach 24 h, > 8 Weiterleitungen",
     "music": "sleep-funk",
